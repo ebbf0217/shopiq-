@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T11:52:37+00:00",
+ "fetched_at": "2026-11-28T20:10:23+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -2140,20 +2140,20 @@
      "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/SofiaHoneyMahoganyNappaLeather_2.jpg?v=1769681407&width=400"
     },
     {
-     "title": "Carre 89 Leather Pump",
-     "price": 410.0,
-     "compare": null,
-     "type": "FOOTWEAR",
-     "url": "https://www.byfar.com/products/carre-89-black-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Carre89BlackNappaLeather_2_36895075-2896-49aa-828e-9ee572a1e259.jpg?v=1784102893&width=400"
-    },
-    {
      "title": "Prudence Leather Ballet Flat",
      "price": 330.0,
      "compare": null,
      "type": "FOOTWEAR",
      "url": "https://www.byfar.com/products/prudence-cyan-nappa-leather",
      "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/PrudenceCyanNappaLeather_2.jpg?v=1769680723&width=400"
+    },
+    {
+     "title": "Carre 89 Leather Pump",
+     "price": 410.0,
+     "compare": null,
+     "type": "FOOTWEAR",
+     "url": "https://www.byfar.com/products/carre-89-black-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Carre89BlackNappaLeather_2_36895075-2896-49aa-828e-9ee572a1e259.jpg?v=1784102893&width=400"
     },
     {
      "title": "Este Nubuck Ankle Boot",
@@ -2357,14 +2357,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Dodgers-World-Series-Jacket-Flat-Ravine-01.jpg?v=1774399399&width=400"
     },
     {
-     "title": "Dodgers Oval Fleece Crewneck",
-     "price": 185.0,
-     "compare": null,
-     "type": "Crewneck",
-     "url": "https://madhappy.com/products/dodgers-oval-fleece-crewneck-olive",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Dodgers-Oval-Crewneck-Flat-Olive-01.jpg?v=1774396594&width=400"
-    },
-    {
      "title": "Dodgers Oval Fleece Short",
      "price": 130.0,
      "compare": null,
@@ -2411,6 +2403,14 @@
      "type": "T-Shirt",
      "url": "https://madhappy.com/products/pantry-core-heavyweight-tee-ash",
      "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Pantry-Mid-Weight-Tee-Flat-Light-Grey-Heather-01.jpg?v=1770783469&width=400"
+    },
+    {
+     "title": "Dodgers Heart Fleece Hoodie",
+     "price": 195.0,
+     "compare": null,
+     "type": "Hoodie",
+     "url": "https://madhappy.com/products/dodgers-heart-fleece-hoodie-ravine",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Dodgers-Heart-Hoodie-Flat-Ravine-01.jpg?v=1774629654&width=400"
     }
    ]
   },
@@ -2623,6 +2623,30 @@
    "collection": "https://www.aimeleondore.com/collections/new-arrivals",
    "items": [
     {
+     "title": "ALD / Timberland Leather 6\" Boot",
+     "price": 260.0,
+     "compare": null,
+     "type": "Footwear",
+     "url": "https://www.aimeleondore.com/products/ald-timberland-canvas-leather-6-boot-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6b05acfc5e52f66b05acfc5e735.962429426b05acfc5e735.jpg?v=1795534150&width=400"
+    },
+    {
+     "title": "ALD / Timberland Leather 6\" Boot",
+     "price": 260.0,
+     "compare": null,
+     "type": "Footwear",
+     "url": "https://www.aimeleondore.com/products/ald-timberland-canvas-leather-6-boot",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6b05ad33853b556b05ad3385541.762712276b05ad3385541.jpg?v=1795534142&width=400"
+    },
+    {
+     "title": "ALD / Timberland Leather Barn Jacket",
+     "price": 1600.0,
+     "compare": null,
+     "type": "Outerwear",
+     "url": "https://www.aimeleondore.com/products/ald-timberland-canvas-leather-barn-jacket",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6b046666d687606b046666d6a24.350965396b046666d6a24.jpg?v=1795450490&width=400"
+    },
+    {
      "title": "Cashmere Plaid Shirt",
      "price": 1200.0,
      "compare": null,
@@ -2789,30 +2813,6 @@
      "type": "Lifestyle",
      "url": "https://www.aimeleondore.com/products/ald-wrapping-paper-1",
      "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6af7615dcf7bc86af7615dcf986.244567326af7615dcf986.jpg?v=1794599780&width=400"
-    },
-    {
-     "title": "Unisphere Down Puffer Dog Jacket",
-     "price": 200.0,
-     "compare": null,
-     "type": "Dog",
-     "url": "https://www.aimeleondore.com/products/unisphere-down-puffer-dog-jacket",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6af5f3613d72876af5f3613d8a2.792740516af5f3613d8a2.jpg?v=1794599377&width=400"
-    },
-    {
-     "title": "Crest Ceramic Dog Bowl",
-     "price": 130.0,
-     "compare": null,
-     "type": "Lifestyle",
-     "url": "https://www.aimeleondore.com/products/crest-ceramic-dog-bowl",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6af5ef92dc75b66af5ef92dc8a1.171231476af5ef92dc8a1.jpg?v=1794599188&width=400"
-    },
-    {
-     "title": "ALD / New York Yankees Leather Bi-Fold Wallet",
-     "price": 250.0,
-     "compare": null,
-     "type": "Leather Goods",
-     "url": "https://www.aimeleondore.com/products/ald-new-york-yankees-leather-bi-fold-wallet",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6af5ee05ea67186af5ee05ea84a.078859936af5ee05ea84a.jpg?v=1794599570&width=400"
     }
    ]
   },
@@ -3081,14 +3081,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHLA150170-906-Detail.jpg?v=1795212510&width=400"
     },
     {
-     "title": "STAR WARS™ | Kith Stormtrooper Keychain - Silver",
-     "price": 40.0,
-     "compare": null,
-     "type": "Keychains",
-     "url": "https://www.kith.com/products/khla150164-910",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHLA150164-910-Detail.jpg?v=1795423733&width=400"
-    },
-    {
      "title": "STAR WARS™ | Kith Boba Fett Keychain - Silver",
      "price": 40.0,
      "compare": null,
@@ -3169,14 +3161,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMG030202-001-Detail.jpg?v=1795212497&width=400"
     },
     {
-     "title": "STAR WARS™ | Kith Pastel Painting Vintage Tee - Black",
-     "price": 70.0,
-     "compare": null,
-     "type": "Short Sleeve Tees",
-     "url": "https://www.kith.com/products/khmg030206-001",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMG030206-001-Detail.jpg?v=1795212504&width=400"
-    },
-    {
      "title": "STAR WARS™ | Kith Charcoal Tee - White",
      "price": 70.0,
      "compare": null,
@@ -3215,6 +3199,22 @@
      "type": "Caps",
      "url": "https://www.kith.com/products/khma050175-001",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA050175-001-Detail.jpg?v=1795214129&width=400"
+    },
+    {
+     "title": "STAR WARS™ | Kith Squadron Nolan Trucker Hat - Black",
+     "price": 55.0,
+     "compare": null,
+     "type": "Trucker Hats",
+     "url": "https://www.kith.com/products/khma050181-001",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA050181-001-Detail.jpg?v=1795214153&width=400"
+    },
+    {
+     "title": "STAR WARS™ | Kith Empire Strikes Back Nolan Trucker Hat - Black",
+     "price": 55.0,
+     "compare": null,
+     "type": "Trucker Hats",
+     "url": "https://www.kith.com/products/khma050180-001",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA050180-001-Detail.jpg?v=1795214154&width=400"
     }
    ]
   },
@@ -3532,46 +3532,6 @@
    "collection": "https://www.allbirds.com/collections/womens-new-arrivals",
    "items": [
     {
-     "title": "Women's Dasher NZ - Medium Grey (Light Grey Sole)",
-     "price": 84.0,
-     "compare": 140.0,
-     "type": "Shoes",
-     "url": "https://www.allbirds.com/products/womens-dasher-nz-medium-grey",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12568_26Q1_Dasher-NZ-Medium-Grey-Light-Grey_PDP_LEFT_d946c615-91e5-455e-b6df-46bf687f0c9b.png?v=1768948889&width=400"
-    },
-    {
-     "title": "Women's Dasher NZ Relay - Mushroom (Natural White Sole)",
-     "price": 81.0,
-     "compare": 135.0,
-     "type": "Shoes",
-     "url": "https://www.allbirds.com/products/womens-dasher-nz-relay-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12613_26Q1_Dasher-NZ-Relay-Mushroom-Natural-White_PDP_LEFT_cc2aa3ca-5b12-476a-b4f3-706bb28a2731.png?v=1768950872&width=400"
-    },
-    {
-     "title": "Women's Cruiser Slip On - Natural Black (Blizzard Sole)",
-     "price": 60.0,
-     "compare": 100.0,
-     "type": "Shoes",
-     "url": "https://www.allbirds.com/products/womens-cruiser-slip-on-natural-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12649_26Q1_Cruiser-Slip-On-Natural-Black-Blizzard-Sole_PDP_LEFT_186aecff-d89f-4409-9d2a-dfff40f185fc.png?v=1768947506&width=400"
-    },
-    {
-     "title": "Women's Tree Breezer - Mushroom (Mushroom Sole)",
-     "price": 63.0,
-     "compare": 105.0,
-     "type": "Shoes",
-     "url": "https://www.allbirds.com/products/womens-tree-breezer-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12621_26Q1_Tree-Breezer-Mushroom-Mushroom_PDP_LEFT.png?v=1765243757&width=400"
-    },
-    {
-     "title": "Women's Tree Glider - Mushroom (Light Mushroom Sole)",
-     "price": 84.0,
-     "compare": 140.0,
-     "type": "Shoes",
-     "url": "https://www.allbirds.com/products/womens-tree-glider-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12587_26Q1_Tree-Glider-Mushroom-Light-Mushroom_PDP_LEFT.png?v=1765239838&width=400"
-    },
-    {
      "title": "Women's Allbirds Flip Flop - Natural Black",
      "price": 30.0,
      "compare": 50.0,
@@ -3676,30 +3636,6 @@
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12650_26Q1_Allbirds-Slide-Natural-Black_PDP_LEFT_3ec961d2-c588-4a68-8a4a-b93aa44ecb42.png?v=1769463781&width=400"
     },
     {
-     "title": "Women's Cruiser - Natural Black (Natural Black Sole)",
-     "price": 90.0,
-     "compare": 105.0,
-     "type": "Shoes",
-     "url": "https://www.allbirds.com/products/womens-cruiser-natural-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11793_25Q3_Cruiser_Natural_Black_Natural_Black_PDP_LEFT-2000x2000_1ef2ddbb-5638-47a1-b762-5805e751bbb5.png?v=1751901343&width=400"
-    },
-    {
-     "title": "Women's Breezer Mary Jane - Natural Black (Natural Black Sole)",
-     "price": 69.0,
-     "compare": 115.0,
-     "type": "Shoes",
-     "url": "https://www.allbirds.com/products/womens-breezer-mary-jane-natural-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12122_25Q4_Breezer-Mary-Jane-Natural-Black-Natural-Black-Sole_PDP_LEFT.png?v=1761878804&width=400"
-    },
-    {
-     "title": "Anytime No Show Heel Grip Sock - Spice (Blizzard Sole)",
-     "price": 7.0,
-     "compare": 14.0,
-     "type": "Apparel",
-     "url": "https://www.allbirds.com/products/anytime-no-show-heel-grip-heathered-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12709-front-2400x2400_2.png?v=1770422272&width=400"
-    },
-    {
      "title": "Anytime No Show Heel Grip Sock - Ochre (Blizzard Sole)",
      "price": 7.0,
      "compare": 14.0,
@@ -3722,6 +3658,70 @@
      "type": "Socks",
      "url": "https://www.allbirds.com/products/anytime-crew-sock-heathered-ochre",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12702_front_1600x1600_fcf2357e-0b8b-4d50-af4f-2b48f90e956c.png?v=1770399951&width=400"
+    },
+    {
+     "title": "Anytime Crew Sock - Spice (Blizzard Sole)",
+     "price": 9.0,
+     "compare": 18.0,
+     "type": "Socks",
+     "url": "https://www.allbirds.com/products/anytime-crew-sock-heathered-spice",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12701_front_1600x1600_3883d7c1-2191-401d-9a48-062aa9343b2e.png?v=1770399757&width=400"
+    },
+    {
+     "title": "Women's Allbirds Slide - Mushroom",
+     "price": 16.5,
+     "compare": 55.0,
+     "type": "Shoes",
+     "url": "https://www.allbirds.com/products/womens-allbirds-slide-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12589_26Q1_Allbirds-Slide-Mushroom_PDP_LEFT_7c5fc76e-d7a3-45ac-bf42-c44de7032dd9.png?v=1769463783&width=400"
+    },
+    {
+     "title": "Women's Allbirds Slide - Anthracite",
+     "price": 16.5,
+     "compare": 55.0,
+     "type": "Shoes",
+     "url": "https://www.allbirds.com/products/womens-allbirds-slide-anthracite",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12411_26Q1_Allbirds-Slide-Anthracite_PDP_LEFT.png?v=1769463781&width=400"
+    },
+    {
+     "title": "Women's Runner NZ Jersey - Light Grey/Anthracite (Blizzard Sole)",
+     "price": 77.0,
+     "compare": 110.0,
+     "type": "Shoes",
+     "url": "https://www.allbirds.com/products/womens-runner-nz-jersey-light-grey-anthracite",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12561_26Q1_Runner-NZ-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT_6325abf4-1f99-49af-adde-63c95a8741c8.png?v=1774566541&width=400"
+    },
+    {
+     "title": "Women's Runner NZ Jersey - Light Grey/Verdant Green (Blizzard Sole)",
+     "price": 66.0,
+     "compare": 110.0,
+     "type": "Shoes",
+     "url": "https://www.allbirds.com/products/womens-runner-nz-jersey-light-grey-verdant-green",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12554_26Q1_Runner-NZ-Jersey-Light-Grey-Verdant-Green-Blizzard-Sole_PDP_LEFT_6a0226a3-f1d8-41bd-ba3c-ddc930ae9809.png?v=1774566542&width=400"
+    },
+    {
+     "title": "Women's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole)",
+     "price": 66.0,
+     "compare": 110.0,
+     "type": "Shoes",
+     "url": "https://www.allbirds.com/products/womens-runner-nz-jersey",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12548_26Q1_Runner-NZ-Jersey-Light-Grey-Syrah-Bizzard-Sole_PDP_LEFT_65c0d657-b972-4d15-8ddb-833d1d36d012.png?v=1774566542&width=400"
+    },
+    {
+     "title": "Women's Canvas Runner NZ - Deep Navy Stripes (Blizzard Sole)",
+     "price": 100.0,
+     "compare": null,
+     "type": "Shoes",
+     "url": "https://www.allbirds.com/products/womens-canvas-runner-nz",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12500_26Q1_Runner-NZ-Canvas-Stripes-Deep-Navy-Blizzard-Sole_PDP_LEFT_bda73f01-c2a8-43d5-b680-0a4e86b8926f.png?v=1774550676&width=400"
+    },
+    {
+     "title": "Women's Canvas Cruiser Slip On - Deep Navy Stripes (Blizzard Sole)",
+     "price": 75.0,
+     "compare": null,
+     "type": "Shoes",
+     "url": "https://www.allbirds.com/products/womens-cruiser-slip-on-canvas-deep-navy-stripes",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12492_26Q1_Cruiser-Slip-On-Canvas-Stripes-Deep-Navy-Blizzard-Sole_PDP_LEFT_c46417ce-d3b2-434e-a0c1-ad2b8981c5db.png?v=1774560117&width=400"
     }
    ]
   },
