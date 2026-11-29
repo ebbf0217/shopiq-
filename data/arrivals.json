@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T02:08:29+00:00",
+ "fetched_at": "2026-11-29T12:01:46+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -3169,14 +3169,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMG030207-101-Detail.jpg?v=1795101394&width=400"
     },
     {
-     "title": "STAR WARS™ | Kith Logo Lockup Tee - Black",
-     "price": 65.0,
-     "compare": null,
-     "type": "Short Sleeve Tees",
-     "url": "https://www.kith.com/products/khmg030210-001",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMG030210-001-Detail.jpg?v=1795101407&width=400"
-    },
-    {
      "title": "STAR WARS™ | Kith Darth Vader BL Pinch Crown Cap - Black",
      "price": 60.0,
      "compare": null,
@@ -3215,6 +3207,14 @@
      "type": "Trucker Hats",
      "url": "https://www.kith.com/products/khma050180-001",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA050180-001-Detail.jpg?v=1795214154&width=400"
+    },
+    {
+     "title": "ASPESI Water Repellent Nylon Blend Shirt - Military",
+     "price": 815.0,
+     "compare": null,
+     "type": "Button Up Shirts",
+     "url": "https://www.kith.com/products/asei-5i13-1024-85393",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/ASEI-5I13-1024-85393-Detail.jpg?v=1795542745&width=400"
     }
    ]
   },
@@ -3227,7 +3227,7 @@
    "items": [
     {
      "title": "Oversized Turtleneck Sweater in Cotton Merino | Canvas",
-     "price": 77.0,
+     "price": 64.0,
      "compare": 128.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-ocm-tnck-hnly-whp",
@@ -3235,7 +3235,7 @@
     },
     {
      "title": "Oversized Turtleneck Sweater in Cotton Merino | Heather Soft Taupe",
-     "price": 77.0,
+     "price": 64.0,
      "compare": 128.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-ocm-tnck-hnly-tpe",
@@ -3243,7 +3243,7 @@
     },
     {
      "title": "Oversized Turtleneck Sweater in Cotton Merino | Halogen Blue/Marine Stripe",
-     "price": 77.0,
+     "price": 64.0,
      "compare": 128.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-ocm-tnck-hnly-strp",
@@ -3251,7 +3251,7 @@
     },
     {
      "title": "Novelty Crew Cardigan in Cotton Merino | Halogen Blue/Whipped Cream",
-     "price": 77.0,
+     "price": 64.0,
      "compare": 128.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-ocm-cdgn-strp-hblu",
@@ -3259,7 +3259,7 @@
     },
     {
      "title": "Deep V-Neck Cardigan in Cotton Merino | Halogen Blue",
-     "price": 77.0,
+     "price": 64.0,
      "compare": 128.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-ocm-dpv-cdgn-hblu",
@@ -3267,7 +3267,7 @@
     },
     {
      "title": "Oversized Turtleneck Sweater in Cotton Merino | Marine Blue",
-     "price": 77.0,
+     "price": 64.0,
      "compare": 128.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-ocm-tnck-hnly-mrn",
@@ -3275,7 +3275,7 @@
     },
     {
      "title": "Novelty Crew Cardigan in Cotton Merino | Halogen Blue/Whipped Cream",
-     "price": 77.0,
+     "price": 64.0,
      "compare": 128.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-ocm-cdgn-strp-mrn",
@@ -3283,7 +3283,7 @@
     },
     {
      "title": "Deep V-Neck Cardigan in Cotton Merino | Heather Soft Taupe",
-     "price": 77.0,
+     "price": 64.0,
      "compare": 128.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-ocm-dpv-cdgn-tpe",
