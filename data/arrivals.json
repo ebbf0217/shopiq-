@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T02:44:39+00:00",
+ "fetched_at": "2026-11-30T13:48:52+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -412,6 +412,14 @@
    "collection": "https://www.stinegoya.com/collections/all-new-products",
    "items": [
     {
+     "title": "Collared Cropped Bomber - Rose Embroidery",
+     "price": 2899.0,
+     "compare": null,
+     "type": "Outerwear",
+     "url": "https://www.stinegoya.com/products/collared-cropped-bomber-outerwear-rose-embroidery",
+     "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Collared_Cropped_Bomber-Outerwear-SG-PS27-O013-2453-Rose_Embroidery.jpg?v=1796038468&width=400"
+    },
+    {
      "title": "Puff Sleeve Midi Dress - Rose Embellishment",
      "price": 3799.0,
      "compare": null,
@@ -594,14 +602,6 @@
      "type": "Knit",
      "url": "https://www.stinegoya.com/products/mix-stripe-polo-collar-sweater-knit-multistripes-red-mix",
      "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Mix_Stripe_Polo_Collar_Sweater-Knit-SG-PS27-K115-2386-Multistripes_Red_Mix.jpg?v=1792590789&width=400"
-    },
-    {
-     "title": "Crewneck Jumper - Flower Relief",
-     "price": 3099.0,
-     "compare": null,
-     "type": "Knit",
-     "url": "https://www.stinegoya.com/products/crewneck-jumper-knit-flower-relief",
-     "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Crewneck_Jumper-Knit-SG-PS27-K108-2587-Flower_Relief.jpg?v=1792590773&width=400"
     }
    ]
   },
@@ -1671,7 +1671,7 @@
      "compare": null,
      "type": "Dresses",
      "url": "https://www.toteme.com/products/draped-scarf-dress-black",
-     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS27_DRESSES_271-WRD0413-001-001_DRAPED_SCARF_DRESS_BLACK__2053_A.jpg?v=1791286120&width=400"
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS27_DRESSES_271-WRD0413-001-001_DRAPED_SCARF_DRESS_BLACK__2053_A_e843d22f-f664-4a66-bd9d-f3abaf54f385.jpg?v=1796030509&width=400"
     },
     {
      "title": "Cutout mules off-white",
@@ -1743,7 +1743,7 @@
      "compare": null,
      "type": "Dresses",
      "url": "https://www.toteme.com/products/draped-scarf-dress-ash",
-     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS27_DRESSES_271-WRD0413-001-012_DRAPED_SCARF_DRESS_ASH__206_A.jpg?v=1791286079&width=400"
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS27_DRESSES_271-WRD0413-001-012_DRAPED_SCARF_DRESS_ASH__206_A_4f191766-95ff-4bf1-b934-675210dd55e7.jpg?v=1796030601&width=400"
     },
     {
      "title": "Scarf doublé coat winter white",
@@ -2033,7 +2033,7 @@
      "compare": null,
      "type": "FOOTWEAR",
      "url": "https://www.byfar.com/products/edie-black-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/P_19FWEDIDBLL_1_1_1.jpg?v=1769612207&width=400"
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/EdieBlackLeather_1_b6aa064a-cbe2-403f-ac8c-dedb780bbaad.jpg?v=1796025737&width=400"
     },
     {
      "title": "Sofia Leather Ankle Boot",
@@ -2196,20 +2196,20 @@
      "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/CARRE89WHITENAPPALEATHER_4_a6135e43-9779-4a73-8c7d-9f618a837258.jpg?v=1782715474&width=400"
     },
     {
-     "title": "Prudence 45 Leather Pump",
-     "price": 360.0,
-     "compare": null,
-     "type": "FOOTWEAR",
-     "url": "https://www.byfar.com/products/prudence-45-honey-mahogany-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Prudence45HoneyMahoganyGrainNubuckLeather_1.jpg?v=1769680576&width=400"
-    },
-    {
      "title": "Vic Pony Hair Belt",
      "price": 130.0,
      "compare": null,
      "type": "BELTS",
      "url": "https://www.byfar.com/products/vic-cheetah-pony-hair-leather",
      "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/VicCheetahPonyHairLeather_1.jpg?v=1769681886&width=400"
+    },
+    {
+     "title": "Prudence 45 Leather Pump",
+     "price": 360.0,
+     "compare": null,
+     "type": "FOOTWEAR",
+     "url": "https://www.byfar.com/products/prudence-45-honey-mahogany-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Prudence45HoneyMahoganyGrainNubuckLeather_1.jpg?v=1769680576&width=400"
     }
    ]
   },
@@ -3299,7 +3299,7 @@
     },
     {
      "title": "The Organic Cotton Box-Cut Pocket Tee | Lavender Herb | No Pocket",
-     "price": 20.0,
+     "price": 17.0,
      "compare": 34.0,
      "type": "Knit Tops",
      "url": "https://www.everlane.com/products/f-t-ctn-orgn-box-lav",

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T02:44:39+00:00",
+ "fetched_at": "2026-11-30T13:48:52+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8,7 +8,7 @@
    "cat": "american",
    "currency": "USD",
    "checked": 1899,
-   "on_sale": 1849,
+   "on_sale": 1895,
    "max_pct": 75,
    "median_pct": 35,
    "top": [
@@ -84,9 +84,9 @@
    "cat": "american",
    "currency": "USD",
    "checked": 2000,
-   "on_sale": 1847,
+   "on_sale": 1846,
    "max_pct": 80,
-   "median_pct": 70,
+   "median_pct": 69,
    "top": [
     {
      "title": "The Way-High® Skinny Jean | Mid Blue | 26 3/4\" Inseam",
@@ -235,8 +235,8 @@
    "domain": "www.loveshackfancy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1860,
-   "on_sale": 930,
+   "checked": 1857,
+   "on_sale": 927,
    "max_pct": 86,
    "median_pct": 40,
    "top": [
@@ -1223,7 +1223,7 @@
    "domain": "www.stinegoya.com",
    "cat": "scandi",
    "currency": "DKK",
-   "checked": 282,
+   "checked": 283,
    "on_sale": 2,
    "max_pct": 50,
    "median_pct": 50,
@@ -1304,7 +1304,7 @@
    "domain": "www.toteme.com",
    "cat": "scandi",
    "currency": "SEK",
-   "checked": 1930,
+   "checked": 1950,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -1315,7 +1315,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 984,
+   "checked": 981,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
