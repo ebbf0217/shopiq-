@@ -1,9 +1,10 @@
 {
  "date": "2026-12-01",
- "from": "2026-11-24T09:42:09+00:00",
- "to": "2026-12-01T09:42:09+00:00",
- "generated_at": "2026-12-01T09:42:09+00:00",
+ "from": "2026-11-24T09:47:46+00:00",
+ "to": "2026-12-01T09:47:46+00:00",
+ "generated_at": "2026-12-01T09:47:46+00:00",
  "model": null,
+ "ai_error": "no API key",
  "headline": "The week in fashion retail, to 2026-12-01",
  "intro": "",
  "stories": [
@@ -81,7 +82,7 @@
   }
  ],
  "counts": {
-  "headlines": 507,
+  "headlines": 521,
   "drops": 300
  },
  "drops": [
@@ -176,16 +177,16 @@
  ],
  "sale_moves": [
   {
-   "brand": "STAUD",
-   "was": 246,
-   "now": 1894,
-   "change": 1648
-  },
-  {
    "brand": "Everlane",
    "was": 225,
    "now": 1846,
    "change": 1621
+  },
+  {
+   "brand": "STAUD",
+   "was": 246,
+   "now": 1848,
+   "change": 1602
   },
   {
    "brand": "Kith",
