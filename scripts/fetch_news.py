@@ -27,6 +27,15 @@ FEEDS = [
     ("Retail Dive", "https://www.retaildive.com/feeds/news/"),
     ("Footwear News", "https://footwearnews.com/feed/"),
 ]
+# Korean fashion news through Google News search feeds (last 7 days). Each item
+# names its real publisher in <source>, which is what we show.
+GN = "https://news.google.com/rss/search?hl=ko&gl=KR&ceid=KR:ko&q="
+KR_FEEDS = [
+    ("KR: 패션 협업", GN + "%ED%8C%A8%EC%85%98+%ED%98%91%EC%97%85+when:7d"),
+    ("KR: 콜라보 출시", GN + "%EC%BD%9C%EB%9D%BC%EB%B3%B4+%EC%BB%AC%EB%A0%89%EC%85%98+%EC%B6%9C%EC%8B%9C+when:7d"),
+    ("KR: 패션 브랜드 발매", GN + "%ED%8C%A8%EC%85%98+%EB%B8%8C%EB%9E%9C%EB%93%9C+%ED%95%9C%EC%A0%95%ED%8C%90+%EB%B0%9C%EB%A7%A4+when:7d"),
+]
+KR_KEEP = 60
 
 BRANDS = [
     "A.P.C.", "Acne Studios", "Agolde", "Aimé Leon Dore", "Alo Yoga", "Arket", "Bottega Veneta",
@@ -41,8 +50,8 @@ BRANDS = [
     "Mango", "Aritzia", "Marimekko", "Burberry", "Celine", "Valentino", "Ami Paris", "Patagonia",
 ]
 TOPICS = {
-    "sale": r"\b(sale|discount|markdown|promotion|black friday|cyber monday|price|tariff|resale|outlet)\b",
-    "collab": r"\b(collab\w*|capsule|drop|launch\w*|partner\w*|x\s)\b",
+    "sale": r"\b(sale|discount|markdown|promotion|black friday|cyber monday|price|tariff|resale|outlet)\b|할인|세일|관세",
+    "collab": r"\b(collab\w*|capsule|drop|launch\w*|partner\w*|x\s)\b|협업|콜라보|컬래버|캡슐|출시|발매",
     "business": r"\b(revenue|sales growth|earnings|acquisition|acquire\w*|ipo|funding|profit|quarter|ceo|layoff\w*|stake)\b",
     "korea": r"\b(k-pop|korea\w*|seoul)\b",
 }
@@ -68,7 +77,7 @@ def parse_date(s):
 
 def main():
     seen, out, failed = set(), [], []
-    for source, url in FEEDS:
+    for source, url in FEEDS + KR_FEEDS:
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=20) as r:
@@ -79,6 +88,10 @@ def main():
             continue
         for it in root.findall(".//item"):
             title = html.unescape(re.sub(r"\s+", " ", (it.findtext("title") or ""))).strip()
+            src = source
+            if source.startswith("KR:"):
+                src = (it.findtext("source") or "").strip() or "Google News"
+                title = re.sub(r"\s+-\s+" + re.escape(src) + r"$", "", title)
             link = (it.findtext("link") or "").strip()
             dt = parse_date(it.findtext("pubDate") or "")
             if not title or not link or not dt or link in seen:
@@ -87,9 +100,11 @@ def main():
             t = norm(title)
             brands = [b for b, rx in BRAND_RE if rx.search(t)]
             topics = [k for k, rx in TOPICS.items() if re.search(rx, title.lower())]
+            if re.search(r"[가-힣]", title) and "korea" not in topics:
+                topics.append("korea")
             out.append({
                 "title": title,
-                "source": source,
+                "source": src,
                 "url": link,
                 "date": dt.replace(microsecond=0).isoformat(),
                 "brands": brands,
@@ -99,7 +114,11 @@ def main():
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     now = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
     with open(os.path.join(ROOT, "data", "news.json"), "w", encoding="utf-8") as f:
-        json.dump({"fetched_at": now, "articles": out[:KEEP], "failed": failed}, f, ensure_ascii=False, indent=1)
+        keep = out[:KEEP]
+        urls = {a["url"] for a in keep}
+        keep += [a for a in out if "korea" in a["topics"] and a["url"] not in urls][:KR_KEEP]
+        keep.sort(key=lambda a: a["date"], reverse=True)
+        json.dump({"fetched_at": now, "articles": keep, "failed": failed}, f, ensure_ascii=False, indent=1)
     update_archive(out)
     print(f"{len(out)} articles from {len(FEEDS) - len(failed)} feeds; failed: {failed}")
     if not out:
