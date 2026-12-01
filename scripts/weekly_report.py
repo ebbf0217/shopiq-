@@ -103,10 +103,10 @@ Write plainly, without hype. You only have headlines, so do not invent details b
 
 
 def summarize(news):
-    """Ask Claude for the news section. Returns (dict, model) or (None, None)."""
+    """Ask Claude for the news section. Returns (dict, model, None) or (None, None, reason)."""
     if not os.environ.get("ANTHROPIC_API_KEY"):
         print("ANTHROPIC_API_KEY not set; writing the issue without summaries", file=sys.stderr)
-        return None, None
+        return None, None, "no API key"
     import anthropic
 
     lines = []
@@ -132,19 +132,19 @@ def summarize(news):
         )
     except anthropic.APIStatusError as e:
         print(f"Claude API error {e.status_code}: {e.message}", file=sys.stderr)
-        return None, None
+        return None, None, f"API error {e.status_code}: {e.message}"[:300]
     except anthropic.APIConnectionError as e:
         print(f"Claude API connection error: {e}", file=sys.stderr)
-        return None, None
+        return None, None, "connection error"
     if resp.stop_reason in ("refusal", "max_tokens"):
         print(f"Claude stopped: {resp.stop_reason}", file=sys.stderr)
-        return None, None
+        return None, None, f"stopped: {resp.stop_reason}"
     text = next((b.text for b in resp.content if b.type == "text"), "")
     try:
-        return json.loads(text), resp.model
+        return json.loads(text), resp.model, None
     except ValueError:
         print("Claude returned invalid JSON", file=sys.stderr)
-        return None, None
+        return None, None, "invalid JSON"
 
 
 def build_stories(ai, news):
@@ -176,13 +176,14 @@ def main():
         print("no news in the archive for this week", file=sys.stderr)
         sys.exit(1)
 
-    ai, model = summarize(news)
+    ai, model, ai_error = summarize(news)
     issue = {
         "date": issue_date,
         "from": start.isoformat(),
         "to": end.isoformat(),
         "generated_at": now.isoformat(),
         "model": model,
+        "ai_error": ai_error,
         "headline": ai["headline"] if ai else f"The week in fashion retail, to {issue_date}",
         "intro": ai["intro"] if ai else "",
         "stories": build_stories(ai, news) if ai else fallback_stories(news),
