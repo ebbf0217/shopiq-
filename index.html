@@ -7,7 +7,7 @@
 <meta name="description" content="Price drops, new arrivals and sales from 25 official fashion brand stores, collected every 3 hours.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -25,6 +25,7 @@
     <a href="#about" data-page="about">About</a>
   </div>
   <div class="nav-r">
+    <div class="gsw" id="gsw"><button data-g="W">Women</button><button data-g="M">Men</button></div>
     <button class="icon-btn" id="cur-btn" title="Show prices in KRW">$</button>
     <button class="icon-btn" id="theme-btn" title="Dark mode">☾</button>
   </div>
@@ -35,7 +36,7 @@
   <section class="hero">
     <div>
       <div class="eyebrow">Fashion price tracker · 25 official stores</div>
-      <h1>Know when it<br><em>gets cheaper.</em></h1>
+      <h1>Know when it <em>gets cheaper.</em></h1>
       <p class="lead">Every product in 25 brand stores is checked every 3 hours. Price drops, new arrivals and sales, straight from the official stores.</p>
     </div>
   </section>
@@ -56,7 +57,7 @@
   <section class="hero">
     <div>
       <div class="eyebrow">Price drops · compared every 3 hours</div>
-      <h1>Cheaper than<br><em>last time we looked.</em></h1>
+      <h1>Cheaper than <em>last time we looked.</em></h1>
       <p class="lead">Each check compares every product's lowest price with the previous check. A drop of 5% or more is listed here for 7 days.</p>
     </div>
     <div class="stats">
@@ -65,6 +66,7 @@
     </div>
   </section>
   <div class="note"><span class="live" id="d-sync">Loading…</span><span id="d-since"></span></div>
+  <div class="chips cats"></div>
   <div class="chips" id="d-filter"></div>
   <div class="section" id="d-body"></div>
 </main>
@@ -74,12 +76,13 @@
   <section class="hero">
     <div>
       <div class="eyebrow">New in · official stores</div>
-      <h1>Just in.<br><em>Straight from the brand.</em></h1>
+      <h1>Just in. <em>Straight from the brand.</em></h1>
       <p class="lead">The newest products from each brand's own New Arrivals collection, in the order the brand shows them.</p>
     </div>
     <div class="stats"><div class="stat"><b id="n-brands">–</b><span>Brands</span></div></div>
   </section>
   <div class="note"><span class="live" id="n-sync">Loading…</span></div>
+  <div class="chips cats"></div>
   <div class="chips" id="n-filter"></div>
   <div id="n-body"></div>
 </main>
@@ -89,7 +92,7 @@
   <section class="hero">
     <div>
       <div class="eyebrow">Sale · official stores</div>
-      <h1>Every discount.<br><em>Every brand.</em></h1>
+      <h1>Every discount. <em>Every brand.</em></h1>
       <p class="lead">Products whose current price is at least 20% below the store's own original (compare-at) price.</p>
     </div>
     <div class="stats">
@@ -110,7 +113,7 @@
     <button class="chip" data-f="multi">Multi-brand</button>
   </div>
   <div class="brands" id="s-brands"></div>
-  <section class="section"><div class="section-h"><h2>Biggest discounts right now</h2></div><div class="grid" id="s-items-grid"></div></section>
+  <section class="section"><div class="section-h"><h2>Biggest discounts right now</h2></div><div class="chips cats" style="margin:-.4rem 0 1.4rem"></div><div class="grid" id="s-items-grid"></div></section>
 </main>
 
 <!-- NEWS -->
@@ -118,7 +121,7 @@
   <section class="hero">
     <div>
       <div class="eyebrow">News · fashion and retail</div>
-      <h1>What's happening.<br><em>Brand by brand.</em></h1>
+      <h1>What's happening. <em>Brand by brand.</em></h1>
       <p class="lead">Headlines from 10 fashion and retail publications. Each one links to the original article.</p>
     </div>
     <div class="stats"><div class="stat"><b id="w-count">–</b><span>Headlines</span></div></div>
@@ -140,7 +143,7 @@
   <section class="hero">
     <div>
       <div class="eyebrow" id="wk-eyebrow">SHOPIQ Weekly · every Monday</div>
-      <h1 id="wk-headline">The week,<br><em>in one page.</em></h1>
+      <h1 id="wk-headline">The week, <em>in one page.</em></h1>
       <p class="lead" id="wk-intro">A weekly round-up of fashion news, price drops and sales from the stores SHOPIQ follows.</p>
     </div>
     <div class="stats">
@@ -161,7 +164,7 @@
   <section class="hero">
     <div>
       <div class="eyebrow">Korea cost · live exchange rate</div>
-      <h1>The real total.<br><em>In KRW.</em></h1>
+      <h1>The real total. <em>In KRW.</em></h1>
       <p class="lead">Sale price plus Korean customs duty, VAT and forwarding, in won.</p>
     </div>
     <div class="stats"><div class="stat"><b id="k-rate">–</b><span>USD / KRW</span></div></div>
@@ -216,7 +219,7 @@
 <main class="page" id="pg-about">
   <div class="about">
     <div class="eyebrow">About</div>
-    <h1>One place<br><em>to check.</em></h1>
+    <h1>One place <em>to check.</em></h1>
     <p>Following overseas fashion brands from Korea meant checking each store for sales, new products and price changes one by one. SHOPIQ collects that in one place.</p>
     <p>How it works:</p>
     <ul>

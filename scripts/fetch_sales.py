@@ -51,8 +51,22 @@ STORES = [
     ("www.hommegirls.com", "american", "new"),
 ]
 
+# second New Arrivals collection for stores whose main one is women's only
+MEN_NEW = {
+    "www.citizensofhumanity.com": "mens-new-arrivals",
+    "www.allbirds.com": "mens-new-arrivals",
+    "www.apc.fr": "new-arrivals-men",
+}
+# who a store sells to when a product says nothing: W women, M men, U everyone
+STORE_GENDER = {
+    "www.staud.clothing": "W", "www.loveshackfancy.com": "W", "www.faithfullthebrand.com": "W",
+    "www.ullajohnson.com": "W", "www.khaite.com": "W", "www.loefflerrandall.com": "W",
+    "www.rouje.com": "W", "www.byfar.com": "W", "www.stinegoya.com": "W", "www.toteme.com": "W",
+    "www.cuyana.com": "W", "www.hommegirls.com": "W", "www.aimeleondore.com": "M",
+}
+
 MIN_PCT = 20           # sale threshold
-TOP_N = 8              # sale items kept per store
+TOP_N = 24             # sale items kept per store
 MAX_PAGES = 8          # catalog pages per store (250 products each)
 NEW_PER_BRAND = 24     # new-arrival items kept per store
 DROP_MIN = 0.05        # price drop: 5%+ below the previous run
@@ -136,6 +150,45 @@ def best_markdown(vps):
     return best
 
 
+# ---------- gender and category
+
+G_W = re.compile(r"\b(women'?s?|woman|womenswear|female|ladies|femme)\b", re.I)
+G_M = re.compile(r"\b(men'?s?|man|menswear|male|homme)\b", re.I)
+G_U = re.compile(r"\bunisex\b", re.I)
+CATS = [  # first match wins, so the order matters (jeans before boots, sweatpants before sweaters)
+    ("Dresses", r"dress|gown|jumpsuit|romper|robe\b|robes"),
+    ("Bottoms", r"pant|trouser|jean|denim|short|skirt|legging|jogger|culotte|jupe|pantalon|bottom"),
+    ("Outerwear", r"coat|jacket|blazer|parka|puffer|vest|gilet|outerwear|sherpa|trench|anorak|manteau|veste|shacket"),
+    ("Knitwear", r"sweater|knit|cardigan|pullover|hoodie|sweatshirt|crewneck|fleece|quarter zip|maille|pull\b"),
+    ("Tops", r"top|tee|t-shirt|shirt|blouse|tank|polo|bodysuit|rugby|cami|bra\b|haut|chemise|long ?sleeve|shortsleeve|henley|turtleneck"),
+    ("Shoes", r"shoe|boot|sneaker|sandal|loafer|mule|heel|footwear|flat|slide|clog|pump|runner|chaussure|slipper|mary jane"),
+    ("Bags", r"bag|tote|clutch|handbag|backpack|\bsac\b|pouch|crossbody|hobo|duffel"),
+    ("Accessories", r"hat|cap\b|beanie|belt|scarf|sock|jewel|earring|necklace|bracelet|ring\b|sunglass|wallet|accessor|glove|leather goods|card holder|keychain|charm|decor|candle|umbrella|watch|montre|echarpe|écharpe|bonnet"),
+]
+CATS = [(name, re.compile(rx, re.I)) for name, rx in CATS]
+
+
+def classify(p, domain, force_g=None):
+    """(gender, category) for a Shopify product. Gender W/M/U, category one of CATS or Other."""
+    tags = p.get("tags") or []
+    if isinstance(tags, str):
+        tags = tags.split(",")
+    ptype = p.get("product_type") or ""
+    head = " ".join([ptype, p.get("title") or "", p.get("handle") or ""])
+    text = head + " " + " ".join(t for t in tags if len(t) < 30)
+    g = force_g
+    if not g:
+        w, m = bool(G_W.search(text)), bool(G_M.search(text))
+        g = "U" if G_U.search(text) or (w and m) else "W" if w else "M" if m else STORE_GENDER.get(domain, "U")
+    c = "Other"
+    for field in (ptype, p.get("title") or "", " ".join(tags)):
+        hit = next((name for name, rx in CATS if rx.search(field)), None)
+        if hit:
+            c = hit
+            break
+    return g, c
+
+
 # ---------- per store
 
 def fetch_catalog(domain):
@@ -166,22 +219,33 @@ def scan(domain, cat, new_handle):
         info[handle] = p
         md = best_markdown(vps)
         if md and md[0] >= MIN_PCT:
+            g, c = classify(p, domain)
             sale.append({"title": p.get("title", ""), "pct": md[0], "price": md[1], "compare": md[2],
-                         "url": f"https://{domain}/products/{handle}", "img": image(p)})
+                         "url": f"https://{domain}/products/{handle}", "img": image(p), "g": g, "c": c})
     sale.sort(key=lambda x: -x["pct"])
     pcts = sorted(i["pct"] for i in sale)
 
     # the brand's own new-arrivals collection, kept in the brand's order
-    coll = get_json(f"https://{domain}/collections/{new_handle}/products.json?limit={NEW_PER_BRAND}") or {}
+    colls = [(new_handle, "W" if re.search(r"women|^w-", new_handle) else "M" if re.search(r"(^|-)m(en)?(s)?-|-men$", new_handle) else None)]
+    if domain in MEN_NEW:
+        colls.append((MEN_NEW[domain], "M"))
     arrivals = []
-    for p in coll.get("products", []):
-        vps = variant_prices(p)
-        if not vps:
+    for handle_, force_g in colls:
+        try:
+            coll = get_json(f"https://{domain}/collections/{handle_}/products.json?limit={NEW_PER_BRAND}") or {}
+        except Exception as e:  # a missing second collection must not drop the store
+            print(f"skip {domain}/{handle_}: {e}", file=sys.stderr)
             continue
-        md = best_markdown(vps)
-        arrivals.append({"title": p.get("title", ""), "price": min(v[0] for v in vps),
-                         "compare": md[2] if md else None, "type": p.get("product_type", ""),
-                         "url": f"https://{domain}/products/{p.get('handle', '')}", "img": image(p)})
+        for p in coll.get("products", []):
+            vps = variant_prices(p)
+            if not vps:
+                continue
+            md = best_markdown(vps)
+            g, c = classify(p, domain, force_g)
+            arrivals.append({"title": p.get("title", ""), "price": min(v[0] for v in vps),
+                             "compare": md[2] if md else None, "type": p.get("product_type", ""),
+                             "url": f"https://{domain}/products/{p.get('handle', '')}", "img": image(p),
+                             "g": g, "c": c})
 
     summary = {
         "brand": brand, "domain": domain, "cat": cat, "currency": currency,
@@ -237,7 +301,8 @@ def main():
             old = old_store.get(handle)
             if old and new <= old * (1 - DROP_MIN):
                 p = info[handle]
-                drops.append({"title": p.get("title", ""), "brand": summary["brand"],
+                g, c = classify(p, domain)
+                drops.append({"title": p.get("title", ""), "brand": summary["brand"], "g": g, "c": c,
                               "currency": summary["currency"], "url": f"https://{domain}/products/{handle}",
                               "img": image(p), "old": old, "new": new,
                               "pct": round((1 - new / old) * 100), "detected_at": now})

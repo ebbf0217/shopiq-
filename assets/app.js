@@ -15,7 +15,20 @@ const store = {
 };
 
 // ---------- state
-const S = { sales: null, arrivals: null, drops: null, news: null, rates: null, krw: store.get('sq_krw') === '1' };
+const S = { sales: null, arrivals: null, drops: null, news: null, rates: null, krw: store.get('sq_krw') === '1',
+            g: store.get('sq_g') || 'all', c: 'all' };
+
+// ---------- gender and category filter, shared by every product grid
+const CATS = ['Tops', 'Knitwear', 'Outerwear', 'Dresses', 'Bottoms', 'Shoes', 'Bags', 'Accessories'];
+const gc = items => items.filter(i =>
+  (S.g === 'all' || (i.g || 'U') === S.g || (i.g || 'U') === 'U') && (S.c === 'all' || (i.c || 'Other') === S.c));
+function renderCats() {
+  document.querySelectorAll('.cats').forEach(el => {
+    el.innerHTML = [['all', 'All categories'], ...CATS.map(c => [c, c])].map(([v, l]) =>
+      `<button class="chip${v === S.c ? ' on' : ''}" data-c="${v}">${l}</button>`).join('');
+  });
+  document.querySelectorAll('#gsw button').forEach(b => b.classList.toggle('on', b.dataset.g === S.g));
+}
 
 // ---------- money: store currency, or KRW when the toggle is on
 function money(v, cur) {
@@ -59,7 +72,7 @@ function chips(el, values, onPick, current = 'all') {
 function saleItems() {
   const out = [];
   (S.sales?.brands || []).forEach(b => b.top.forEach(t => out.push({ ...t, brand: b.brand, currency: b.currency })));
-  return out.sort((a, b) => b.pct - a.pct);
+  return gc(out).sort((a, b) => b.pct - a.pct);
 }
 function renderSale(f = 'all') {
   const brands = (S.sales.brands || []).filter(b =>
@@ -76,7 +89,8 @@ function renderSale(f = 'all') {
 // ---------- price drops (main feature)
 function renderDrops(f = 'all') {
   const d = S.drops;
-  const list = f === 'all' ? d.items : d.items.filter(x => x.brand === f);
+  S.dropF = f;
+  const list = gc(f === 'all' ? d.items : d.items.filter(x => x.brand === f));
   if (list.length) {
     $('d-body').innerHTML = `<div class="grid">${list.map(card).join('')}</div>`;
     return;
@@ -95,8 +109,10 @@ function renderDrops(f = 'all') {
 
 // ---------- new in
 function renderNew(f = 'all') {
-  const blocks = (S.arrivals.brands || []).filter(b => b.items.length && (f === 'all' || b.brand === f));
-  const withMeta = b => b.items.map(i => ({ ...i, brand: b.brand, currency: b.currency }));
+  S.newF = f;
+  const withMeta = b => gc(b.items).map(i => ({ ...i, brand: b.brand, currency: b.currency }));
+  const blocks = (S.arrivals.brands || []).filter(b => withMeta(b).length && (f === 'all' || b.brand === f));
+  if (!blocks.length) { $('n-body').innerHTML = '<div class="empty" style="margin-top:1.4rem">Nothing new in this filter right now.</div>'; return; }
   if (f !== 'all') {
     const b = blocks[0];
     $('n-body').innerHTML = b ? `<div class="section"><div class="section-h"><h2>${esc(b.brand)}</h2>
@@ -111,7 +127,7 @@ function renderNew(f = 'all') {
 }
 // a few items from every brand, alternating, so no single store fills the page
 function newMix(n) {
-  const rows = (S.arrivals?.brands || []).map(b => b.items.filter(i => i.img).map(i => ({ ...i, brand: b.brand, currency: b.currency })));
+  const rows = (S.arrivals?.brands || []).map(b => gc(b.items).filter(i => i.img).map(i => ({ ...i, brand: b.brand, currency: b.currency })));
   const out = [];
   for (let i = 0; out.length < n && rows.some(r => r[i]); i++) rows.forEach(r => r[i] && out.length < n && out.push(r[i]));
   return out;
@@ -143,7 +159,7 @@ function renderHome() {
   if (d) {
     $('t-drops').textContent = d.items.length.toLocaleString();
     $('home-drops').innerHTML = d.items.length
-      ? `<div class="grid">${d.items.slice(0, 12).map(card).join('')}</div>`
+      ? `<div class="grid">${gc(d.items).slice(0, 12).map(card).join('') || '<div class="empty">No drops in this filter.</div>'}</div>`
       : `<div class="empty"><b>No price drops yet.</b> ${d.products_tracked.toLocaleString()} products are compared every 3 hours; drops show up here first.</div>`;
   }
   if (a) {
@@ -326,9 +342,10 @@ function route() {
 }
 
 function rerenderPrices() {
-  if (S.sales) { renderSale($('s-filter').querySelector('.on')?.dataset.f || 'all'); $('s-items-grid').innerHTML = grid(saleItems().slice(0, 24), 'No sale data.'); }
-  if (S.drops) renderDrops($('d-filter').querySelector('.on')?.dataset.f || 'all');
-  if (S.arrivals) renderNew($('n-filter').querySelector('.on')?.dataset.f || 'all');
+  renderCats();
+  if (S.sales) { renderSale($('s-filter').querySelector('.on')?.dataset.f || 'all'); $('s-items-grid').innerHTML = grid(saleItems().slice(0, 48), 'Nothing on sale in this filter.'); }
+  if (S.drops) renderDrops(S.dropF || 'all');
+  if (S.arrivals) renderNew(S.newF || 'all');
   if (S.issue) showIssue(S.issue);
   renderHome();
 }
@@ -350,6 +367,19 @@ async function init() {
 
   ['c-price', 'c-disc', 'c-cat', 'c-from', 'c-fwd', 'c-wt'].forEach(id => $(id).addEventListener('input', calc));
 
+  renderCats();
+  $('gsw').onclick = e => {
+    const b = e.target.closest('button'); if (!b) return;
+    S.g = S.g === b.dataset.g ? 'all' : b.dataset.g;   // click again to show everyone
+    store.set('sq_g', S.g);
+    rerenderPrices();
+  };
+  document.addEventListener('click', e => {
+    const b = e.target.closest('.cats .chip'); if (!b) return;
+    S.c = b.dataset.c;
+    rerenderPrices();
+  });
+
   const [sales, arrivals, drops, news, fx] = await Promise.allSettled([
     getJSON('data/sales.json'), getJSON('data/arrivals.json'), getJSON('data/price_drops.json'),
     getJSON('data/news.json'), getJSON('https://open.er-api.com/v6/latest/USD'),
@@ -369,7 +399,7 @@ async function init() {
     $('s-sync').textContent = `Last checked ${when(S.sales.fetched_at)}` + (S.sales.failed.length ? ` · ${S.sales.failed.length} store(s) did not answer` : '');
     $('s-filter').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; $('s-filter').querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === b)); renderSale(b.dataset.f); };
     renderSale();
-    $('s-items-grid').innerHTML = grid(saleItems().slice(0, 24), 'No sale data.');
+    $('s-items-grid').innerHTML = grid(saleItems().slice(0, 48), 'Nothing on sale in this filter.');
   }
 
   if (drops.status === 'fulfilled') {
