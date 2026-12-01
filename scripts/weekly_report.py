@@ -113,7 +113,11 @@ def summarize(news):
     for i, a in enumerate(news):
         tags = ", ".join(a.get("brands", []) + a.get("topics", []))
         lines.append(f"[{i}] {a['date'][:10]} | {a['source']} | {a['title']}" + (f" | tags: {tags}" if tags else ""))
-    prompt = (
+    ship = load("shipping_kr.json", {}).get("stores", [])
+    no_kr = [st["brand"] for st in ship if st.get("ships_to_kr") is False]
+    facts = ("Stores that do not ship directly to Korea: " + ", ".join(no_kr) +
+             ". Do not suggest ordering from these stores from Korea.\n\n") if no_kr else ""
+    prompt = facts + (
         f"Headlines from the past {DAYS} days ({len(news)} in total):\n\n" + "\n".join(lines) +
         f"\n\nWrite this week's issue: a headline (under 12 words), a 2-3 sentence intro, and up to "
         f"{MAX_STORIES} stories, most important first. Each story: a short title, a 1-2 sentence summary, "
