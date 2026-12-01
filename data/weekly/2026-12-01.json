@@ -1,82 +1,112 @@
 {
  "date": "2026-12-01",
- "from": "2026-11-24T09:47:46+00:00",
- "to": "2026-12-01T09:47:46+00:00",
- "generated_at": "2026-12-01T09:47:46+00:00",
- "model": null,
- "ai_error": "no API key",
- "headline": "The week in fashion retail, to 2026-12-01",
- "intro": "",
+ "from": "2026-11-24T09:50:02+00:00",
+ "to": "2026-12-01T09:50:02+00:00",
+ "generated_at": "2026-12-01T09:50:02+00:00",
+ "model": "claude-opus-5-5",
+ "ai_error": null,
+ "headline": "Luxury Joins the Holiday Markdowns, Plus New ALD and Kith Drops",
+ "intro": "Black Friday and Cyber Monday discounts this year reached labels that usually avoid them. Aimé Leon Dore and Kith both released new collaborations, and A.P.C. announced a tech tie-up. Tariffs on footwear and several leadership changes round out the week.",
  "stories": [
   {
-   "title": "The COMME des GARÇONS x Marimekko Capsule Cuts Four Finnish Prints Into Everyday Bags",
-   "summary": "",
-   "why": "",
+   "title": "Holiday sales reach The Row and luxury retailers",
+   "summary": "Highsnobiety reported that even The Row and Rolex were not immune to Black Friday. Glossy looked at why luxury retailers keep returning to sales, and Vogue's deal roundups pointed to Net-a-Porter and Nordstrom.",
+   "why": "If you have been waiting on a full-price piece from a quiet-luxury label, the official store or a major retailer may be discounting it now.",
    "links": [
     {
-     "title": "The COMME des GARÇONS x Marimekko Capsule Cuts Four Finnish Prints Into Everyday Bags",
-     "source": "Hypebeast",
-     "url": "https://hypebeast.com/2026/11/comme-des-garcons-marimekko-tote-bag-collaboration-collection-release-info"
+     "title": "Not Even The Row and Rolex Are Immune to Black Friday",
+     "source": "Highsnobiety",
+     "url": "https://www.highsnobiety.com/p/neither-the-row-nor-rolex-are-immune-to-black-friday/"
+    },
+    {
+     "title": "Luxury Briefing: Why luxury retailers keep going back on sale",
+     "source": "Glossy",
+     "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-black-friday-luxury-sales/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss"
+    },
+    {
+     "title": "Best Black Friday Clothing Deals 2026—Net-a-Porter, Nordstrom & More",
+     "source": "Vogue",
+     "url": "https://www.vogue.com/slideshow/best-black-friday-clothing-deals-11-27-2026"
     }
    ]
   },
   {
-   "title": "Kith x UNITED ARROWS & SONS x New Balance Unveil the 990v3 Made in USA",
-   "summary": "",
-   "why": "",
+   "title": "Aimé Leon Dore: Timberland boot and Porsche capsule",
+   "summary": "Timberland and Aimé Leon Dore released a version of the 6-inch boot in twill-embossed C.F. Stead leather. Separately, ALD and Porsche launched a holiday capsule collection.",
+   "why": "These are two limited ALD releases in the same week, and drops like this often sell out quickly on the official store.",
+   "links": [
+    {
+     "title": "Timberland x Aimé Leon Dore Remaster the 6-Inch Boot in Twill-Embossed C.F. Stead Leather",
+     "source": "Hypebeast",
+     "url": "https://hypebeast.com/2026/11/timberland-aime-leon-dore-fall-winter-fw-2026-collaboration-collection-release-info"
+    },
+    {
+     "title": "Aimé Leon Dore and Porsche Gear Up for the Holidays With New Capsule Collection",
+     "source": "Hypebeast",
+     "url": "https://hypebeast.com/2026/11/aime-leon-dore-porsche-2026-capsule-collection-collab-release-info"
+    }
+   ]
+  },
+  {
+   "title": "Kith releases a 990v3 and hosts a Japanese capsule",
+   "summary": "Kith, United Arrows & Sons and New Balance unveiled a Made in USA 990v3. Kith West Hollywood is also carrying an exclusive in-store capsule from SOSHIOTSUKI and PROLETA RE ART.",
+   "why": "The 990v3 is a three-way collaboration and likely to be in high demand, while the SOSHIOTSUKI capsule is described as in-store only, so it may be hard to get from Korea.",
    "links": [
     {
      "title": "Kith x UNITED ARROWS & SONS x New Balance Unveil the 990v3 Made in USA",
      "source": "Hypebeast",
      "url": "https://hypebeast.com/2026/11/kith-united-arrows-sons-new-balance-990v3-made-in-usa-release-info"
-    }
-   ]
-  },
-  {
-   "title": "EXCLUSIVE: Arket Launches Lab-Grown Diamond Jewelry, Adding a ‘Precious’ Touch to Everyday Dressing",
-   "summary": "",
-   "why": "",
-   "links": [
+    },
     {
-     "title": "EXCLUSIVE: Arket Launches Lab-Grown Diamond Jewelry, Adding a ‘Precious’ Touch to Everyday Dressing",
-     "source": "WWD",
-     "url": "https://wwd.com/accessories-news/jewelry/arket-launches-lab-grown-diamond-jewelry-precious-touch-1239466774/"
-    }
-   ]
-  },
-  {
-   "title": "Valentino CEO Riccardo Bellini on Brand Evolution, Vision, Strategies",
-   "summary": "",
-   "why": "",
-   "links": [
-    {
-     "title": "Valentino CEO Riccardo Bellini on Brand Evolution, Vision, Strategies",
-     "source": "WWD",
-     "url": "https://wwd.com/business-news/business-features/valentino-ceo-riccardo-bellini-strategies-1239467486/"
-    }
-   ]
-  },
-  {
-   "title": "From Console to Course: Min Woo Lee and lululemon Bring “Chef Woozy” to Life in a New Gaming-Inspired Capsule",
-   "summary": "",
-   "why": "",
-   "links": [
-    {
-     "title": "From Console to Course: Min Woo Lee and lululemon Bring “Chef Woozy” to Life in a New Gaming-Inspired Capsule",
+     "title": "SOSHIOTSUKI and PROLETA RE ART Debut Exclusive In-Store Capsule at Kith West Hollywood",
      "source": "Hypebeast",
-     "url": "https://hypebeast.com/2026/11/lululemon-min-woo-lee-let-him-cook-capsule-interview-release-info"
+     "url": "https://hypebeast.com/2026/11/soshiotsuki-proleta-re-art-debut-exclusive-in-store-capsule-kith-west-hollywood"
     }
    ]
   },
   {
-   "title": "Damien Bertrand to Succeed Pietro Beccari as Louis Vuitton CEO",
-   "summary": "",
-   "why": "",
+   "title": "A.P.C. partners with Native Union",
+   "summary": "A.P.C. and tech accessory brand Native Union announced a collaboration built around encouraging people to pick up the phone again.",
+   "why": "It is a new A.P.C. product line outside clothing, the kind of small item that is easy to add to an overseas order.",
+   "links": [
+    {
+     "title": "A.P.C. x Native Union Want You to Pick Up the Phone Again",
+     "source": "Hypebeast",
+     "url": "https://hypebeast.com/2026/11/a-p-c-native-union-pop-phone-collaboration-collection-release-info"
+    }
+   ]
+  },
+  {
+   "title": "More tariffs coming for shoe brands",
+   "summary": "Footwear News reports that additional tariffs are on the way for footwear brands.",
+   "why": "New tariffs can lead brands to raise prices, so sneakers and boots you are watching could cost more in the coming months.",
+   "links": [
+    {
+     "title": "For Shoe Brands, More Tariffs Are on the Way",
+     "source": "Footwear News",
+     "url": "https://wwd.com/footwear-news/shoe-industry-news/footwear-tariffs-section-301-china-vietnam-february-2027-1239466305/"
+    }
+   ]
+  },
+  {
+   "title": "Leadership changes at Louis Vuitton, Blumarine and Hervé Léger",
+   "summary": "Damien Bertrand will succeed Pietro Beccari as Louis Vuitton CEO. David Koma has left Blumarine, and Michelle Ochs has departed as creative director of Hervé Léger.",
+   "why": "Changes in leadership and design roles often lead to shifts in product direction and pricing in later seasons.",
    "links": [
     {
      "title": "Damien Bertrand to Succeed Pietro Beccari as Louis Vuitton CEO",
      "source": "Vogue",
      "url": "https://www.vogue.com/article/damien-bertrand-to-succeed-pietro-beccari-as-louis-vuitton-ceo"
+    },
+    {
+     "title": "David Koma Steps Down at Blumarine",
+     "source": "Vogue",
+     "url": "https://www.vogue.com/article/david-koma-steps-down-at-blumarine"
+    },
+    {
+     "title": "EXCLUSIVE: Blumarine and David Koma Part Ways",
+     "source": "WWD",
+     "url": "https://wwd.com/fashion-news/designer-luxury/blumarine-david-koma-creative-director-designer-exit-brand-1239395298/"
     }
    ]
   }
