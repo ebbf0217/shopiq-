@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T05:50:08+00:00",
+ "fetched_at": "2026-12-01T09:38:45+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8,7 +8,7 @@
    "cat": "american",
    "currency": "USD",
    "checked": 1898,
-   "on_sale": 1894,
+   "on_sale": 1848,
    "max_pct": 75,
    "median_pct": 35,
    "top": [
@@ -763,82 +763,6 @@
    ]
   },
   {
-   "brand": "Allbirds",
-   "domain": "www.allbirds.com",
-   "cat": "american",
-   "currency": "USD",
-   "checked": 323,
-   "on_sale": 195,
-   "max_pct": 70,
-   "median_pct": 40,
-   "top": [
-    {
-     "title": "Men's Allbirds Slide - Verdant Green",
-     "pct": 70,
-     "price": 16.5,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/mens-allbirds-slide-verdant-green",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12659_26Q1_Allbirds-Slide-Verdant-Green_PDP_LEFT.png?v=1769463080&width=400"
-    },
-    {
-     "title": "Women's Varsity Strap - Multi (Natural White Sole)",
-     "pct": 70,
-     "price": 34.5,
-     "compare": 115.0,
-     "url": "https://www.allbirds.com/products/womens-varsity-strap",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12590_26Q2_Womens-Varsity-Strap-Multi-Natural-White-Sole_PDP_LEFT.png?v=1766771238&width=400"
-    },
-    {
-     "title": "Women's Allbirds Slide Terry - Ochre/Warm White (Ochre Sole)",
-     "pct": 70,
-     "price": 18.0,
-     "compare": 60.0,
-     "url": "https://www.allbirds.com/products/womens-allbirds-slide-terry-ochre-warm-white",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12668_26Q2_Allbirds-Slide-Terry-Ochre-Warm-White-Ochre-Sole_PDP_LEFT.png?v=1774474916&width=400"
-    },
-    {
-     "title": "Men's Allbirds Slide - Spice",
-     "pct": 70,
-     "price": 16.5,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/mens-allbirds-slide",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12655_26Q1_Allbirds-Slide-Spice_PDP_LEFT.png?v=1769463077&width=400"
-    },
-    {
-     "title": "Women's Varsity Airy - Blizzard (Blizzard Sole)",
-     "pct": 70,
-     "price": 36.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/womens-varsity-airy-blizzard",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12444_26Q2_Womens-Varsity-Airy-Blizzard-Blizzard-Sole_PDP_LEFT.png?v=1770677960&width=400"
-    },
-    {
-     "title": "Women's Allbirds Slide Terry - Warm White",
-     "pct": 70,
-     "price": 18.0,
-     "compare": 60.0,
-     "url": "https://www.allbirds.com/products/womens-allbirds-slide-terry",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12675_26Q2_Allbirds-Slide-Terry-Warm-White_PDP_LEFT.png?v=1774475042&width=400"
-    },
-    {
-     "title": "Women's Cruiser Canvas - Auburn (Warm White Sole)",
-     "pct": 70,
-     "price": 22.5,
-     "compare": 75.0,
-     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-auburn",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12438_26Q1_Cruiser-Canvas-Auburn-Warm-White_PDP_LEFT_cceb74e2-4e2c-42cb-91b4-4b23348c9baa.png?v=1768946300&width=400"
-    },
-    {
-     "title": "Women's Tree Breezer - Jet Black (Black Sole)",
-     "pct": 70,
-     "price": 31.5,
-     "compare": 105.0,
-     "url": "https://www.allbirds.com/products/womens-tree-breezers-jet-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TB1WJBK_SHOE_LEFT_GLOBAL_WOMENS_TREE_BREEZER_JET_BLACK_BLACK.png?v=1751060487&width=400"
-    }
-   ]
-  },
-  {
    "brand": "Rouje",
    "domain": "www.rouje.com",
    "cat": "french",
@@ -915,88 +839,12 @@
    ]
   },
   {
-   "brand": "Alo Yoga",
-   "domain": "www.aloyoga.com",
-   "cat": "active",
-   "currency": "USD",
-   "checked": 224,
-   "on_sale": 117,
-   "max_pct": 61,
-   "median_pct": 31,
-   "top": [
-    {
-     "title": "Aces Tennis Skirt - Black",
-     "pct": 61,
-     "price": 29.0,
-     "compare": 74.0,
-     "url": "https://www.aloyoga.com/products/w6235r-aces-tennis-skirt-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6235R_01_b1_s1_a1_1_m125.jpg?v=1704221494&width=400"
-    },
-    {
-     "title": "3\" ALO Softsculpt High-Waist Precision Short - Green Olive",
-     "pct": 61,
-     "price": 33.0,
-     "compare": 84.0,
-     "url": "https://www.aloyoga.com/products/w6495r-3-alo-softsculpt-high-waist-precision-short-green-olive",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6495R_06464_b1_s1_a1_m207.jpg?v=1756826486&width=400"
-    },
-    {
-     "title": "Alosoft High-Waist 7/8 Relay Legging - Candy Red/White",
-     "pct": 61,
-     "price": 45.0,
-     "compare": 114.0,
-     "url": "https://www.aloyoga.com/products/w54177r-alosoft-high-waist-7-8-relay-legging-candy-red-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54177R_06335_b2_s1_a1_m18.jpg?v=1745900940&width=400"
-    },
-    {
-     "title": "Washed Alosoft Crop Finesse Long Sleeve - Grey Sky Wash",
-     "pct": 61,
-     "price": 33.0,
-     "compare": 84.0,
-     "url": "https://www.aloyoga.com/products/w3930r-washed-alosoft-crop-finesse-long-sleeve-grey-sky-wash",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3930R_06024_b1_s1_a1_1_m233.jpg?v=1741298005&width=400"
-    },
-    {
-     "title": "Light Weight Takeaway Track Pullover - Burgundy",
-     "pct": 60,
-     "price": 59.0,
-     "compare": 148.0,
-     "url": "https://www.aloyoga.com/products/m3259r-light-weight-takeaway-track-pullover-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3259R_06465_b1_s1_a1_m253_8b7bd98e-ca00-4a0f-98e7-b00b54ad1750.jpg?v=1766783062&width=400"
-    },
-    {
-     "title": "Denim Knit Sleeveless Full Zip Top - Black/Anthracite",
-     "pct": 60,
-     "price": 67.0,
-     "compare": 168.0,
-     "url": "https://www.aloyoga.com/products/w1459r-denim-knit-sleeveless-full-zip-top-black-anthracite",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1459R_02620_b2_s1_a1_1_m227.jpg?v=1730392361&width=400"
-    },
-    {
-     "title": "Airlift Double Trouble Bra - Black",
-     "pct": 60,
-     "price": 27.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9620r-airlift-double-trouble-bra-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9782R_01_b1_s1_a2_dSP26_m191.jpg?v=1771617078&width=400"
-    },
-    {
-     "title": "Afterglow Wide Leg Track Pant - Black",
-     "pct": 60,
-     "price": 51.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/w54151r-afterglow-wide-leg-track-pant-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54151R_01_b1_s1_a1_1_m54.jpg?v=1732563367&width=400"
-    }
-   ]
-  },
-  {
    "brand": "BY FAR",
    "domain": "www.byfar.com",
    "cat": "designer",
    "currency": "EUR",
-   "checked": 188,
-   "on_sale": 86,
+   "checked": 187,
+   "on_sale": 84,
    "max_pct": 50,
    "median_pct": 30,
    "top": [
@@ -1143,6 +991,82 @@
    ]
   },
   {
+   "brand": "Alo Yoga",
+   "domain": "www.aloyoga.com",
+   "cat": "active",
+   "currency": "USD",
+   "checked": 224,
+   "on_sale": 54,
+   "max_pct": 41,
+   "median_pct": 30,
+   "top": [
+    {
+     "title": "Aces Tennis Skirt - Black",
+     "pct": 41,
+     "price": 44.0,
+     "compare": 74.0,
+     "url": "https://www.aloyoga.com/products/w6235r-aces-tennis-skirt-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6235R_01_b1_s1_a1_1_m125.jpg?v=1704221494&width=400"
+    },
+    {
+     "title": "Alosoft Ribbed Revelation Tank - Botanical Green",
+     "pct": 41,
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-botanical-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05444_b1_s1_a4_1_m54.jpg?v=1724278313&width=400"
+    },
+    {
+     "title": "Good Shade Puffer Bucket Hat - Burgundy Truffle",
+     "pct": 41,
+     "price": 46.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/a0656u-good-shade-puffer-bucket-hat-burgundy-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0656U_05815_b1_s1_a1.jpg?v=1731556764&width=400"
+    },
+    {
+     "title": "Bead It Oversized Scrunchie - Neon Bubblegum",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-neon-bubblegum",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/a0494u_06279_b1_s1_a2.jpg?v=1751442448&width=400"
+    },
+    {
+     "title": "Triumph Tee - Stealth Green",
+     "pct": 31,
+     "price": 40.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/m1257r-triumph-tee-stealth-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1257R_04672_b1_s3_a1_m225.jpg?v=1734050063&width=400"
+    },
+    {
+     "title": "Chill Hoodie - Marathon Blue",
+     "pct": 31,
+     "price": 82.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m3210r-chill-hoodie-marathon-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3210R_06037_b1_s1_a1_1_m214_f750892c-4e38-41c6-8320-3fe2b1bfaa19.jpg?v=1742097748&width=400"
+    },
+    {
+     "title": "Airlift Double Trouble Bra - Black",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9620r-airlift-double-trouble-bra-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9782R_01_b1_s1_a2_dSP26_m191.jpg?v=1771617078&width=400"
+    },
+    {
+     "title": "Slit Bra - Neon Bubblegum",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9218r-slit-bra-neon-bubblegum",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/w9218r_06279_b2_s1_a6_m218.jpg?v=1752101355&width=400"
+    }
+   ]
+  },
+  {
    "brand": "Stine Goya",
    "domain": "www.stinegoya.com",
    "cat": "scandi",
@@ -1195,7 +1119,7 @@
    "domain": "www.apc.fr",
    "cat": "french",
    "currency": "EUR",
-   "checked": 1153,
+   "checked": 979,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -1250,7 +1174,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 977,
+   "checked": 1503,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -1262,6 +1186,17 @@
    "cat": "american",
    "currency": "USD",
    "checked": 1099,
+   "on_sale": 0,
+   "max_pct": 0,
+   "median_pct": 0,
+   "top": []
+  },
+  {
+   "brand": "Allbirds",
+   "domain": "www.allbirds.com",
+   "cat": "american",
+   "currency": "USD",
+   "checked": 323,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
