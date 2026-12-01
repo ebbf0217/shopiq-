@@ -283,6 +283,7 @@ def main():
     prev_drop_file = load("price_drops.json", {})
 
     brands, new_in, failed, prices, drops = [], [], [], {}, []
+    infos = {}
     for domain, cat, new_handle in STORES:
         try:
             summary, new_block, store_prices, info = scan(domain, cat, new_handle)
@@ -296,6 +297,7 @@ def main():
         brands.append(summary)
         new_in.append(new_block)
         prices[domain] = store_prices
+        infos[domain] = info
         old_store = prev_prices.get(domain, {})
         for handle, new in store_prices.items():
             old = old_store.get(handle)
@@ -325,6 +327,16 @@ def main():
             merged[d["url"]] = d
     for d in drops:
         merged[d["url"]] = d
+    # drops recorded before items carried gender/category: fill them from the current catalog
+    for d in merged.values():
+        if "g" not in d:
+            try:
+                domain, handle = d["url"].split("://", 1)[1].split("/products/", 1)
+            except (IndexError, ValueError):
+                continue
+            p = infos.get(domain, {}).get(handle)
+            if p:
+                d["g"], d["c"] = classify(p, domain)
     drop_list = sorted(merged.values(), key=lambda d: (d["detected_at"], d["pct"]), reverse=True)[:300]
     runs = prev_drop_file.get("runs_compared", 0) + (1 if prev_prices else 0)
     save("price_drops.json", {
