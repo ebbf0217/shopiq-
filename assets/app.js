@@ -153,6 +153,29 @@ function renderHome() {
   if (S.news) $('home-news').innerHTML = newsRows(S.news.articles.filter(x => x.topics.includes('collab')).slice(0, 5));
 }
 
+// ---------- weekly
+async function showIssue(date) {
+  S.issue = date;
+  let w;
+  try { w = await getJSON(`data/weekly/${date}.json`); } catch { $('wk-sync').textContent = 'Could not load this issue.'; return; }
+  $('wk-eyebrow').textContent = `SHOPIQ Weekly · ${day(w.from)} – ${day(w.to)}`;
+  $('wk-headline').textContent = w.headline;
+  $('wk-intro').textContent = w.intro || 'The most relevant headlines of the week, with price drops and sales from the stores SHOPIQ follows.';
+  $('wk-heads').textContent = w.counts.headlines.toLocaleString();
+  $('wk-drops').textContent = w.counts.drops.toLocaleString();
+  $('wk-sync').textContent = `Published ${when(w.generated_at)}`;
+  $('wk-model').textContent = w.model ? `Stories picked and summarized by Claude (${w.model}) from headlines only` : 'Headlines only (no AI summary this week)';
+  $('wk-stories').innerHTML = w.stories.map((s, i) => `<div class="story"><div class="n">${i + 1}</div>
+    <h3>${esc(s.title)}</h3>${s.summary ? `<p>${esc(s.summary)}</p>` : ''}${s.why ? `<p class="why"><b>Why it matters</b> · ${esc(s.why)}</p>` : ''}
+    <div class="src">${s.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.source)} ↗</a>`).join(' · ')}</div></div>`).join('');
+  $('wk-drop-grid').innerHTML = grid(w.drops, 'No price drops this week.');
+  $('wk-moves').innerHTML = w.sale_moves.length ? w.sale_moves.map(m => `<a href="#sale">
+    <div class="when">${esc(m.brand)}</div>
+    <div class="ttl">${m.change > 0 ? `Sale grew: <b class="up">+${m.change}</b> items` : `Sale shrank: <b class="down">${m.change}</b> items`} <span style="color:var(--mu)">(${m.was} → ${m.now} items 20%+ off)</span></div>
+    <div class="side">Sale →</div></a>`).join('') : '<div class="empty">No big changes in sale size this week.</div>';
+  $('wk-best').innerHTML = grid(w.best, 'No sale data.');
+}
+
 // ---------- korea cost calculator
 function calc() {
   const price = +$('c-price').value || 0;
@@ -179,8 +202,122 @@ function calc() {
     `<div style="border:none;color:var(--mu);font-size:11px"><span>$${total.toFixed(2)} at ₩${Math.round(krw).toLocaleString('ko-KR')}/USD</span></div>`;
 }
 
+// ---------- duty calculator by store (direct shipping to Korea)
+const usdOf = (v, cur) => (cur || 'USD') === 'USD' ? v : (S.rates && S.rates[cur] ? v / S.rates[cur] : null);
+const krwOf = usd => '₩' + (Math.round(usd * ((S.rates && S.rates.KRW) || 1380) / 100) * 100).toLocaleString('ko-KR');
+const limitOf = st => st.ships_from === 'US' ? 200 : 150;
+const curOf = st => st.cart_currency || st.free_currency || st.fee_currency || 'USD';
+function fmtCur(v, cur) {
+  try { return new Intl.NumberFormat('en-US', { style: 'currency', currency: cur, maximumFractionDigits: 0 }).format(v); }
+  catch { return v + ' ' + cur; }
+}
+
+function dutyStatus(st) {
+  if (st.ships_to_kr === false) return ['mu', 'Does not ship to Korea'];
+  if (st.duties === 'store') return ['good', 'Free shipping, store pays Korean duty'];
+  if (st.free === false) return ['mu', 'No free shipping to Korea'];
+  if (st.free_threshold == null) return ['mu', 'No free shipping amount published'];
+  if (st.free_threshold === 0) return ['good', 'Always free shipping'];
+  const thr = usdOf(st.free_threshold, curOf(st));
+  if (thr == null) return ['mu', 'Exchange rate unavailable'];
+  const lim = limitOf(st);
+  return thr > lim
+    ? ['bad', `Free shipping only above the duty-free limit (+$${Math.round(thr - lim)})`]
+    : ['good', 'Free shipping within the duty-free limit'];
+}
+
+function renderDutyTable() {
+  const o = { bad: 0, good: 1, mu: 2 };
+  const rows = [...S.ship.stores].sort((a, b) => o[dutyStatus(a)[0]] - o[dutyStatus(b)[0]] || a.brand.localeCompare(b.brand));
+  $('t-table').innerHTML = `<div class="trap-row h"><span>Store</span><span>Ships from</span><span>Free shipping to Korea</span><span>Duty-free limit</span><span>Note</span></div>` +
+    rows.map(st => {
+      const [cls, txt] = dutyStatus(st);
+      const tc = st.free_currency || 'USD';
+      const conv = tc !== 'USD' && st.free_threshold && usdOf(st.free_threshold, tc) ? ` <span class="m">≈ $${Math.round(usdOf(st.free_threshold, tc))}</span>` : '';
+      const thr = st.free === false ? 'None' : st.free_threshold == null ? '–' : st.free_threshold === 0 ? 'Always' : `from ${fmtCur(st.free_threshold, tc)}${conv}`;
+      const fee = st.fee ? `<div class="m">${st.free_threshold ? 'otherwise ' : ''}${fmtCur(st.fee, st.fee_currency || 'USD')}${st.fee_estimate ? ' (checkout quote)' : ''}</div>` : '';
+      const src = st.source ? `<a class="m" href="${esc(st.source)}" target="_blank" rel="noopener">source ↗</a>` : '';
+      return `<div class="trap-row"><span class="b">${esc(st.brand)}<div class="m">checked ${esc(st.checked || S.ship.checked)}${st.duties === 'ddp' ? ' · duty paid at checkout' : st.duties === 'store' ? ' · store pays duty' : st.duties === 'ddu' ? ' · duty paid on delivery' : ''}</div></span>
+        <span>${esc(st.ships_from_label || st.ships_from || '–')}</span><span>${thr}${fee}</span><span>$${limitOf(st)}</span>
+        <span><span class="badge ${cls}">${esc(txt)}</span> ${src}</span></div>`;
+    }).join('');
+}
+
+function taxOf(goodsUSD, shipUSD, rate, lim) {
+  if (goodsUSD <= lim) return { duty: 0, vat: 0 };
+  const base = goodsUSD + shipUSD;              // customs value includes international shipping
+  const duty = base * rate;
+  return { duty, vat: (base + duty) * 0.10 };
+}
+
+function dutyCalc() {
+  const box = $('t-result');
+  const st = S.ship && S.ship.stores.find(x => x.brand === $('t-brand').value);
+  if (!st) { box.hidden = true; return; }
+  const cur = curOf(st);
+  $('t-cart-l').textContent = `Your cart (${cur})`;
+  const cart = +$('t-cart').value || 0;
+  if (!cart) { box.hidden = true; return; }
+  const rate = +$('t-cat').value, lim = limitOf(st);
+  const thrUSD = st.free === false || st.free_threshold == null ? null : usdOf(st.free_threshold, st.free_currency || 'USD');
+  const thr = thrUSD == null ? null : (cur === 'USD' ? thrUSD : thrUSD * S.rates[cur]);
+  const feeUSD = st.fee == null ? null : usdOf(st.fee, st.fee_currency || 'USD');
+  const noTax = st.duties === 'store';
+  const opt = (goods, ship) => {
+    const g = usdOf(goods, cur), s = ship || 0, t = noTax ? { duty: 0, vat: 0 } : taxOf(g, s, rate, lim);
+    return { g, s, ...t, total: g + s + t.duty + t.vat };
+  };
+  const rows = (o, shipLabel) =>
+    `<div><span>Goods</span><span>${krwOf(o.g)}</span></div>` +
+    `<div><span>Shipping</span><span>${shipLabel}</span></div>` +
+    `<div><span>Duty (${Math.round(rate * 100)}%)</span><span>${o.duty ? krwOf(o.duty) : '<span class="free">₩0 · under $' + lim + '</span>'}</span></div>` +
+    (o.vat ? `<div><span>VAT (10%)</span><span>${krwOf(o.vat)}</span></div>` : '') +
+    `<div class="tot"><span>Total</span><span>${krwOf(o.total)}</span></div>`;
+  const ddp = (st.duties === 'ddp' ? ' This store charges duty and VAT at checkout, so they appear in the checkout total.' : '') +
+    (st.fee_estimate ? ' The shipping fee is the rate the store quoted for Seoul on ' + esc(S.ship.checked) + '.' : '') +
+    (st.ships_from ? '' : ' Shipping origin is not stated, so the stricter $150 limit is used.');
+  const freeNow = thr != null && (thr === 0 || cart >= thr);
+  box.hidden = false;
+
+  // no top-up option to compare: just the duty calculation
+  if (freeNow || thr == null || feeUSD == null) {
+    const a = opt(cart, freeNow ? 0 : (feeUSD || 0));
+    const shipLabel = freeNow ? 'Free' : feeUSD != null ? krwOf(feeUSD) : 'not published';
+    box.innerHTML = `<div class="opt win" style="grid-column:1/-1"><h4>Your order</h4>${rows(a, shipLabel)}</div>
+      <div class="verdict">${noTax ? 'This store ships free and pays Korean duty and VAT itself.' : a.duty ? `Over the $${lim} duty-free limit, so duty and VAT apply to the whole order.` : `Under the $${lim} duty-free limit: no duty or VAT.`}${ddp}</div>`;
+    return;
+  }
+
+  const a = opt(cart, feeUSD), b = opt(thr, 0);
+  const extraGoods = b.g - a.g, extraTax = (b.duty + b.vat) - (a.duty + a.vat);
+  let verdict, winA;
+  if (!a.duty && b.duty) {
+    winA = extraTax > feeUSD;
+    verdict = winA
+      ? `<b>Paying the shipping costs less.</b> Topping up to ${fmtCur(thr, cur)} passes the $${lim} limit: ${krwOf(extraTax)} of duty and VAT to save ${krwOf(feeUSD)} of shipping, plus ${krwOf(extraGoods)} of extra goods.`
+      : `Topping up passes the $${lim} limit, but the duty and VAT (${krwOf(extraTax)}) are less than the ${krwOf(feeUSD)} shipping fee.`;
+  } else if (!b.duty) {
+    winA = false;
+    verdict = `${fmtCur(thr, cur)} is still under the $${lim} limit, so topping up only saves shipping (${krwOf(feeUSD)}) if you want ${krwOf(extraGoods)} more anyway.`;
+  } else {
+    winA = extraTax > feeUSD;
+    verdict = `The cart is already over the $${lim} limit, so duty applies either way. Topping up saves ${krwOf(feeUSD)} of shipping and adds ${krwOf(extraTax)} of duty and VAT on the extra goods.`;
+  }
+  box.innerHTML = `<div class="opt${winA ? ' win' : ''}"><h4>Your cart + shipping</h4>${rows(a, krwOf(feeUSD))}</div>
+    <div class="opt${winA ? '' : ' win'}"><h4>Topped up to ${fmtCur(thr, cur)} (free shipping)</h4>${rows(b, 'Free')}</div>
+    <div class="verdict">${verdict}${ddp}</div>`;
+}
+
+function initDuty() {
+  if (!S.ship) return;
+  const list = S.ship.stores.filter(x => x.ships_to_kr !== false).map(x => x.brand).sort();
+  $('t-brand').innerHTML = list.map(b => `<option>${esc(b)}</option>`).join('');
+  ['t-brand', 't-cart', 't-cat'].forEach(id => $(id).addEventListener('input', dutyCalc));
+  renderDutyTable();
+}
+
 // ---------- routing
-const PAGES = ['home', 'drops', 'new', 'sale', 'news', 'korea', 'about'];
+const PAGES = ['home', 'drops', 'new', 'sale', 'news', 'weekly', 'korea', 'about'];
 function route() {
   const id = PAGES.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'home';
   document.querySelectorAll('.page').forEach(p => p.classList.toggle('on', p.id === 'pg-' + id));
@@ -192,6 +329,7 @@ function rerenderPrices() {
   if (S.sales) { renderSale($('s-filter').querySelector('.on')?.dataset.f || 'all'); $('s-items-grid').innerHTML = grid(saleItems().slice(0, 24), 'No sale data.'); }
   if (S.drops) renderDrops($('d-filter').querySelector('.on')?.dataset.f || 'all');
   if (S.arrivals) renderNew($('n-filter').querySelector('.on')?.dataset.f || 'all');
+  if (S.issue) showIssue(S.issue);
   renderHome();
 }
 
@@ -216,6 +354,7 @@ async function init() {
     getJSON('data/sales.json'), getJSON('data/arrivals.json'), getJSON('data/price_drops.json'),
     getJSON('data/news.json'), getJSON('https://open.er-api.com/v6/latest/USD'),
   ]);
+  try { S.ship = await getJSON('data/shipping_kr.json'); } catch { $('duty').hidden = true; }
 
   if (fx.status === 'fulfilled' && fx.value.rates) {
     S.rates = fx.value.rates;
@@ -261,6 +400,16 @@ async function init() {
     $('w-filter').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; $('w-filter').querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === b)); renderNews(b.dataset.f); };
     renderNews();
   }
+
+  initDuty();
+
+  try {
+    const idx = await getJSON('data/weekly/index.json');
+    if (idx.issues.length) {
+      chips($('wk-issues'), idx.issues.map(i => [i.date, day(i.date + 'T00:00:00')]), showIssue, idx.issues[0].date);
+      showIssue(idx.issues[0].date);
+    }
+  } catch { $('wk-sync').textContent = 'The first issue comes out on Monday.'; }
 
   renderHome();
 }

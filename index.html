@@ -20,6 +20,7 @@
     <a href="#new" data-page="new">New In</a>
     <a href="#sale" data-page="sale">Sale</a>
     <a href="#news" data-page="news">News</a>
+    <a href="#weekly" data-page="weekly">Weekly</a>
     <a href="#korea" data-page="korea">Korea Cost</a>
     <a href="#about" data-page="about">About</a>
   </div>
@@ -134,6 +135,27 @@
   <div class="section list" id="w-list"></div>
 </main>
 
+<!-- WEEKLY -->
+<main class="page" id="pg-weekly">
+  <section class="hero">
+    <div>
+      <div class="eyebrow" id="wk-eyebrow">SHOPIQ Weekly · every Monday</div>
+      <h1 id="wk-headline">The week,<br><em>in one page.</em></h1>
+      <p class="lead" id="wk-intro">A weekly round-up of fashion news, price drops and sales from the stores SHOPIQ follows.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b id="wk-heads">–</b><span>Headlines read</span></div>
+      <div class="stat"><b id="wk-drops">–</b><span>Price drops</span></div>
+    </div>
+  </section>
+  <div class="note"><span class="live" id="wk-sync">Loading…</span><span id="wk-model"></span></div>
+  <div class="chips" id="wk-issues"></div>
+  <section class="section"><div class="section-h"><h2>This week's stories</h2></div><div class="stories" id="wk-stories"></div></section>
+  <section class="section"><div class="section-h"><h2>Biggest price drops</h2><a href="#drops">All drops</a></div><div class="grid" id="wk-drop-grid"></div></section>
+  <section class="section"><div class="section-h"><h2>Sales starting and ending</h2></div><div class="list" id="wk-moves"></div></section>
+  <section class="section"><div class="section-h"><h2>Deepest discounts now</h2><a href="#sale">Sale</a></div><div class="grid" id="wk-best"></div></section>
+</main>
+
 <!-- KOREA COST -->
 <main class="page" id="pg-korea">
   <section class="hero">
@@ -157,6 +179,20 @@
       <div class="result" id="c-result" hidden></div>
     </div>
     <p class="note" style="border:none">Estimate only. Duty and VAT apply to the whole order once it passes the threshold; actual customs decisions can differ.</p>
+  </section>
+  <section class="section" id="duty">
+    <div class="section-h"><h2>Duty calculator by store</h2></div>
+    <p class="sub">Pick a store and enter your cart. It adds the store's shipping fee to Korea and, once the goods pass Korea's duty-free limit ($200 from the US, $150 from elsewhere), customs duty and VAT on the whole order. If the store ships free above a set amount, it also shows what the order would cost if you topped up to that amount.</p>
+    <div class="panel">
+      <div class="form">
+        <div><label for="t-brand">Store</label><select id="t-brand"></select></div>
+        <div><label for="t-cart" id="t-cart-l">Your cart</label><input id="t-cart" type="number" min="0" placeholder="e.g. 160"></div>
+        <div><label for="t-cat">Category</label><select id="t-cat"><option value=".13">Clothing (13%)</option><option value=".13">Shoes (13%)</option><option value=".08">Bags (8%)</option><option value=".08">Accessories (8%)</option></select></div>
+      </div>
+      <div class="trap-out" id="t-result" hidden></div>
+    </div>
+    <div class="trap-table" id="t-table"></div>
+    <p class="note" style="border:none" id="t-note">Store terms checked by hand from each store's shipping page; the date is shown per store. Duty-free limits are judged on the goods price in USD. Estimate only: customs uses its own weekly exchange rate, and some stores show different prices to Korea.</p>
   </section>
   <section class="section">
     <div class="section-h"><h2>Forwarding services</h2></div>
@@ -189,6 +225,7 @@
       <li><b>New in</b>: the brand's own New Arrivals collection.</li>
       <li><b>Sale</b>: current price against the store's own compare-at price.</li>
       <li><b>News</b>: headlines from 10 publications' RSS feeds. Only headlines and links are stored.</li>
+      <li><b>Weekly</b>: every Monday, Claude (Anthropic's model) reads the week's headlines and picks the stories that matter, linking only to the original articles. The numbers come straight from the data.</li>
     </ul>
     <p>Prices are shown in each store's currency. Always check the final price on the store before buying.</p>
     <p style="font-size:13px;color:var(--mu)">An independent, non-commercial project · <a href="https://github.com/ebbf0217/shopiq-" target="_blank" rel="noopener">source code</a></p>
@@ -203,6 +240,7 @@
   <a href="#new" data-page="new">New</a>
   <a href="#sale" data-page="sale">Sale</a>
   <a href="#news" data-page="news">News</a>
+  <a href="#weekly" data-page="weekly">Weekly</a>
   <a href="#korea" data-page="korea">KRW</a>
 </nav>
 

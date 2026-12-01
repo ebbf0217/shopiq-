@@ -133,3 +133,36 @@ select.chip{appearance:auto}
 .about li{margin-top:.3rem}
 
 footer{max-width:1200px;margin:0 auto;padding:1.5rem 1rem;font-size:11px;color:var(--mu);border-top:1px solid var(--li)}
+
+/* weekly */
+.stories{display:grid;gap:1px;background:var(--li);border:1px solid var(--li)}
+.story{background:var(--wh);padding:1.2rem 1.4rem;display:grid;grid-template-columns:2.2rem 1fr;gap:.2rem 1rem}
+.story .n{font-family:var(--serif);font-size:26px;line-height:1;color:var(--accent);grid-row:span 4}
+.story h3{font-size:16px;font-weight:600;line-height:1.35}
+.story p{font-size:14px;color:var(--ink2)}
+.story .why{font-size:13px;color:var(--mu)}
+.story .why b{color:var(--ink);font-weight:600}
+.story .src{font-size:12px;color:var(--mu)}
+.story .src a{color:var(--mu)}
+.story .src a:hover{color:var(--ink)}
+.up{color:var(--good)} .down{color:var(--bad)}
+@media (max-width:560px){.story{grid-template-columns:1fr}.story .n{grid-row:auto}}
+
+/* free shipping trap */
+.sub{font-size:14px;color:var(--ink2);max-width:760px;margin-bottom:1rem}
+.trap-out{margin-top:1.2rem;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--li);border:1px solid var(--li)}
+.trap-out .opt{background:var(--bg);padding:1rem 1.1rem}
+.trap-out .opt.win{background:var(--wh);box-shadow:inset 3px 0 0 var(--good)}
+.trap-out .opt h4{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mu);font-weight:600;margin-bottom:.5rem}
+.trap-out .opt div{display:flex;justify-content:space-between;font-size:13px;padding:.15rem 0}
+.trap-out .opt .tot{font-weight:600;font-size:15px;border-top:1px solid var(--li);margin-top:.4rem;padding-top:.5rem}
+.trap-out .verdict{grid-column:1/-1;background:var(--wh);padding:1rem 1.1rem;font-size:14px}
+.trap-out .verdict b{font-weight:600}
+.trap-table{margin-top:1.2rem;border-top:1px solid var(--li)}
+.trap-row{display:grid;grid-template-columns:1.3fr .7fr 1fr 1fr 1.6fr;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--li);font-size:13px;align-items:center}
+.trap-row.h{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mu)}
+.trap-row .b{font-weight:600}
+.trap-row .m{color:var(--mu);font-size:11px}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border:1px solid currentColor}
+.badge.bad{color:var(--bad)} .badge.good{color:var(--good)} .badge.mu{color:var(--mu)}
+@media (max-width:700px){.trap-row{grid-template-columns:1fr 1fr}.trap-row.h{display:none}.trap-out{grid-template-columns:1fr}}

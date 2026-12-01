@@ -1,0 +1,265 @@
+{
+ "checked": "2026-12-01",
+ "note": "Terms read from each store's own shipping pages. fee_estimate = rate the store quoted for a Seoul address on the check date, not stated in text.",
+ "stores": [
+  {
+   "brand": "A.P.C. Paris",
+   "domain": "apc.fr",
+   "ships_to_kr": false,
+   "ships_from": "FR",
+   "source": "https://www.apc.fr/en/policies/shipping-policy"
+  },
+  {
+   "brand": "AGOLDE",
+   "domain": "agolde.com",
+   "ships_to_kr": true,
+   "fee": 30000,
+   "fee_currency": "KRW",
+   "duties": "ddp",
+   "ships_from": "US",
+   "source": "https://help.agolde.com/en-US/articles/international-orders-&-returns-66009",
+   "fee_estimate": true,
+   "free": false,
+   "cart_currency": "KRW"
+  },
+  {
+   "brand": "Aimé Leon Dore",
+   "domain": "aimeleondore.com",
+   "ships_to_kr": true,
+   "duties": "ddp",
+   "ships_from": "US",
+   "source": "https://www.aimeleondore.com/pages/shipping-delivery"
+  },
+  {
+   "brand": "Allbirds",
+   "domain": "allbirds.com",
+   "ships_to_kr": false,
+   "ships_from": "US",
+   "source": "https://www.allbirds.com/policies/shipping-policy"
+  },
+  {
+   "brand": "Alo Yoga",
+   "domain": "aloyoga.com",
+   "ships_to_kr": true,
+   "free_threshold": 75,
+   "free_currency": "USD",
+   "fee": 14.97,
+   "fee_currency": "USD",
+   "ships_from": "US",
+   "source": "https://www.aloyoga.com/en-kr/pages/shipping-info",
+   "fee_estimate": true
+  },
+  {
+   "brand": "BY FAR",
+   "domain": "byfar.com",
+   "ships_to_kr": true,
+   "fee": 15,
+   "fee_currency": "USD",
+   "duties": "ddp",
+   "ships_from": "BG",
+   "source": "https://www.byfar.com/policies/shipping-policy",
+   "free": false
+  },
+  {
+   "brand": "Citizens of Humanity",
+   "domain": "citizensofhumanity.com",
+   "ships_to_kr": true,
+   "fee": 29481,
+   "fee_currency": "KRW",
+   "duties": "ddp",
+   "ships_from": "US",
+   "source": "https://help.citizensofhumanity.com/en-US/articles/international-orders-&-returns-65983",
+   "fee_estimate": true,
+   "free": false,
+   "cart_currency": "KRW"
+  },
+  {
+   "brand": "Cuyana",
+   "domain": "cuyana.com",
+   "ships_to_kr": true,
+   "duties": "ddp",
+   "ships_from": "US",
+   "source": "https://cuyana.com/policies/shipping-policy"
+  },
+  {
+   "brand": "Everlane",
+   "domain": "everlane.com",
+   "ships_to_kr": true,
+   "ships_from": "US",
+   "source": "https://www.everlane.com/pages/international"
+  },
+  {
+   "brand": "Faithfull the Brand",
+   "domain": "faithfullthebrand.com",
+   "ships_to_kr": true,
+   "free_threshold": 440000,
+   "free_currency": "KRW",
+   "fee": 17000,
+   "fee_currency": "KRW",
+   "duties": "ddp",
+   "ships_from": "AU",
+   "source": "https://au.faithfullthebrand.com/pages/info-shipping-countries",
+   "ships_from_label": "AU"
+  },
+  {
+   "brand": "HOMMEGIRLS",
+   "domain": "hommegirls.com",
+   "ships_to_kr": true,
+   "duties": "ddu",
+   "source": "https://hommegirls.com/policies/shipping-policy"
+  },
+  {
+   "brand": "KHAITE",
+   "domain": "khaite.com",
+   "ships_to_kr": true,
+   "free_threshold": 0,
+   "free_currency": "KRW",
+   "fee": 0,
+   "fee_currency": "KRW",
+   "duties": "store",
+   "ships_from": "US",
+   "source": "https://khaite.com/policies/shipping-policy"
+  },
+  {
+   "brand": "Kith",
+   "domain": "kith.com",
+   "ships_to_kr": true,
+   "fee": 17645,
+   "fee_currency": "KRW",
+   "duties": "ddp",
+   "ships_from": "US",
+   "source": "https://kith.com/pages/international-orders",
+   "fee_estimate": true
+  },
+  {
+   "brand": "Loeffler Randall",
+   "domain": "loefflerrandall.com",
+   "ships_to_kr": true,
+   "fee": 60,
+   "fee_currency": "USD",
+   "duties": "ddp",
+   "ships_from": "US",
+   "source": "https://loefflerrandall.com/pages/orders-shipping",
+   "fee_estimate": true
+  },
+  {
+   "brand": "LoveShackFancy",
+   "domain": "loveshackfancy.com",
+   "ships_to_kr": true,
+   "fee": 50,
+   "fee_currency": "USD",
+   "duties": "ddp",
+   "ships_from": "US",
+   "source": "https://loveshackfancy.com/pages/shipping",
+   "fee_estimate": true
+  },
+  {
+   "brand": "Madhappy",
+   "domain": "madhappy.com",
+   "ships_to_kr": true,
+   "free_threshold": 250,
+   "free_currency": "USD",
+   "fee": 15,
+   "fee_currency": "USD",
+   "duties": "ddp",
+   "ships_from": "US",
+   "source": "https://www.madhappy.com/pages/faq"
+  },
+  {
+   "brand": "Outdoor Voices",
+   "domain": "outdoorvoices.com",
+   "ships_to_kr": false,
+   "ships_from": "US",
+   "source": "https://www.outdoorvoices.com/pages/shipping-to-canada"
+  },
+  {
+   "brand": "R13",
+   "domain": "r13denim.com",
+   "ships_to_kr": true,
+   "free_threshold": 250,
+   "free_currency": "USD",
+   "duties": "ddp",
+   "ships_from": "US",
+   "source": "https://www.r13denim.com/policies/shipping-policy"
+  },
+  {
+   "brand": "Rouje",
+   "domain": "rouje.com",
+   "ships_to_kr": true,
+   "fee": 21.95,
+   "fee_currency": "EUR",
+   "duties": "ddu",
+   "ships_from": "FR",
+   "source": "https://rouje-2.gorgias.help/en-US/to-which-countries-do-you-deliver-3097024",
+   "fee_estimate": true
+  },
+  {
+   "brand": "Rowing Blazers",
+   "domain": "rowingblazers.com",
+   "ships_to_kr": true,
+   "fee": 30000,
+   "fee_currency": "KRW",
+   "duties": "ddp",
+   "ships_from": "US",
+   "source": "https://rowingblazers.com/pages/shipping-returns",
+   "fee_estimate": true
+  },
+  {
+   "brand": "Sporty & Rich",
+   "domain": "sportyandrich.com",
+   "ships_to_kr": true,
+   "free_threshold": 200,
+   "free_currency": "USD",
+   "fee": 15,
+   "fee_currency": "USD",
+   "duties": "ddp",
+   "ships_from": "US",
+   "source": "https://sportyandrich.com/pages/shipping-policy-1"
+  },
+  {
+   "brand": "STAUD",
+   "domain": "staud.clothing",
+   "ships_to_kr": true,
+   "fee": 32000,
+   "fee_currency": "KRW",
+   "duties": "ddp",
+   "ships_from": "US",
+   "source": "https://staud.clothing/pages/shipping-returns",
+   "fee_estimate": true
+  },
+  {
+   "brand": "Stine Goya",
+   "domain": "stinegoya.com",
+   "ships_to_kr": true,
+   "free_threshold": 200,
+   "free_currency": "EUR",
+   "fee": 16,
+   "fee_currency": "EUR",
+   "duties": "ddu",
+   "ships_from": "DK",
+   "source": "https://int.stinegoya.com/policies/shipping-policy"
+  },
+  {
+   "brand": "TOTEME",
+   "domain": "toteme.com",
+   "ships_to_kr": true,
+   "fee": 20,
+   "fee_currency": "EUR",
+   "duties": "ddp",
+   "source": "https://toteme.com/policies/shipping-policy",
+   "cart_currency": "KRW",
+   "ships_from_label": "NL / US"
+  },
+  {
+   "brand": "Ulla Johnson",
+   "domain": "ullajohnson.com",
+   "ships_to_kr": true,
+   "fee": 40708,
+   "fee_currency": "KRW",
+   "duties": "ddp",
+   "ships_from": "US",
+   "source": "https://ullajohnson.com/pages/shipping",
+   "fee_estimate": true
+  }
+ ]
+}

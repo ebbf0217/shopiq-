@@ -13,7 +13,7 @@ import re
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 FEEDS = [
     ("WWD", "https://wwd.com/feed/"),
@@ -49,6 +49,7 @@ TOPICS = {
 UA = "Mozilla/5.0 (compatible; SHOPIQ-news/1.0; +https://github.com/ebbf0217/shopiq-)"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEEP = 120
+ARCHIVE_DAYS = 8      # rolling archive read by weekly_report.py
 
 
 def norm(s):
@@ -99,9 +100,29 @@ def main():
     now = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
     with open(os.path.join(ROOT, "data", "news.json"), "w", encoding="utf-8") as f:
         json.dump({"fetched_at": now, "articles": out[:KEEP], "failed": failed}, f, ensure_ascii=False, indent=1)
+    update_archive(out)
     print(f"{len(out)} articles from {len(FEEDS) - len(failed)} feeds; failed: {failed}")
     if not out:
         sys.exit(1)
+
+
+def update_archive(fresh):
+    """Merge this run's articles into data/news_archive.json, keeping the last ARCHIVE_DAYS days.
+
+    Feeds only hold their latest items, so the weekly report needs this to see a full week.
+    """
+    path = os.path.join(ROOT, "data", "news_archive.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            old = json.load(f).get("articles", [])
+    except (OSError, ValueError):
+        old = []
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=ARCHIVE_DAYS)).isoformat()
+    by_url = {a["url"]: a for a in old}
+    by_url.update({a["url"]: a for a in fresh})
+    keep = sorted((a for a in by_url.values() if a["date"] >= cutoff), key=lambda a: a["date"], reverse=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump({"days": ARCHIVE_DAYS, "articles": keep}, f, ensure_ascii=False, indent=1)
 
 
 if __name__ == "__main__":
