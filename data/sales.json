@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T13:48:52+00:00",
+ "fetched_at": "2026-12-01T05:50:08+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -7,8 +7,8 @@
    "domain": "www.staud.clothing",
    "cat": "american",
    "currency": "USD",
-   "checked": 1899,
-   "on_sale": 1895,
+   "checked": 1898,
+   "on_sale": 1894,
    "max_pct": 75,
    "median_pct": 35,
    "top": [
@@ -86,7 +86,7 @@
    "checked": 2000,
    "on_sale": 1846,
    "max_pct": 80,
-   "median_pct": 69,
+   "median_pct": 60,
    "top": [
     {
      "title": "The Way-High® Skinny Jean | Mid Blue | 26 3/4\" Inseam",
@@ -160,7 +160,7 @@
    "cat": "multi",
    "currency": "USD",
    "checked": 2000,
-   "on_sale": 1434,
+   "on_sale": 1423,
    "max_pct": 80,
    "median_pct": 40,
    "top": [
@@ -235,8 +235,8 @@
    "domain": "www.loveshackfancy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1857,
-   "on_sale": 927,
+   "checked": 1849,
+   "on_sale": 918,
    "max_pct": 86,
    "median_pct": 40,
    "top": [
@@ -255,14 +255,6 @@
      "compare": 345.0,
      "url": "https://www.loveshackfancy.com/products/deanna-halter-dress-2-d1143-493-color-black",
      "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/DEANNA-HALTER-DRESS-BLACK-D1143-493-015_299292b6-81e3-41d6-9435-ea201a99b3ce.jpg?v=1745010980&width=400"
-    },
-    {
-     "title": "Harbor Floral Striped Bikini",
-     "pct": 75,
-     "price": 49.0,
-     "compare": 195.0,
-     "url": "https://www.loveshackfancy.com/products/harbor-bikini-lw092-3338",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/HARBORBIKINI-HUDLEY-UNISEX-SHIRT-DENIMSKY-LW092-3338_119.jpg?v=1771885546&width=400"
     },
     {
      "title": "Georgeanne Cotton Mini Bubble Skirt",
@@ -303,6 +295,14 @@
      "compare": 245.0,
      "url": "https://www.loveshackfancy.com/products/ruffle-mini-skirt-ls002-289",
      "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/RUFFLE-MINI-SKIRT-ANTIQUE-WHITE-LS002-289-128_56b94aaa-fb48-430c-b84b-14698bcb4b6f.jpg?v=1771342933&width=400"
+    },
+    {
+     "title": "Quincy Heritage Mini Dress",
+     "pct": 71,
+     "price": 128.0,
+     "compare": 445.0,
+     "url": "https://www.loveshackfancy.com/products/quincy-dress-ld715-548",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/QUINCY-DRESS-WHITE-LD715-548-016_5728a9a0-ea72-4f7a-8196-692fe69bc901.jpg?v=1745249249&width=400"
     }
    ]
   },
@@ -311,8 +311,8 @@
    "domain": "www.faithfullthebrand.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 834,
-   "on_sale": 695,
+   "checked": 831,
+   "on_sale": 692,
    "max_pct": 81,
    "median_pct": 50,
    "top": [
@@ -339,14 +339,6 @@
      "compare": 199.0,
      "url": "https://www.faithfullthebrand.com/products/ola-one-piece-salsa",
      "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S262-FFS419-SLS_-23401-FaithfullTheBrand-D2-0633.webp?v=1698790833&width=400"
-    },
-    {
-     "title": "Zizi Bikini Top La Tuza - Final Sale",
-     "pct": 80,
-     "price": 21.0,
-     "compare": 105.0,
-     "url": "https://www.faithfullthebrand.com/products/zizi-bikini-top-la-tuza",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S248-FFS415-LTZ_-23401-FaithfullTheBrand-D2-0464.webp?v=1698791217&width=400"
     },
     {
      "title": "Pacific Bikini Bottoms Black - Final Sale",
@@ -379,6 +371,14 @@
      "compare": 170.0,
      "url": "https://www.faithfullthebrand.com/products/aleza-pant-black",
      "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S139-FFS499-BLK-24536-FaithfullTheBrand-0249_fe1e0b11-bbfb-4aa7-bd08-79c36f7d4169.webp?v=1721967600&width=400"
+    },
+    {
+     "title": "Penne Mini Dress Leilani Red - Final Sale",
+     "pct": 80,
+     "price": 32.0,
+     "compare": 160.0,
+     "url": "https://www.faithfullthebrand.com/products/penne-mini-dress-leilani-print-red",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S98-FF2569-MCV-23935-FaithfullTheBrand-D3-1054.webp?v=1716871403&width=400"
     }
    ]
   },
@@ -387,8 +387,8 @@
    "domain": "www.ullajohnson.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1290,
-   "on_sale": 525,
+   "checked": 1285,
+   "on_sale": 519,
    "max_pct": 60,
    "median_pct": 60,
    "top": [
@@ -539,11 +539,19 @@
    "domain": "www.khaite.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1231,
-   "on_sale": 391,
+   "checked": 1211,
+   "on_sale": 367,
    "max_pct": 50,
    "median_pct": 40,
    "top": [
+    {
+     "title": "Jett D'Orsay Pump in Python-Embossed Taupe",
+     "pct": 50,
+     "price": 490.0,
+     "compare": 980.0,
+     "url": "https://www.khaite.com/products/jett-dorsay-pump-85-in-taupe",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/JETT-DORSAY-PUMP-85_TAUPE_F2040-803-461_A.jpg?v=1777501254&width=400"
+    },
     {
      "title": "Harvey Over-the-Knee High Boot in Zebra Print Haircalf and Black Suede",
      "pct": 50,
@@ -561,28 +569,12 @@
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/MIA-PUMP-45_BORDEAUX_F3085-938-531_A.jpg?v=1757083969&width=400"
     },
     {
-     "title": "Fallon Boot in Black Leather",
-     "pct": 50,
-     "price": 790.0,
-     "compare": 1580.0,
-     "url": "https://www.khaite.com/products/fallon-boot-35-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/FALLON-BOOT-35_BLACK_F1121-994-200_A_jpg.jpg?v=1757969598&width=400"
-    },
-    {
      "title": "Harvey Over-the-Knee High Boot in Morning Dove Suede and Taupe Python-Embossed Leather",
      "pct": 50,
      "price": 1400.0,
      "compare": 2800.0,
      "url": "https://www.khaite.com/products/harvey-otk-boot-85-in-morning-dove-taupe",
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/HARVEY-OTK-BOOT-85_MORNING-DOVE-TAUPE_F1119-996-648_A_jpg.jpg?v=1757969606&width=400"
-    },
-    {
-     "title": "Ona Ankle Boot in Zebra Print Haircalf",
-     "pct": 50,
-     "price": 845.0,
-     "compare": 1690.0,
-     "url": "https://www.khaite.com/products/ona-ankle-boot-55-in-black-white",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/ONA-ANKLE-BOOT-55_BLACK-WHITE_F1100-711-294_A_jpg.jpg?v=1757969628&width=400"
     },
     {
      "title": "Anya Skirt in Cream Multi",
@@ -607,6 +599,14 @@
      "compare": 3980.0,
      "url": "https://www.khaite.com/products/edgar-dress-in-black-multi",
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/EDGAR-DRESS_BLACK-MULTI_55653372-283_GHOST_Alt_jpg.jpg?v=1759328119&width=400"
+    },
+    {
+     "title": "Merith Dress in Black and Red",
+     "pct": 50,
+     "price": 1140.0,
+     "compare": 2280.0,
+     "url": "https://www.khaite.com/products/merith-dress-in-black-red",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/MERITH-DRESS_BLACK-RED_55833431-369_GHOST_jpg.jpg?v=1759341864&width=400"
     }
    ]
   },
@@ -767,8 +767,8 @@
    "domain": "www.allbirds.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 328,
-   "on_sale": 200,
+   "checked": 323,
+   "on_sale": 195,
    "max_pct": 70,
    "median_pct": 40,
    "top": [
@@ -915,88 +915,12 @@
    ]
   },
   {
-   "brand": "A.P.C. Paris",
-   "domain": "www.apc.fr",
-   "cat": "french",
-   "currency": "EUR",
-   "checked": 1153,
-   "on_sale": 173,
-   "max_pct": 50,
-   "median_pct": 50,
-   "top": [
-    {
-     "title": "Sweat Standard Rue Madame",
-     "pct": 50,
-     "price": 110.0,
-     "compare": 220.0,
-     "url": "https://www.apc.fr/products/sweat-standard-rue-madame-ila-cohgr-m27913",
-     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHGR-M27913ILA_01.jpg?v=1795006354&width=400"
-    },
-    {
-     "title": "Sac cabas Ninon",
-     "pct": 50,
-     "price": 130.0,
-     "compare": 260.0,
-     "url": "https://www.apc.fr/products/sac-cabas-ninon-cab-puaat-m61565",
-     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/PUAAT-M61565CAB_00.jpg?v=1795006352&width=400"
-    },
-    {
-     "title": "Porte-cartes Genève",
-     "pct": 50,
-     "price": 80.0,
-     "compare": 160.0,
-     "url": "https://www.apc.fr/products/porte-cartes-de-visite-dar-pxawv-f63349",
-     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/PXAWV-F63349DAR_00.jpg?v=1795006352&width=400"
-    },
-    {
-     "title": "Cabas Recuperation",
-     "pct": 50,
-     "price": 115.0,
-     "compare": 230.0,
-     "url": "https://www.apc.fr/products/cabas-recuperation-lab-cohok-h61318",
-     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHOK-H61318LAB_00.jpg?v=1779276521&width=400"
-    },
-    {
-     "title": "Tote Lou Rue Madame Small 2.0",
-     "pct": 50,
-     "price": 37.5,
-     "compare": 75.0,
-     "url": "https://www.apc.fr/products/tote-lou-rue-madame-small-20-bad-cohmn-m67065",
-     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHMN-M67065BAD_00.jpg?v=1779276525&width=400"
-    },
-    {
-     "title": "pull col v",
-     "pct": 50,
-     "price": 140.0,
-     "compare": 280.0,
-     "url": "https://www.apc.fr/products/pull-col-v-iaa-wvbdn-f23455",
-     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/WVBDN-F23455IAA_00.jpg?v=1778170272&width=400"
-    },
-    {
-     "title": "Chemise Warren",
-     "pct": 50,
-     "price": 115.0,
-     "compare": 230.0,
-     "url": "https://www.apc.fr/products/chemise-warren-cae-cohog-m12006",
-     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHOG-M12006CAE_00.jpg?v=1767884091&width=400"
-    },
-    {
-     "title": "jean elisabeth",
-     "pct": 50,
-     "price": 135.0,
-     "compare": 270.0,
-     "url": "https://www.apc.fr/products/jean-elisabeth-iab-cohoa-f09181",
-     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHOA-F09181IAB_00.jpg?v=1767634253&width=400"
-    }
-   ]
-  },
-  {
    "brand": "Alo Yoga",
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 228,
-   "on_sale": 126,
+   "checked": 224,
+   "on_sale": 117,
    "max_pct": 61,
    "median_pct": 31,
    "top": [
@@ -1148,9 +1072,9 @@
    "cat": "american",
    "currency": "USD",
    "checked": 180,
-   "on_sale": 77,
+   "on_sale": 83,
    "max_pct": 70,
-   "median_pct": 30,
+   "median_pct": 50,
    "top": [
     {
      "title": "Cropped Shirt in Multi Blue Stripe",
@@ -1223,7 +1147,7 @@
    "domain": "www.stinegoya.com",
    "cat": "scandi",
    "currency": "DKK",
-   "checked": 283,
+   "checked": 285,
    "on_sale": 2,
    "max_pct": 50,
    "median_pct": 50,
@@ -1251,7 +1175,7 @@
    "domain": "madhappy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 818,
+   "checked": 837,
    "on_sale": 1,
    "max_pct": 75,
    "median_pct": 75,
@@ -1265,6 +1189,17 @@
      "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Yankees-All-Over-Embr-Cargo-Pant-Flat-Navy-01.jpg?v=1757357605&width=400"
     }
    ]
+  },
+  {
+   "brand": "A.P.C. Paris",
+   "domain": "www.apc.fr",
+   "cat": "french",
+   "currency": "EUR",
+   "checked": 1153,
+   "on_sale": 0,
+   "max_pct": 0,
+   "median_pct": 0,
+   "top": []
   },
   {
    "brand": "AGOLDE",
@@ -1282,7 +1217,7 @@
    "domain": "www.r13denim.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 819,
+   "checked": 811,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -1315,7 +1250,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 981,
+   "checked": 977,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
