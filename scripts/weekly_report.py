@@ -71,6 +71,9 @@ def collect(start):
     return news, drops, sale_moves, best
 
 
+SECTIONS = ["Sale", "Collab", "Launch", "Business", "Retail", "Korea"]
+TOPIC_SECTION = {"sale": "Sale", "collab": "Collab", "luxury": "Collab", "business": "Business", "korea": "Korea"}
+
 SCHEMA = {
     "type": "object",
     "properties": {
@@ -84,9 +87,11 @@ SCHEMA = {
                     "title": {"type": "string"},
                     "summary": {"type": "string"},
                     "why": {"type": "string"},
+                    "section": {"type": "string", "enum": SECTIONS},
+                    "cover_line": {"type": "string"},
                     "ids": {"type": "array", "items": {"type": "integer"}},
                 },
-                "required": ["title", "summary", "why", "ids"],
+                "required": ["title", "summary", "why", "section", "cover_line", "ids"],
                 "additionalProperties": False,
             },
         },
@@ -121,7 +126,8 @@ def summarize(news):
         f"Headlines from the past {DAYS} days ({len(news)} in total):\n\n" + "\n".join(lines) +
         f"\n\nWrite this week's issue: a headline (under 12 words), a 2-3 sentence intro, and up to "
         f"{MAX_STORIES} stories, most important first. Each story: a short title, a 1-2 sentence summary, "
-        "one sentence on why it matters to the reader, and the ids it is based on."
+        "one sentence on why it matters to the reader, a section (Sale, Collab, Launch, Business, Retail or Korea), "
+        "a cover line of at most 6 words for the magazine cover, and the ids it is based on."
     )
     client = anthropic.Anthropic()
     try:
@@ -164,16 +170,32 @@ def build_stories(ai, news):
             # the picture of the first linked article whose feed shipped one
             img = next((news[i].get("img") for i in s.get("ids", [])
                         if isinstance(i, int) and 0 <= i < len(news) and news[i].get("img")), "")
-            stories.append({"title": s["title"], "summary": s["summary"], "why": s["why"], "links": links[:3], "img": img})
+            stories.append({"title": s["title"], "summary": s["summary"], "why": s["why"], "links": links[:3], "img": img,
+                            "section": s.get("section", ""), "cover_line": s.get("cover_line", "")})
     return stories
 
 
 def fallback_stories(news):
     """No AI: the most relevant headlines (brand or topic tagged first)."""
     ranked = sorted(news, key=lambda a: (len(a.get("brands", [])) * 2 + len(a.get("topics", []))), reverse=True)
-    return [{"title": a["title"], "summary": "", "why": "", "img": a.get("img", ""),
+    return [{"title": a["title"], "summary": "", "why": "", "img": a.get("img", ""), "cover_line": "",
+             "section": next((TOPIC_SECTION[t] for t in a.get("topics", []) if t in TOPIC_SECTION), ""),
              "links": [{"title": a["title"], "source": a["source"], "url": a["url"]}]}
             for a in ranked[:MAX_STORIES]]
+
+
+def snapshot(news):
+    """What the magazine's drops page shows: the week's most-voted Supreme and Palace items
+    and the luxury collab headlines, frozen into the issue so back issues stay as they were."""
+    rel = []
+    for b in load("releases.json", {}).get("brands", []):
+        w = (b.get("weeks") or [{}])[0]
+        if w.get("items"):
+            rel.append({"brand": b["brand"], "date": w.get("date"), "url": w.get("url"),
+                        "items": [{k: i.get(k) for k in ("title", "price", "img", "url", "votes")} for i in w["items"][:4]]})
+    lux = [{k: a.get(k) for k in ("title", "source", "url", "date", "img", "brands")}
+           for a in news if "luxury" in a.get("topics", [])][:6]
+    return rel, lux
 
 
 def main():
@@ -185,8 +207,16 @@ def main():
         sys.exit(1)
 
     ai, model, ai_error = summarize(news)
+    releases, luxury = snapshot(news)
+    try:
+        with open(os.path.join(OUT, "index.json"), encoding="utf-8") as f:
+            known = [i["date"] for i in json.load(f).get("issues", [])]
+    except (OSError, ValueError):
+        known = []
+    number = len([d for d in known if d < issue_date]) + 1
     issue = {
         "date": issue_date,
+        "number": number,
         "from": start.isoformat(),
         "to": end.isoformat(),
         "generated_at": now.isoformat(),
@@ -199,6 +229,8 @@ def main():
         "drops": drops[:8],
         "sale_moves": [m for m in sale_moves if m["change"]][:6],
         "best": best[:6],
+        "releases": releases,
+        "luxury": luxury,
     }
 
     os.makedirs(OUT, exist_ok=True)
@@ -212,7 +244,8 @@ def main():
     except (OSError, ValueError):
         index = {"issues": []}
     index["issues"] = [i for i in index["issues"] if i["date"] != issue_date]
-    index["issues"].insert(0, {"date": issue_date, "headline": issue["headline"]})
+    cover = next((s["img"] for s in issue["stories"] if s.get("img")), "") or next((d["img"] for d in drops if d.get("img")), "")
+    index["issues"].insert(0, {"date": issue_date, "number": number, "headline": issue["headline"], "cover": cover})
     index["issues"].sort(key=lambda i: i["date"], reverse=True)
     with open(idx_path, "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, indent=1)

@@ -236,31 +236,80 @@ function renderHome() {
   }
 }
 
-// ---------- weekly
+// ---------- weekly: one issue laid out like a magazine
+const srcLinks = s => s.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.source)} ↗</a>`).join(' · ');
+const pic = (src, cls = '') => src ? `<img class="${cls}" src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : '';
 async function showIssue(date) {
   S.issue = date;
   let w;
   try { w = await getJSON(`data/weekly/${date}.json`); } catch { $('wk-sync').textContent = 'Could not load this issue.'; return; }
-  $('wk-eyebrow').textContent = `SHOPIQ Weekly · ${day(w.from)} – ${day(w.to)}`;
-  $('wk-headline').textContent = w.headline;
-  $('wk-intro').textContent = w.intro || 'The most relevant headlines of the week, with price drops and sales from the stores SHOPIQ follows.';
-  $('wk-heads').textContent = w.counts.headlines.toLocaleString();
-  $('wk-drops').textContent = w.counts.drops.toLocaleString();
-  $('wk-sync').textContent = `Published ${when(w.generated_at)}`;
-  $('wk-model').textContent = w.model ? `Stories picked and summarized by Claude (${w.model}) from headlines only` : 'Headlines only (no AI summary this week)';
   // issues written before stories carried a picture: borrow it from the news data by link
   const imgByUrl = new Map((S.news?.articles || []).filter(a => a.img).map(a => [a.url, a.img]));
   const storyImg = s => s.img || s.links.map(l => imgByUrl.get(l.url)).find(Boolean) || '';
-  $('wk-stories').innerHTML = w.stories.map((s, i) => `<div class="story${storyImg(s) ? ' has-img' : ''}"><div class="n">${i + 1}</div>
-    ${storyImg(s) ? `<img class="th" src="${esc(storyImg(s))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
-    <h3>${esc(s.title)}</h3>${s.summary ? `<p>${esc(s.summary)}</p>` : ''}${s.why ? `<p class="why"><b>Why it matters</b> · ${esc(s.why)}</p>` : ''}
-    <div class="src">${s.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.source)} ↗</a>`).join(' · ')}</div></div>`).join('');
-  $('wk-drop-grid').innerHTML = grid(w.drops, 'No price drops this week.');
+  const [lead, ...rest] = w.stories;
+
+  // cover: the lead story's picture, or the week's biggest price drop (credited as such)
+  $('wk-no').textContent = `No. ${w.number || 1}`;
+  $('wk-eyebrow').textContent = `${day(w.from)} – ${day(w.to)}`;
+  $('wk-headline').textContent = w.headline;
+  $('wk-lines').innerHTML = w.stories.slice(0, 5).map(s =>
+    `<li><span>${esc(s.section || 'News')}</span>${esc(s.cover_line || s.title)}</li>`).join('');
+  const coverProduct = (w.drops || []).find(p => p.img) || (w.best || []).find(p => p.img);
+  const coverImg = (lead && storyImg(lead)) || coverProduct?.img || '';
+  $('wk-cover').innerHTML = coverImg ? pic(coverImg) + `<figcaption>${lead && storyImg(lead)
+    ? `Cover story: ${esc(lead.title)}`
+    : `On the cover: ${esc(coverProduct.brand)} ${esc(coverProduct.title)}, ${coverProduct.pct}% cheaper this week`}</figcaption>` : '';
+
+  $('wk-sync').textContent = `Published ${when(w.generated_at)}`;
+  $('wk-model').textContent = w.model ? `Stories picked and summarized by Claude (${w.model}) from headlines only` : 'Headlines only (no AI summary this week)';
+  $('wk-intro').textContent = w.intro || 'The most relevant headlines of the week, with price drops and sales from the stores SHOPIQ follows.';
+  $('wk-toc').innerHTML = w.stories.map((s, i) => `<li><b>${String(i + 1).padStart(2, '0')}</b><span>${esc(s.section || 'News')}</span>${esc(s.title)}</li>`).join('');
+
+  // lead story: big picture, drop cap, the "why" as a pull quote
+  $('wk-lead').innerHTML = lead ? `
+    ${storyImg(lead) ? `<figure class="m-lead-img">${pic(storyImg(lead))}</figure>` : ''}
+    <div class="m-lead-text${storyImg(lead) ? '' : ' wide'}">
+      <div class="m-kicker">01 · ${esc(lead.section || 'Cover story')}</div>
+      <h2>${esc(lead.title)}</h2>
+      ${lead.summary ? `<p class="m-drop">${esc(lead.summary)}</p>` : ''}
+      ${lead.why ? `<blockquote>${esc(lead.why)}</blockquote>` : ''}
+      <div class="m-src">${srcLinks(lead)}</div>
+    </div>` : '';
+  $('wk-stories').innerHTML = rest.map((s, i) => `<article class="m-story">
+    ${pic(storyImg(s), 'm-story-img')}
+    <div class="m-kicker">${String(i + 2).padStart(2, '0')} · ${esc(s.section || 'News')}</div>
+    <h3>${esc(s.title)}</h3>${s.summary ? `<p>${esc(s.summary)}</p>` : ''}
+    ${s.why ? `<p class="m-why">${esc(s.why)}</p>` : ''}
+    <div class="m-src">${srcLinks(s)}</div></article>`).join('');
+
+  // one product per brand first, so a single store's markdown does not fill the page
+  const seen = new Set(), firsts = [], others = [];
+  (w.drops || []).forEach(p => (seen.has(p.brand) ? others : (seen.add(p.brand), firsts)).push(p));
+  $('wk-drop-grid').innerHTML = grid([...firsts, ...others], 'No price drops this week.');
+
+  // drops page: frozen into the issue, so older issues have none
+  const rel = w.releases || [], lux = w.luxury || [];
+  $('wk-drops-sec').hidden = !rel.length && !lux.length;
+  $('wk-rel').innerHTML = rel.map(r => `<div class="m-kicker">${esc(r.brand)} · ${relDay(r.date)} <a href="${esc(r.url)}" target="_blank" rel="noopener">list ↗</a></div>
+    <div class="m-rel">${r.items.map(i => card({ ...i, brand: r.brand, currency: 'USD', meta: i.votes ? `${i.votes} votes` : '' })).join('')}</div>`).join('');
+  $('wk-lux').innerHTML = newsRows(lux.map(a => ({ ...a, brands: a.brands || [] }))) || '<div class="empty">No luxury collab headlines that week.</div>';
+
+  $('wk-heads').textContent = w.counts.headlines.toLocaleString();
+  $('wk-drops').textContent = w.counts.drops.toLocaleString();
+  $('wk-moves-n').textContent = w.sale_moves.length;
   $('wk-moves').innerHTML = w.sale_moves.length ? w.sale_moves.map(m => `<a href="#sale">
     <div class="when">${esc(m.brand)}</div>
     <div class="ttl">${m.change > 0 ? `Sale grew: <b class="up">+${m.change}</b> items` : `Sale shrank: <b class="down">${m.change}</b> items`} <span style="color:var(--mu)">(${m.was} → ${m.now} items 20%+ off)</span></div>
     <div class="side">Sale →</div></a>`).join('') : '<div class="empty">No big changes in sale size this week.</div>';
   $('wk-best').innerHTML = grid(w.best, 'No sale data.');
+  document.querySelectorAll('#wk-issues .m-back-item').forEach(a => a.classList.toggle('on', a.dataset.date === date));
+}
+function initIssues(idx) {
+  $('wk-issues').innerHTML = idx.issues.map(i => `<a class="m-back-item" href="#weekly" data-date="${esc(i.date)}">
+    <div class="m-back-cover">${pic(i.cover)}<span>No. ${i.number || ''}</span></div>
+    <div class="m-back-date">${day(i.date + 'T00:00:00')}</div><div class="m-back-hl">${esc(i.headline)}</div></a>`).join('');
+  $('wk-issues').onclick = e => { const a = e.target.closest('.m-back-item'); if (!a) return; showIssue(a.dataset.date); window.scrollTo(0, 0); };
+  showIssue(idx.issues[0].date);
 }
 
 // ---------- korea cost calculator
@@ -517,8 +566,7 @@ async function init() {
   try {
     const idx = await getJSON('data/weekly/index.json');
     if (idx.issues.length) {
-      chips($('wk-issues'), idx.issues.map(i => [i.date, day(i.date + 'T00:00:00')]), showIssue, idx.issues[0].date);
-      showIssue(idx.issues[0].date);
+      initIssues(idx);
     }
   } catch { $('wk-sync').textContent = 'The first issue comes out on Monday.'; }
 

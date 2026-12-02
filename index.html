@@ -7,7 +7,7 @@
 <meta name="description" content="Price drops, new arrivals and sales from 38 official fashion brand stores, plus Supreme and Palace drops and luxury collab news.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%23111%22/%3E%3Ctext x=%2216%22 y=%2223%22 font-family=%22Arial%22 font-weight=%22700%22 font-size=%2220%22 fill=%22%23fff%22 text-anchor=%22middle%22%3ES%3C/text%3E%3C/svg%3E">
 </head>
@@ -170,25 +170,70 @@
   <div class="section list" id="w-list"></div>
 </main>
 
-<!-- WEEKLY -->
-<main class="page" id="pg-weekly">
-  <section class="hero">
-    <div>
-      <div class="eyebrow" id="wk-eyebrow">SHOPIQ Weekly · every Monday</div>
-      <h1 id="wk-headline">The week, <em>in one page.</em></h1>
-      <p class="lead" id="wk-intro">A weekly round-up of fashion news, price drops and sales from the stores SHOPIQ follows.</p>
+<!-- WEEKLY: one issue laid out like a magazine -->
+<main class="page mag" id="pg-weekly">
+  <section class="m-cover">
+    <div class="m-mast">
+      <span class="m-issue" id="wk-no">No. –</span>
+      <div class="m-title">SHOPIQ <em>Weekly</em></div>
+      <span class="m-issue" id="wk-eyebrow">Every Monday</span>
     </div>
-    <div class="stats">
-      <div class="stat"><b id="wk-heads">–</b><span>Headlines read</span></div>
-      <div class="stat"><b id="wk-drops">–</b><span>Price drops</span></div>
+    <div class="m-cover-body">
+      <div class="m-cover-text">
+        <h1 id="wk-headline">The week, in one page.</h1>
+        <ol class="m-lines" id="wk-lines"></ol>
+      </div>
+      <figure class="m-cover-img" id="wk-cover"></figure>
     </div>
   </section>
   <div class="note"><span class="live" id="wk-sync">Loading…</span><span id="wk-model"></span></div>
-  <div class="chips" id="wk-issues"></div>
-  <section class="section"><div class="section-h"><h2>This week's stories</h2></div><div class="stories" id="wk-stories"></div></section>
-  <section class="section"><div class="section-h"><h2>Biggest price drops</h2><a href="#drops">All drops</a></div><div class="grid" id="wk-drop-grid"></div></section>
-  <section class="section"><div class="section-h"><h2>Sales starting and ending</h2></div><div class="list" id="wk-moves"></div></section>
-  <section class="section"><div class="section-h"><h2>Deepest discounts now</h2><a href="#sale">Sale</a></div><div class="grid" id="wk-best"></div></section>
+
+  <section class="m-open">
+    <div class="m-letter">
+      <div class="m-kicker">From the editor</div>
+      <p id="wk-intro">A weekly round-up of fashion news, price drops and sales from the stores SHOPIQ follows.</p>
+    </div>
+    <div class="m-toc">
+      <div class="m-kicker">In this issue</div>
+      <ol id="wk-toc"></ol>
+    </div>
+  </section>
+
+  <article class="m-lead" id="wk-lead"></article>
+  <section class="m-features" id="wk-stories"></section>
+
+  <section class="m-sec">
+    <div class="m-sec-h"><span class="m-kicker">The Edit</span><h2>Cheaper this week</h2><a href="#drops">All price drops</a></div>
+    <div class="m-edit" id="wk-drop-grid"></div>
+  </section>
+
+  <section class="m-sec" id="wk-drops-sec">
+    <div class="m-sec-h"><span class="m-kicker">Drops</span><h2>What came out</h2><a href="#releases">Releases</a></div>
+    <div class="m-drops">
+      <div id="wk-rel"></div>
+      <div><div class="m-kicker">Luxury collabs</div><div class="list" id="wk-lux"></div></div>
+    </div>
+  </section>
+
+  <section class="m-sec">
+    <div class="m-sec-h"><span class="m-kicker">By the numbers</span><h2>The week in figures</h2></div>
+    <div class="m-nums">
+      <div><b id="wk-heads">–</b><span>headlines read</span></div>
+      <div><b id="wk-drops">–</b><span>price drops of 5% or more</span></div>
+      <div><b id="wk-moves-n">–</b><span>stores whose sale changed size</span></div>
+    </div>
+    <div class="list" id="wk-moves"></div>
+  </section>
+
+  <section class="m-sec">
+    <div class="m-sec-h"><span class="m-kicker">Still on sale</span><h2>Deepest discounts</h2><a href="#sale">Sale</a></div>
+    <div class="grid" id="wk-best"></div>
+  </section>
+
+  <section class="m-sec">
+    <div class="m-sec-h"><span class="m-kicker">Archive</span><h2>Back issues</h2></div>
+    <div class="m-back" id="wk-issues"></div>
+  </section>
 </main>
 
 <!-- KOREA COST -->

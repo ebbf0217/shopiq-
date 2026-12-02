@@ -28,7 +28,9 @@
      "source": "Vogue",
      "url": "https://www.vogue.com/slideshow/best-black-friday-clothing-deals-11-27-2026"
     }
-   ]
+   ],
+   "section": "Sale",
+   "cover_line": "Black Friday reaches The Row"
   },
   {
    "title": "Aimé Leon Dore: Timberland boot and Porsche capsule",
@@ -45,7 +47,9 @@
      "source": "Hypebeast",
      "url": "https://hypebeast.com/2026/11/aime-leon-dore-porsche-2026-capsule-collection-collab-release-info"
     }
-   ]
+   ],
+   "section": "Collab",
+   "cover_line": "ALD with Timberland and Porsche"
   },
   {
    "title": "Kith releases a 990v3 and hosts a Japanese capsule",
@@ -62,7 +66,9 @@
      "source": "Hypebeast",
      "url": "https://hypebeast.com/2026/11/soshiotsuki-proleta-re-art-debut-exclusive-in-store-capsule-kith-west-hollywood"
     }
-   ]
+   ],
+   "section": "Collab",
+   "cover_line": "Kith's three-way 990v3"
   },
   {
    "title": "A.P.C. partners with Native Union",
@@ -74,7 +80,9 @@
      "source": "Hypebeast",
      "url": "https://hypebeast.com/2026/11/a-p-c-native-union-pop-phone-collaboration-collection-release-info"
     }
-   ]
+   ],
+   "section": "Collab",
+   "cover_line": "A.P.C. picks up the phone"
   },
   {
    "title": "More tariffs coming for shoe brands",
@@ -86,7 +94,9 @@
      "source": "Footwear News",
      "url": "https://wwd.com/footwear-news/shoe-industry-news/footwear-tariffs-section-301-china-vietnam-february-2027-1239466305/"
     }
-   ]
+   ],
+   "section": "Business",
+   "cover_line": "New tariffs on shoes"
   },
   {
    "title": "Leadership changes at Louis Vuitton, Blumarine and Hervé Léger",
@@ -108,7 +118,9 @@
      "source": "WWD",
      "url": "https://wwd.com/fashion-news/designer-luxury/blumarine-david-koma-creative-director-designer-exit-brand-1239395298/"
     }
-   ]
+   ],
+   "section": "Business",
+   "cover_line": "A new CEO at Louis Vuitton"
   }
  ],
  "counts": {
@@ -303,6 +315,121 @@
    "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/7ee2053a_3e3c.jpg?v=1765994406&width=400",
    "brand": "Everlane",
    "currency": "USD"
+  }
+ ],
+ "number": 1,
+ "releases": [
+  {
+   "brand": "Supreme",
+   "date": "2026-11-27",
+   "url": "https://www.supremecommunity.com/season/fall-winter2026/droplist/2026-11-27/",
+   "items": [
+    {
+     "title": "Supreme®/The North Face® Bones Hooded Fleece Jacket",
+     "price": 268.0,
+     "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/supreme-the-north-face-bones-hooded-fleece-jacket_composite-1795431806_sqr_480px.jpg",
+     "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-hooded-fleece-jacket/",
+     "votes": 757
+    },
+    {
+     "title": "Supreme®/The North Face® Bones Mountain Jacket",
+     "price": 498.0,
+     "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/supreme-the-north-face-bones-mountain-jacket_composite-1795431835_sqr_480px.jpg",
+     "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-mountain-jacket/",
+     "votes": 420
+    },
+    {
+     "title": "Christmas L/S Top",
+     "price": 118.0,
+     "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-christmas-l-s-top_group-shots_3_sqr_480px.jpg",
+     "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-christmas-l-s-top/",
+     "votes": 394
+    },
+    {
+     "title": "Supreme®/The North Face® Bones Etip™ Gloves",
+     "price": 78.0,
+     "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-supreme-the-north-face-bones-gloves-e00878a3_sqr_480px.jpg",
+     "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-gloves/",
+     "votes": 281
+    }
+   ]
+  },
+  {
+   "brand": "Palace",
+   "date": "2026-11-27",
+   "url": "https://www.palacecmty.com/collections/holiday-2026/droplist/2026-11-27/",
+   "items": [
+    {
+     "title": "BASICALLY A TECH DECK BLACK",
+     "price": 12.0,
+     "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-basically-a-tech-deck-black-1_sqr_480px.jpg",
+     "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-basically-a-tech-deck-black/",
+     "votes": 15
+    },
+    {
+     "title": "REVERSIBLE FLAKEY FLEECE JACKET DARK GREEN",
+     "price": 298.0,
+     "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-reversible-flakey-fleece-jacket-dark-green-1_sqr_480px.jpg",
+     "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-reversible-flakey-fleece-jacket-dark-green/",
+     "votes": 7
+    },
+    {
+     "title": "CRUSHER LONGSLEEVE BLACK",
+     "price": 58.0,
+     "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-crusher-longsleeve-black-1_sqr_480px.jpg",
+     "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-crusher-longsleeve-black/",
+     "votes": 5
+    },
+    {
+     "title": "BIKO BIRO MESH JERSEY PURPLE",
+     "price": 148.0,
+     "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-biko-biro-mesh-jersey-purple-1_sqr_480px.jpg",
+     "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-biko-biro-mesh-jersey-purple/",
+     "votes": 5
+    }
+   ]
+  }
+ ],
+ "luxury": [
+  {
+   "title": "Miu Miu Launches Holiday Stationary Collaboration With Pettinaroli",
+   "source": "The Impression",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYTlpQ1RmcWpvckFWWWV1dHNNYTJ1NjQ0TUFvNS1qOUZDZ190dlg2NU1PQU0xdTdmTG1ndkctNnZUWWJmZHlHVFNtOW0tMDBOU0NjbnZiNHNha1ZiVHM5V3NkdkhYSGFwSk52SE5fb1dqNDAzSkx3bmIxYldZcnpBanZWRzZzZlVXWlZpS2RudlBnMVRSYk9Qdw?oc=5",
+   "date": "2026-11-30T17:11:06+00:00",
+   "img": null,
+   "brands": [
+    "Miu Miu"
+   ]
+  },
+  {
+   "title": "Sabrina Carpenter’s Dior Partnership Is Now Official",
+   "source": "Red Carpet Fashion Awards",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdUtrbTRMUTN1b3dhaEVBRHhQb0FYRmp3YXVTdWQ3RjU5cDVqZk5hSEJvNjduMFpZaVdTODhrcnNQbUVzZFZ5ZlBtNFBEbEdBeDd3MVNkUVQzb09VSWVTOFUya1V5U3A0VTNHa2x2aVVKbGpBLWhNX3gtSldMNnBCNTdDMWdNQUVOT0lwa0tSR0QxSmZyZUtDVEVOUjFHMnNnejdYOVd3?oc=5",
+   "date": "2026-11-30T16:23:58+00:00",
+   "img": null,
+   "brands": [
+    "Dior"
+   ]
+  },
+  {
+   "title": "Valentino Expands Harrods Boutique, Launches DeVain Capsule",
+   "source": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU2M1NjJlZUNKWDdpeW9LMHczUVhxNkhYVjFTekhsZnBSZHM5WFlTX3dlZjVPT2l1RzVLNU9jMDVJcjl6MERNcVhJVjdnbThyTjdTdVB0SWJicGFzUHFOUUEybWxoVkRMVC00eGkzdUNDbzdTdEdqaEFmcDJpVFNENHN4X3dfZHk5cDBUXzlFRFhiUQ?oc=5",
+   "date": "2026-11-30T10:49:54+00:00",
+   "img": null,
+   "brands": [
+    "Valentino"
+   ]
+  },
+  {
+   "title": "Valentino expands Harrods boutique as it launches DeVain capsule",
+   "source": "FashionNetwork - The World's Fashion Business News",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT2c5SlQ3LW1iR0pjNm5LZ1p2d3dGVFJZYlA5WFN4LWRHdTRFdnRlTmYyQUhRQVltYWw4cTdmcFpMeGtlakN6V2twQzNXb1ZOd3RTMHFNT200NWJzWDBrMHRLcXI5VWVTTExYdDduUGdfRmI5N3F2NGxpM3NHalRHSzZVMVJSYjF1QWhSd1h5Y0swclB0eTc5Zk5ZSlJ6cVRRSmxPTWgxUkx3WUpqc2NVQ2p3?oc=5",
+   "date": "2026-11-30T09:44:16+00:00",
+   "img": null,
+   "brands": [
+    "Valentino"
+   ]
   }
  ]
 }
