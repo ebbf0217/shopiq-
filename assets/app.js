@@ -101,7 +101,7 @@ function renderDrops(f = 'all') {
       <b>No price drops in the last 7 days yet.</b><br>
       ${d.products_tracked.toLocaleString()} products are compared every 3 hours. Price tracking started ${day(d.tracking_since)},
       and the last check was ${when(d.fetched_at)}. A drop appears here as soon as any of these products gets 5% cheaper.
-      <div class="small">Black Friday sales usually start late November, which is when most drops show up.</div>
+      <div class="small">Drops cluster around big sale events such as Black Friday, end-of-season sales and holiday promotions.</div>
     </div>
     ${meanwhile.length ? `<div class="section"><div class="section-h"><h2>Already marked down</h2><a href="#sale">Sale</a></div>
       <div class="grid">${meanwhile.map(card).join('')}</div></div>` : ''}`;
@@ -148,8 +148,10 @@ function renderNews(f = 'all') {
 }
 
 // ---------- releases: Supreme / Palace droplists and luxury collab news
+// community categories come as slugs ("tops-sweaters"): keep the last part, capitalized
+const catLabel = c => { const t = String(c || '').split('-').pop().trim(); return t ? t[0].toUpperCase() + t.slice(1) : ''; };
 const relCard = (b, i) => ({ ...i, brand: b.brand, currency: b.currency || 'USD',
-  meta: [i.category, i.votes ? `${i.votes.toLocaleString()} votes` : ''].filter(Boolean).join(' · ') });
+  meta: [catLabel(i.category), i.votes ? `${i.votes.toLocaleString()} votes` : ''].filter(Boolean).join(' · ') });
 const relDay = d => day(d.length > 10 ? d : d + 'T12:00:00');
 // streetwear stores we track: their newest products, shaped like a one-week droplist
 function streetLists() {
@@ -167,6 +169,9 @@ function renderReleases() {
   if (!all.length) return;
   const b = all.find(x => x.brand === S.relBrand) || all[0];
   const w = b.weeks[S.relWeek] || b.weeks[0];
+  $('r-src').textContent = b.street
+    ? `${b.brand}: newest products from ${b.source}, checked every 3 hours`
+    : `${b.brand}: droplist from ${b.source} · US retail prices · ranked by community votes`;
   $('r-body').innerHTML = `<div class="section-h"><h2>${esc(b.brand)} · ${esc(w.season)}${w.week ? ` week ${w.week}` : ''} · ${relDay(w.date)}</h2>
     <a href="${esc(w.url)}" target="_blank" rel="noopener">${b.street ? `Open on ${esc(b.source)}` : `Full droplist on ${esc(b.source)}`}</a></div>
     <div class="grid">${w.items.map(i => card(relCard(b, i))).join('')}</div>
@@ -191,8 +196,12 @@ function initReleases() {
   };
   chips($('r-brand'), S.relAll.map(b => [b.brand, b.brand]), f => { S.relBrand = f; S.relWeek = 0; weekChips(); renderReleases(); }, S.relBrand);
   weekChips();
-  $('r-items').textContent = S.relAll.reduce((n, b) => n + (b.weeks[0]?.items.length || 0), 0);
-  if (r) $('r-sync').textContent = `Supreme and Palace lists checked ${when(r.brands.map(b => b.checked || r.fetched_at).sort()[0])}`;
+  $('r-items').textContent = (r?.brands || []).reduce((n, b) => n + (b.weeks[0]?.items.length || 0), 0);
+  $('r-street').textContent = S.relAll.filter(b => b.street).length;
+  const parts = [];
+  if (r) parts.push(`Supreme and Palace lists checked ${when(r.brands.map(b => b.checked || r.fetched_at).sort()[0])}`);
+  if (S.arrivals) parts.push(`stores checked ${when(S.arrivals.fetched_at)}`);
+  $('r-sync').textContent = parts.join(' · ');
   renderReleases();
 }
 
@@ -207,7 +216,7 @@ function renderHome() {
     $('home-sync').textContent = `Last checked ${when(s.fetched_at)} · ${s.brands.reduce((n, b) => n + b.checked, 0).toLocaleString()} products`;
   }
   if (d) {
-    $('t-drops').textContent = d.items.length.toLocaleString();
+    $('t-drops').textContent = (d.total ?? d.items.length).toLocaleString();
     $('home-drops').innerHTML = d.items.length
       ? `<div class="grid">${gc(d.items).slice(0, 12).map(card).join('') || '<div class="empty">No drops in this filter.</div>'}</div>`
       : `<div class="empty"><b>No price drops yet.</b> ${d.products_tracked.toLocaleString()} products are compared every 3 hours; drops show up here first.</div>`;
@@ -469,7 +478,7 @@ async function init() {
   if (drops.status === 'fulfilled') {
     S.drops = drops.value;
     S.drops.products_tracked = S.drops.products_tracked || 0;
-    $('d-count').textContent = S.drops.items.length.toLocaleString();
+    $('d-count').textContent = (S.drops.total ?? S.drops.items.length).toLocaleString();
     $('d-tracked').textContent = S.drops.products_tracked.toLocaleString();
     $('d-sync').textContent = `Last compared ${when(S.drops.fetched_at)}`;
     $('d-since').textContent = `Tracking since ${day(S.drops.tracking_since)}`;

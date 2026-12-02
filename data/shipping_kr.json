@@ -106,7 +106,9 @@
    "domain": "hommegirls.com",
    "ships_to_kr": true,
    "duties": "ddu",
-   "source": "https://hommegirls.com/policies/shipping-policy"
+   "source": "https://hommegirls.com/policies/shipping-policy",
+   "ships_from": "US",
+   "ships_from_label": "US (assumed: US store, origin not stated)"
   },
   {
    "brand": "KHAITE",
@@ -271,14 +273,6 @@
    "checked": "2026-12-02"
   },
   {
-   "brand": "Todd Snyder",
-   "domain": "toddsnyder.com",
-   "duties": "ddp",
-   "ships_from": "US",
-   "source": "https://www.toddsnyder.com/pages/shipping-policy",
-   "checked": "2026-12-02"
-  },
-  {
    "brand": "Buck Mason",
    "domain": "buckmason.com",
    "ships_to_kr": false,
@@ -293,7 +287,9 @@
    "ships_to_kr": true,
    "duties": "ddp",
    "source": "https://fearofgod.com/pages/shipping-policy",
-   "checked": "2026-12-02"
+   "checked": "2026-12-02",
+   "ships_from": "US",
+   "ships_from_label": "US (assumed: US store, origin not stated)"
   },
   {
    "brand": "Denim Tears",
@@ -304,14 +300,18 @@
    "free": false,
    "duties": "ddp",
    "source": "https://denimtears.com/policies/shipping-policy",
-   "checked": "2026-12-02"
+   "checked": "2026-12-02",
+   "ships_from": "US",
+   "ships_from_label": "US (assumed: US store, origin not stated)"
   },
   {
    "brand": "Hellstar",
    "domain": "hellstar.com",
    "ships_to_kr": true,
    "source": "https://hellstar.com/policies/shipping-policy",
-   "checked": "2026-12-02"
+   "checked": "2026-12-02",
+   "ships_from": "US",
+   "ships_from_label": "US (assumed: US store, origin not stated)"
   },
   {
    "brand": "Sp5der",
@@ -319,7 +319,9 @@
    "ships_to_kr": true,
    "duties": "ddp",
    "source": "https://kingspider.co/policies/shipping-policy",
-   "checked": "2026-12-02"
+   "checked": "2026-12-02",
+   "ships_from": "US",
+   "ships_from_label": "US (assumed: US store, origin not stated)"
   },
   {
    "brand": "Gallery Dept",
@@ -327,7 +329,9 @@
    "ships_to_kr": true,
    "duties": "ddp",
    "source": "https://gallerydept.com/pages/faq",
-   "checked": "2026-12-02"
+   "checked": "2026-12-02",
+   "ships_from": "US",
+   "ships_from_label": "US (assumed: US store, origin not stated)"
   },
   {
    "brand": "Eric Emanuel",
@@ -337,42 +341,54 @@
    "fee_currency": "USD",
    "free": false,
    "source": "https://ericemanuel.com/policies/shipping-policy",
-   "checked": "2026-12-02"
+   "checked": "2026-12-02",
+   "ships_from": "US",
+   "ships_from_label": "US (assumed: US store, origin not stated)"
   },
   {
    "brand": "Noah",
    "domain": "noahny.com",
    "ships_to_kr": true,
    "source": "https://noahny.com/policies/shipping-policy",
-   "checked": "2026-12-02"
+   "checked": "2026-12-02",
+   "ships_from": "US",
+   "ships_from_label": "US (assumed: US store, origin not stated)"
   },
   {
    "brand": "Brain Dead",
    "domain": "wearebraindead.com",
    "ships_to_kr": true,
    "source": "https://wearebraindead.com/pages/refund-policy",
-   "checked": "2026-12-02"
+   "checked": "2026-12-02",
+   "ships_from": "US",
+   "ships_from_label": "US (assumed: US store, origin not stated)"
   },
   {
    "brand": "Billionaire Boys Club",
    "domain": "bbcicecream.com",
    "ships_to_kr": true,
    "source": "https://bbcicecream.com/policies/shipping-policy",
-   "checked": "2026-12-02"
+   "checked": "2026-12-02",
+   "ships_from": "US",
+   "ships_from_label": "US (assumed: US store, origin not stated)"
   },
   {
    "brand": "Pleasures",
    "domain": "pleasuresnow.com",
    "ships_to_kr": true,
    "source": "https://pleasuresnow.com/policies/shipping-policy",
-   "checked": "2026-12-02"
+   "checked": "2026-12-02",
+   "ships_from": "US",
+   "ships_from_label": "US (assumed: US store, origin not stated)"
   },
   {
    "brand": "Awake NY",
    "domain": "awakenyclothing.com",
    "ships_to_kr": true,
    "source": "https://awakenyclothing.com/pages/faq",
-   "checked": "2026-12-02"
+   "checked": "2026-12-02",
+   "ships_from": "US",
+   "ships_from_label": "US (assumed: US store, origin not stated)"
   }
  ]
 }

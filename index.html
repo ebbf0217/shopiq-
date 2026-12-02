@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%23111%22/%3E%3Ctext x=%2216%22 y=%2223%22 font-family=%22Arial%22 font-weight=%22700%22 font-size=%2220%22 fill=%22%23fff%22 text-anchor=%22middle%22%3ES%3C/text%3E%3C/svg%3E">
 </head>
 <body>
 
@@ -38,13 +39,13 @@
     <div>
       <div class="eyebrow">Fashion price tracker · 38 official stores</div>
       <h1>Know when it <em>gets cheaper.</em></h1>
-      <p class="lead">Every product in 38 brand stores is checked every 3 hours. Price drops, new arrivals and sales, straight from the official stores.</p>
+      <p class="lead">Every product in 38 brand stores is checked every 3 hours for price drops, new arrivals and sales. Plus the weekly Supreme and Palace drops and news on luxury collaborations.</p>
     </div>
   </section>
   <div class="note"><span class="live" id="home-sync">Loading…</span><span id="home-rate"></span></div>
   <div class="tiles">
     <a class="tile main" href="#drops"><div class="k">Price drops · 7 days</div><div class="v" id="t-drops">–</div><div class="d" id="t-drops-d">compared with the previous check</div></a>
-    <a class="tile" href="#new"><div class="k">New arrivals</div><div class="v" id="t-new">–</div><div class="d">from each brand's own New Arrivals</div></a>
+    <a class="tile" href="#new"><div class="k">New arrivals</div><div class="v" id="t-new">–</div><div class="d">newest products from each store</div></a>
     <a class="tile" href="#sale"><div class="k">Items 20%+ off</div><div class="v" id="t-sale">–</div><div class="d" id="t-sale-d">across 38 stores</div></a>
   </div>
   <section class="section"><div class="section-h"><h2>Latest price drops</h2><a href="#drops">All drops</a></div><div id="home-drops"></div></section>
@@ -80,7 +81,7 @@
     <div>
       <div class="eyebrow">New in · official stores</div>
       <h1>Just in. <em>Straight from the brand.</em></h1>
-      <p class="lead">The newest products from each brand's own New Arrivals collection, in the order the brand shows them.</p>
+      <p class="lead">The newest products from each brand's own New Arrivals collection, in the order the brand shows them. Stores without such a collection show their most recently added products.</p>
     </div>
     <div class="stats"><div class="stat"><b id="n-brands">–</b><span>Brands</span></div></div>
   </section>
@@ -96,7 +97,7 @@
     <div>
       <div class="eyebrow">Sale · official stores</div>
       <h1>Every discount. <em>Every brand.</em></h1>
-      <p class="lead">Products whose current price is at least 20% below the store's own original (compare-at) price.</p>
+      <p class="lead">Products whose current price is at least 20% below the store's own original (compare-at) price. Buck Mason does not publish an original price, so its markdowns cannot show here; its price drops still do.</p>
     </div>
     <div class="stats">
       <div class="stat"><b id="s-stores">–</b><span>Stores</span></div>
@@ -125,15 +126,16 @@
   <section class="hero">
     <div>
       <div class="eyebrow">Releases · streetwear drops and luxury collabs</div>
-      <h1>What drops <em>this week.</em></h1>
-      <p class="lead">Supreme and Palace weekly droplists, the newest pieces from 12 US streetwear stores, and news on luxury collaborations and limited editions.</p>
+      <h1>What's dropping. <em>Street and luxury.</em></h1>
+      <p class="lead">The weekly Supreme and Palace droplists, the newest pieces from 12 US streetwear stores, and news on luxury collaborations and limited editions.</p>
     </div>
     <div class="stats">
-      <div class="stat"><b id="r-items">–</b><span>Items this week</span></div>
+      <div class="stat"><b id="r-items">–</b><span>Supreme + Palace this week</span></div>
+      <div class="stat"><b id="r-street">–</b><span>Streetwear stores</span></div>
       <div class="stat"><b id="r-lux">–</b><span>Luxury collab stories</span></div>
     </div>
   </section>
-  <div class="note"><span class="live" id="r-sync">Loading…</span><span>Droplists from SupremeCommunity and PalaceCommunity · US retail prices · ranked by community votes</span></div>
+  <div class="note"><span class="live" id="r-sync">Loading…</span><span id="r-src"></span></div>
   <div class="chips" id="r-brand"></div>
   <div class="chips" id="r-week"></div>
   <div class="section" id="r-body"></div>
@@ -151,11 +153,11 @@
     <div>
       <div class="eyebrow">News · fashion and retail</div>
       <h1>What's happening. <em>Brand by brand.</em></h1>
-      <p class="lead">Headlines from 10 fashion and retail publications. Each one links to the original article.</p>
+      <p class="lead">Headlines from 10 fashion and retail publications, plus Korean fashion news and luxury collab stories found through Google News. Each one links to the original article.</p>
     </div>
     <div class="stats"><div class="stat"><b id="w-count">–</b><span>Headlines</span></div></div>
   </section>
-  <div class="note"><span class="live" id="w-sync">Loading…</span><span>WWD · BoF · Vogue · Hypebeast · Highsnobiety · Glossy · Modern Retail · Retail Dive · Fashionista · Footwear News</span></div>
+  <div class="note"><span class="live" id="w-sync">Loading…</span><span>WWD · BoF · Vogue · Hypebeast · Highsnobiety · Glossy · Modern Retail · Retail Dive · Fashionista · Footwear News · Google News (Korean, luxury collabs)</span></div>
   <div class="chips" id="w-filter">
     <button class="chip on" data-f="all">All</button>
     <button class="chip" data-f="brands">Brands we track</button>
@@ -253,12 +255,12 @@
     <p>Following overseas fashion brands from Korea meant checking each store for sales, new products and price changes one by one. SHOPIQ collects that in one place.</p>
     <p>How it works:</p>
     <ul>
-      <li>Every 3 hours, a GitHub Actions job reads the public product data of 38 Shopify brand stores. Buck Mason does not publish the usual product feed, so its Markdown product pages for agents are read instead.</li>
+      <li>Every 3 hours, a GitHub Actions job reads the public product data of 38 brand stores, 37 of them through the standard Shopify product feed. Buck Mason does not publish the usual product feed, so its Markdown product pages for agents are read instead.</li>
       <li><b>Price drops</b>: each product's lowest price is compared with the previous check.</li>
-      <li><b>New in</b>: the brand's own New Arrivals collection.</li>
+      <li><b>New in</b>: the brand's own New Arrivals collection, or the most recently added products where a store has none.</li>
       <li><b>Sale</b>: current price against the store's own compare-at price.</li>
-      <li><b>Releases</b>: Supreme and Palace block automated requests to their own stores, so their weekly droplists come from the community sites SupremeCommunity and PalaceCommunity. Luxury collab news is picked from Google News searches: a headline must name a luxury house and a collaboration, capsule or limited edition.</li>
-      <li><b>News</b>: headlines from 10 publications' RSS feeds. Only headlines and links are stored.</li>
+      <li><b>Releases</b>: Supreme and Palace block automated requests to their own stores, so their weekly droplists come from the community sites SupremeCommunity and PalaceCommunity, refreshed twice a week. The 12 US streetwear stores show their newest products from the same 3-hourly check. Luxury collab news is picked from Google News searches: a headline must name a luxury house and a collaboration, capsule or limited edition.</li>
+      <li><b>News</b>: headlines from 10 publications' RSS feeds and Google News searches. Only the headline, the link and the address of the picture the feed provides are stored; the picture is shown from the publisher's own server.</li>
       <li><b>Weekly</b>: every Monday, Claude (Anthropic's model) reads the week's headlines and picks the stories that matter, linking only to the original articles. The numbers come straight from the data.</li>
     </ul>
     <p>Prices are shown in each store's currency. Always check the final price on the store before buying.</p>
@@ -266,7 +268,7 @@
   </div>
 </main>
 
-<footer>SHOPIQ · data from official brand stores and public RSS feeds · not affiliated with any brand</footer>
+<footer>SHOPIQ · data from official brand stores, SupremeCommunity, PalaceCommunity and public news feeds · not affiliated with any brand</footer>
 
 <nav class="tabbar">
   <a href="#home" data-page="home">Home</a>

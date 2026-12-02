@@ -94,10 +94,11 @@ BRAND_NAME = {
 
 MIN_PCT = 20           # sale threshold
 TOP_N = 24             # sale items kept per store
-MAX_PAGES = 8          # catalog pages per store (250 products each)
+MAX_PAGES = 20         # catalog pages per store (250 products each, so up to 5,000)
 NEW_PER_BRAND = 24     # new-arrival items kept per store
 DROP_MIN = 0.05        # price drop: 5%+ below the previous run
 DROP_KEEP_DAYS = 7
+DROP_KEEP_MAX = 1500    # drops written to the file (about 450 KB)
 HISTORY_ROWS = 400     # about 100 days at 4 runs a day
 UA = "Mozilla/5.0 (compatible; SHOPIQ-sale-monitor/1.1; +https://github.com/ebbf0217/shopiq-)"
 DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
@@ -495,7 +496,8 @@ def main():
             p = infos.get(domain, {}).get(handle)
             if p:
                 d["g"], d["c"] = classify(p, domain)
-    drop_list = sorted(merged.values(), key=lambda d: (d["detected_at"], d["pct"]), reverse=True)[:300]
+    drop_all = sorted(merged.values(), key=lambda d: (d["detected_at"], d["pct"]), reverse=True)
+    drop_list = drop_all[:DROP_KEEP_MAX]   # the file keeps the newest; "total" still counts every drop
     runs = prev_drop_file.get("runs_compared", 0) + (1 if prev_prices else 0)
     save("price_drops.json", {
         "fetched_at": now,
@@ -503,6 +505,7 @@ def main():
         "runs_compared": runs,
         "products_tracked": sum(len(v) for v in prices.values()),
         "new_this_run": len(drops),
+        "total": len(drop_all),
         "items": drop_list,
     })
     save("prices.json", prices, compact=True)
