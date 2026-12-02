@@ -68,7 +68,15 @@ LUX_WORDS = (r"\b(collab\w*|capsule|limited[- ]edition|limited|exclusive|drop\w*
              r"캡슐|에디션|출시|발매|기념")
 # money and corporate news that happens to use one of the words above ("shares drop", "partners with a hotel")
 LUX_NOT = (r"\b(shares?|stocks?|sales slide|revenue|earnings|profit|chief|ceo|lawsuit|sued|cocktail|hotel|"
-           r"restaurant|duty free|assistant|director|intern|manager|associate|hiring|biography|runway)\b|주가|실적|매출|채용")
+           r"restaurant|duty free|assistant|director|intern|manager|associate|hiring|biography|runway|"
+           r"chocolates?|fragrances?|perfumes?|scents?|cologne|beauty|makeup|lipstick|skincare|candles?)\b|"
+           r"주가|실적|매출|채용|향수|초콜릿|뷰티|화장품")
+
+
+def similar(a, b):
+    """True when two headlines share most of their words (one story under two outlets' headlines)."""
+    wa, wb = set(re.findall(r"[a-z0-9가-힣]{3,}", a)), set(re.findall(r"[a-z0-9가-힣]{3,}", b))
+    return bool(wa and wb) and len(wa & wb) / min(len(wa), len(wb)) >= 0.6
 
 BRANDS = [
     "A.P.C.", "Acne Studios", "Agolde", "Aimé Leon Dore", "Alo Yoga", "Arket", "Bottega Veneta",
@@ -185,6 +193,8 @@ def main():
                 topics.append("korea")
             lux = luxury_of(title)
             if lux and re.search(LUX_WORDS, title.lower()) and not re.search(LUX_NOT, title.lower()):
+                if any("luxury" in a["topics"] and similar(t, norm(a["title"])) for a in out):
+                    continue  # the same collab story again, from another outlet
                 topics.append("luxury")
                 brands += [b for b in lux if b not in brands]
             elif source.startswith("LUX:"):

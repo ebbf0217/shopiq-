@@ -93,7 +93,7 @@ BRAND_NAME = {
 }
 
 MIN_PCT = 20           # sale threshold
-TOP_N = 60             # sale items kept per store (deepest first)
+TOP_PER_BAND = 25      # sale items kept per store in each discount band (50%+, 30-49%, 20-29%), deepest first
 MAX_PAGES = 20         # catalog pages per store (250 products each, so up to 5,000)
 NEW_PER_BRAND = 24     # new-arrival items kept per store
 DROP_MIN = 0.05        # price drop: 5%+ below the previous run
@@ -197,17 +197,32 @@ def best_markdown(vps):
 G_W = re.compile(r"\b(women'?s?|woman|womenswear|female|ladies|femme)\b", re.I)
 G_M = re.compile(r"\b(men'?s?|man|menswear|male|homme)\b", re.I)
 G_U = re.compile(r"\bunisex\b", re.I)
-CATS = [  # first match wins, so the order matters (jeans before boots, sweatpants before sweaters)
+CATS = [  # first match wins, so the order matters (swim before tops, jeans before boots, sweatpants before sweaters)
+    ("Swim", r"swim|bikini|maillot|one[- ]piece|rash ?guard|bathing suit|boardshort"),
     ("Dresses", r"dress|gown|jumpsuit|romper|robe\b|robes"),
     ("Bottoms", r"pant|trouser|jean|denim|short|skirt|legging|jogger|culotte|jupe|pantalon|bottom"),
     ("Outerwear", r"coat|jacket|blazer|parka|puffer|vest|gilet|outerwear|sherpa|trench|anorak|manteau|veste|shacket"),
     ("Knitwear", r"sweater|knit|cardigan|pullover|hoodie|sweatshirt|crewneck|fleece|quarter zip|maille|pull\b"),
-    ("Tops", r"top|tee|t-shirt|shirt|blouse|tank|polo|bodysuit|rugby|cami|bra\b|haut|chemise|long ?sleeve|shortsleeve|henley|turtleneck"),
-    ("Shoes", r"shoe|boot|sneaker|sandal|loafer|mule|heel|footwear|flat|slide|clog|pump|runner|chaussure|slipper|mary jane"),
+    ("Tops", r"top|tee|t-shirt|shirt|blouse|tank|polo|bodysuit|rugby|cami|bra\b|bralette|haut|chemise|long ?sleeve|shortsleeve|henley|turtleneck"),
+    ("Shoes", r"shoe|boot|sneaker|sandal|loafer|mule|heel|footwear|flat|slide|clog|pump|runner|cruiser|chaussure|slipper|mary jane"),
     ("Bags", r"bag|tote|clutch|handbag|backpack|\bsac\b|pouch|crossbody|hobo|duffel"),
-    ("Accessories", r"hat|cap\b|beanie|belt|scarf|sock|jewel|earring|necklace|bracelet|ring\b|sunglass|wallet|accessor|glove|leather goods|card holder|keychain|charm|decor|candle|umbrella|watch|montre|echarpe|écharpe|bonnet"),
+    ("Accessories", r"hat|caps?\b|beanie|tie\b|headband|scrunchie|belt|scarf|sock|jewel|earring|necklace|bracelet|ring\b|sunglass|wallet|accessor|glove|leather goods|card holder|keychain|charm|umbrella|watch|montre|echarpe|écharpe|bonnet"),
 ]
 CATS = [(name, re.compile(rx, re.I)) for name, rx in CATS]
+# home goods and beauty that some fashion stores also sell: kept out of sale, new-in and price drops
+NOT_FASHION = re.compile(r"\b(duvet|sheet set|crib sheet|fitted sheet|pillow\w*|sham|towel|wash ?cloth|bedding|blanket|"
+                         r"candle|diffuser|mist|fragrance|perfume|eau de|serum|lotion|cleanser|skincare|gift card|"
+                         r"mug|sticker|poster|skateboard deck)\b", re.I)
+
+
+def is_fashion(p):
+    return not NOT_FASHION.search(" ".join([p.get("product_type") or "", p.get("title") or ""]))
+
+
+def keep_by_band(sale):
+    """The deepest TOP_PER_BAND items of each discount band, so every band has products to show."""
+    bands = ([i for i in sale if i["pct"] >= 50], [i for i in sale if 30 <= i["pct"] < 50], [i for i in sale if i["pct"] < 30])
+    return sorted([i for b in bands for i in b[:TOP_PER_BAND]], key=lambda x: -x["pct"])
 
 
 def classify(p, domain, force_g=None):
@@ -261,7 +276,7 @@ def scan(domain, cat, new_handle):
         prices[handle] = min(v[0] for v in vps)
         info[handle] = p
         md = best_markdown(vps)
-        if md and md[0] >= MIN_PCT:
+        if md and md[0] >= MIN_PCT and is_fashion(p):
             g, c = classify(p, domain)
             sale.append({"title": p.get("title", ""), "pct": md[0], "price": md[1], "compare": md[2],
                          "url": f"https://{domain}/products/{handle}", "img": image(p), "g": g, "c": c})
@@ -298,7 +313,7 @@ def scan(domain, cat, new_handle):
                 continue
         for p in coll.get("products", []):
             vps = variant_prices(p)
-            if not vps:
+            if not vps or not is_fashion(p):
                 continue
             md = best_markdown(vps)
             g, c = classify(p, domain, force_g)
@@ -312,7 +327,7 @@ def scan(domain, cat, new_handle):
         "checked": len(prices), "on_sale": len(sale),
         "max_pct": pcts[-1] if pcts else 0,
         "median_pct": pcts[len(pcts) // 2] if pcts else 0,
-        "top": sale[:TOP_N],
+        "top": keep_by_band(sale),
     }
     new_block = {"brand": brand, "domain": domain, "cat": cat, "currency": currency,
                  "collection": f"https://{domain}/collections/{new_handle}", "items": arrivals}
@@ -409,7 +424,7 @@ def scan_buckmason(domain, cat, new_handle):
     summary = {"brand": "Buck Mason", "domain": BM, "cat": cat, "currency": "USD",
                "checked": len(prices), "on_sale": len(sale),
                "max_pct": pcts[-1] if pcts else 0, "median_pct": pcts[len(pcts) // 2] if pcts else 0,
-               "top": sale[:TOP_N]}
+               "top": keep_by_band(sale)}
     new_block = {"brand": "Buck Mason", "domain": BM, "cat": cat, "currency": "USD",
                  "collection": f"https://{BM}/collections/mens-new-arrivals", "items": arrivals}
     return summary, new_block, prices, info
@@ -460,7 +475,7 @@ def main():
         old_store = prev_prices.get(domain, {})
         for handle, new in store_prices.items():
             old = old_store.get(handle)
-            if old and new <= old * (1 - DROP_MIN):
+            if old and new <= old * (1 - DROP_MIN) and is_fashion(info[handle]):
                 p = info[handle]
                 g, c = classify(p, domain, p.get("gender"))
                 drops.append({"title": p.get("title", ""), "brand": summary["brand"], "g": g, "c": c,
@@ -486,6 +501,7 @@ def main():
             merged[d["url"]] = d
     for d in drops:
         merged[d["url"]] = d
+    merged = {u: d for u, d in merged.items() if not NOT_FASHION.search(d.get("title", ""))}
     # drops recorded before items carried gender/category: fill them from the current catalog
     for d in merged.values():
         if "g" not in d:

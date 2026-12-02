@@ -108,7 +108,7 @@
    "duties": "ddu",
    "source": "https://hommegirls.com/policies/shipping-policy",
    "ships_from": "US",
-   "ships_from_label": "US (assumed: US store, origin not stated)"
+   "ships_from_label": "US (assumed)"
   },
   {
    "brand": "KHAITE",
@@ -268,9 +268,10 @@
    "domain": "stussy.com",
    "ships_to_kr": false,
    "duties": "ddp",
-   "ships_from_label": "US store (Korea has its own store, kr.stussy.com: free shipping from ₩70,000)",
+   "ships_from_label": "US store",
    "source": "https://stussy.com/pages/shipping-handling",
-   "checked": "2026-12-02"
+   "checked": "2026-12-02",
+   "note": "Korea has its own store, kr.stussy.com (free shipping from ₩70,000)"
   },
   {
    "brand": "Buck Mason",
@@ -289,7 +290,7 @@
    "source": "https://fearofgod.com/pages/shipping-policy",
    "checked": "2026-12-02",
    "ships_from": "US",
-   "ships_from_label": "US (assumed: US store, origin not stated)"
+   "ships_from_label": "US (assumed)"
   },
   {
    "brand": "Denim Tears",
@@ -302,7 +303,7 @@
    "source": "https://denimtears.com/policies/shipping-policy",
    "checked": "2026-12-02",
    "ships_from": "US",
-   "ships_from_label": "US (assumed: US store, origin not stated)"
+   "ships_from_label": "US (assumed)"
   },
   {
    "brand": "Hellstar",
@@ -311,7 +312,7 @@
    "source": "https://hellstar.com/policies/shipping-policy",
    "checked": "2026-12-02",
    "ships_from": "US",
-   "ships_from_label": "US (assumed: US store, origin not stated)"
+   "ships_from_label": "US (assumed)"
   },
   {
    "brand": "Sp5der",
@@ -321,7 +322,7 @@
    "source": "https://kingspider.co/policies/shipping-policy",
    "checked": "2026-12-02",
    "ships_from": "US",
-   "ships_from_label": "US (assumed: US store, origin not stated)"
+   "ships_from_label": "US (assumed)"
   },
   {
    "brand": "Gallery Dept",
@@ -331,7 +332,7 @@
    "source": "https://gallerydept.com/pages/faq",
    "checked": "2026-12-02",
    "ships_from": "US",
-   "ships_from_label": "US (assumed: US store, origin not stated)"
+   "ships_from_label": "US (assumed)"
   },
   {
    "brand": "Eric Emanuel",
@@ -343,7 +344,7 @@
    "source": "https://ericemanuel.com/policies/shipping-policy",
    "checked": "2026-12-02",
    "ships_from": "US",
-   "ships_from_label": "US (assumed: US store, origin not stated)"
+   "ships_from_label": "US (assumed)"
   },
   {
    "brand": "Noah",
@@ -352,7 +353,7 @@
    "source": "https://noahny.com/policies/shipping-policy",
    "checked": "2026-12-02",
    "ships_from": "US",
-   "ships_from_label": "US (assumed: US store, origin not stated)"
+   "ships_from_label": "US (assumed)"
   },
   {
    "brand": "Brain Dead",
@@ -361,7 +362,7 @@
    "source": "https://wearebraindead.com/pages/refund-policy",
    "checked": "2026-12-02",
    "ships_from": "US",
-   "ships_from_label": "US (assumed: US store, origin not stated)"
+   "ships_from_label": "US (assumed)"
   },
   {
    "brand": "Billionaire Boys Club",
@@ -370,7 +371,7 @@
    "source": "https://bbcicecream.com/policies/shipping-policy",
    "checked": "2026-12-02",
    "ships_from": "US",
-   "ships_from_label": "US (assumed: US store, origin not stated)"
+   "ships_from_label": "US (assumed)"
   },
   {
    "brand": "Pleasures",
@@ -379,7 +380,7 @@
    "source": "https://pleasuresnow.com/policies/shipping-policy",
    "checked": "2026-12-02",
    "ships_from": "US",
-   "ships_from_label": "US (assumed: US store, origin not stated)"
+   "ships_from_label": "US (assumed)"
   },
   {
    "brand": "Awake NY",
@@ -388,7 +389,7 @@
    "source": "https://awakenyclothing.com/pages/faq",
    "checked": "2026-12-02",
    "ships_from": "US",
-   "ships_from_label": "US (assumed: US store, origin not stated)"
+   "ships_from_label": "US (assumed)"
   }
  ]
 }

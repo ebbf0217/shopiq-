@@ -10,18 +10,63 @@
 // Product names and brand names are left as the stores write them.
 'use strict';
 
-const LANG = (() => {
+let LANG = (() => {
   try { const v = localStorage.getItem('sq_lang'); if (v === 'ko' || v === 'en') return v; } catch { /* private mode */ }
   return (navigator.language || '').toLowerCase().startsWith('ko') ? 'ko' : 'en';
 })();
 document.documentElement.lang = LANG;
-const LOCALE = LANG === 'ko' ? 'ko-KR' : 'en-US';
+let LOCALE = LANG === 'ko' ? 'ko-KR' : 'en-US';
+// the text each node had before it was translated, so the language can switch back without a reload
+const ORIG = new WeakMap();
+const TITLE0 = document.title;
 const I18N = { tr: { ko: {}, en: {} } };
 
 const KO = {
   // nav and shared
-  'Home': '홈', 'Drops': '가격 인하', 'New In': '신상품', 'Sale': '세일', 'Releases': '드롭', 'News': '뉴스', 'Weekly': '위클리',
-  'KRW Cost': '원화 계산', 'About': '소개', 'Women': '여성', 'Men': '남성', 'New': '신상품', 'Release': '드롭', 'KRW': '원화',
+  'Home': '홈', 'Price cuts': '가격 인하', 'Drops': '발매', 'New In': '신상품', 'Sale': '세일', 'Releases': '발매', 'News': '뉴스', 'Weekly': '위클리',
+  'KRW Cost': '원화 계산', 'About': '소개', 'Women': '여성', 'Men': '남성', 'New': '신상품', 'Release': '발매', 'KRW': '원화',
+  'Light mode': '라이트 모드', 'Swim': '수영복',
+  // home intro
+  '38 official stores,': '공식몰 38곳을', 'checked every 3 hours.': '3시간마다 확인합니다.',
+  'What got cheaper, what is new, and what an order really costs once it reaches Korea.':
+    '무엇이 싸졌는지, 무엇이 새로 나왔는지, 한국까지 받으면 실제로 얼마인지 보여 줍니다.',
+  'Browse new in': '신상품 보기', 'price cuts · 7 days': '가격 인하 · 7일', 'All price cuts': '가격 인하 전체', 'All drops': '발매 전체',
+  'Every product shows its Korea total. Shipping, duty and VAT in won, store by store →':
+    '모든 상품에 한국 도착가가 붙어 있습니다. 매장별 배송비, 관세, 부가세를 원화로 →',
+  // tools, filters, cards
+  'Search products or brands': '상품이나 브랜드 검색', 'All stores': '전체 매장', 'Biggest discount': '할인 폭 큰 순',
+  'Lowest price': '낮은 가격 순', 'Newest': '최신 순', 'Under the duty-free limit': '면세 한도 이하',
+  "Goods price under Korea's duty-free limit for that store ($200 from the US, $150 from elsewhere)":
+    '상품 가격이 매장별 면세 한도(미국 200달러, 그 외 150달러) 이하',
+  'Filters on:': '적용 중인 필터:', 'Clear filters': '필터 해제', 'No direct shipping to Korea': '한국 직배송 안 함',
+  'Open the duty calculator with this product': '이 상품으로 관세 계산기 열기',
+  'Price cuts · compared every 3 hours': '가격 인하 · 3시간마다 비교', 'Price cuts · 7 days': '가격 인하 · 7일',
+  'No price cuts in the last 7 days yet.': '최근 7일 동안 가격이 내린 상품이 아직 없습니다.',
+  'A price cut appears here as soon as any of these products gets 5% cheaper.': '이 상품들 중 하나라도 5% 이상 싸지면 바로 여기에 나옵니다.',
+  'Price cuts cluster around big sale events such as Black Friday, end-of-season sales and holiday promotions.':
+    '가격 인하는 블랙프라이데이, 시즌오프, 연말 프로모션 같은 큰 세일 때 몰립니다.',
+  'No price cuts in this filter.': '이 조건에 맞는 가격 인하가 없습니다.', 'No price cuts yet.': '아직 가격 인하가 없습니다.',
+  'No price cuts this week.': '이번 주에는 가격 인하가 없었습니다.', 'price cuts of 5% or more': '5% 이상 가격 인하',
+  'The most relevant headlines of the week, with price cuts and sales from the stores SHOPIQ follows.':
+    '이번 주 가장 중요한 헤드라인과 SHOPIQ가 추적하는 매장의 가격 인하, 세일 소식입니다.',
+  // drops
+  'Drops · streetwear releases and luxury collabs': '발매 · 스트릿 발매와 럭셔리 콜라보',
+  'US streetwear': '미국 스트릿', 'Newest from the stores': '매장 최신 상품', 'US streetwear · Newest from the stores': '미국 스트릿 · 매장 최신 상품',
+  "Straight from the brands' own stores, checked every 3 hours. Each card shows the Korea total where the store ships to Korea.":
+    '브랜드 공식몰에서 바로 가져오며 3시간마다 확인합니다. 한국으로 보내는 매장은 카드마다 한국 도착가를 보여 줍니다.',
+  // korea page
+  'Price, shipping to Korea, customs duty and VAT, in won. Every product card on SHOPIQ shows this total and opens the calculator below already filled in.':
+    '상품 가격, 한국행 배송비, 관세, 부가세를 원화로 더합니다. SHOPIQ의 모든 상품 카드에 이 금액이 있고, 누르면 아래 계산기가 채워진 채로 열립니다.',
+  'Other stores, through a forwarder': '다른 매장 (배송대행)',
+  'For a store that does not ship to Korea: the price, a forwarding service\'s fee, and duty and VAT once the goods pass the limit.':
+    '한국으로 보내지 않는 매장용입니다. 상품 가격, 배송대행비, 그리고 한도를 넘으면 관세와 부가세를 더합니다.',
+  'Original price': '정가', 'Currency': '통화',
+  'Estimate only. Duty and VAT apply to the whole order once the goods pass the limit, on the goods plus international shipping; actual customs decisions can differ.':
+    '추정치입니다. 상품 가격이 한도를 넘으면 상품과 국제 배송비를 더한 금액 전체에 관세와 부가세가 붙고, 실제 통관 결과는 다를 수 있습니다.',
+  'Enter a price above 0.': '0보다 큰 가격을 넣어 주세요.', 'Enter a discount from 0 to 90%.': '할인율은 0에서 90% 사이로 넣어 주세요.',
+  'Enter a weight above 0.': '0보다 큰 무게를 넣어 주세요.', 'Enter a cart amount above 0.': '0보다 큰 장바구니 금액을 넣어 주세요.',
+  'US (assumed)': '미국 (추정)', 'US store': '미국 매장',
+  'Korea has its own store, kr.stussy.com (free shipping from ₩70,000)': '한국 공식몰 kr.stussy.com 별도 (7만 원 이상 무료배송)',
   'Show prices in KRW': '원화로 가격 보기', 'Dark mode': '다크 모드', 'Read ↗': '읽기 ↗', 'source ↗': '출처 ↗', 'list ↗': '목록 ↗',
   'All': '전체', 'All categories': '전체 카테고리', 'All brands': '전체 브랜드', 'All houses': '전체 하우스', 'More': '더 보기',
   'View all': '전체 보기', 'Sale →': '세일 →', 'Brands': '브랜드', 'Stores': '매장', 'Headlines': '헤드라인',
@@ -184,6 +229,18 @@ const RULES = [
   [/^([\d,]+) new · ([\d,]+) on sale$/, '신상품 $1 · 세일 $2'],
   [/^([\d,]+) new$/, '신상품 $1'],
   [/^Dropped (.+)$/, '$1 인하'],
+  [/^Price cut (.+)$/, '$1 인하'],
+  [/^Korea ≈ (₩[\d,]+)$/, '한국 도착 ≈ $1'],
+  [/^(\+ shipping, )?(duty incl\.|duty-free|store pays duty)$/, (m, s, t) =>
+    `${s ? '+ 배송비, ' : ''}${{ 'duty incl.': '관세 포함', 'duty-free': '면세', 'store pays duty': '관세 매장 부담' }[t]}`],
+  [/^Show more · ([\d,]+) of ([\d,]+)$/, '더 보기 · $2개 중 $1개'],
+  [/^([\d,]+) price cuts?$/, '가격 인하 $1개'],
+  [/^([\d,]+) of ([\d,]+) shown: the deepest discounts in each store$/, '$2개 중 매장별로 할인 폭이 큰 $1개 표시'],
+  [/^(\d+) stores$/, '매장 $1곳'],
+  [/^(\d+) more stores: no free-shipping amount, or no shipping to Korea$/, '나머지 $1곳: 무료배송 기준 없음 또는 한국 배송 안 함'],
+  [/^Newest products from (\d+) US streetwear stores · checked every 3 hours$/, '미국 스트릿 매장 $1곳 최신 상품 · 3시간마다 확인'],
+  [/^US streetwear checked (.+)$/, '미국 스트릿 · $1 확인'],
+  [/^([\d,]+) products are compared every 3 hours; price cuts show up here first\.$/, '상품 $1개를 3시간마다 비교하며, 가격 인하는 여기에 가장 먼저 나옵니다.'],
   [/^([\d,]+) on sale · up to (\d+)% off$/, '세일 $1개 · 최대 $2% 할인'],
   [/^No\. (\d+)$/, '$1호'],
   [/^The magazine · (.+)$/, '매거진 · $1'],
@@ -261,12 +318,15 @@ function trNode(n) {
   const v = n.nodeValue, t = v.trim();
   if (!t || n.parentElement?.closest('script,style,.no-tr')) return;
   const r = trText(t);
-  if (r && r !== t) n.nodeValue = v.replace(t, r);
+  if (r && r !== t) { if (!ORIG.has(n)) ORIG.set(n, v); n.nodeValue = v.replace(t, r); }
 }
 function trAttrs(el) {
   for (const a of ['placeholder', 'title']) {
     const v = el.getAttribute?.(a);
-    if (v) { const r = trText(v.trim()); if (r) el.setAttribute(a, r); }
+    if (v) {
+      const r = trText(v.trim());
+      if (r) { if (!el.hasAttribute('data-o-' + a)) el.setAttribute('data-o-' + a, v); el.setAttribute(a, r); }
+    }
   }
 }
 function trTree(root) {
@@ -275,7 +335,32 @@ function trTree(root) {
   while ((n = w.nextNode())) trNode(n);
   if (root.querySelectorAll) { trAttrs(root); root.querySelectorAll('[placeholder],[title]').forEach(trAttrs); }
 }
-function trTitle() { const r = trText(document.title); if (r) document.title = r; }
+function trTitle() { document.title = trText(TITLE0) || TITLE0; }
+
+// switch language in place: put back every original text, let the app redraw dates, translate again
+function setLangBtn() {
+  const btn = document.getElementById('lang-btn');
+  if (!btn) return;
+  btn.textContent = LANG === 'ko' ? 'EN' : 'KO';
+  btn.title = LANG === 'ko' ? 'English' : '한국어';
+  btn.removeAttribute('data-o-title');
+}
+function setLang(l) {
+  try { localStorage.setItem('sq_lang', l); } catch { /* private mode */ }
+  LANG = l; LOCALE = l === 'ko' ? 'ko-KR' : 'en-US';
+  document.documentElement.lang = l;
+  i18nObserver.disconnect();
+  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  let n;
+  while ((n = w.nextNode())) if (ORIG.has(n)) { n.nodeValue = ORIG.get(n); ORIG.delete(n); }
+  for (const a of ['placeholder', 'title'])
+    document.querySelectorAll(`[data-o-${a}]`).forEach(el => { el.setAttribute(a, el.getAttribute('data-o-' + a)); el.removeAttribute('data-o-' + a); });
+  setLangBtn();
+  if (typeof window.onLangChange === 'function') window.onLangChange();
+  trTitle();
+  trTree(document.body);
+  i18nObserver.observe(document.body, { subtree: true, childList: true, characterData: true });
+}
 
 const i18nObserver = new MutationObserver(ms => {
   for (const m of ms) {
@@ -285,12 +370,9 @@ const i18nObserver = new MutationObserver(ms => {
 });
 
 document.addEventListener('DOMContentLoaded', () => {
+  setLangBtn();
   const btn = document.getElementById('lang-btn');
-  if (btn) {
-    btn.textContent = LANG === 'ko' ? 'EN' : 'KO';
-    btn.title = LANG === 'ko' ? 'English' : '한국어';
-    btn.onclick = () => { try { localStorage.setItem('sq_lang', LANG === 'ko' ? 'en' : 'ko'); } catch { /* ignore */ } location.reload(); };
-  }
+  if (btn) btn.onclick = () => setLang(LANG === 'ko' ? 'en' : 'ko');
   trTitle();
   trTree(document.body);
   i18nObserver.observe(document.body, { subtree: true, childList: true, characterData: true });
