@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-02T04:12:15+00:00",
+ "fetched_at": "2026-12-02T04:52:17+00:00",
  "brands": [
   {
    "brand": "Supreme",
    "source": "SupremeCommunity",
    "source_url": "https://www.supremecommunity.com/droplists/",
    "shop": "https://shop.supreme.com",
-   "checked": "2026-12-02T04:12:15+00:00",
+   "checked": "2026-12-02T04:52:17+00:00",
    "weeks": [
     {
      "date": "2026-12-03",
@@ -18,7 +18,7 @@
        "title": "Washed Box Logo Hooded Sweatshirt",
        "category": "sweatshirts",
        "price": 168.0,
-       "votes": 612,
+       "votes": 615,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/sweatshirts/supreme-washed-box-logo-hooded-sweatshirt_group-shots_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-washed-box-logo-hooded-sweatshirt/"
       },
@@ -26,7 +26,7 @@
        "title": "Medicine Sweater",
        "category": "tops-sweaters",
        "price": 248.0,
-       "votes": 274,
+       "votes": 277,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-medicine-sweater_group-shots_5_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-medicine-sweater/"
       },
@@ -34,7 +34,7 @@
        "title": "Leather Card Holder",
        "category": "accessories",
        "price": 158.0,
-       "votes": 266,
+       "votes": 269,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-leather-bifold-card-holder_group-shots_6_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-leather-bifold-card-holder/"
       },
@@ -50,7 +50,7 @@
        "title": "Supreme®/Lambretta X300",
        "category": "accessories",
        "price": null,
-       "votes": 144,
+       "votes": 140,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-lambretta-x300_silver_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-lambretta-x300/"
       },
@@ -58,7 +58,7 @@
        "title": "Hockey L/S Top",
        "category": "tops-sweaters",
        "price": 118.0,
-       "votes": 143,
+       "votes": 138,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-hockey-l-s-top_multicolor_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-hockey-l-s-top/"
       },
@@ -66,7 +66,7 @@
        "title": "Facemask Cordura® Down Puffer Jacket",
        "category": "jackets",
        "price": 398.0,
-       "votes": 121,
+       "votes": 119,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/jackets/supreme-facemask-down-puffer-jacket_group-shots_9_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-facemask-down-puffer-jacket/"
       },
@@ -82,7 +82,7 @@
        "title": "Washed Box Logo Sweatpant",
        "category": "pants",
        "price": 168.0,
-       "votes": 87,
+       "votes": 85,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/pants/supreme-washed-box-logo-sweatpant_group-shots_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-washed-box-logo-sweatpant/"
       },
@@ -90,7 +90,7 @@
        "title": "Overprint Fade Hooded Sweatshirt",
        "category": "sweatshirts",
        "price": 168.0,
-       "votes": 70,
+       "votes": 67,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/sweatshirts/supreme-overprint-fade-hooded-sweatshirt_groupshots_3_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-overprint-fade-hooded-sweatshirt/"
       },
@@ -98,7 +98,7 @@
        "title": "Overprint Jacquard Denim Trucker Jacket",
        "category": "jackets",
        "price": 368.0,
-       "votes": 60,
+       "votes": 57,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/jackets/supreme-overprint-jacquard-denim-trucker-jacket_group-shots_5_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-overprint-jacquard-denim-trucker-jacket/"
       },
@@ -106,7 +106,7 @@
        "title": "Overprint Jacquard Denim Camp Cap",
        "category": "hats",
        "price": 58.0,
-       "votes": 58,
+       "votes": 55,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-overprint-jacquard-denim-camp-cap_groupshots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-overprint-jacquard-denim-camp-cap/"
       },
@@ -114,31 +114,31 @@
        "title": "Glossy Shearling Trooper Hat",
        "category": "hats",
        "price": 168.0,
-       "votes": 42,
+       "votes": 41,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-glossy-shearling-trooper-hat_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-glossy-shearling-trooper-hat/"
-      },
-      {
-       "title": "Spartan Mesh Back 6-Panel",
-       "category": "hats",
-       "price": 48.0,
-       "votes": 40,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-spartan-mesh-back-6-panel_group-shots_1_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-spartan-mesh-back-6-panel/"
       },
       {
        "title": "Contrast Zip Track Jacket",
        "category": "jackets",
        "price": 168.0,
-       "votes": 38,
+       "votes": 37,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/jackets/supreme-contrast-zip-track-jacket_group-shots_7_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-contrast-zip-track-jacket/"
+      },
+      {
+       "title": "Spartan Mesh Back 6-Panel",
+       "category": "hats",
+       "price": 48.0,
+       "votes": 37,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-spartan-mesh-back-6-panel_group-shots_1_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-spartan-mesh-back-6-panel/"
       },
       {
        "title": "Studded Leather Belt",
        "category": "accessories",
        "price": 298.0,
-       "votes": 37,
+       "votes": 34,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-studded-leather-belt_group-shots_4_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-studded-leather-belt/"
       },
@@ -146,7 +146,7 @@
        "title": "Overprint Jacquard Double Knee Denim Painter Pant",
        "category": "pants",
        "price": 298.0,
-       "votes": 33,
+       "votes": 30,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/pants/supreme-overprint-jacquard-double-knee-denim-painter-pant_group-shots_3_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-overprint-jacquard-double-knee-denim-painter-pant/"
       },
@@ -154,7 +154,7 @@
        "title": "Studded Leather Key Loop",
        "category": "accessories",
        "price": 30.0,
-       "votes": 20,
+       "votes": 17,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-studded-leather-key-loop_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-studded-leather-key-loop/"
       },
@@ -162,7 +162,7 @@
        "title": "Contrast Zip Warm Up Pant",
        "category": "pants",
        "price": 148.0,
-       "votes": 18,
+       "votes": 17,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/pants/supreme-contrast-zip-warm-up-pant_group-shots_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-contrast-zip-warm-up-pant/"
       },
@@ -170,7 +170,7 @@
        "title": "Leather Chain Wallet",
        "category": "accessories",
        "price": 198.0,
-       "votes": 9,
+       "votes": 7,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-leather-chain-wallet_group-shots_5_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-leather-chain-wallet/"
       },
@@ -178,7 +178,7 @@
        "title": "Swarovski® Studded Balaclava",
        "category": "hats",
        "price": 118.0,
-       "votes": -1,
+       "votes": -3,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-swarovski-studded-balaclava_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-swarovski-studded-balaclava/"
       },
@@ -186,7 +186,7 @@
        "title": "Studded Leather Lighter Holder",
        "category": "accessories",
        "price": 88.0,
-       "votes": -14,
+       "votes": -16,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-studded-leather-lighter-holder_group-shots_4_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-studded-leather-lighter-holder/"
       }
@@ -407,7 +407,7 @@
    "source": "PalaceCommunity",
    "source_url": "https://www.palacecmty.com/droplists/",
    "shop": "https://shop-usa.palaceskateboards.com",
-   "checked": "2026-12-02T04:12:15+00:00",
+   "checked": "2026-12-02T04:52:17+00:00",
    "weeks": [
     {
      "date": "2026-11-27",
