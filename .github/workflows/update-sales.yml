@@ -38,6 +38,6 @@ jobs:
             echo "No changes"
           else
             git commit -m "Update sale data $(date -u +%Y-%m-%dT%H:%MZ)"
-            git pull --rebase
+            git pull --rebase -X theirs   # a run that finished meanwhile: keep this run's newer data
             git push
           fi
