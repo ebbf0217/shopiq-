@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SHOPIQ · Fashion Price Tracker</title>
-<meta name="description" content="Price drops, new arrivals and sales from 25 official fashion brand stores, collected every 3 hours.">
+<meta name="description" content="Price drops, new arrivals and sales from 28 official fashion brand stores, plus Supreme and Palace drops and luxury collab news.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -16,12 +16,13 @@
   <a class="logo" href="#home">SHOPIQ</a>
   <div class="tabs">
     <a href="#home" data-page="home">Home</a>
-    <a href="#drops" data-page="drops">Price Drops</a>
+    <a href="#drops" data-page="drops">Drops</a>
     <a href="#new" data-page="new">New In</a>
     <a href="#sale" data-page="sale">Sale</a>
+    <a href="#releases" data-page="releases">Releases</a>
     <a href="#news" data-page="news">News</a>
     <a href="#weekly" data-page="weekly">Weekly</a>
-    <a href="#korea" data-page="korea">Korea Cost</a>
+    <a href="#korea" data-page="korea">KRW Cost</a>
     <a href="#about" data-page="about">About</a>
   </div>
   <div class="nav-r">
@@ -35,20 +36,22 @@
 <main class="page" id="pg-home">
   <section class="hero">
     <div>
-      <div class="eyebrow">Fashion price tracker · 25 official stores</div>
+      <div class="eyebrow">Fashion price tracker · 28 official stores</div>
       <h1>Know when it <em>gets cheaper.</em></h1>
-      <p class="lead">Every product in 25 brand stores is checked every 3 hours. Price drops, new arrivals and sales, straight from the official stores.</p>
+      <p class="lead">Every product in 28 brand stores is checked every 3 hours. Price drops, new arrivals and sales, straight from the official stores.</p>
     </div>
   </section>
   <div class="note"><span class="live" id="home-sync">Loading…</span><span id="home-rate"></span></div>
   <div class="tiles">
     <a class="tile main" href="#drops"><div class="k">Price drops · 7 days</div><div class="v" id="t-drops">–</div><div class="d" id="t-drops-d">compared with the previous check</div></a>
     <a class="tile" href="#new"><div class="k">New arrivals</div><div class="v" id="t-new">–</div><div class="d">from each brand's own New Arrivals</div></a>
-    <a class="tile" href="#sale"><div class="k">Items 20%+ off</div><div class="v" id="t-sale">–</div><div class="d" id="t-sale-d">across 25 stores</div></a>
+    <a class="tile" href="#sale"><div class="k">Items 20%+ off</div><div class="v" id="t-sale">–</div><div class="d" id="t-sale-d">across 28 stores</div></a>
   </div>
   <section class="section"><div class="section-h"><h2>Latest price drops</h2><a href="#drops">All drops</a></div><div id="home-drops"></div></section>
   <section class="section"><div class="section-h"><h2>New in</h2><a href="#new">All brands</a></div><div class="grid" id="home-new"></div></section>
   <section class="section"><div class="section-h"><h2>Biggest discounts</h2><a href="#sale">Sale</a></div><div class="grid" id="home-sale"></div></section>
+  <section class="section"><div class="section-h"><h2>This week's Supreme and Palace drops</h2><a href="#releases">Releases</a></div><div class="grid" id="home-rel"></div></section>
+  <section class="section"><div class="section-h"><h2>Luxury collabs</h2><a href="#releases">Releases</a></div><div class="list" id="home-lux"></div></section>
   <section class="section"><div class="section-h"><h2>Collabs and launches in the news</h2><a href="#news">News</a></div><div class="list" id="home-news"></div></section>
 </main>
 
@@ -110,10 +113,36 @@
     <button class="chip" data-f="french">French</button>
     <button class="chip" data-f="scandi">Scandi</button>
     <button class="chip" data-f="active">Active</button>
+    <button class="chip" data-f="street">Street</button>
     <button class="chip" data-f="multi">Multi-brand</button>
   </div>
   <div class="brands" id="s-brands"></div>
   <section class="section"><div class="section-h"><h2>Biggest discounts right now</h2></div><div class="chips cats" style="margin:-.4rem 0 1.4rem"></div><div class="grid" id="s-items-grid"></div></section>
+</main>
+
+<!-- RELEASES -->
+<main class="page" id="pg-releases">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Releases · streetwear drops and luxury collabs</div>
+      <h1>What drops <em>this week.</em></h1>
+      <p class="lead">Supreme and Palace release a new list every week. Below them, news on limited editions and collaborations from the luxury houses.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b id="r-items">–</b><span>Items this week</span></div>
+      <div class="stat"><b id="r-lux">–</b><span>Luxury collab stories</span></div>
+    </div>
+  </section>
+  <div class="note"><span class="live" id="r-sync">Loading…</span><span>Droplists from SupremeCommunity and PalaceCommunity · US retail prices · ranked by community votes</span></div>
+  <div class="chips" id="r-brand"></div>
+  <div class="chips" id="r-week"></div>
+  <div class="section" id="r-body"></div>
+  <section class="section">
+    <div class="section-h"><h2>Luxury collabs and limited editions</h2><a href="#news">All news</a></div>
+    <p class="sub">Headlines that name a luxury house (Louis Vuitton, Balenciaga, Gucci, Dior, Chanel, Hermès, Prada, Miu Miu, Loewe, Bottega Veneta, Moncler and others) together with a collaboration, capsule or limited-edition release. News only, linked to the original article.</p>
+    <div class="chips" id="r-lux-filter" style="margin:0 0 1rem"></div>
+    <div class="list" id="r-lux-list"></div>
+  </section>
 </main>
 
 <!-- NEWS -->
@@ -132,6 +161,7 @@
     <button class="chip" data-f="brands">Brands we track</button>
     <button class="chip" data-f="sale">Sale and pricing</button>
     <button class="chip" data-f="collab">Collabs and launches</button>
+    <button class="chip" data-f="luxury">Luxury collabs</button>
     <button class="chip" data-f="business">Business</button>
     <button class="chip" data-f="korea">Korea</button>
   </div>
@@ -223,10 +253,11 @@
     <p>Following overseas fashion brands from Korea meant checking each store for sales, new products and price changes one by one. SHOPIQ collects that in one place.</p>
     <p>How it works:</p>
     <ul>
-      <li>Every 3 hours, a GitHub Actions job reads the public product data of 25 Shopify brand stores.</li>
+      <li>Every 3 hours, a GitHub Actions job reads the public product data of 28 Shopify brand stores. Buck Mason does not publish the usual product feed, so its Markdown product pages for agents are read instead.</li>
       <li><b>Price drops</b>: each product's lowest price is compared with the previous check.</li>
       <li><b>New in</b>: the brand's own New Arrivals collection.</li>
       <li><b>Sale</b>: current price against the store's own compare-at price.</li>
+      <li><b>Releases</b>: Supreme and Palace block automated requests to their own stores, so their weekly droplists come from the community sites SupremeCommunity and PalaceCommunity. Luxury collab news is picked from Google News searches: a headline must name a luxury house and a collaboration, capsule or limited edition.</li>
       <li><b>News</b>: headlines from 10 publications' RSS feeds. Only headlines and links are stored.</li>
       <li><b>Weekly</b>: every Monday, Claude (Anthropic's model) reads the week's headlines and picks the stories that matter, linking only to the original articles. The numbers come straight from the data.</li>
     </ul>
@@ -242,6 +273,7 @@
   <a href="#drops" data-page="drops">Drops</a>
   <a href="#new" data-page="new">New</a>
   <a href="#sale" data-page="sale">Sale</a>
+  <a href="#releases" data-page="releases">Release</a>
   <a href="#news" data-page="news">News</a>
   <a href="#weekly" data-page="weekly">Weekly</a>
   <a href="#korea" data-page="korea">KRW</a>

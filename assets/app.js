@@ -50,7 +50,7 @@ function card(p) {
     const pct = p.pct || Math.round((1 - p.price / p.compare) * 100);
     price = `<s>${money(p.compare, p.currency)}</s>${money(p.price, p.currency)}<span class="pct">-${pct}%</span>`;
   }
-  const meta = p.detected_at ? `<div class="meta">Dropped ${when(p.detected_at)}</div>` : '';
+  const meta = p.detected_at ? `<div class="meta">Dropped ${when(p.detected_at)}</div>` : p.meta ? `<div class="meta">${esc(p.meta)}</div>` : '';
   return `<a class="card" href="${esc(p.url)}" target="_blank" rel="noopener">
     <div class="img">${p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy">` : ''}</div>
     <div class="body"><div class="brand">${esc(p.brand)}</div><div class="title">${esc(p.title)}</div>
@@ -146,6 +146,39 @@ function renderNews(f = 'all') {
   $('w-list').innerHTML = newsRows(list) || '<div class="empty">No headlines in this filter right now.</div>';
 }
 
+// ---------- releases: Supreme / Palace droplists and luxury collab news
+const relCard = (b, i) => ({ ...i, brand: b.brand, currency: 'USD',
+  meta: [i.category, i.votes ? `${i.votes.toLocaleString()} votes` : ''].filter(Boolean).join(' · ') });
+const luxNews = () => (S.news?.articles || []).filter(a => a.topics.includes('luxury'));
+function renderReleases() {
+  const r = S.releases;
+  if (!r) return;
+  const b = r.brands.find(x => x.brand === S.relBrand) || r.brands[0];
+  const w = b.weeks[S.relWeek] || b.weeks[0];
+  $('r-body').innerHTML = `<div class="section-h"><h2>${esc(b.brand)} · ${esc(w.season)}${w.week ? ` week ${w.week}` : ''} · ${day(w.date + 'T12:00:00')}</h2>
+    <a href="${esc(w.url)}" target="_blank" rel="noopener">Full droplist on ${esc(b.source)}</a></div>
+    <div class="grid">${w.items.map(i => card(relCard(b, i))).join('')}</div>
+    <p class="note" style="border:none">Release on ${esc(b.shop.replace('https://', ''))}. Items and prices come from the community list before the drop and can change on the day.</p>`;
+}
+function renderLux(f = 'all') {
+  const list = luxNews().filter(a => f === 'all' || a.brands.includes(f));
+  $('r-lux-list').innerHTML = newsRows(list) || '<div class="empty">No luxury collab headlines in the last two weeks.</div>';
+}
+function initReleases() {
+  const r = S.releases;
+  S.relBrand = r.brands[0].brand; S.relWeek = 0;
+  const weekChips = () => {
+    const b = r.brands.find(x => x.brand === S.relBrand);
+    chips($('r-week'), b.weeks.map((w, k) => [String(k), `${k === 0 ? 'Latest' : 'Previous'} · ${day(w.date + 'T12:00:00')}`]),
+      f => { S.relWeek = +f; renderReleases(); }, '0');
+  };
+  chips($('r-brand'), r.brands.map(b => [b.brand, b.brand]), f => { S.relBrand = f; S.relWeek = 0; weekChips(); renderReleases(); }, S.relBrand);
+  weekChips();
+  $('r-items').textContent = r.brands.reduce((n, b) => n + (b.weeks[0]?.items.length || 0), 0);
+  $('r-sync').textContent = `Last checked ${when(r.fetched_at)}`;
+  renderReleases();
+}
+
 // ---------- home
 function renderHome() {
   const s = S.sales, d = S.drops, a = S.arrivals;
@@ -166,7 +199,16 @@ function renderHome() {
     $('t-new').textContent = a.brands.reduce((n, b) => n + b.items.length, 0).toLocaleString();
     $('home-new').innerHTML = grid(newMix(12), 'No new arrivals.');
   }
-  if (S.news) $('home-news').innerHTML = newsRows(S.news.articles.filter(x => x.topics.includes('collab')).slice(0, 5));
+  if (S.news) {
+    $('home-news').innerHTML = newsRows(S.news.articles.filter(x => x.topics.includes('collab')).slice(0, 5));
+    $('home-lux').innerHTML = newsRows(luxNews().slice(0, 5)) || '<div class="empty">No luxury collab headlines right now.</div>';
+  }
+  if (S.releases) {   // the most-voted items of each brand's latest list, alternating
+    const rows = S.releases.brands.map(b => (b.weeks[0]?.items || []).slice(0, 6).map(i => relCard(b, i)));
+    const out = [];
+    for (let i = 0; i < 6; i++) rows.forEach(r => r[i] && out.push(r[i]));
+    $('home-rel').innerHTML = grid(out.slice(0, 12), 'No droplists loaded.');
+  }
 }
 
 // ---------- weekly
@@ -333,7 +375,7 @@ function initDuty() {
 }
 
 // ---------- routing
-const PAGES = ['home', 'drops', 'new', 'sale', 'news', 'weekly', 'korea', 'about'];
+const PAGES = ['home', 'drops', 'new', 'sale', 'releases', 'news', 'weekly', 'korea', 'about'];
 function route() {
   const id = PAGES.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'home';
   document.querySelectorAll('.page').forEach(p => p.classList.toggle('on', p.id === 'pg-' + id));
@@ -347,6 +389,7 @@ function rerenderPrices() {
   if (S.drops) renderDrops(S.dropF || 'all');
   if (S.arrivals) renderNew(S.newF || 'all');
   if (S.issue) showIssue(S.issue);
+  if (S.releases) renderReleases();
   renderHome();
 }
 
@@ -380,9 +423,9 @@ async function init() {
     rerenderPrices();
   });
 
-  const [sales, arrivals, drops, news, fx] = await Promise.allSettled([
+  const [sales, arrivals, drops, news, fx, releases] = await Promise.allSettled([
     getJSON('data/sales.json'), getJSON('data/arrivals.json'), getJSON('data/price_drops.json'),
-    getJSON('data/news.json'), getJSON('https://open.er-api.com/v6/latest/USD'),
+    getJSON('data/news.json'), getJSON('https://open.er-api.com/v6/latest/USD'), getJSON('data/releases.json'),
   ]);
   try { S.ship = await getJSON('data/shipping_kr.json'); } catch { $('duty').hidden = true; }
 
@@ -429,6 +472,18 @@ async function init() {
     $('w-sync').textContent = `Collected ${when(S.news.fetched_at)}`;
     $('w-filter').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; $('w-filter').querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === b)); renderNews(b.dataset.f); };
     renderNews();
+    const lux = luxNews();
+    $('r-lux').textContent = lux.length;
+    const houses = [...new Set(lux.flatMap(a => a.brands))].filter(b => lux.filter(a => a.brands.includes(b)).length > 1).sort();
+    chips($('r-lux-filter'), [['all', 'All houses'], ...houses.map(b => [b, b])], renderLux);
+    renderLux();
+  }
+
+  if (releases.status === 'fulfilled' && releases.value.brands?.length) {
+    S.releases = releases.value;
+    initReleases();
+  } else {
+    $('r-sync').textContent = 'Droplists not available right now.';
   }
 
   initDuty();

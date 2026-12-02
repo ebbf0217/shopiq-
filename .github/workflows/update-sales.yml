@@ -27,6 +27,7 @@ jobs:
       - name: Collect sale data
         run: |
           python scripts/fetch_sales.py || echo "sale collection failed"
+          python scripts/fetch_drops.py || echo "droplist collection failed"
           python scripts/fetch_news.py
       - name: Commit if changed
         run: |

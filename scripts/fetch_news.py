@@ -37,6 +37,39 @@ KR_FEEDS = [
 ]
 KR_KEEP = 60
 
+# Luxury collabs and limited editions: Google News searches in English and Korean
+# (last 14 days). An article counts only when its headline names a luxury house
+# below AND a collab / limited-edition word, so plain runway or earnings news stays out.
+GN_EN = "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q="
+LUX_FEEDS = [
+    ("LUX: collab", GN_EN + "(%22Louis+Vuitton%22+OR+Balenciaga+OR+Gucci+OR+Dior+OR+Prada+OR+Loewe+OR+%22Miu+Miu%22+OR+Hermes+OR+Chanel+OR+Fendi)+(collaboration+OR+collab+OR+capsule)+when:14d"),
+    ("LUX: limited", GN_EN + "(%22Louis+Vuitton%22+OR+Balenciaga+OR+Gucci+OR+Dior+OR+%22Bottega+Veneta%22+OR+Moncler+OR+%22Saint+Laurent%22+OR+Celine+OR+Valentino+OR+Givenchy)+(%22limited+edition%22+OR+capsule+OR+drop)+when:14d"),
+    ("LUX: Balenciaga", GN_EN + "Balenciaga+when:14d"),
+    ("LUX: Louis Vuitton", GN_EN + "%22Louis+Vuitton%22+when:14d"),
+    ("LUX: 명품 콜라보", GN + "%EB%AA%85%ED%92%88+%EC%BD%9C%EB%9D%BC%EB%B3%B4+when:14d"),
+    ("LUX: 명품 한정판", GN + "%EB%AA%85%ED%92%88+%ED%95%9C%EC%A0%95%ED%8C%90+%EC%B6%9C%EC%8B%9C+when:14d"),
+]
+LUX_KEEP = 60
+LUXURY = {  # English name: Korean spellings used in Korean headlines
+    "Louis Vuitton": ["루이비통", "루이 비통"], "Balenciaga": ["발렌시아가"], "Gucci": ["구찌"],
+    "Dior": ["디올"], "Chanel": ["샤넬"], "Hermès": ["에르메스"], "Prada": ["프라다"],
+    "Miu Miu": ["미우미우"], "Loewe": ["로에베"], "Bottega Veneta": ["보테가 베네타", "보테가베네타"],
+    "Celine": ["셀린느", "셀린"], "Saint Laurent": ["생로랑", "생 로랑"], "Fendi": ["펜디"],
+    "Valentino": ["발렌티노"], "Givenchy": ["지방시"], "Burberry": ["버버리"], "Moncler": ["몽클레르"],
+    "Versace": ["베르사체"], "Alexander McQueen": ["알렉산더 맥퀸", "알렉산더맥퀸"],
+    "Maison Margiela": ["메종 마르지엘라", "메종마르지엘라"], "Jil Sander": ["질 샌더", "질샌더"],
+    "Rick Owens": ["릭 오웬스", "릭오웬스"], "Loro Piana": ["로로피아나", "로로 피아나"],
+    "Tiffany": ["티파니"], "Cartier": ["까르띠에"], "Comme des Garçons": ["꼼데가르송"],
+    "Junya Watanabe": ["준야 와타나베"], "The Row": [], "Moynat": [], "Goyard": ["고야드"],
+}
+LUX_WORDS = (r"\b(collab\w*|capsule|limited[- ]edition|limited|exclusive|drop\w*|teams? up|partner\w*|"
+             r"co-?branded|special edition|launch\w*|anniversary|\d+(st|nd|rd|th) anniversary|celebrat\w*|"
+             r"damien hirst|murakami|kusama|keith haring|artist)\b|\sx\s|×|협업|콜라보|컬래버|한정판|한정|"
+             r"캡슐|에디션|출시|발매|기념")
+# money and corporate news that happens to use one of the words above ("shares drop", "partners with a hotel")
+LUX_NOT = (r"\b(shares?|stocks?|sales slide|revenue|earnings|profit|chief|ceo|lawsuit|sued|cocktail|hotel|"
+           r"restaurant|duty free|assistant|director|intern|manager|associate|hiring|biography|runway)\b|주가|실적|매출|채용")
+
 BRANDS = [
     "A.P.C.", "Acne Studios", "Agolde", "Aimé Leon Dore", "Alo Yoga", "Arket", "Bottega Veneta",
     "By Far", "Calvin Klein", "Carhartt", "COS", "Citizens of Humanity", "Converse", "Dior",
@@ -66,6 +99,13 @@ def norm(s):
 
 
 BRAND_RE = [(b, re.compile(r"(?<![a-z0-9])" + re.escape(norm(b)) + r"(?![a-z0-9])")) for b in BRANDS]
+LUX_RE = [(b, re.compile(r"(?<![a-z0-9])" + re.escape(norm(b)) + r"(?![a-z0-9])"), ko) for b, ko in LUXURY.items()]
+
+
+def luxury_of(title):
+    """Luxury houses a headline names, in English or Korean."""
+    t = norm(title)
+    return [b for b, rx, ko in LUX_RE if rx.search(t) or any(k in title for k in ko)]
 
 
 def parse_date(s):
@@ -77,7 +117,7 @@ def parse_date(s):
 
 def main():
     seen, out, failed = set(), [], []
-    for source, url in FEEDS + KR_FEEDS:
+    for source, url in FEEDS + KR_FEEDS + LUX_FEEDS:
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=20) as r:
@@ -89,19 +129,27 @@ def main():
         for it in root.findall(".//item"):
             title = html.unescape(re.sub(r"\s+", " ", (it.findtext("title") or ""))).strip()
             src = source
-            if source.startswith("KR:"):
+            if source.startswith(("KR:", "LUX:")):
                 src = (it.findtext("source") or "").strip() or "Google News"
                 title = re.sub(r"\s+-\s+" + re.escape(src) + r"$", "", title)
             link = (it.findtext("link") or "").strip()
             dt = parse_date(it.findtext("pubDate") or "")
-            if not title or not link or not dt or link in seen:
+            # Google News lists one story under many links: also drop repeated headlines
+            key = norm(title)
+            if not title or not link or not dt or link in seen or key in seen:
                 continue
-            seen.add(link)
+            seen.update((link, key))
             t = norm(title)
             brands = [b for b, rx in BRAND_RE if rx.search(t)]
             topics = [k for k, rx in TOPICS.items() if re.search(rx, title.lower())]
             if re.search(r"[가-힣]", title) and "korea" not in topics:
                 topics.append("korea")
+            lux = luxury_of(title)
+            if lux and re.search(LUX_WORDS, title.lower()) and not re.search(LUX_NOT, title.lower()):
+                topics.append("luxury")
+                brands += [b for b in lux if b not in brands]
+            elif source.startswith("LUX:"):
+                continue  # search hit that is not a luxury collab: keep it out of the general feed
             out.append({
                 "title": title,
                 "source": src,
@@ -117,6 +165,8 @@ def main():
         keep = out[:KEEP]
         urls = {a["url"] for a in keep}
         keep += [a for a in out if "korea" in a["topics"] and a["url"] not in urls][:KR_KEEP]
+        urls = {a["url"] for a in keep}
+        keep += [a for a in out if "luxury" in a["topics"] and a["url"] not in urls][:LUX_KEEP]
         keep.sort(key=lambda a: a["date"], reverse=True)
         json.dump({"fetched_at": now, "articles": keep, "failed": failed}, f, ensure_ascii=False, indent=1)
     update_archive(out)

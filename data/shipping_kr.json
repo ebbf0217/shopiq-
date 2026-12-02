@@ -260,6 +260,32 @@
    "ships_from": "US",
    "source": "https://ullajohnson.com/pages/shipping",
    "fee_estimate": true
+  },
+  {
+   "brand": "Stüssy",
+   "domain": "stussy.com",
+   "ships_to_kr": false,
+   "duties": "ddp",
+   "ships_from_label": "US store (Korea has its own store, kr.stussy.com: free shipping from ₩70,000)",
+   "source": "https://stussy.com/pages/shipping-handling",
+   "checked": "2026-12-02"
+  },
+  {
+   "brand": "Todd Snyder",
+   "domain": "toddsnyder.com",
+   "duties": "ddp",
+   "ships_from": "US",
+   "source": "https://www.toddsnyder.com/pages/shipping-policy",
+   "checked": "2026-12-02"
+  },
+  {
+   "brand": "Buck Mason",
+   "domain": "buckmason.com",
+   "ships_to_kr": false,
+   "duties": "ddp",
+   "ships_from": "US",
+   "source": "https://www.buckmason.com/pages/faq",
+   "checked": "2026-12-02"
   }
  ]
 }

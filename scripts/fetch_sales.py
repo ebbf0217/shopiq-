@@ -6,6 +6,10 @@ For each store:
   - the full catalog from /products.json (paged, up to MAX_PAGES x 250)
   - the brand's own "new arrivals" collection, in the brand's order
 
+Buck Mason runs a headless Shopify store that does not serve /products.json.
+It publishes a Markdown copy of every product page for agents instead
+(index at /llms.txt), so scan_buckmason() reads those.
+
 Outputs in data/:
   sales.json        products marked down 20%+ (compare_at_price > price), per store
   arrivals.json     the newest products from each brand's new-arrivals collection
@@ -20,9 +24,11 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
 # domain, filter category, handle of the brand's own new-arrivals collection
+# (a tuple lists handles to try in order, for stores whose handle could not be confirmed)
 STORES = [
     ("www.aloyoga.com", "active", "new-arrivals"),
     ("www.khaite.com", "designer", "new-arrivals"),
@@ -49,6 +55,9 @@ STORES = [
     ("www.loveshackfancy.com", "american", "new-arrivals"),
     ("www.faithfullthebrand.com", "american", "new-arrivals"),
     ("www.hommegirls.com", "american", "new"),
+    ("www.stussy.com", "street", ("new-arrivals", "new", "new-in", "new-arrivals-men")),
+    ("www.toddsnyder.com", "american", ("new-arrivals", "mens-new-arrivals", "new")),
+    ("www.buckmason.com", "american", "mens-new-arrivals"),   # read through its Markdown pages
 ]
 
 # second New Arrivals collection for stores whose main one is women's only
@@ -63,6 +72,7 @@ STORE_GENDER = {
     "www.ullajohnson.com": "W", "www.khaite.com": "W", "www.loefflerrandall.com": "W",
     "www.rouje.com": "W", "www.byfar.com": "W", "www.stinegoya.com": "W", "www.toteme.com": "W",
     "www.cuyana.com": "W", "www.hommegirls.com": "W", "www.aimeleondore.com": "M",
+    "www.toddsnyder.com": "M",
 }
 
 MIN_PCT = 20           # sale threshold
@@ -90,6 +100,20 @@ def get_json(url, tries=3):
                 continue
             raise
     return None
+
+
+def get_text(url, tries=3):
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/markdown, text/plain"})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and i < tries - 1:
+                time.sleep(10 * (i + 1))
+                continue
+            raise
+    return ""
 
 
 def load(name, default):
@@ -226,16 +250,29 @@ def scan(domain, cat, new_handle):
     pcts = sorted(i["pct"] for i in sale)
 
     # the brand's own new-arrivals collection, kept in the brand's order
-    colls = [(new_handle, "W" if re.search(r"women|^w-", new_handle) else "M" if re.search(r"(^|-)m(en)?(s)?-|-men$", new_handle) else None)]
-    if domain in MEN_NEW:
-        colls.append((MEN_NEW[domain], "M"))
-    arrivals = []
-    for handle_, force_g in colls:
+    candidates = new_handle if isinstance(new_handle, tuple) else (new_handle,)
+    new_handle, first = candidates[0], None
+    for h in candidates:  # the first handle that answers with products wins
         try:
-            coll = get_json(f"https://{domain}/collections/{handle_}/products.json?limit={NEW_PER_BRAND}") or {}
-        except Exception as e:  # a missing second collection must not drop the store
-            print(f"skip {domain}/{handle_}: {e}", file=sys.stderr)
+            got = get_json(f"https://{domain}/collections/{h}/products.json?limit={NEW_PER_BRAND}") or {}
+        except Exception as e:
+            print(f"skip {domain}/{h}: {e}", file=sys.stderr)
             continue
+        if got.get("products"):
+            new_handle, first = h, got
+            break
+    gender_of = lambda h: "W" if re.search(r"women|^w-", h) else "M" if re.search(r"(^|-)m(en)?(s)?-|-men$", h) else None
+    colls = [(new_handle, gender_of(new_handle), first or {})]
+    if domain in MEN_NEW:
+        colls.append((MEN_NEW[domain], "M", None))
+    arrivals = []
+    for handle_, force_g, coll in colls:
+        if coll is None:
+            try:
+                coll = get_json(f"https://{domain}/collections/{handle_}/products.json?limit={NEW_PER_BRAND}") or {}
+            except Exception as e:  # a missing second collection must not drop the store
+                print(f"skip {domain}/{handle_}: {e}", file=sys.stderr)
+                continue
         for p in coll.get("products", []):
             vps = variant_prices(p)
             if not vps:
@@ -257,6 +294,105 @@ def scan(domain, cat, new_handle):
     new_block = {"brand": brand, "domain": domain, "cat": cat, "currency": currency,
                  "collection": f"https://{domain}/collections/{new_handle}", "items": arrivals}
     return summary, new_block, prices, info
+
+
+# ---------- Buck Mason (headless store, Markdown product pages)
+
+BM = "www.buckmason.com"
+BM_GENDER = {"men": "M", "women": "W", "unisex": "U"}
+MONEY = r"\$([0-9][0-9,]*(?:\.[0-9]+)?)"
+
+
+def md_front(md):
+    """YAML front matter of a Markdown page as a flat dict of strings."""
+    out = {}
+    m = re.match(r"---\n(.*?)\n---", md, re.S)
+    for line in (m.group(1).splitlines() if m else []):
+        k, _, v = line.partition(":")
+        v = v.strip()
+        if v.startswith('"') and v.endswith('"'):
+            v = v[1:-1].replace('\\"', '"')
+        out[k.strip()] = v
+    return out
+
+
+def md_product(handle):
+    md = get_text(f"https://{BM}/products/{handle}.md")
+    fm = md_front(md)
+    line = re.search(r"^- Price: (.+)$", md, re.M)
+    prices = [float(x.replace(",", "")) for x in re.findall(MONEY, line.group(1))] if line else []
+    if not prices:
+        return None
+    # a marked-down colorway would show its old price struck through or as "was $X"
+    olds = [float(x.replace(",", "")) for x in re.findall(r"(?:~~|[Ww]as )" + MONEY, md)]
+    return {"handle": handle, "title": fm.get("title") or handle, "price": min(prices), "compare": max(olds or [0]),
+            "img": fm.get("image", ""), "g": BM_GENDER.get(fm.get("gender", ""), "U"),
+            "product_type": fm.get("category", "")}
+
+
+def md_collection(handle):
+    """Product handles listed on a collection page, in the brand's order."""
+    md = get_text(f"https://{BM}/collections/{handle}.md")
+    sec = md.split("## Product lines", 1)[-1]
+    return re.findall(r"\]\(https://www\.buckmason\.com/products/([^)/.]+)\)", sec)
+
+
+def scan_buckmason(domain, cat, new_handle):
+    index = get_text(f"https://{BM}/llms.txt")
+    block = index.split("## Product lines", 1)[-1].split("\n## ", 1)[0]
+    handles = list(dict.fromkeys(re.findall(r"/products/([^)/]+)\.md\)", block)))
+    if not handles:
+        raise RuntimeError("no product lines in llms.txt")
+
+    def one(h):
+        try:
+            return md_product(h)
+        except Exception as e:  # one page failing must not drop the store
+            print(f"skip {BM}/{h}: {e}", file=sys.stderr)
+            return None
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        items = [x for x in pool.map(one, handles) if x]
+
+    sale, prices, info = [], {}, {}
+    for it in items:
+        # shaped like a Shopify product so classify(), image() and the drop check work unchanged
+        p = {"title": it["title"], "handle": it["handle"], "product_type": it["product_type"], "tags": [],
+             "images": [{"src": it["img"]}] if it["img"] else [], "gender": it["g"]}
+        info[it["handle"]] = p
+        prices[it["handle"]] = it["price"]
+        it["c"] = classify(p, BM, it["g"])[1]
+        if it["compare"] > it["price"]:
+            pct = round((1 - it["price"] / it["compare"]) * 100)
+            if pct >= MIN_PCT:
+                sale.append({"title": it["title"], "pct": pct, "price": it["price"], "compare": it["compare"],
+                             "url": f"https://{BM}/products/{it['handle']}", "img": image(p),
+                             "g": it["g"], "c": it["c"]})
+    sale.sort(key=lambda x: -x["pct"])
+    pcts = sorted(i["pct"] for i in sale)
+
+    by_handle = {it["handle"]: it for it in items}
+    arrivals = []
+    for coll in ("mens-new-arrivals", "womens-new-arrivals"):
+        try:
+            order = md_collection(coll)
+        except Exception as e:
+            print(f"skip {BM}/{coll}: {e}", file=sys.stderr)
+            continue
+        for h in [h for h in order if h in by_handle][:NEW_PER_BRAND]:
+            it = by_handle[h]
+            arrivals.append({"title": it["title"], "price": it["price"], "compare": None, "type": it["product_type"],
+                             "url": f"https://{BM}/products/{h}", "img": image(info[h]), "g": it["g"], "c": it["c"]})
+
+    summary = {"brand": "Buck Mason", "domain": BM, "cat": cat, "currency": "USD",
+               "checked": len(prices), "on_sale": len(sale),
+               "max_pct": pcts[-1] if pcts else 0, "median_pct": pcts[len(pcts) // 2] if pcts else 0,
+               "top": sale[:TOP_N]}
+    new_block = {"brand": "Buck Mason", "domain": BM, "cat": cat, "currency": "USD",
+                 "collection": f"https://{BM}/collections/mens-new-arrivals", "items": arrivals}
+    return summary, new_block, prices, info
+
+
+SCANNERS = {BM: scan_buckmason}
 
 
 # ---------- main
@@ -286,7 +422,7 @@ def main():
     infos = {}
     for domain, cat, new_handle in STORES:
         try:
-            summary, new_block, store_prices, info = scan(domain, cat, new_handle)
+            summary, new_block, store_prices, info = SCANNERS.get(domain, scan)(domain, cat, new_handle)
         except Exception as e:  # one store failing must not stop the run
             failed.append(domain)
             print(f"skip {domain}: {e}", file=sys.stderr)
@@ -303,7 +439,7 @@ def main():
             old = old_store.get(handle)
             if old and new <= old * (1 - DROP_MIN):
                 p = info[handle]
-                g, c = classify(p, domain)
+                g, c = classify(p, domain, p.get("gender"))
                 drops.append({"title": p.get("title", ""), "brand": summary["brand"], "g": g, "c": c,
                               "currency": summary["currency"], "url": f"https://{domain}/products/{handle}",
                               "img": image(p), "old": old, "new": new,
