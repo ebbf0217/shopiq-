@@ -1,11 +1,12 @@
 {
- "fetched_at": "2026-12-02T03:58:36+00:00",
+ "fetched_at": "2026-12-02T03:59:37+00:00",
  "brands": [
   {
    "brand": "Supreme",
    "source": "SupremeCommunity",
    "source_url": "https://www.supremecommunity.com/droplists/",
    "shop": "https://shop.supreme.com",
+   "checked": "2026-12-02T03:59:37+00:00",
    "weeks": [
     {
      "date": "2026-12-03",
@@ -17,7 +18,7 @@
        "title": "Washed Box Logo Hooded Sweatshirt",
        "category": "sweatshirts",
        "price": 168.0,
-       "votes": 612,
+       "votes": 611,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/sweatshirts/supreme-washed-box-logo-hooded-sweatshirt_group-shots_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-washed-box-logo-hooded-sweatshirt/"
       },
@@ -177,7 +178,7 @@
        "title": "Swarovski® Studded Balaclava",
        "category": "hats",
        "price": 118.0,
-       "votes": -2,
+       "votes": -1,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-swarovski-studded-balaclava_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-swarovski-studded-balaclava/"
       },
@@ -406,6 +407,7 @@
    "source": "PalaceCommunity",
    "source_url": "https://www.palacecmty.com/droplists/",
    "shop": "https://shop-usa.palaceskateboards.com",
+   "checked": "2026-12-02T03:59:37+00:00",
    "weeks": [
     {
      "date": "2026-11-27",
@@ -1666,8 +1668,5 @@
    ]
   }
  ],
- "failed": [
-  "Supreme",
-  "Palace"
- ]
+ "failed": []
 }

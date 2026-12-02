@@ -56,7 +56,6 @@ STORES = [
     ("www.faithfullthebrand.com", "american", "new-arrivals"),
     ("www.hommegirls.com", "american", "new"),
     ("www.stussy.com", "street", ("new-arrivals", "new", "new-in", "new-arrivals-men")),
-    ("www.toddsnyder.com", "american", ("new-arrivals", "mens-new-arrivals", "new")),
     ("www.buckmason.com", "american", "mens-new-arrivals"),   # read through its Markdown pages
 ]
 
@@ -72,7 +71,6 @@ STORE_GENDER = {
     "www.ullajohnson.com": "W", "www.khaite.com": "W", "www.loefflerrandall.com": "W",
     "www.rouje.com": "W", "www.byfar.com": "W", "www.stinegoya.com": "W", "www.toteme.com": "W",
     "www.cuyana.com": "W", "www.hommegirls.com": "W", "www.aimeleondore.com": "M",
-    "www.toddsnyder.com": "M",
 }
 
 MIN_PCT = 20           # sale threshold

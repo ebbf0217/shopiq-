@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SHOPIQ · Fashion Price Tracker</title>
-<meta name="description" content="Price drops, new arrivals and sales from 28 official fashion brand stores, plus Supreme and Palace drops and luxury collab news.">
+<meta name="description" content="Price drops, new arrivals and sales from 27 official fashion brand stores, plus Supreme and Palace drops and luxury collab news.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -36,16 +36,16 @@
 <main class="page" id="pg-home">
   <section class="hero">
     <div>
-      <div class="eyebrow">Fashion price tracker · 28 official stores</div>
+      <div class="eyebrow">Fashion price tracker · 27 official stores</div>
       <h1>Know when it <em>gets cheaper.</em></h1>
-      <p class="lead">Every product in 28 brand stores is checked every 3 hours. Price drops, new arrivals and sales, straight from the official stores.</p>
+      <p class="lead">Every product in 27 brand stores is checked every 3 hours. Price drops, new arrivals and sales, straight from the official stores.</p>
     </div>
   </section>
   <div class="note"><span class="live" id="home-sync">Loading…</span><span id="home-rate"></span></div>
   <div class="tiles">
     <a class="tile main" href="#drops"><div class="k">Price drops · 7 days</div><div class="v" id="t-drops">–</div><div class="d" id="t-drops-d">compared with the previous check</div></a>
     <a class="tile" href="#new"><div class="k">New arrivals</div><div class="v" id="t-new">–</div><div class="d">from each brand's own New Arrivals</div></a>
-    <a class="tile" href="#sale"><div class="k">Items 20%+ off</div><div class="v" id="t-sale">–</div><div class="d" id="t-sale-d">across 28 stores</div></a>
+    <a class="tile" href="#sale"><div class="k">Items 20%+ off</div><div class="v" id="t-sale">–</div><div class="d" id="t-sale-d">across 27 stores</div></a>
   </div>
   <section class="section"><div class="section-h"><h2>Latest price drops</h2><a href="#drops">All drops</a></div><div id="home-drops"></div></section>
   <section class="section"><div class="section-h"><h2>New in</h2><a href="#new">All brands</a></div><div class="grid" id="home-new"></div></section>
@@ -253,7 +253,7 @@
     <p>Following overseas fashion brands from Korea meant checking each store for sales, new products and price changes one by one. SHOPIQ collects that in one place.</p>
     <p>How it works:</p>
     <ul>
-      <li>Every 3 hours, a GitHub Actions job reads the public product data of 28 Shopify brand stores. Buck Mason does not publish the usual product feed, so its Markdown product pages for agents are read instead.</li>
+      <li>Every 3 hours, a GitHub Actions job reads the public product data of 27 Shopify brand stores. Buck Mason does not publish the usual product feed, so its Markdown product pages for agents are read instead.</li>
       <li><b>Price drops</b>: each product's lowest price is compared with the previous check.</li>
       <li><b>New in</b>: the brand's own New Arrivals collection.</li>
       <li><b>Sale</b>: current price against the store's own compare-at price.</li>

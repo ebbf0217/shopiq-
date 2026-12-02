@@ -98,14 +98,15 @@ def main():
             if not weeks:
                 raise RuntimeError("no droplist with items")
             brands.append({"brand": src["brand"], "source": src["source"], "source_url": src["base"] + src["index"],
-                           "shop": src["shop"], "weeks": weeks})
+                           "shop": src["shop"], "checked": now, "weeks": weeks})
         except Exception as e:  # keep last run's data for a brand that did not answer
             print(f"skip {src['brand']}: {e}", file=sys.stderr)
             failed.append(src["brand"])
             if src["brand"] in prev:
                 brands.append(prev[src["brand"]])
 
-    if not brands:
+    if len(failed) == len(SOURCES):
+        # leave the file untouched, so the page keeps showing when the lists were really last read
         print("no droplist answered; keeping previous data", file=sys.stderr)
         sys.exit(1)
     with open(os.path.join(DATA, "releases.json"), "w", encoding="utf-8") as f:
