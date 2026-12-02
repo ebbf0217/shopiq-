@@ -148,18 +148,31 @@ function renderNews(f = 'all') {
 }
 
 // ---------- releases: Supreme / Palace droplists and luxury collab news
-const relCard = (b, i) => ({ ...i, brand: b.brand, currency: 'USD',
+const relCard = (b, i) => ({ ...i, brand: b.brand, currency: b.currency || 'USD',
   meta: [i.category, i.votes ? `${i.votes.toLocaleString()} votes` : ''].filter(Boolean).join(' · ') });
+const relDay = d => day(d.length > 10 ? d : d + 'T12:00:00');
+// streetwear stores we track: their newest products, shaped like a one-week droplist
+function streetLists() {
+  const a = S.arrivals;
+  if (!a) return [];
+  return a.brands.filter(b => b.cat === 'street' && b.items.length).map(b => ({
+    brand: b.brand, source: b.domain.replace('www.', ''), shop: 'https://' + b.domain, currency: b.currency, street: true,
+    weeks: [{ date: a.fetched_at, season: 'Newest from the store', week: null, url: b.collection,
+              items: b.items.map(i => ({ ...i, category: i.c && i.c !== 'Other' ? i.c : (i.type || '') })) }],
+  }));
+}
 const luxNews = () => (S.news?.articles || []).filter(a => a.topics.includes('luxury'));
 function renderReleases() {
-  const r = S.releases;
-  if (!r) return;
-  const b = r.brands.find(x => x.brand === S.relBrand) || r.brands[0];
+  const all = S.relAll || [];
+  if (!all.length) return;
+  const b = all.find(x => x.brand === S.relBrand) || all[0];
   const w = b.weeks[S.relWeek] || b.weeks[0];
-  $('r-body').innerHTML = `<div class="section-h"><h2>${esc(b.brand)} · ${esc(w.season)}${w.week ? ` week ${w.week}` : ''} · ${day(w.date + 'T12:00:00')}</h2>
-    <a href="${esc(w.url)}" target="_blank" rel="noopener">Full droplist on ${esc(b.source)}</a></div>
+  $('r-body').innerHTML = `<div class="section-h"><h2>${esc(b.brand)} · ${esc(w.season)}${w.week ? ` week ${w.week}` : ''} · ${relDay(w.date)}</h2>
+    <a href="${esc(w.url)}" target="_blank" rel="noopener">${b.street ? `Open on ${esc(b.source)}` : `Full droplist on ${esc(b.source)}`}</a></div>
     <div class="grid">${w.items.map(i => card(relCard(b, i))).join('')}</div>
-    <p class="note" style="border:none">Release on ${esc(b.shop.replace('https://', ''))}. Items and prices come from the community list before the drop and can change on the day.</p>`;
+    <p class="note" style="border:none">${b.street
+      ? `Straight from the brand's own store, checked every 3 hours. See Korea Cost for shipping to Korea and duty.`
+      : `Release on ${esc(b.shop.replace('https://', ''))}. Items and prices come from the community list before the drop and can change on the day.`}</p>`;
 }
 function renderLux(f = 'all') {
   const list = luxNews().filter(a => f === 'all' || a.brands.includes(f));
@@ -167,16 +180,19 @@ function renderLux(f = 'all') {
 }
 function initReleases() {
   const r = S.releases;
-  S.relBrand = r.brands[0].brand; S.relWeek = 0;
+  S.relAll = [...(r?.brands || []), ...streetLists()];
+  if (!S.relAll.length) return;
+  S.relBrand = S.relAll[0].brand; S.relWeek = 0;
   const weekChips = () => {
-    const b = r.brands.find(x => x.brand === S.relBrand);
-    chips($('r-week'), b.weeks.map((w, k) => [String(k), `${k === 0 ? 'Latest' : 'Previous'} · ${day(w.date + 'T12:00:00')}`]),
+    const b = S.relAll.find(x => x.brand === S.relBrand);
+    if (b.weeks.length < 2) { $('r-week').innerHTML = ''; return; }
+    chips($('r-week'), b.weeks.map((w, k) => [String(k), `${k === 0 ? 'Latest' : 'Previous'} · ${relDay(w.date)}`]),
       f => { S.relWeek = +f; renderReleases(); }, '0');
   };
-  chips($('r-brand'), r.brands.map(b => [b.brand, b.brand]), f => { S.relBrand = f; S.relWeek = 0; weekChips(); renderReleases(); }, S.relBrand);
+  chips($('r-brand'), S.relAll.map(b => [b.brand, b.brand]), f => { S.relBrand = f; S.relWeek = 0; weekChips(); renderReleases(); }, S.relBrand);
   weekChips();
-  $('r-items').textContent = r.brands.reduce((n, b) => n + (b.weeks[0]?.items.length || 0), 0);
-  $('r-sync').textContent = `Last checked ${when(r.fetched_at)}`;
+  $('r-items').textContent = S.relAll.reduce((n, b) => n + (b.weeks[0]?.items.length || 0), 0);
+  if (r) $('r-sync').textContent = `Supreme and Palace lists checked ${when(r.brands.map(b => b.checked || r.fetched_at).sort()[0])}`;
   renderReleases();
 }
 
@@ -394,7 +410,7 @@ function rerenderPrices() {
   if (S.drops) renderDrops(S.dropF || 'all');
   if (S.arrivals) renderNew(S.newF || 'all');
   if (S.issue) showIssue(S.issue);
-  if (S.releases) renderReleases();
+  if (S.relAll) renderReleases();
   renderHome();
 }
 
@@ -484,12 +500,9 @@ async function init() {
     renderLux();
   }
 
-  if (releases.status === 'fulfilled' && releases.value.brands?.length) {
-    S.releases = releases.value;
-    initReleases();
-  } else {
-    $('r-sync').textContent = 'Droplists not available right now.';
-  }
+  if (releases.status === 'fulfilled' && releases.value.brands?.length) S.releases = releases.value;
+  else $('r-sync').textContent = 'Supreme and Palace lists not available right now.';
+  initReleases();
 
   initDuty();
 

@@ -286,6 +286,93 @@
    "ships_from": "US",
    "source": "https://www.buckmason.com/pages/faq",
    "checked": "2026-12-02"
+  },
+  {
+   "brand": "Fear of God",
+   "domain": "fearofgod.com",
+   "ships_to_kr": true,
+   "duties": "ddp",
+   "source": "https://fearofgod.com/pages/shipping-policy",
+   "checked": "2026-12-02"
+  },
+  {
+   "brand": "Denim Tears",
+   "domain": "denimtears.com",
+   "ships_to_kr": true,
+   "fee": 20,
+   "fee_currency": "USD",
+   "free": false,
+   "duties": "ddp",
+   "source": "https://denimtears.com/policies/shipping-policy",
+   "checked": "2026-12-02"
+  },
+  {
+   "brand": "Hellstar",
+   "domain": "hellstar.com",
+   "ships_to_kr": true,
+   "source": "https://hellstar.com/policies/shipping-policy",
+   "checked": "2026-12-02"
+  },
+  {
+   "brand": "Sp5der",
+   "domain": "kingspider.co",
+   "ships_to_kr": true,
+   "duties": "ddp",
+   "source": "https://kingspider.co/policies/shipping-policy",
+   "checked": "2026-12-02"
+  },
+  {
+   "brand": "Gallery Dept",
+   "domain": "gallerydept.com",
+   "ships_to_kr": true,
+   "duties": "ddp",
+   "source": "https://gallerydept.com/pages/faq",
+   "checked": "2026-12-02"
+  },
+  {
+   "brand": "Eric Emanuel",
+   "domain": "ericemanuel.com",
+   "ships_to_kr": true,
+   "fee": 20,
+   "fee_currency": "USD",
+   "free": false,
+   "source": "https://ericemanuel.com/policies/shipping-policy",
+   "checked": "2026-12-02"
+  },
+  {
+   "brand": "Noah",
+   "domain": "noahny.com",
+   "ships_to_kr": true,
+   "source": "https://noahny.com/policies/shipping-policy",
+   "checked": "2026-12-02"
+  },
+  {
+   "brand": "Brain Dead",
+   "domain": "wearebraindead.com",
+   "ships_to_kr": true,
+   "source": "https://wearebraindead.com/pages/refund-policy",
+   "checked": "2026-12-02"
+  },
+  {
+   "brand": "Billionaire Boys Club",
+   "domain": "bbcicecream.com",
+   "ships_to_kr": true,
+   "source": "https://bbcicecream.com/policies/shipping-policy",
+   "checked": "2026-12-02"
+  },
+  {
+   "brand": "Pleasures",
+   "domain": "pleasuresnow.com",
+   "ships_to_kr": true,
+   "source": "https://pleasuresnow.com/policies/shipping-policy",
+   "checked": "2026-12-02"
+  },
+  {
+   "brand": "Awake NY",
+   "domain": "awakenyclothing.com",
+   "ships_to_kr": true,
+   "source": "https://awakenyclothing.com/pages/faq",
+   "checked": "2026-12-02"
   }
  ]
 }

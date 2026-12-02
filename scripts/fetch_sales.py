@@ -57,6 +57,19 @@ STORES = [
     ("www.hommegirls.com", "american", "new"),
     ("www.stussy.com", "street", ("new-arrivals", "new", "new-in", "new-arrivals-men")),
     ("www.buckmason.com", "american", "mens-new-arrivals"),   # read through its Markdown pages
+    # US streetwear that ships to Korea (checked 2026-12-02). Stores without a known
+    # new-arrivals handle fall back to the most recently published products.
+    ("fearofgod.com", "street", ("new-arrivals", "new", "essentials-new-arrivals")),
+    ("denimtears.com", "street", ("new-arrival", "new-arrivals")),
+    ("hellstar.com", "street", ("new-arrivals", "new")),
+    ("kingspider.co", "street", ("new-arrivals", "new")),
+    ("gallerydept.com", "street", ("new-in", "new-arrivals")),
+    ("ericemanuel.com", "street", ("new", "new-arrivals")),
+    ("noahny.com", "street", ("aw26-new-arrivals", "new-arrivals", "new")),
+    ("wearebraindead.com", "street", ("new-arrivals", "new", "fw26")),
+    ("bbcicecream.com", "street", ("new-arrivals", "new")),
+    ("pleasuresnow.com", "street", ("new-arrivals", "new")),
+    ("awakenyclothing.com", "street", ("new-arrivals", "new")),
 ]
 
 # second New Arrivals collection for stores whose main one is women's only
@@ -259,8 +272,12 @@ def scan(domain, cat, new_handle):
         if got.get("products"):
             new_handle, first = h, got
             break
+    if first is None:
+        # no new-arrivals collection answered: use the most recently published products instead
+        newest = sorted(products, key=lambda p: p.get("published_at") or p.get("created_at") or "", reverse=True)
+        first, new_handle = {"products": newest[:NEW_PER_BRAND]}, "all"
     gender_of = lambda h: "W" if re.search(r"women|^w-", h) else "M" if re.search(r"(^|-)m(en)?(s)?-|-men$", h) else None
-    colls = [(new_handle, gender_of(new_handle), first or {})]
+    colls = [(new_handle, gender_of(new_handle), first)]
     if domain in MEN_NEW:
         colls.append((MEN_NEW[domain], "M", None))
     arrivals = []
