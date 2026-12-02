@@ -72,9 +72,14 @@ function chips(el, values, onPick, current = 'all') {
 // tiles: [{name, href, imgs, lines}]
 function brandTiles(tiles, empty) {
   if (!tiles.length) return `<div class="empty" style="margin-top:1.4rem">${empty}</div>`;
-  return `<div class="bt-grid">${tiles.map(t => `<a class="bt" href="${esc(t.href)}">
-    <div class="bt-imgs">${[0, 1, 2].map(i => `<div>${t.imgs[i] ? `<img src="${esc(t.imgs[i])}" alt="" loading="lazy">` : ''}</div>`).join('')}</div>
+  return genderNote() + `<div class="bt-grid">${tiles.map(t => `<a class="bt" href="${esc(t.href)}">
+    <div class="bt-imgs${t.imgs.length < 3 ? ' one' : ''}">${(t.imgs.length < 3 ? [0] : [0, 1, 2]).map(i => `<div>${t.imgs[i] ? `<img src="${esc(t.imgs[i])}" alt="" loading="lazy">` : ''}</div>`).join('')}</div>
     <div class="bt-name no-tr">${esc(t.name)}</div>${t.lines.filter(Boolean).map(l => `<div class="bt-line">${esc(l)}</div>`).join('')}</a>`).join('')}</div>`;
+}
+// the Women/Men switch is remembered across visits; say so wherever it hides products
+function genderNote() {
+  if (S.g === 'all') return '';
+  return `<div class="g-note">${S.g === 'W' ? "Showing women's and unisex items only" : "Showing men's and unisex items only"} · <a href="#" onclick="S.g='all';store.set('sq_g','all');rerenderPrices();return false">Show everyone</a></div>`;
 }
 // Overview / All / <brand> chips above a page; picking one also cleans the address bar
 function viewChips(el, page, current, allLabel, onPick) {
@@ -150,9 +155,10 @@ function renderDrops(f = S.dropF || 'summary') {
     all.forEach(x => (by[x.brand] = by[x.brand] || []).push(x));
     const tiles = Object.entries(by).sort((a, b) => b[1].length - a[1].length).map(([name, xs]) => ({
       name, href: `#drops?b=${encodeURIComponent(name)}`, imgs: imgsOf(xs),
-      lines: [`${xs.length} price drops`, `Up to ${Math.max(...xs.map(x => x.pct))}% cheaper`],
+      lines: [`${xs.length} price drop${xs.length > 1 ? 's' : ''}`, `Up to ${Math.max(...xs.map(x => x.pct))}% cheaper`],
     }));
-    $('d-body').innerHTML = brandTiles(tiles, 'No drops in this filter.');
+    $('d-body').innerHTML = brandTiles(tiles, 'No drops in this filter.') + (tiles.length && tiles.length < 6
+      ? `<div class="section"><div class="section-h"><h2>All price drops</h2></div><div class="grid">${all.map(card).join('')}</div></div>` : '');
     return;
   }
   const list = f === 'all' ? all : all.filter(x => x.brand === f);

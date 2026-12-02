@@ -158,6 +158,7 @@ const KO = {
   'An independent, non-commercial project ·': '개인 비상업 프로젝트 ·', 'source code': '소스 코드',
   'SHOPIQ · data from official brand stores, SupremeCommunity, PalaceCommunity and public news feeds · not affiliated with any brand':
     'SHOPIQ · 데이터 출처: 브랜드 공식몰, SupremeCommunity, PalaceCommunity, 공개 뉴스 피드 · 어떤 브랜드와도 관계없음',
+  "Showing women's and unisex items only": '여성·공용 상품만 보는 중', "Showing men's and unisex items only": '남성·공용 상품만 보는 중', 'Show everyone': '전체 보기', 'All price drops ': '가격 인하 전체',
   'Overview': '한눈에 보기', 'All discounts': '전체 할인', '20–29% off': '20–29% 할인', '30–49% off': '30–49% 할인', '50% off or more': '50% 이상 할인',
   "Products at least 20% below the store's own original price, grouped by kind of product. Pick a discount range, then a category. Buck Mason does not publish an original price, so its markdowns cannot show here; its price drops still do.":
     '매장 정가보다 20% 이상 싼 상품을 종류별로 묶었습니다. 할인 구간을 고른 뒤 카테고리를 누르세요. Buck Mason은 정가를 공개하지 않아 여기에는 나오지 않고, 가격 인하 탭에는 나옵니다.', 'All products': '상품 전체', 'All discounted products': '할인 상품 전체',
@@ -170,11 +171,12 @@ const DUTY_NOTE = { ' · duty paid at checkout': ' · 결제 시 관세 포함',
 
 // [pattern, replacement]: the pattern matches the whole trimmed text of one node
 const RULES = [
+  [/^· $/, '· '],
   [/^(.+) stores only ✕$/, (m, x) => `${T(x)} 매장만 ✕`],
   [/^Supreme and Palace lists checked (.+)$/, 'Supreme·Palace 목록 $1 확인'],
   [/^Up to (\d+)% off$/, '최대 $1% 할인'],
   [/^Up to (\d+)% cheaper$/, '최대 $1% 인하'],
-  [/^([\d,]+) price drops$/, '가격 인하 $1개'],
+  [/^([\d,]+) price drops?$/, '가격 인하 $1개'],
   [/^([\d,]+) newest products$/, '최신 상품 $1개'],
   [/^([\d,]+) items$/, '$1개'],
   [/^(Fall Winter|Spring Summer|Holiday|.+?) (\d{4})? ?week (\d+) · (.+)$/, (m, s, y, n, d) => `${season(s)}${y ? ' ' + y : ''} ${n}주차 · ${d}`],
