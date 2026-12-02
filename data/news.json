@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-12-02T05:46:41+00:00",
+ "fetched_at": "2026-12-02T06:00:22+00:00",
  "articles": [
   {
    "title": "Diesel Pre-Fall 2027",
    "source": "Vogue",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/diesel",
-   "date": "2026-12-02T05:42:24+00:00",
+   "date": "2026-12-02T06:00:11+00:00",
    "brands": [],
    "topics": [],
    "img": "https://assets.vogue.com/photos/6b055c87abaa8169b6e0cb47/master/w_480,c_limit/00001-diesel-pre-fall-2027-credit-brand.jpg"
@@ -14,10 +14,29 @@
    "title": "Brett Johnson Fall 2027 Menswear",
    "source": "Vogue",
    "url": "https://www.vogue.com/fashion-shows/fall-2027-menswear/brett-johnson",
-   "date": "2026-12-02T05:42:24+00:00",
+   "date": "2026-12-02T06:00:11+00:00",
    "brands": [],
    "topics": [],
    "img": "https://assets.vogue.com/photos/6b0ee2f47436f89720a8e4b1/master/w_480,c_limit/00001-brett-johnson-fall-2027-menswear-credit-brand.jpg"
+  },
+  {
+   "title": "MM6 Maison Margiela Pre-Fall 2027: Six Ways to Sunday",
+   "source": "WWD",
+   "url": "https://wwd.com/runway/pre-fall-2027/paris/mm6-maison-martin-margiela/review/",
+   "date": "2026-12-02T06:00:00+00:00",
+   "brands": [
+    "Maison Margiela"
+   ],
+   "topics": []
+  },
+  {
+   "title": "“It Goes in Waves”: Sarah Mower and Nicole Phelps on the Recent Surge of Female Creative Director Appointments",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/it-goes-in-waves-sarah-mower-and-nicole-phelps-on-the-recent-surge-of-female-creative-director-appointments",
+   "date": "2026-12-02T05:50:00+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://assets.vogue.com/photos/6b0f2bf5699455fdcecc94a6/master/w_480,c_limit/12-01-26-FEMALE-DESIGNERS-V2-STORY.jpg"
   },
   {
    "title": "How Ski Season Became a Year-Round Fashion Opportunity",
@@ -39,9 +58,27 @@
    ]
   },
   {
+   "title": "Toms Acquired by Iconix, American Exchange Group",
+   "source": "WWD",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/toms-acquired-iconix-american-exchange-group-blake-mycoskie-1239472546/",
+   "date": "2026-12-02T05:01:00+00:00",
+   "brands": [],
+   "topics": [
+    "business"
+   ]
+  },
+  {
    "title": "EXCLUSIVE: Rhone Taps Tom Ford, Americas Exec as Its First President",
    "source": "WWD",
    "url": "https://wwd.com/business-news/human-resources/rhone-tom-ford-americas-president-simon-kendall-nate-checketts-1239470725/",
+   "date": "2026-12-02T05:01:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Boss to Bring ‘The Art of Tailoring’ to Art Basel Miami Beach",
+   "source": "WWD",
+   "url": "https://wwd.com/fashion-news/designer-luxury/boss-art-of-tailoring-art-basel-miami-beach-marco-falcioni-1239474044/",
    "date": "2026-12-02T05:01:00+00:00",
    "brands": [],
    "topics": []
@@ -65,24 +102,6 @@
    "topics": []
   },
   {
-   "title": "Toms Acquired by Iconix, American Exchange Group",
-   "source": "WWD",
-   "url": "https://wwd.com/footwear-news/shoe-industry-news/toms-acquired-iconix-american-exchange-group-blake-mycoskie-1239472546/",
-   "date": "2026-12-02T05:01:00+00:00",
-   "brands": [],
-   "topics": [
-    "business"
-   ]
-  },
-  {
-   "title": "Boss to Bring ‘The Art of Tailoring’ to Art Basel Miami Beach",
-   "source": "WWD",
-   "url": "https://wwd.com/fashion-news/designer-luxury/boss-art-of-tailoring-art-basel-miami-beach-marco-falcioni-1239474044/",
-   "date": "2026-12-02T05:01:00+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
    "title": "Gap x Diamond Cross Ranch Partner for Fresh Take on Classic Western Style",
    "source": "WWD",
    "url": "https://wwd.com/fashion-news/fashion-scoops/gap-diamond-cross-ranch-western-style-1239466502/",
@@ -99,16 +118,6 @@
    "date": "2026-12-02T05:01:00+00:00",
    "brands": [],
    "topics": []
-  },
-  {
-   "title": "EXCLUSIVE: Gisou Expands Its Gloss Shop Holiday Pop-up in Partnership With Sephora",
-   "source": "WWD",
-   "url": "https://wwd.com/beauty-industry-news/hair/gisou-sephora-holiday-pop-up-1239470608/",
-   "date": "2026-12-02T05:00:00+00:00",
-   "brands": [],
-   "topics": [
-    "collab"
-   ]
   },
   {
    "title": "EXCLUSIVE: Karlie Kloss Joins Saisei as Creative Partner and Investor",
@@ -871,13 +880,13 @@
    "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Fone-ok-rock-fever-live-performance-video-stream-info-000.jpg?w=800&cbr=1&q=90&fit=max"
   },
   {
-   "title": "A Stylish Starter Pack for Flu Season",
+   "title": "The 2027 Pantone Color of the Year Is a Watery, Hopeful Hue",
    "source": "Vogue",
-   "url": "https://www.vogue.com/article/flu-season-starter-pack",
+   "url": "https://www.vogue.com/article/pantone-color-of-the-year-2027-aqua-splash",
    "date": "2026-12-01T11:00:00+00:00",
    "brands": [],
    "topics": [],
-   "img": "https://assets.vogue.com/photos/6b0dbc2269e344e30c1b631d/master/w_480,c_limit/pink-floral-stripe-blockprint-tissue-box-cover-6439321_1439x1800.jpg"
+   "img": "https://assets.vogue.com/photos/6b0dc59dd2187a68c8be0b49/master/w_480,c_limit/Pantone-color-of-the-year-2027-aqua-splash.jpg"
   },
   {
    "title": "When in Rome, Dress Like Claudia Schiffer Did in This 1994 Vogue Editorial",
@@ -887,15 +896,6 @@
    "brands": [],
    "topics": [],
    "img": "https://assets.vogue.com/photos/6b0dffe6c30695c6dd803d9e/master/w_480,c_limit/007L%20Vogue_19941201_0184_012_0330_v.jpg"
-  },
-  {
-   "title": "Pantone’s Color of the Year Is Aqua Splash. What Other Colors Will Dominate 2027?",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/pantones-color-of-the-year-is-aqua-splash-what-other-colors-will-dominate-2027",
-   "date": "2026-12-01T11:00:00+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://assets.vogue.com/photos/6b0dd83807c047274fc1871c/master/w_480,c_limit/PANTONE-COLOR-OF-THE-YEAR-2027-vogue-business-story.jpg"
   },
   {
    "title": "TVR Taps Lotus to Finally Bring the V8 Griffith to Life",
@@ -973,6 +973,17 @@
    "brands": [],
    "topics": [
     "sale"
+   ]
+  },
+  {
+   "title": "하이라이트브랜즈 코닥어패럴, 서울시와 도시브랜드 ‘서울마이소울’ 협업 제품군 출시",
+   "source": "더스탁(The Stock)",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01dFRFQnZOZUx4eGlyVjJvVElEUTAxV0o5eTdFN0JNbENBcTUxcnJUZ2dXeHhuVGI1eFZPX1FUV3IyeXhkMkU1bzJQUzZsNzBHclFSRHBYYW9LYV9VVDhLNjQxTmlBajd2X1E?oc=5",
+   "date": "2026-12-01T04:42:27+00:00",
+   "brands": [],
+   "topics": [
+    "collab",
+    "korea"
    ]
   },
   {
@@ -1121,15 +1132,6 @@
    ]
   },
   {
-   "title": "How Kyiv's Changing Nightlife Inspired Cili Nochi's Approach to Occasionwear",
-   "source": "Fashionista",
-   "url": "https://fashionista.com/2026/11/cili-nochi-anastasia-bobrovska-interview",
-   "date": "2026-11-30T16:00:00+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA4ODgx/anastasia-bobrovska.jpg?profile=rss&x=52&y=16"
-  },
-  {
    "title": "Valentino Expands Harrods Boutique, Launches DeVain Capsule",
    "source": "Wisevoter",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU2M1NjJlZUNKWDdpeW9LMHczUVhxNkhYVjFTekhsZnBSZHM5WFlTX3dlZjVPT2l1RzVLNU9jMDVJcjl6MERNcVhJVjdnbThyTjdTdVB0SWJicGFzUHFOUUEybWxoVkRMVC00eGkzdUNDbzdTdEdqaEFmcDJpVFNENHN4X3dfZHk5cDBUXzlFRFhiUQ?oc=5",
@@ -1201,32 +1203,10 @@
    ]
   },
   {
-   "title": "IP 협업은 흥행 보증 수표",
-   "source": "패션포스트",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWWFNYcEI0U0FHUlNTQnZnTHF4MlZvZjlPLVlGSXpfZGpyVHl0VlFsWm5SbWRsRzVpRnFGdURmNlF6NGlZVHU2Z2pPZVRMLWt2N20tXzdobzdPTEdueFJRNm80X2ZLejBuVV9tLUhWc2tyOXJsZlE?oc=5",
-   "date": "2026-11-30T07:50:17+00:00",
-   "brands": [],
-   "topics": [
-    "collab",
-    "korea"
-   ]
-  },
-  {
    "title": "아페쎄 x 그레고리, 두 번째 '어반 하이킹' 협업으로 완성한 풀 모노크롬 컬렉션",
    "source": "Hypebeast.KR",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rdC1PeHRpX0RtT1NTWE9YeVFqbEFjNHd1ZUozSzljY1dMQmZvdXNiem9HdVZzbWVKQTZ0WmdSTXdZSTlMUndVOTRUSmhQWllRSmNwRmRtem1zNnV1WVotcmZpSnFqbjBXLUlOdkNtUHAwX3dfZHBiZlQ1bEVjdw?oc=5",
    "date": "2026-11-30T06:05:10+00:00",
-   "brands": [],
-   "topics": [
-    "collab",
-    "korea"
-   ]
-  },
-  {
-   "title": "자라, 일본 디자이너 브랜드 ‘컬러’와 협업 컬렉션 출시",
-   "source": "어패럴뉴스",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zVzBsNk8yLTNkel9aX0owMzVSV3hVWURvNTlqcTBaT0dDZjFHRzZjNEFVczZiVGFfekdTTFJ1ZHFkdGFoelpTWkJ1YVZTYkZoVVVWQ3Q3MWsyTFlkeW1LWE1uUTlXOTRtZ1lpTnlhUXhHdzA?oc=5",
-   "date": "2026-11-30T02:50:03+00:00",
    "brands": [],
    "topics": [
     "collab",
@@ -1335,12 +1315,12 @@
    ]
   },
   {
-   "title": "Louis Vuitton and Yayoi Kusama Collaboration: the complete story",
-   "source": "nss magazine",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYlpQQl9VRC1UWklRLUtSV2FkckUtUnNoOC1JclgyaXdCSXBORjFES2xXemdndllmNHBhcVFKaUM0MTN5LVRJN282N1RBNHg1czBkSUVhVHViRWJvZEF4Wl9uLW1Jdkc0OExfMG1jTmFTZ21PTzdGcDMyTzlpWVI2c25BWFRFS3ZlckdJeWlsLWgwM1JIaDhxSlpOa2hfallXM1Bobmd4Zy1Wb0pvQXc?oc=5",
-   "date": "2026-11-28T14:15:33+00:00",
+   "title": "A Historic Collaboration: Dior Sauvage Special Reserve Comes in a Baccarat Flacon of Mouth-Blown Crystal, in a Numbered Edition",
+   "source": "Paris Select Book",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUG5KSURHVHZyT05IUEFHeVFvVENGVlpidzBWVUlVZXRuZXkxUXMtU1VZb092cjhYb0M4LVFuSzlFUTRXc2dTVEJxRTZ4QmF2SjFMTGdFU0tBUUVHRWlPSVhXV0ZGOE9KVEE4SGpMRUhBVWtWU3VLQ2RmeU16Qldfb0VTc0lvSWx5TmFURmNqRDZKbTUwelhlNGFyTTRFakV2WXMxdGFPQmowM3JySUN3OGFoRElHR1UwRDYtX0Y3TjhmWjlUZFVHSXpYMl81N1Iycm9aNkx3QVVoa2lVM3BNS0x5OEpLbFU4Z3pYTUtzelhGZnpWMGRaQnVZM3F0aXlEWEE?oc=5",
+   "date": "2026-11-28T15:33:17+00:00",
    "brands": [
-    "Louis Vuitton"
+    "Dior"
    ],
    "topics": [
     "collab",
@@ -1356,6 +1336,18 @@
    "topics": [
     "collab",
     "korea"
+   ]
+  },
+  {
+   "title": "Keith Haring’s Artwork Now Adorns An Exclusive Louis Vuitton Fragrance Collection",
+   "source": "Maxim",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlRfZ2JFQTVtd1M0bjVaYVVCakl5X05lRy1hNDQ2UWZHRDlpM2lCSGhuc0xES3V2cHFMTmNKQWV0LUlkbU1uUFZLMFFvMF9JMnl3dENVVEY5bE1UbDJNVHg1RFE5MElvanhpWGJTOUdsUmd1NnVJdmxVYUU3cDl2NnBqR3p6WDhyWVp2cDkwZWkzT3IzVzMyVU51SlN0bVNxZi0wY3JVWW1vbzVkOWc?oc=5",
+   "date": "2026-11-27T09:45:00+00:00",
+   "brands": [
+    "Louis Vuitton"
+   ],
+   "topics": [
+    "luxury"
    ]
   },
   {
@@ -1435,6 +1427,17 @@
    ]
   },
   {
+   "title": "란마 1/2 한정 굿즈, 12월 산큐마트에서 재출시… 전 품목 390엔",
+   "source": "www.haveagood-holiday.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa3dib1BQMF85aU5udENkYzd0dzVxeUUwZF9BNDVZM3VncDEtdnEtTzBPLVBvRXA2RDh2SXFRZTdqblZHODZTd1ZpaldEV21YQ1F1TXNNYmo0VTY0WEdfQzg5RVZNYmNEb0NwUHczV1NkN0F1NFdSSUdPOUJpZm1wTFFJX0owdm5OVmZuYTA1Wm9VdnVDS3gwdUlvSURRUQ?oc=5",
+   "date": "2026-11-26T16:26:27+00:00",
+   "brands": [],
+   "topics": [
+    "collab",
+    "korea"
+   ]
+  },
+  {
    "title": "[현장] 서울숲 한복판에 3층 규모 패션 랜드마크…‘무신사 스탠다드’ 상륙",
    "source": "파이낸셜투데이",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MSU4xQ2lQOGE2WTdnQVZFOFg5UEEtdnlJVnlZTms4N1hFWENWblltT182VndLZTVfYVJuOWRxbXJNWjFDQzJ1TTFYSHEwWG9wSTRjeHV5dk1Td3ZqYTJCZUFLOFhjRVNFd2fSAW5BVV95cUxPQTd2cTVreXJNVzhwOHRKWHBzemNDUERlWUFZV0gwZWgybHlPVl93VUMwSDUyNERiUXNDVG9vWm80ZFQwRnZCVW0wa1IxSTUxWi1zMkE2ZFFIRlVRdzB2aWFMMzA5WDNuaTE3SEptdw?oc=5",
@@ -1507,6 +1510,18 @@
    ]
   },
   {
+   "title": "Artycapucines Keith Haring: Louis Vuitton Reveals the 240 Hours of Embroidery That Turn a Canvas into Three-Dimensional Relief",
+   "source": "Paris Select Book",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNLXhSQlVPUFZiN3RiTHpobEZTdFpBZDc1QXZ2d1QxZ1hGZUVRaTdOa05iTFN5STZPRU1Qd2RwWk1BTElsUzJpd3lxbHlUQU45R1JxaWg5ODN2aVN5MFpOdU9aLVZQS2xXbEpjMUFqMld5MVRTcTI0alh0SWVjNno1cTNKQzV1ZXlTY0pvazQyaGVuZFNqcTFPdkNma0dXWVFzbUpvWW1KMV9fSHVyX1prdzVTNGFRUG53SDlrMEFKbF85QlhJS1dDTXZIbU8xQmstVFJYaDRHa2c0UHp0M01kTlMyek1RRTVkMFM2SllkZkxmNVpuWkZ4VWJfWXc3VktBaXc?oc=5",
+   "date": "2026-11-26T06:37:57+00:00",
+   "brands": [
+    "Louis Vuitton"
+   ],
+   "topics": [
+    "luxury"
+   ]
+  },
+  {
    "title": "닥터마틴X슬립낫, 장인정신과 헤비메탈 강렬한 만남",
    "source": "싱글리스트",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jZ2hnNlloQ2l1bmFYYURrdnMyYUpFUXNXNl9OT181OFBDVERlQzIxOVJnSzFVMVNvdWJjRDZCMjNtUHlkRnZnVERhb3h1NTVqa2ZHdndzUmtBTjUwY19qN2RITHdaUQ?oc=5",
@@ -1514,6 +1529,32 @@
    "brands": [],
    "topics": [
     "korea"
+   ]
+  },
+  {
+   "title": "MIU MIU X PETTINAROLI: THE HANDWRITTEN NOTE",
+   "source": "CRASH Magazine",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoaVZPWjUwdEpBOHhqUmIxeXNqWjIzTUlnVlN5ckstaXkyenozbXl4b2tUMmlGakVhMzI3NlRhdFlJRXVCTGw0VFZwYll6b3VJTjRWZGVpYTdLSlE4TVU2ckxZcGhYV21qSnNrOG5lbjBkQQ?oc=5",
+   "date": "2026-11-24T13:26:47+00:00",
+   "brands": [
+    "Miu Miu"
+   ],
+   "topics": [
+    "collab",
+    "luxury"
+   ]
+  },
+  {
+   "title": "F1 x Louis Vuitton | The 2026 Las Vegas Grand Prix",
+   "source": "Flaunt Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82dEo4WTNxeE5ESUZNUG53andNRklxZEJnRXFrdlBjMlYxWDRCRU42MThNQ29hZmxqQmcyanJYLVlMQWg0aTRjWEJERFdMTTZuOUY4ZjZiME5QajVPQkE?oc=5",
+   "date": "2026-11-23T20:37:25+00:00",
+   "brands": [
+    "Louis Vuitton"
+   ],
+   "topics": [
+    "collab",
+    "luxury"
    ]
   },
   {
@@ -1525,6 +1566,19 @@
     "Louis Vuitton"
    ],
    "topics": [
+    "luxury"
+   ]
+  },
+  {
+   "title": "Where Festive Moments Shine: Galaxy Macau Launches Extraordinary Winter Experiences with the Dior Festive Mansion and More",
+   "source": "Riau Green.com",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdmcwM2ZsSHVhUEJ1M0U4YTVWNkxZd1B1cEZ4dVcwTE5leTVmdkV5NHNzNC1iV3RyWFV2TWprVUJTSUVydzcxS01BNkFQQ3hVaFFVWE90ZnU4cjFISEpKS1cybUhBaTZmamVWWktMTkZTOXhxaWpVZno2NzM4aTBJa1Q4dklubkFyV0ZtdHFHekhXSktiN2UyZElrQlQ5eUNJQXZZWUlmdGZHamIzVWJNT2VHS3N2ZnIyVWs5Wmpvb3h1TVh6bVZwczNvV2ZGLW9CekNfUGw3NjkwQWxoYm5OMDIxbFNiU2hERXJlR01DMl9oWng4WlBBclpjYllSeEJSYXVCZkVn?oc=5",
+   "date": "2026-11-23T13:01:00+00:00",
+   "brands": [
+    "Dior"
+   ],
+   "topics": [
+    "collab",
     "luxury"
    ]
   },
@@ -1668,9 +1722,22 @@
    "topics": [
     "luxury"
    ]
+  },
+  {
+   "title": "Louis Vuitton gives fans of gay art icon Keith Haring a new way to collect his work",
+   "source": "attitude.co.uk",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQmYxTjNES0JjM2pEZ0k2TWk3dFdIbmVVdHE0VUhuZTUyb2dyWW1ZdlotZU1RcWEzbkdtczROWFVxY2VpRU1ibElQR20yazBLdVhkckxlZFBROGRoal9hRDY4SW82V1g5aFBYU1hKTVNDSTdRZnBTRl9qWG5MemFJVnhGb2czSWQ5WThz?oc=5",
+   "date": "2026-11-18T08:00:00+00:00",
+   "brands": [
+    "Louis Vuitton"
+   ],
+   "topics": [
+    "luxury"
+   ]
   }
  ],
  "failed": [
-  "Business of Fashion"
+  "Business of Fashion",
+  "LUX: Balenciaga"
  ]
 }
