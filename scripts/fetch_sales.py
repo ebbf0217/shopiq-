@@ -86,6 +86,12 @@ STORE_GENDER = {
     "www.cuyana.com": "W", "www.hommegirls.com": "W", "www.aimeleondore.com": "M",
 }
 
+# display names for stores whose own name is all caps, lower case or abbreviated
+BRAND_NAME = {
+    "denimtears.com": "Denim Tears", "gallerydept.com": "Gallery Dept", "ericemanuel.com": "Eric Emanuel",
+    "hellstar.com": "Hellstar", "kingspider.co": "Sp5der", "noahny.com": "Noah",
+}
+
 MIN_PCT = 20           # sale threshold
 TOP_N = 24             # sale items kept per store
 MAX_PAGES = 8          # catalog pages per store (250 products each)
@@ -241,6 +247,7 @@ def fetch_catalog(domain):
 def scan(domain, cat, new_handle):
     meta = get_json(f"https://{domain}/meta.json") or {}
     brand = (meta.get("name") or domain.replace("www.", "")).split("|")[0].split(" - ")[0].strip()
+    brand = BRAND_NAME.get(domain, brand)
     currency = meta.get("currency", "")
     products = fetch_catalog(domain)
 
