@@ -33,27 +33,59 @@
   </div>
 </nav>
 
-<!-- HOME -->
+<!-- HOME: a store front with ways in by gender, category, style and brand -->
 <main class="page" id="pg-home">
-  <section class="hero">
-    <div>
-      <div class="eyebrow">Fashion price tracker · 38 official stores</div>
-      <h1>Know when it <em>gets cheaper.</em></h1>
-      <p class="lead">Every product in 38 brand stores is checked every 3 hours for price drops, new arrivals and sales. Plus the weekly Supreme and Palace drops and news on luxury collaborations.</p>
+  <section class="h-hero">
+    <a class="h-panel" href="#new?g=W" data-g="W"><div class="h-panel-img" id="h-w"></div>
+      <div class="h-panel-txt"><span>Women</span><b>Shop new in</b></div></a>
+    <a class="h-panel" href="#new?g=M" data-g="M"><div class="h-panel-img" id="h-m"></div>
+      <div class="h-panel-txt"><span>Men</span><b>Shop new in</b></div></a>
+  </section>
+  <div class="h-strip">
+    <span class="live" id="home-sync">Loading…</span>
+    <a href="#drops"><b id="t-drops">–</b> price drops · 7 days</a>
+    <a href="#new"><b id="t-new">–</b> new arrivals</a>
+    <a href="#sale"><b id="t-sale">–</b> items 20%+ off</a>
+    <span id="home-rate"></span>
+  </div>
+
+  <section class="section">
+    <div class="section-h"><h2>Shop by category</h2><a href="#new">All new in</a></div>
+    <div class="h-cats" id="home-cats"></div>
+  </section>
+
+  <section class="section">
+    <div class="section-h"><h2>Just got cheaper</h2><a href="#drops">All price drops</a></div>
+    <div id="home-drops"></div>
+  </section>
+
+  <section class="section">
+    <div class="section-h"><h2>Sale by style</h2><a href="#sale">All sale</a></div>
+    <div class="h-styles" id="home-styles"></div>
+  </section>
+
+
+  <section class="h-feature">
+    <a class="h-mag" href="#weekly" id="home-mag"></a>
+    <div class="h-drops">
+      <div class="section-h"><h2>This week's drops</h2><a href="#releases">Releases</a></div>
+      <div class="h-rel" id="home-rel"></div>
+      <div class="section-h" style="margin-top:1.6rem"><h2>Luxury collabs</h2><a href="#releases">More</a></div>
+      <div class="list" id="home-lux"></div>
     </div>
   </section>
-  <div class="note"><span class="live" id="home-sync">Loading…</span><span id="home-rate"></span></div>
-  <div class="tiles">
-    <a class="tile main" href="#drops"><div class="k">Price drops · 7 days</div><div class="v" id="t-drops">–</div><div class="d" id="t-drops-d">compared with the previous check</div></a>
-    <a class="tile" href="#new"><div class="k">New arrivals</div><div class="v" id="t-new">–</div><div class="d">newest products from each store</div></a>
-    <a class="tile" href="#sale"><div class="k">Items 20%+ off</div><div class="v" id="t-sale">–</div><div class="d" id="t-sale-d">across 38 stores</div></a>
-  </div>
-  <section class="section"><div class="section-h"><h2>Latest price drops</h2><a href="#drops">All drops</a></div><div id="home-drops"></div></section>
-  <section class="section"><div class="section-h"><h2>New in</h2><a href="#new">All brands</a></div><div class="grid" id="home-new"></div></section>
-  <section class="section"><div class="section-h"><h2>Biggest discounts</h2><a href="#sale">Sale</a></div><div class="grid" id="home-sale"></div></section>
-  <section class="section"><div class="section-h"><h2>This week's Supreme and Palace drops</h2><a href="#releases">Releases</a></div><div class="grid" id="home-rel"></div></section>
-  <section class="section"><div class="section-h"><h2>Luxury collabs</h2><a href="#releases">Releases</a></div><div class="list" id="home-lux"></div></section>
-  <section class="section"><div class="section-h"><h2>Collabs and launches in the news</h2><a href="#news">News</a></div><div class="list" id="home-news"></div></section>
+
+
+  <section class="section">
+    <div class="section-h"><h2>Brands A–Z</h2><a href="#sale">Sale by store</a></div>
+    <div class="h-az" id="home-az"></div>
+  </section>
+
+  <a class="h-krw" href="#korea">
+    <span class="m-kicker">Korea cost</span>
+    <b>Will your order pass the $200 duty-free limit?</b>
+    <span>Shipping, duty and VAT in won, store by store →</span>
+  </a>
 </main>
 
 <!-- PRICE DROPS -->

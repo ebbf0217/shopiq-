@@ -204,36 +204,73 @@ function initReleases() {
   renderReleases();
 }
 
-// ---------- home
+// ---------- home: a store front with ways in by gender, category, style and brand
+const STYLES = [['designer', 'Designer'], ['street', 'Street'], ['american', 'American'], ['scandi', 'Scandi'],
+                ['french', 'French'], ['active', 'Active'], ['multi', 'Multi-brand']];
+const allNew = () => (S.arrivals?.brands || []).flatMap(b => b.items.map(i => ({ ...i, brand: b.brand, currency: b.currency })));
+const byGender = (items, g) => items.filter(i => g === 'all' || (i.g || 'U') === g || (i.g || 'U') === 'U');
+const oneEach = (items, key = 'brand') => {   // first item of each brand, then the rest
+  const seen = new Set(), a = [], b = [];
+  items.forEach(i => (seen.has(i[key]) ? b : (seen.add(i[key]), a)).push(i));
+  return [...a, ...b];
+};
 function renderHome() {
   const s = S.sales, d = S.drops, a = S.arrivals;
   if (s) {
-    const total = s.brands.reduce((n, b) => n + b.on_sale, 0);
-    $('t-sale').textContent = total.toLocaleString();
-    $('t-sale-d').textContent = `across ${s.brands.length} stores`;
-    $('home-sale').innerHTML = grid(saleItems().slice(0, 12), 'No sale data.');
-    $('home-sync').textContent = `Last checked ${when(s.fetched_at)} · ${s.brands.reduce((n, b) => n + b.checked, 0).toLocaleString()} products`;
+    $('t-sale').textContent = s.brands.reduce((n, b) => n + b.on_sale, 0).toLocaleString();
+    $('home-sync').textContent = `Checked ${when(s.fetched_at)} · ${s.brands.reduce((n, b) => n + b.checked, 0).toLocaleString()} products in ${s.brands.length} stores`;
+    // sale by style: one tile per store group, pictured with its deepest markdown
+    $('home-styles').innerHTML = STYLES.map(([k, label]) => {
+      const bs = s.brands.filter(b => b.cat === k);
+      if (!bs.length) return '';
+      const top = bs.flatMap(b => b.top).filter(t => t.img).sort((x, y) => y.pct - x.pct)[0];
+      const n = bs.reduce((m, b) => m + b.on_sale, 0);
+      return `<a class="h-style" href="#sale?f=${k}"><div class="h-style-img">${top ? `<img src="${esc(top.img)}" alt="" loading="lazy">` : ''}</div>
+        <div class="h-style-txt"><b>${label}</b><span>${n ? `${n.toLocaleString()} on sale · up to ${Math.max(...bs.map(b => b.max_pct))}% off` : 'No markdowns right now'}</span>
+        <span class="h-style-brands">${bs.map(b => esc(b.brand)).join(', ')}</span></div></a>`;
+    }).join('');
+    // brands A to Z
+    const names = [...new Set(s.brands.map(b => b.brand))].sort((x, y) => x.localeCompare(y, 'en', { sensitivity: 'base' }));
+    const groups = {};
+    names.forEach(n => { const k = /[a-z]/i.test(n[0]) ? n[0].toUpperCase() : '#'; (groups[k] = groups[k] || []).push(n); });
+    $('home-az').innerHTML = Object.keys(groups).sort().map(k => `<div class="h-az-g"><b>${k}</b>${groups[k].map(n =>
+      `<a href="#new?b=${encodeURIComponent(n)}">${esc(n)}</a>`).join('')}</div>`).join('');
   }
   if (d) {
     $('t-drops').textContent = (d.total ?? d.items.length).toLocaleString();
+    const list = oneEach(gc(d.items)).slice(0, 4);
     $('home-drops').innerHTML = d.items.length
-      ? `<div class="grid">${gc(d.items).slice(0, 12).map(card).join('') || '<div class="empty">No drops in this filter.</div>'}</div>`
+      ? `<div class="grid h-four">${list.map(card).join('') || '<div class="empty">No drops in this filter.</div>'}</div>`
       : `<div class="empty"><b>No price drops yet.</b> ${d.products_tracked.toLocaleString()} products are compared every 3 hours; drops show up here first.</div>`;
   }
   if (a) {
-    $('t-new').textContent = a.brands.reduce((n, b) => n + b.items.length, 0).toLocaleString();
-    $('home-new').innerHTML = grid(newMix(12), 'No new arrivals.');
+    const items = allNew();
+    $('t-new').textContent = items.length.toLocaleString();
+    // gender panels: two pictures each, from different stores
+    for (const g of ['W', 'M']) {
+      const pics = oneEach(items.filter(i => i.g === g && i.img)).slice(0, 2);
+      $(g === 'W' ? 'h-w' : 'h-m').innerHTML = pics.map(p => `<img src="${esc(p.img)}" alt="">`).join('');
+    }
+    // categories: picture from a new arrival in that category, counts new + on sale
+    const sale = S.sales ? saleItems() : [];
+    $('home-cats').innerHTML = CATS.map(c => {
+      const inCat = byGender(items, S.g).filter(i => i.c === c);
+      const p = oneEach(inCat.filter(i => i.img))[0];
+      const onSale = byGender(sale, S.g).filter(i => i.c === c).length;
+      return `<a class="h-cat" href="#new?c=${c}"><div class="h-cat-img">${p ? `<img src="${esc(p.img)}" alt="" loading="lazy">` : ''}</div>
+        <b>${c}</b><span>${inCat.length} new${onSale ? ` · ${onSale} on sale` : ''}</span></a>`;
+    }).join('');
   }
-  if (S.news) {
-    $('home-news').innerHTML = newsRows(S.news.articles.filter(x => x.topics.includes('collab')).slice(0, 5));
-    $('home-lux').innerHTML = newsRows(luxNews().slice(0, 5)) || '<div class="empty">No luxury collab headlines right now.</div>';
+  if (S.news) $('home-lux').innerHTML = newsRows(luxNews().slice(0, 4)) || '<div class="empty">No luxury collab headlines right now.</div>';
+  if (S.releases) {   // the two most-voted items of each brand's latest list
+    const out = S.releases.brands.flatMap(b => (b.weeks[0]?.items || []).slice(0, 2).map(i => relCard(b, i)));
+    $('home-rel').innerHTML = out.map(card).join('') || '<div class="empty">No droplists loaded.</div>';
   }
-  if (S.releases) {   // the most-voted items of each brand's latest list, alternating
-    const rows = S.releases.brands.map(b => (b.weeks[0]?.items || []).slice(0, 6).map(i => relCard(b, i)));
-    const out = [];
-    for (let i = 0; i < 6; i++) rows.forEach(r => r[i] && out.push(r[i]));
-    $('home-rel').innerHTML = grid(out.slice(0, 12), 'No droplists loaded.');
-  }
+  const iss = S.wkIdx?.issues?.[0];
+  $('home-mag').innerHTML = iss ? `<div class="h-mag-cover">${iss.cover ? `<img src="${esc(iss.cover)}" alt="" loading="lazy">` : ''}
+      <div class="h-mag-mast">SHOPIQ <em>Weekly</em></div><span class="h-mag-no">No. ${iss.number || 1}</span></div>
+    <div class="h-mag-txt"><span class="m-kicker">The magazine · ${day(iss.date + 'T00:00:00')}</span><b>${esc(iss.headline)}</b><span class="h-mag-cta">Read the issue →</span></div>`
+    : `<div class="h-mag-txt"><span class="m-kicker">The magazine</span><b>SHOPIQ Weekly comes out every Monday.</b></div>`;
 }
 
 // ---------- weekly: one issue laid out like a magazine
@@ -455,15 +492,28 @@ function initDuty() {
 // ---------- routing
 const PAGES = ['home', 'drops', 'new', 'sale', 'releases', 'news', 'weekly', 'korea', 'about'];
 function route() {
-  const id = PAGES.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'home';
+  const [hash, query] = location.hash.slice(1).split('?');
+  const id = PAGES.includes(hash) ? hash : 'home';
   document.querySelectorAll('.page').forEach(p => p.classList.toggle('on', p.id === 'pg-' + id));
   document.querySelectorAll('[data-page]').forEach(a => a.classList.toggle('on', a.dataset.page === id));
   window.scrollTo(0, 0);
+  if (query) applyParams(id, new URLSearchParams(query));
+}
+// links like #new?c=Knitwear, #new?g=W, #new?b=Kith, #sale?f=street set the filters on arrival
+function applyParams(id, q) {
+  if (q.has('g') && ['W', 'M', 'all'].includes(q.get('g'))) { S.g = q.get('g'); store.set('sq_g', S.g); }
+  if (q.has('c')) S.c = CATS.includes(q.get('c')) ? q.get('c') : 'all';
+  if (q.has('b') && id === 'new') S.newF = q.get('b');
+  if (q.has('f') && id === 'sale') S.saleF = q.get('f');
+  if (!S.sales && !S.arrivals) return;   // data not loaded yet: init() renders with these settings
+  if (id === 'new') document.querySelectorAll('#n-filter .chip').forEach(x => x.classList.toggle('on', x.dataset.f === (S.newF || 'all')));
+  if (id === 'sale') document.querySelectorAll('#s-filter .chip').forEach(x => x.classList.toggle('on', x.dataset.f === (S.saleF || 'all')));
+  rerenderPrices();
 }
 
 function rerenderPrices() {
   renderCats();
-  if (S.sales) { renderSale($('s-filter').querySelector('.on')?.dataset.f || 'all'); $('s-items-grid').innerHTML = grid(saleItems().slice(0, 48), 'Nothing on sale in this filter.'); }
+  if (S.sales) { renderSale(S.saleF || $('s-filter').querySelector('.on')?.dataset.f || 'all'); $('s-items-grid').innerHTML = grid(saleItems().slice(0, 48), 'Nothing on sale in this filter.'); }
   if (S.drops) renderDrops(S.dropF || 'all');
   if (S.arrivals) renderNew(S.newF || 'all');
   if (S.issue) showIssue(S.issue);
@@ -518,8 +568,9 @@ async function init() {
     $('s-stores').textContent = S.sales.brands.length;
     $('s-items').textContent = S.sales.brands.reduce((n, b) => n + b.on_sale, 0).toLocaleString();
     $('s-sync').textContent = `Last checked ${when(S.sales.fetched_at)}` + (S.sales.failed.length ? ` · ${S.sales.failed.length} store(s) did not answer` : '');
-    $('s-filter').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; $('s-filter').querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === b)); renderSale(b.dataset.f); };
-    renderSale();
+    $('s-filter').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; $('s-filter').querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === b)); S.saleF = b.dataset.f; renderSale(b.dataset.f); };
+    renderSale(S.saleF || 'all');
+    if (S.saleF) $('s-filter').querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x.dataset.f === S.saleF));
     $('s-items-grid').innerHTML = grid(saleItems().slice(0, 48), 'Nothing on sale in this filter.');
   }
 
@@ -540,8 +591,8 @@ async function init() {
     const brands = S.arrivals.brands.filter(b => b.items.length);
     $('n-brands').textContent = brands.length;
     $('n-sync').textContent = `Last checked ${when(S.arrivals.fetched_at)} · up to ${S.arrivals.per_brand} items per brand`;
-    chips($('n-filter'), [['all', 'All brands'], ...brands.map(b => [b.brand, b.brand])], renderNew);
-    renderNew();
+    chips($('n-filter'), [['all', 'All brands'], ...brands.map(b => [b.brand, b.brand])], renderNew, S.newF || 'all');
+    renderNew(S.newF || 'all');
   }
 
   if (news.status === 'fulfilled') {
@@ -565,6 +616,7 @@ async function init() {
 
   try {
     const idx = await getJSON('data/weekly/index.json');
+    S.wkIdx = idx;
     if (idx.issues.length) {
       initIssues(idx);
     }
