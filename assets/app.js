@@ -5,10 +5,10 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const when = iso => {
   const d = new Date(iso);
-  return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) + ' ' +
-         d.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
+  return d.toLocaleDateString(LOCALE, { month: 'short', day: 'numeric' }) + ' ' +
+         d.toLocaleTimeString(LOCALE, { hour: '2-digit', minute: '2-digit' });
 };
-const day = iso => new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+const day = iso => new Date(iso).toLocaleDateString(LOCALE, { month: 'short', day: 'numeric' });
 const store = {
   get(k) { try { return localStorage.getItem(k); } catch { return null; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch { /* private mode */ } },
@@ -53,7 +53,7 @@ function card(p) {
   const meta = p.detected_at ? `<div class="meta">Dropped ${when(p.detected_at)}</div>` : p.meta ? `<div class="meta">${esc(p.meta)}</div>` : '';
   return `<a class="card" href="${esc(p.url)}" target="_blank" rel="noopener">
     <div class="img">${p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy">` : ''}</div>
-    <div class="body"><div class="brand">${esc(p.brand)}</div><div class="title">${esc(p.title)}</div>
+    <div class="body"><div class="brand no-tr">${esc(p.brand)}</div><div class="title no-tr">${esc(p.title)}</div>
     <div class="price">${price}</div>${meta}</div></a>`;
 }
 const grid = (items, empty) => items.length ? items.map(card).join('') : `<div class="empty">${empty}</div>`;
@@ -68,61 +68,122 @@ function chips(el, values, onPick, current = 'all') {
   };
 }
 
-// ---------- sale
-function saleItems() {
+// ---------- overview step: each tab opens on a summary of every brand, products come one click later
+// tiles: [{name, href, imgs, lines}]
+function brandTiles(tiles, empty) {
+  if (!tiles.length) return `<div class="empty" style="margin-top:1.4rem">${empty}</div>`;
+  return `<div class="bt-grid">${tiles.map(t => `<a class="bt" href="${esc(t.href)}">
+    <div class="bt-imgs">${[0, 1, 2].map(i => `<div>${t.imgs[i] ? `<img src="${esc(t.imgs[i])}" alt="" loading="lazy">` : ''}</div>`).join('')}</div>
+    <div class="bt-name no-tr">${esc(t.name)}</div>${t.lines.filter(Boolean).map(l => `<div class="bt-line">${esc(l)}</div>`).join('')}</a>`).join('')}</div>`;
+}
+// Overview / All / <brand> chips above a page; picking one also cleans the address bar
+function viewChips(el, page, current, allLabel, onPick) {
+  const vals = [['summary', 'Overview'], ['all', allLabel]];
+  if (current !== 'summary' && current !== 'all') vals.push([current, current]);
+  chips(el, vals, f => { history.replaceState(null, '', f === 'summary' ? `#${page}` : `#${page}?b=${encodeURIComponent(f)}`); onPick(f); }, current);
+  el.querySelectorAll('.chip').forEach(b => { if (!['summary', 'all'].includes(b.dataset.f)) b.classList.add('no-tr'); });
+}
+const imgsOf = items => items.filter(i => i.img).slice(0, 3).map(i => i.img);
+
+// ---------- sale: by discount band, grouped by kind of product (not by store)
+const BANDS = [['all', 'All discounts'], ['20', '20–29% off'], ['30', '30–49% off'], ['50', '50% off or more']];
+const inBand = (pct, band) => band === 'all' || (band === '20' ? pct < 30 : band === '30' ? pct >= 30 && pct < 50 : pct >= 50);
+// every sale item, filtered by gender, discount band and (from the home page's style tiles) store style
+function saleAll() {
+  const out = [];
+  (S.sales?.brands || []).forEach(b => {
+    if (S.saleStyle && b.cat !== S.saleStyle) return;
+    b.top.forEach(t => out.push({ ...t, brand: b.brand, currency: b.currency }));
+  });
+  return out.filter(i => (S.g === 'all' || (i.g || 'U') === S.g || (i.g || 'U') === 'U') && inBand(i.pct, S.saleBand || 'all'))
+            .sort((a, b) => b.pct - a.pct);
+}
+function saleItems() {   // used by the home page and the empty Drops page
   const out = [];
   (S.sales?.brands || []).forEach(b => b.top.forEach(t => out.push({ ...t, brand: b.brand, currency: b.currency })));
   return gc(out).sort((a, b) => b.pct - a.pct);
 }
-function renderSale(f = 'all') {
-  const brands = (S.sales.brands || []).filter(b =>
-    f === 'all' ? true : /^\d+$/.test(f) ? b.max_pct >= +f : b.cat === f);
-  $('s-brands').innerHTML = brands.map(b => `
-    <a class="bcard${b.on_sale ? '' : ' zero'}" href="https://${esc(b.domain)}" target="_blank" rel="noopener">
-      <div class="name">${esc(b.brand)}</div>
-      <div class="big">${b.max_pct}<sup>%</sup></div>
-      <div class="sub">${b.on_sale ? `${b.on_sale.toLocaleString()} of ${b.checked.toLocaleString()} items 20%+ off · median ${b.median_pct}%`
-                                    : `No 20%+ markdowns in ${b.checked.toLocaleString()} items`}</div>
-    </a>`).join('') || '<div class="bcard">No stores in this filter.</div>';
+function renderSale() {
+  const v = S.saleB || 'summary';
+  chips($('s-filter'), BANDS, f => { S.saleBand = f; renderSale(); }, S.saleBand || 'all');
+  viewChips($('s-view'), 'sale', v, 'All discounted products', b => { S.saleB = b; renderSale(); });
+  $('s-view').querySelectorAll('.chip').forEach(c => c.classList.remove('no-tr'));
+  const styleName = Object.fromEntries(STYLES)[S.saleStyle];
+  $('s-style').innerHTML = styleName ? `<button class="chip on" id="s-style-x">${esc(styleName)} stores only ✕</button>` : '';
+  if (styleName) $('s-style-x').onclick = () => { S.saleStyle = ''; history.replaceState(null, '', '#sale'); renderSale(); };
+  const items = saleAll();
+  if (v === 'summary') {
+    const groups = [...CATS, 'Other'].map(c => [c, items.filter(i => (i.c || 'Other') === c)]).filter(([, xs]) => xs.length);
+    $('s-body').innerHTML = brandTiles(groups.map(([c, xs]) => ({
+      name: c, href: `#sale?b=${c}`, imgs: imgsOf(xs),
+      lines: [`${xs.length.toLocaleString()} items`, `Up to ${xs[0].pct}% off`],
+    })), 'Nothing on sale in this filter.');
+    $('s-body').querySelectorAll('.bt-name').forEach(n => n.classList.remove('no-tr'));
+    return;
+  }
+  const list = v === 'all' ? items : items.filter(i => (i.c || 'Other') === v);
+  $('s-body').innerHTML = `<div class="section"><div class="section-h"><h2>${esc(v === 'all' ? 'All discounted products' : v)}</h2>
+    <span class="bt-line">${list.length.toLocaleString()} items</span></div>
+    <div class="grid">${grid(list.slice(0, 240), 'Nothing on sale in this filter.')}</div></div>`;
 }
 
 // ---------- price drops (main feature)
-function renderDrops(f = 'all') {
+function renderDrops(f = S.dropF || 'summary') {
   const d = S.drops;
   S.dropF = f;
-  const list = gc(f === 'all' ? d.items : d.items.filter(x => x.brand === f));
-  if (list.length) {
-    $('d-body').innerHTML = `<div class="grid">${list.map(card).join('')}</div>`;
+  viewChips($('d-filter'), 'drops', f, 'All price drops', renderDrops);
+  const all = gc(d.items);
+  if (!d.items.length) {
+    const meanwhile = saleItems().slice(0, 12);
+    $('d-body').innerHTML = `
+      <div class="empty">
+        <b>No price drops in the last 7 days yet.</b><br>
+        ${d.products_tracked.toLocaleString()} products are compared every 3 hours. Price tracking started ${day(d.tracking_since)}, and the last check was ${when(d.fetched_at)}. A drop appears here as soon as any of these products gets 5% cheaper.
+        <div class="small">Drops cluster around big sale events such as Black Friday, end-of-season sales and holiday promotions.</div>
+      </div>
+      ${meanwhile.length ? `<div class="section"><div class="section-h"><h2>Already marked down</h2><a href="#sale">Sale</a></div>
+        <div class="grid">${meanwhile.map(card).join('')}</div></div>` : ''}`;
     return;
   }
-  const meanwhile = saleItems().slice(0, 12);
-  $('d-body').innerHTML = `
-    <div class="empty">
-      <b>No price drops in the last 7 days yet.</b><br>
-      ${d.products_tracked.toLocaleString()} products are compared every 3 hours. Price tracking started ${day(d.tracking_since)},
-      and the last check was ${when(d.fetched_at)}. A drop appears here as soon as any of these products gets 5% cheaper.
-      <div class="small">Drops cluster around big sale events such as Black Friday, end-of-season sales and holiday promotions.</div>
-    </div>
-    ${meanwhile.length ? `<div class="section"><div class="section-h"><h2>Already marked down</h2><a href="#sale">Sale</a></div>
-      <div class="grid">${meanwhile.map(card).join('')}</div></div>` : ''}`;
+  if (f === 'summary') {
+    const by = {};
+    all.forEach(x => (by[x.brand] = by[x.brand] || []).push(x));
+    const tiles = Object.entries(by).sort((a, b) => b[1].length - a[1].length).map(([name, xs]) => ({
+      name, href: `#drops?b=${encodeURIComponent(name)}`, imgs: imgsOf(xs),
+      lines: [`${xs.length} price drops`, `Up to ${Math.max(...xs.map(x => x.pct))}% cheaper`],
+    }));
+    $('d-body').innerHTML = brandTiles(tiles, 'No drops in this filter.');
+    return;
+  }
+  const list = f === 'all' ? all : all.filter(x => x.brand === f);
+  $('d-body').innerHTML = list.length ? `<div class="grid" style="margin-top:1.4rem">${list.map(card).join('')}</div>` : '<div class="empty">No drops in this filter.</div>';
 }
 
 // ---------- new in
-function renderNew(f = 'all') {
+function renderNew(f = S.newF || 'summary') {
   S.newF = f;
+  viewChips($('n-filter'), 'new', f, 'All products', renderNew);
   const withMeta = b => gc(b.items).map(i => ({ ...i, brand: b.brand, currency: b.currency }));
-  const blocks = (S.arrivals.brands || []).filter(b => withMeta(b).length && (f === 'all' || b.brand === f));
+  const blocks = (S.arrivals.brands || []).filter(b => withMeta(b).length && (['summary', 'all'].includes(f) || b.brand === f));
   if (!blocks.length) { $('n-body').innerHTML = '<div class="empty" style="margin-top:1.4rem">Nothing new in this filter right now.</div>'; return; }
+  if (f === 'summary') {
+    const style = Object.fromEntries(STYLES);
+    $('n-body').innerHTML = brandTiles(blocks.map(b => ({
+      name: b.brand, href: `#new?b=${encodeURIComponent(b.brand)}`, imgs: imgsOf(withMeta(b)),
+      lines: [`${withMeta(b).length} new`, style[b.cat] || ''],
+    })), 'Nothing new in this filter right now.');
+    return;
+  }
   if (f !== 'all') {
     const b = blocks[0];
-    $('n-body').innerHTML = b ? `<div class="section"><div class="section-h"><h2>${esc(b.brand)}</h2>
+    $('n-body').innerHTML = `<div class="section"><div class="section-h"><h2 class="no-tr">${esc(b.brand)}</h2>
       <a href="${esc(b.collection)}" target="_blank" rel="noopener">Open on ${esc(b.domain.replace('www.', ''))}</a></div>
-      <div class="grid">${withMeta(b).map(card).join('')}</div></div>` : '';
+      <div class="grid">${withMeta(b).map(card).join('')}</div></div>`;
     return;
   }
   $('n-body').innerHTML = blocks.map(b => `
-    <div class="brand-row"><div class="section-h"><h2>${esc(b.brand)}</h2>
-      <a href="${esc(b.collection)}" target="_blank" rel="noopener">View all</a></div>
+    <div class="brand-row"><div class="section-h"><h2 class="no-tr">${esc(b.brand)}</h2>
+      <a href="#new?b=${encodeURIComponent(b.brand)}">View all</a></div>
       <div class="row">${withMeta(b).map(card).join('')}</div></div>`).join('');
 }
 // a few items from every brand, alternating, so no single store fills the page
@@ -167,6 +228,17 @@ const luxNews = () => (S.news?.articles || []).filter(a => a.topics.includes('lu
 function renderReleases() {
   const all = S.relAll || [];
   if (!all.length) return;
+  relWeekChips();
+  if (S.relBrand === 'summary') {
+    $('r-sync').textContent = S.releases ? `Supreme and Palace lists checked ${when(S.releases.brands.map(b => b.checked || S.releases.fetched_at).sort()[0])}` : '';
+    $('r-src').textContent = '';
+    $('r-body').innerHTML = brandTiles(all.map(b => {
+      const w = b.weeks[0];
+      return { name: b.brand, href: `#releases?b=${encodeURIComponent(b.brand)}`, imgs: imgsOf(w.items),
+               lines: b.street ? [`${w.items.length} newest products`, b.source] : [`${w.season} week ${w.week} · ${relDay(w.date)}`, `${w.items.length} items`] };
+    }), 'Supreme and Palace lists not available right now.');
+    return;
+  }
   const b = all.find(x => x.brand === S.relBrand) || all[0];
   const w = b.weeks[S.relWeek] || b.weeks[0];
   // the check time and source of the brand picked above, not of every list at once
@@ -190,18 +262,23 @@ function initReleases() {
   const r = S.releases;
   S.relAll = [...(r?.brands || []), ...streetLists()];
   if (!S.relAll.length) return;
-  S.relBrand = S.relAll[0].brand; S.relWeek = 0;
-  const weekChips = () => {
-    const b = S.relAll.find(x => x.brand === S.relBrand);
-    if (b.weeks.length < 2) { $('r-week').innerHTML = ''; return; }
-    chips($('r-week'), b.weeks.map((w, k) => [String(k), `${k === 0 ? 'Latest' : 'Previous'} · ${relDay(w.date)}`]),
-      f => { S.relWeek = +f; renderReleases(); }, '0');
-  };
-  chips($('r-brand'), S.relAll.map(b => [b.brand, b.brand]), f => { S.relBrand = f; S.relWeek = 0; weekChips(); renderReleases(); }, S.relBrand);
-  weekChips();
+  S.relBrand = S.relBrand || 'summary'; S.relWeek = 0;
+  chips($('r-brand'), [['summary', 'Overview'], ...S.relAll.map(b => [b.brand, b.brand])], f => {
+    history.replaceState(null, '', f === 'summary' ? '#releases' : `#releases?b=${encodeURIComponent(f)}`);
+    S.relBrand = f; S.relWeek = 0; renderReleases();
+  }, S.relBrand);
+  $('r-brand').querySelectorAll('.chip').forEach(c => { if (c.dataset.f !== 'summary') c.classList.add('no-tr'); });
   $('r-items').textContent = (r?.brands || []).reduce((n, b) => n + (b.weeks[0]?.items.length || 0), 0);
   $('r-street').textContent = S.relAll.filter(b => b.street).length;
   renderReleases();
+}
+
+function relWeekChips() {
+  const b = (S.relAll || []).find(x => x.brand === S.relBrand);
+  document.querySelectorAll('#r-brand .chip').forEach(x => x.classList.toggle('on', x.dataset.f === S.relBrand));
+  if (!b || b.weeks.length < 2) { $('r-week').innerHTML = ''; return; }
+  chips($('r-week'), b.weeks.map((w, k) => [String(k), `${k === 0 ? 'Latest' : 'Previous'} · ${relDay(w.date)}`]),
+    f => { S.relWeek = +f; renderReleases(); }, String(S.relWeek || 0));
 }
 
 // ---------- home: a store front with ways in by gender, category, style and brand
@@ -498,24 +575,34 @@ function route() {
   document.querySelectorAll('[data-page]').forEach(a => a.classList.toggle('on', a.dataset.page === id));
   window.scrollTo(0, 0);
   if (query) applyParams(id, new URLSearchParams(query));
+  else if (S.sales || S.arrivals) {   // a plain tab link opens that tab's overview
+    if (id === 'new') S.newF = 'summary';
+    if (id === 'drops') S.dropF = 'summary';
+    if (id === 'sale') S.saleB = 'summary';
+    if (id === 'releases' && S.relAll) { S.relBrand = 'summary'; renderReleases(); }
+    if (['new', 'drops', 'sale'].includes(id)) rerenderPrices();
+  }
 }
 // links like #new?c=Knitwear, #new?g=W, #new?b=Kith, #sale?f=street set the filters on arrival
 function applyParams(id, q) {
   if (q.has('g') && ['W', 'M', 'all'].includes(q.get('g'))) { S.g = q.get('g'); store.set('sq_g', S.g); }
   if (q.has('c')) S.c = CATS.includes(q.get('c')) ? q.get('c') : 'all';
-  if (q.has('b') && id === 'new') S.newF = q.get('b');
-  if (q.has('f') && id === 'sale') S.saleF = q.get('f');
+  const b = q.get('b');
+  if (b && id === 'new') S.newF = b;
+  if (b && id === 'drops') S.dropF = b;
+  if (b && id === 'sale') S.saleB = b;
+  if (b && id === 'releases') { S.relBrand = b; S.relWeek = 0; }
+  if (q.has('f') && id === 'sale') { S.saleStyle = q.get('f'); S.saleB = 'summary'; }
   if (!S.sales && !S.arrivals) return;   // data not loaded yet: init() renders with these settings
-  if (id === 'new') document.querySelectorAll('#n-filter .chip').forEach(x => x.classList.toggle('on', x.dataset.f === (S.newF || 'all')));
-  if (id === 'sale') document.querySelectorAll('#s-filter .chip').forEach(x => x.classList.toggle('on', x.dataset.f === (S.saleF || 'all')));
+  if (id === 'releases' && S.relAll) renderReleases();
   rerenderPrices();
 }
 
 function rerenderPrices() {
   renderCats();
-  if (S.sales) { renderSale(S.saleF || $('s-filter').querySelector('.on')?.dataset.f || 'all'); $('s-items-grid').innerHTML = grid(saleItems().slice(0, 48), 'Nothing on sale in this filter.'); }
-  if (S.drops) renderDrops(S.dropF || 'all');
-  if (S.arrivals) renderNew(S.newF || 'all');
+  if (S.sales) renderSale();
+  if (S.drops) renderDrops();
+  if (S.arrivals) renderNew();
   if (S.issue) showIssue(S.issue);
   if (S.relAll) renderReleases();
   renderHome();
@@ -568,10 +655,7 @@ async function init() {
     $('s-stores').textContent = S.sales.brands.length;
     $('s-items').textContent = S.sales.brands.reduce((n, b) => n + b.on_sale, 0).toLocaleString();
     $('s-sync').textContent = `Last checked ${when(S.sales.fetched_at)}` + (S.sales.failed.length ? ` · ${S.sales.failed.length} store(s) did not answer` : '');
-    $('s-filter').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; $('s-filter').querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === b)); S.saleF = b.dataset.f; renderSale(b.dataset.f); };
-    renderSale(S.saleF || 'all');
-    if (S.saleF) $('s-filter').querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x.dataset.f === S.saleF));
-    $('s-items-grid').innerHTML = grid(saleItems().slice(0, 48), 'Nothing on sale in this filter.');
+    renderSale();
   }
 
   if (drops.status === 'fulfilled') {
@@ -582,7 +666,6 @@ async function init() {
     $('d-sync').textContent = `Last compared ${when(S.drops.fetched_at)}`;
     $('d-since').textContent = `Tracking since ${day(S.drops.tracking_since)}`;
     const brands = [...new Set(S.drops.items.map(x => x.brand))].sort();
-    if (brands.length > 1) chips($('d-filter'), [['all', 'All'], ...brands.map(b => [b, b])], renderDrops);
     renderDrops();
   }
 
@@ -591,8 +674,7 @@ async function init() {
     const brands = S.arrivals.brands.filter(b => b.items.length);
     $('n-brands').textContent = brands.length;
     $('n-sync').textContent = `Last checked ${when(S.arrivals.fetched_at)} · up to ${S.arrivals.per_brand} items per brand`;
-    chips($('n-filter'), [['all', 'All brands'], ...brands.map(b => [b.brand, b.brand])], renderNew, S.newF || 'all');
-    renderNew(S.newF || 'all');
+    renderNew();
   }
 
   if (news.status === 'fulfilled') {

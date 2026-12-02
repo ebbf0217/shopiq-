@@ -93,7 +93,7 @@ BRAND_NAME = {
 }
 
 MIN_PCT = 20           # sale threshold
-TOP_N = 24             # sale items kept per store
+TOP_N = 60             # sale items kept per store (deepest first)
 MAX_PAGES = 20         # catalog pages per store (250 products each, so up to 5,000)
 NEW_PER_BRAND = 24     # new-arrival items kept per store
 DROP_MIN = 0.05        # price drop: 5%+ below the previous run

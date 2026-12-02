@@ -29,6 +29,12 @@ jobs:
           python scripts/fetch_sales.py || echo "sale collection failed"
           python scripts/fetch_drops.py || echo "droplist collection failed"
           python scripts/fetch_news.py
+      - name: Translate new headlines (Claude)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          pip install --quiet "anthropic>=2.15,<3"
+          python scripts/translate.py || echo "translation failed"
       - name: Commit if changed
         run: |
           git config user.name "shopiq-bot"

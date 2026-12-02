@@ -28,6 +28,7 @@
   </div>
   <div class="nav-r">
     <div class="gsw" id="gsw"><button data-g="W">Women</button><button data-g="M">Men</button></div>
+    <button class="icon-btn" id="lang-btn" title="한국어">KO</button>
     <button class="icon-btn" id="cur-btn" title="Show prices in KRW">$</button>
     <button class="icon-btn" id="theme-btn" title="Dark mode">☾</button>
   </div>
@@ -128,8 +129,8 @@
   <section class="hero">
     <div>
       <div class="eyebrow">Sale · official stores</div>
-      <h1>Every discount. <em>Every brand.</em></h1>
-      <p class="lead">Products whose current price is at least 20% below the store's own original (compare-at) price. Buck Mason does not publish an original price, so its markdowns cannot show here; its price drops still do.</p>
+      <h1>Every discount. <em>By kind of product.</em></h1>
+      <p class="lead">Products at least 20% below the store's own original price, grouped by kind of product. Pick a discount range, then a category. Buck Mason does not publish an original price, so its markdowns cannot show here; its price drops still do.</p>
     </div>
     <div class="stats">
       <div class="stat"><b id="s-stores">–</b><span>Stores</span></div>
@@ -137,20 +138,10 @@
     </div>
   </section>
   <div class="note"><span class="live" id="s-sync">Loading…</span></div>
-  <div class="chips" id="s-filter">
-    <button class="chip on" data-f="all">All</button>
-    <button class="chip" data-f="30">30%+</button>
-    <button class="chip" data-f="50">50%+</button>
-    <button class="chip" data-f="designer">Designer</button>
-    <button class="chip" data-f="american">American</button>
-    <button class="chip" data-f="french">French</button>
-    <button class="chip" data-f="scandi">Scandi</button>
-    <button class="chip" data-f="active">Active</button>
-    <button class="chip" data-f="street">Street</button>
-    <button class="chip" data-f="multi">Multi-brand</button>
-  </div>
-  <div class="brands" id="s-brands"></div>
-  <section class="section"><div class="section-h"><h2>Biggest discounts right now</h2></div><div class="chips cats" style="margin:-.4rem 0 1.4rem"></div><div class="grid" id="s-items-grid"></div></section>
+  <div class="chips" id="s-filter" style="margin-top:.6rem"></div>
+  <div class="chips" id="s-style"></div>
+  <div class="chips" id="s-view"></div>
+  <div id="s-body"></div>
 </main>
 
 <!-- RELEASES -->
@@ -338,6 +329,7 @@
       <li><b>Sale</b>: current price against the store's own compare-at price.</li>
       <li><b>Releases</b>: Supreme and Palace block automated requests to their own stores, so their weekly droplists come from the community sites SupremeCommunity and PalaceCommunity, refreshed twice a week. The 12 US streetwear stores show their newest products from the same 3-hourly check. Luxury collab news is picked from Google News searches: a headline must name a luxury house and a collaboration, capsule or limited edition.</li>
       <li><b>News</b>: headlines from 10 publications' RSS feeds and Google News searches. Only the headline, the link and the address of the picture the feed provides are stored; the picture is shown from the publisher's own server.</li>
+      <li><b>Language</b>: headlines and Weekly stories are translated between English and Korean by Claude when they are collected; menus and labels are translated by hand.</li>
       <li><b>Weekly</b>: every Monday, Claude (Anthropic's model) reads the week's headlines and picks the stories that matter, linking only to the original articles. The numbers come straight from the data.</li>
     </ul>
     <p>Prices are shown in each store's currency. Always check the final price on the store before buying.</p>
@@ -358,6 +350,7 @@
   <a href="#korea" data-page="korea">KRW</a>
 </nav>
 
+<script src="assets/i18n.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>
