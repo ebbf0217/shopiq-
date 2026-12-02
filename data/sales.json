@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T08:56:18+00:00",
+ "fetched_at": "2026-12-02T09:39:31+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -1291,8 +1291,8 @@
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 1469,
-   "on_sale": 736,
+   "checked": 1491,
+   "on_sale": 754,
    "max_pct": 75,
    "median_pct": 31,
    "top": [
@@ -1383,6 +1383,26 @@
      "compare": 38.0,
      "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-lilac-blue",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_05135_b1_s1_a1.jpg?v=1704846606&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "9\" Traction Arena Short - Woodrose",
+     "pct": 41,
+     "price": 58.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/m6138r-9-traction-arena-short-woodrose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6138R_03814_b1_s3_a1_1_m173.jpg?v=1709853560&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Off-Duty Cap - Botanical Green",
+     "pct": 41,
+     "price": 38.0,
+     "compare": 64.0,
+     "url": "https://www.aloyoga.com/products/a0648u-off-duty-cap-botanical-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0648U_05444_b1_s1_a3_1.jpg?v=1715191026&width=400",
      "g": "W",
      "c": "Accessories"
     },
@@ -1557,24 +1577,24 @@
      "c": "Tops"
     },
     {
-     "title": "Sheer Glow Bra - Chestnut",
-     "pct": 41,
-     "price": 26.0,
-     "compare": 44.0,
-     "url": "https://www.aloyoga.com/products/w9760r-sheer-glow-bra-chestnut",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9760R_05300_b1_s1_a4_1_m161.jpg?v=1724775160&width=400",
+     "title": "Airlift Solar Visor - Bright Red",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0684U_06662_b1_s1_a3_e1aecc22-65f5-43dc-802e-9a2c3d2d628e.jpg?v=1764974910&width=400",
      "g": "W",
-     "c": "Tops"
+     "c": "Accessories"
     },
     {
-     "title": "Alosoft Head Start Bra - Athletic Heather Grey",
-     "pct": 41,
-     "price": 40.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9744r-alosoft-head-start-bra-athletic-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9744R_02910_b1_s1_a3_1_m184.jpg?v=1724271114&width=400",
-     "g": "W",
-     "c": "Tops"
+     "title": "Conquer Reform Crewneck Short Sleeve - Clover Green",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-clover-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_06663_b1_s1_a2_m198.jpg?v=1775153832&width=400",
+     "g": "U",
+     "c": "Bottoms"
     },
     {
      "title": "Performance Off-Duty Cap - Bright Red",
@@ -1803,26 +1823,6 @@
      "compare": 78.0,
      "url": "https://www.aloyoga.com/products/w6334r-match-point-short-lunar-grey",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_06461_b1_s1_a1_m125_daf870e2-7cb6-4526-9ba2-8dce4a95faaf.jpg?v=1755203893&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Match Point Tennis Skirt - Burgundy",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6240r-match-point-tennis-skirt-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6240R_06465_b1_s1_a3_m177.jpg?v=1757419467&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Match Point Tennis Skirt - Pink Wild Rose",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6240r-match-point-tennis-skirt-pink-wild-rose",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6240R_06463_b2_s1_a1_m240.jpg?v=1753432336&width=400",
      "g": "W",
      "c": "Bottoms"
     }
@@ -11366,7 +11366,7 @@
    "domain": "www.toteme.com",
    "cat": "scandi",
    "currency": "SEK",
-   "checked": 1944,
+   "checked": 1966,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -11377,7 +11377,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 958,
+   "checked": 957,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
