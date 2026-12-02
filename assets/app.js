@@ -330,6 +330,11 @@ function streetLists() {
   }));
 }
 const luxNews = () => (S.news?.articles || []).filter(a => a.topics.includes('luxury'));
+// luxury collab stories as picture cards; a story without a picture shows its house name instead
+const luxCards = list => list.map(a => `<a class="lx" href="${esc(a.url)}" target="_blank" rel="noopener">
+    <div class="lx-img">${a.img ? `<img src="${esc(a.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span class="no-tr">${esc(a.brands[0] || '')}</span></div>
+    <div class="lx-meta"><span class="no-tr">${esc(a.source)}</span> · ${day(a.date)}</div>
+    <div class="lx-t">${esc(a.title)}</div></a>`).join('');
 function renderReleases() {
   const all = S.relAll || [];
   if (!all.length) return;
@@ -363,7 +368,7 @@ function renderReleases() {
 function renderLux(f = S.luxF || 'all') {
   S.luxF = f;
   const list = luxNews().filter(a => f === 'all' || a.brands.includes(f));
-  $('r-lux-list').innerHTML = newsRows(list) || '<div class="empty">No luxury collab headlines in the last two weeks.</div>';
+  $('r-lux-list').innerHTML = luxCards(list) || '<div class="empty">No luxury collab headlines in the last two weeks.</div>';
 }
 function initReleases() {
   const r = S.releases;
@@ -447,7 +452,7 @@ function renderHome() {
         <b>${c}</b><span>${inCat.length} new${onSale ? ` · ${onSale} on sale` : ''}</span></a>`;
     }).join('');
   }
-  if (S.news) $('home-lux').innerHTML = newsRows(luxNews().slice(0, 4)) || '<div class="empty">No luxury collab headlines right now.</div>';
+  if (S.news) $('home-lux').innerHTML = luxCards(luxNews().slice(0, 4)) || '<div class="empty">No luxury collab headlines right now.</div>';
   if (S.releases || S.arrivals) {   // Supreme and Palace's two most-voted items, then the newest piece of four streetwear brands
     const out = [...(S.releases?.brands || []).flatMap(b => (b.weeks[0]?.items || []).slice(0, 2).map(i => relCard(b, i))),
                  ...streetLists().map(b => b.weeks[0].items.find(i => i.img) && relCard(b, b.weeks[0].items.find(i => i.img))).filter(Boolean).slice(0, 4)];
@@ -523,7 +528,7 @@ async function showIssue(date) {
   $('wk-drops-sec').hidden = !rel.length && !lux.length;
   $('wk-rel').innerHTML = rel.map(r => `<h3 class="m-rel-h"><span class="no-tr">${esc(r.brand)}</span> · ${relDay(r.date)}</h3>
     <div class="m-rel">${r.items.map(i => card({ ...i, brand: r.brand, currency: 'USD', meta: i.votes ? `${i.votes} votes` : '' })).join('')}</div>`).join('');
-  $('wk-lux').innerHTML = newsRows(lux.map(a => ({ ...a, brands: a.brands || [] }))) || '<div class="empty">No luxury collab headlines that week.</div>';
+  $('wk-lux').innerHTML = luxCards(lux.map(a => ({ ...a, brands: a.brands || [] }))) || '<div class="empty">No luxury collab headlines that week.</div>';
 
   $('wk-heads').textContent = w.counts.headlines.toLocaleString();
   $('wk-drops').textContent = w.counts.drops.toLocaleString();
