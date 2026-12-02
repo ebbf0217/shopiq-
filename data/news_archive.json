@@ -2,6 +2,724 @@
  "days": 8,
  "articles": [
   {
+   "title": "Diesel Pre-Fall 2027",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/diesel",
+   "date": "2026-12-02T02:45:23+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Brett Johnson Fall 2027 Menswear",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/fashion-shows/fall-2027-menswear/brett-johnson",
+   "date": "2026-12-02T02:45:23+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Legendary Investor and \"Oracle of Omaha\" Warren Buffett Dies at 96",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/legendary-investor-oracle-of-omaha-warren-buffett-dies-at-96",
+   "date": "2026-12-02T01:47:22+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Chanel's Matthieu Blazy Takes Home Designer of the Year at the 2026 Fashion Awards",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/chanel-matthieu-blazy-designer-of-the-year-2026-fashion-awards",
+   "date": "2026-12-02T01:44:42+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Alexander McQueen Taps Virginia Burlina as Creative Director",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/alexander-mcqueen-taps-virginia-burlina-as-creative-director",
+   "date": "2026-12-02T01:39:46+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "ABC마트, 나이키 협업으로 연말 공략... 커플 스타일링 제안?",
+   "source": "패션비즈",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlQ1cxYnJIQkZmYm5ROW8zWm4zbDRjNy1yR3NVNXo5QXVWQU45dVBZeU5VeHIzUG8xSXh1cUxWRzh5WGM0Q29iaUM1d29tRDFy?oc=5",
+   "date": "2026-12-02T01:35:59+00:00",
+   "brands": [],
+   "topics": [
+    "collab",
+    "korea"
+   ]
+  },
+  {
+   "title": "2026 Was Gabriel Moses’ Biggest Year Ever. It’s Not Over Yet...",
+   "source": "Highsnobiety",
+   "url": "https://www.highsnobiety.com/p/gabriel-moses-trailblazer-2026-award-apple-music-replay/",
+   "date": "2026-12-02T00:34:31+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "WiseTech Global Denies Sale Report: ‘Not in Discussions with Any Party’",
+   "source": "WWD",
+   "url": "https://wwd.com/sourcing-journal/logistics/wisetech-global-denies-sale-report-descartes-goldman-axios-1239474662/",
+   "date": "2026-12-01T23:47:30+00:00",
+   "brands": [],
+   "topics": [
+    "sale"
+   ]
+  },
+  {
+   "title": "Southern California Retailers Weather Storm Amid Holiday Shopping Season",
+   "source": "WWD",
+   "url": "https://wwd.com/fashion-news/fashion-features/southern-california-storm-fashion-retail-store-closures-1239474684/",
+   "date": "2026-12-01T23:05:19+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Y-3 Transforms the Adidas Stan Smith Into a Square-toe Dress Sneaker",
+   "source": "WWD",
+   "url": "https://wwd.com/footwear-news/sneaker-news/adidas-y-3-stan-smith-sq-release-date-1239474683/",
+   "date": "2026-12-01T23:04:52+00:00",
+   "brands": [
+    "Adidas"
+   ],
+   "topics": []
+  },
+  {
+   "title": "패션 비수기에도 3분기 영업익 '쑤욱'…LF, 현금 여력도 '확대'",
+   "source": "청년일보",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqYkM1RkxMblVoUGd1WUhsQjNJcVFkRjM0TjZPV3ppZWN5UVJrT2xBRVBlTnFnczBCU0lOakVsWE1JLXdmZU43M3l6RGlYeUQ5VTdnSmdJTTBpYjJCTFUwWHZZcWdLQmM?oc=5",
+   "date": "2026-12-01T23:00:04+00:00",
+   "brands": [],
+   "topics": [
+    "korea"
+   ]
+  },
+  {
+   "title": "Something Borrowed, Something Blue: The Meaning Behind Kate Middleton’s Latest Tiara Look",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/kate-middleton-tiara-blue-gown-12-01-2026",
+   "date": "2026-12-01T22:51:57+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "[해외 캠페인] 도심부터 빙하까지···호카, 아이슬란드 DNA '하이브리드화'",
+   "source": "캠페인 인사이트",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05X3o4d2RwX1hEUllabk1GR1o4cFFkRVltRjFFellLWGxidnkzVDZId1ZfWW5SbFZHZHVxTkJUZGNFLXQyRHljSWt2enpaaHNRX0ZmSHdtRENTOGZOOVR6NWJQSGZQT0ZadHVOZy1KMEU1a1F3?oc=5",
+   "date": "2026-12-01T22:51:08+00:00",
+   "brands": [],
+   "topics": [
+    "korea"
+   ]
+  },
+  {
+   "title": "Walmart Will Add $48B in Sales This Year: How CEO John Furner Will Keep That Momentum Up",
+   "source": "WWD",
+   "url": "https://wwd.com/business-news/financial/john-furner-walmart-growth-ai-retail-innovation-1239474366/",
+   "date": "2026-12-01T22:32:07+00:00",
+   "brands": [],
+   "topics": [
+    "business"
+   ]
+  },
+  {
+   "title": "People Are Turning To Flintstone Vitamins To Increase Their Ferritin Levels",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/flintstones-multivitamins-iron-ferritin",
+   "date": "2026-12-01T22:30:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Michael Caine’s Harry Palmer Redefined Spy Style",
+   "source": "WWD",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/michael-caines-harry-palmer-redefined-spy-style-archive-1239474388/",
+   "date": "2026-12-01T22:20:47+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Fendi Presents Via by Gustav Craft at Design Miami 2026",
+   "source": "WWD",
+   "url": "https://wwd.com/eye/lifestyle/fendi-via-by-gustav-craft-design-miami-2026-1239474428/",
+   "date": "2026-12-01T21:59:31+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Prada Just Changed Its Name. You Won’t Notice.",
+   "source": "Highsnobiety",
+   "url": "https://www.highsnobiety.com/p/prada-1913-group-new/",
+   "date": "2026-12-01T21:53:27+00:00",
+   "brands": [
+    "Prada"
+   ],
+   "topics": []
+  },
+  {
+   "title": "So Far, A-OK Spending for Holiday 2026",
+   "source": "WWD",
+   "url": "https://wwd.com/business-news/retail/holiday-2026-spending-exceeds-expectations-so-far-1239473097/",
+   "date": "2026-12-01T21:46:12+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "In a Luxury First, Court Holds Richemont Unit Liable for Supplier’s Workers",
+   "source": "WWD",
+   "url": "https://wwd.com/sourcing-journal/sustainability/richemont-montblanc-italy-court-workers-exploitation-1239474387/",
+   "date": "2026-12-01T21:43:22+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Men Will Only Wear Jewelry If It Looks Tough Enough",
+   "source": "Highsnobiety",
+   "url": "https://www.highsnobiety.com/p/lockset-new/",
+   "date": "2026-12-01T21:25:12+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Inside the Making of Celine’s Sold-Out Collaboration of the Year With Reebok",
+   "source": "WWD",
+   "url": "https://wwd.com/footwear-news/shoe-features/celine-reebok-collaboration-of-the-year-award-fnaas-2026-1239474437/",
+   "date": "2026-12-01T21:24:25+00:00",
+   "brands": [],
+   "topics": [
+    "collab"
+   ]
+  },
+  {
+   "title": "EXCLUSIVE: Artemis Patrick Named President and Chief Executive Officer of Sephora Americas",
+   "source": "WWD",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/sephora-artemis-patrick-latin-america-1239473497/",
+   "date": "2026-12-01T21:20:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "What Vogue Editors Bought and Loved This Month",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/what-vogue-editors-purchased",
+   "date": "2026-12-01T20:52:54+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "11 Best PDRN Skincare Products for Your Glowiest Skin Yet",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/best-pdrn-serum",
+   "date": "2026-12-01T20:38:44+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "This Is Not Your Average Pair of Suede Chucks",
+   "source": "Highsnobiety",
+   "url": "https://www.highsnobiety.com/p/haven-x-converse-chuck-70-suede-bungee/",
+   "date": "2026-12-01T20:30:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "The Hypebeast Guide to Miami Art Week 2026",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/hypebeast-guide-miami-art-week-2026-basel",
+   "date": "2026-12-01T20:10:58+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Sir Michael Caine, Beloved British Screen Actor, Has Died at 93",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/slideshow/michael-caine-remembrance",
+   "date": "2026-12-01T20:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "adidas Is Keeping the Cyber Week Party Going",
+   "source": "Highsnobiety",
+   "url": "https://www.highsnobiety.com/p/adidas-cyber-monday-tk/",
+   "date": "2026-12-01T19:45:01+00:00",
+   "brands": [
+    "Adidas"
+   ],
+   "topics": []
+  },
+  {
+   "title": "Shoe Brand Leaders on Their Winning Relationships With Bloomingdale’s",
+   "source": "Footwear News",
+   "url": "https://wwd.com/footwear-news/shoe-features/bloomingdales-shoe-brand-executive-remarks-fnaas-2026-1239473922/",
+   "date": "2026-12-01T19:15:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Kink Has Officially Entered the Interior Design Chat",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/kink-bdsm-trend-interior-design",
+   "date": "2026-12-01T19:12:08+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Kith Gets Its Own Moon Boot Collab for Annual ‘Kithmas’ Launch",
+   "source": "Footwear News",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/kith-moon-boot-icon-low-release-date-kithmas-1239474040/",
+   "date": "2026-12-01T18:59:22+00:00",
+   "brands": [
+    "Kith"
+   ],
+   "topics": [
+    "collab"
+   ]
+  },
+  {
+   "title": "Key Highlights in 2026 by Amer Sports’ Three Brands Helped It Win the Company of the Year Award at the 2026 FNAAs",
+   "source": "Footwear News",
+   "url": "https://wwd.com/footwear-news/shoe-features/amer-sports-company-of-the-year-award-fnaas-2026-1239468604/",
+   "date": "2026-12-01T18:54:26+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Daniella Kallmeyer Designed 4 Custom Looks—Including a Hand-Beaded Gown—For Her Hamptons Wedding to Allison Ross",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/slideshow/daniella-kallmeyer-and-allison-ross-wedding",
+   "date": "2026-12-01T18:01:56+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Christian Louboutin’s Holiday Gift Guide: Luxury Essentials & Standout Statements",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/christian-louboutins-holiday-gift-guide-2026-luxury-essentials",
+   "date": "2026-12-01T18:00:35+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "How Bloomingdale’s Thriving Shoe Business Led to Its FNAA Retailer of the Year Award",
+   "source": "Footwear News",
+   "url": "https://wwd.com/footwear-news/shoe-features/bloomingdales-retailer-of-the-year-award-fnaas-2026-1239473491/",
+   "date": "2026-12-01T18:00:19+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Legendary Oscar-Winning Actor Sir Michael Caine Dies at 93",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/legendary-oscar-winning-actor-sir-michael-caine-dies-at-93",
+   "date": "2026-12-01T17:56:01+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Virginia Burlina is Alexander McQueen's New Creative Director",
+   "source": "Fashionista",
+   "url": "https://fashionista.com/2026/12/virginia-burlina-alexander-mcqueen-creative-director-appointment",
+   "date": "2026-12-01T17:46:06+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "These Are the Reasons Why Amer Sports Is FNAA’s 2026 Company of the Year",
+   "source": "Footwear News",
+   "url": "https://wwd.com/footwear-news/shoe-features/amer-sports-performance-fashion-fnaa-2026-company-year-1239468517/",
+   "date": "2026-12-01T17:45:40+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Cyber Monday raked in sales as shoppers sought out electronics",
+   "source": "Retail Dive",
+   "url": "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
+   "date": "2026-12-01T17:15:00+00:00",
+   "brands": [],
+   "topics": [
+    "sale"
+   ]
+  },
+  {
+   "title": "Hunter Schafer Is Method Dressing for a Movie She’s Not In",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/hunter-schafer-aslan-method-dressing-2026-12-01",
+   "date": "2026-12-01T17:03:10+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Swimwear brand Summersalt shuts down",
+   "source": "Retail Dive",
+   "url": "https://www.retaildive.com/news/dtc-swimwear-brand-summersalt-shuts-down/875998/",
+   "date": "2026-12-01T17:03:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Katseye’s Lara Raj Reveals the Inspiration Behind Her ‘Brown-Girl Baddie Glam’",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/beauty-secrets-lara-raj",
+   "date": "2026-12-01T17:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "5 Vogue Editors Show Us How to Style Balenciaga’s Le City Bag",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/vogue-editors-balenciaga-le-city-25th-anniversary",
+   "date": "2026-12-01T17:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Must Read: Prada Group Renames to 1913 Group, Matthieu Blazy Wins Top Honor at BFC Fashion Awards",
+   "source": "Fashionista",
+   "url": "https://fashionista.com/2026/12/prada-group-renames-to-1913-group",
+   "date": "2026-12-01T17:00:00+00:00",
+   "brands": [
+    "Prada"
+   ],
+   "topics": []
+  },
+  {
+   "title": "CeraVe’s ‘Dune’ campaign has generated 3.5 billion impressions. But can Hollywood sell moisturizer?",
+   "source": "Glossy",
+   "url": "https://www.glossy.co/beauty/cerave-dune-part-three-marketing-campaign-results/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-01T17:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Claudia Schiffer Does Mother-of-the-Debutante Dressing at Le Bal",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/claudia-schiffer-does-mother-of-the-debutante-dressing-at-le-bal-2026-12-1",
+   "date": "2026-12-01T16:50:13+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "McQueen Appoints Virginia Burlina as Creative Director",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/mcqueen-appoints-virginia-burlina-as-creative-director",
+   "date": "2026-12-01T16:45:29+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "The Gotham Awards Offered an Early Look at This Season’s Buzziest Contenders",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/slideshow/the-gotham-awards-2026",
+   "date": "2026-12-01T16:42:15+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "알파 인더스트리와 세실리에 반센, 두 번째 협업 컬렉션 출시",
+   "source": "Hypebae",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSUY3VVNsa1Z5cURaZHoyRnRfa2NyZS0yMjdNZnZjUDh2djJDWkZyT0hidUFnVzFyNThrWXQ0ZHVuT3FHejItdzdCcG8xT2dQSVU5d1RxM0tMWXFwcWEwZERPcHZWU1lPY0FSeWd2bmJaQzBWX0tOTkg4VUZZSmppdVU3QzhRSXdOcWI4T3dzaUNJRnhhRFFOLTRyZExIeEhDZnplN3A3cUxWc25MOXJfQWk4a3FSR1pzUDBOTUJNamV2bHFEWlQyckk2b3JaYms?oc=5",
+   "date": "2026-12-01T16:41:25+00:00",
+   "brands": [],
+   "topics": [
+    "collab",
+    "korea"
+   ]
+  },
+  {
+   "title": "Authentic Brands Group acquires O’Neill IP",
+   "source": "Retail Dive",
+   "url": "https://www.retaildive.com/news/authentic-brands-group-acquires-oneill-ip/875957/",
+   "date": "2026-12-01T16:37:00+00:00",
+   "brands": [],
+   "topics": [
+    "business"
+   ]
+  },
+  {
+   "title": "25 of Zoë Kravitz’s Best Ever Beauty Looks",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/slideshow/zoe-kravitzs-best-ever-beauty-looks-2026",
+   "date": "2026-12-01T16:36:54+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "ACG’s Toughest Hiking Sneaker Is Dressed to Disrupt the Trail",
+   "source": "Highsnobiety",
+   "url": "https://www.highsnobiety.com/p/nike-acg-zegama-trail-gore-tex-hyper-pink/",
+   "date": "2026-12-01T16:36:04+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Inside Erdem’s “Sensitive, Sensorial, and Atmospheric” Exhibition in Doha",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/inside-erdems-sensitive-sensorial-and-atmospheric-exhibition-in-doha",
+   "date": "2026-12-01T16:33:06+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Kate Moss Revives One of Her Iconic Runway Dresses at the 2026 Fashion Awards",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/kate-moss-2026-fashion-awards-mcqueen-gown",
+   "date": "2026-12-01T16:26:45+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Zoë Kravitz Says Tall Uggs Are Back",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/zoe-kravitz-tall-uggs-2026-12-01",
+   "date": "2026-12-01T16:14:38+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Ferragamo Introduces the F-80 Manufacture and Entrelacé Timepieces",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/11/ferragamo-introduces-the-f-80-manufacture-and-entrelace-timepieces",
+   "date": "2026-12-01T16:05:55+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "From ASICS to Nike, the Seven Best Sneakers to Cop This Week",
+   "source": "Highsnobiety",
+   "url": "https://www.highsnobiety.com/p/sneaker-releases-2026-december-week-1/",
+   "date": "2026-12-01T16:04:21+00:00",
+   "brands": [
+    "Nike"
+   ],
+   "topics": []
+  },
+  {
+   "title": "Parsons: Your Launchpad for Fashion Careers",
+   "source": "Fashionista",
+   "url": "https://fashionista.com/2026/12/parsons-your-launchpad-for-fashion-careers-2",
+   "date": "2026-12-01T16:00:00+00:00",
+   "brands": [],
+   "topics": [
+    "collab"
+   ]
+  },
+  {
+   "title": "Skims hires familiar face for first marketing chief as brand scales globally",
+   "source": "Retail Dive",
+   "url": "https://www.retaildive.com/news/skims-hires-first-chief-marketing-officer-j-crew-vet-julia-collier/875980/",
+   "date": "2026-12-01T15:58:00+00:00",
+   "brands": [
+    "SKIMS"
+   ],
+   "topics": []
+  },
+  {
+   "title": "Zendaya and Timothée Chalamet Coordinate In Arrakis-Ready Knitwear",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/zendaya-timothee-chalamet-coordinate-knitwear-dune-part-three-2026-12-01",
+   "date": "2026-12-01T15:53:58+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "The Top Sneaker Boots That Will Get You Through Winter",
+   "source": "Footwear News",
+   "url": "https://wwd.com/footwear-news/sneaker-news/best-sneaker-boots-winter-2026-1239470406/",
+   "date": "2026-12-01T15:49:59+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Are employees retailers’ best brand ambassadors?",
+   "source": "Retail Dive",
+   "url": "https://www.retaildive.com/news/retail-employees-brand-ambassadors-gap-davids-bridal/875535/",
+   "date": "2026-12-01T15:13:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Research & Development Showroom Is Hiring A Wholesale Account Executive & Branding Manager (Remote, U.S. Location Flexible)",
+   "source": "Fashionista",
+   "url": "https://fashionista.com/2026/12/research-development-showroom-is-hiring-a-wholesale-account-executive-branding-manager-remote-u-s-location-flexible",
+   "date": "2026-12-01T15:10:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Baltic's Stepgraph Pebble Lets You Match Your Caseback to Your Dial",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/baltic-stepgraph-pebble-watch-collection-labradorite-lapis-lazuli-red-tiger-eye-bloodstone-dials-release-info",
+   "date": "2026-12-01T15:00:41+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Inside Giulio Cesare Delettrez Fendi and Sara Sbaffi’s Timeless Wedding at the Fendi Family Villa in Rome",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/slideshow/giulio-cesare-delettrez-fendi-and-sara-sbaffi-wedding",
+   "date": "2026-12-01T15:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Brands Briefing: CeraVe’s ‘Dune’ campaign has generated 3.5 billion impressions. But can Hollywood sell moisturizer?",
+   "source": "Modern Retail",
+   "url": "https://www.modernretail.co/marketing/brands-briefing-ceraves-dune-campaign-has-generated-3-5-billion-impressions-but-can-hollywood-sell-moisturizer/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-01T15:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Tommy Hilfiger and Other Founders on What Makes Ronnie Fieg So Successful",
+   "source": "Footwear News",
+   "url": "https://wwd.com/footwear-news/shoe-features/ronnie-fieg-founders-award-fnaas-2026-opinion-1239466509/",
+   "date": "2026-12-01T15:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Hed Mayner’s Deconstructed Reebok NPC Boot and Insignia Sneaker Are Finally Here",
+   "source": "Footwear News",
+   "url": "https://wwd.com/footwear-news/sneaker-news/hed-mayner-reebok-npc-boot-insignia-sneaker-release-date-1239472128/",
+   "date": "2026-12-01T15:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "New Arrivals From HBX: Cav Empt",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-cav-empt-2",
+   "date": "2026-12-01T14:53:20+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Pantone's 2027 Color of the Year Is 'Aqua Splash'",
+   "source": "Fashionista",
+   "url": "https://fashionista.com/2026/12/pantone-2027-color-of-the-year-aqua-splash",
+   "date": "2026-12-01T14:47:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "The Best Parisian Souvenir Is Butter",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/the-best-parisian-souvenir-is-butter",
+   "date": "2026-12-01T14:33:33+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Hublot and Jeff Koons Unveil a $1.2 Million USD High Jewelry MP-14 Origin",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/hublot-mp-14-origin-by-jeff-koons-high-jewelry-sapphire-yellow-gold-44mm-release-info",
+   "date": "2026-12-01T14:00:41+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "The 13 Best Beauty Products Fashionista Editors Tried in November",
+   "source": "Fashionista",
+   "url": "https://fashionista.com/2026/12/fashionista-editors-favorite-beauty-products-november-2026",
+   "date": "2026-12-01T13:30:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Garden of Earthly Delights: The Best New Fine Jewelry",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/garden-of-earthly-delights-fine-jewelry",
+   "date": "2026-12-01T13:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "The Holiday Gifts Beauty Insiders Are Giving This Year",
+   "source": "Fashionista",
+   "url": "https://fashionista.com/2026/12/shop-beauty-experts-gift-guide-2026",
+   "date": "2026-12-01T13:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "A Face Oil for Lymphatic Drainage Is the Secret to Sculpted Skin",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/face-oil-for-lymphatic-drainage",
+   "date": "2026-12-01T12:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Pinterest enhances AI tools in time for the holidays",
+   "source": "Retail Dive",
+   "url": "https://www.retaildive.com/news/pinterest-ai-tools-holidays-wishlists-product-comparison-deals/875655/",
+   "date": "2026-12-01T12:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "On the Podcast: Rosamund Pike on Her Broadway Debut and All-Time Favorite Red Carpet Looks",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/on-the-podcast-rosamund-pike-on-her-broadway-debut-and-all-time-favorite-red-carpet-looks",
+   "date": "2026-12-01T11:30:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "9 Aqua Splash Manicures Inspired by the 2027 Pantone Color of the Year",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/pantones-color-of-the-year-aqua-splash-manicure",
+   "date": "2026-12-01T11:05:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "ONE OK ROCK Takes “Fever” Into the California Desert for a Stripped-Back Live Video",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/one-ok-rock-fever-live-performance-video-stream-info",
+   "date": "2026-12-01T11:00:13+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "When in Rome, Dress Like Claudia Schiffer Did in This 1994 Vogue Editorial",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/when-in-rome-dress-like-claudia-schiffer-did-in-this-1994-vogue-editorial",
+   "date": "2026-12-01T11:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "A Stylish Starter Pack for Flu Season",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/flu-season-starter-pack",
+   "date": "2026-12-01T11:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Pantone’s Color of the Year Is Aqua Splash. What Other Colors Will Dominate 2027?",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/pantones-color-of-the-year-is-aqua-splash-what-other-colors-will-dominate-2027",
+   "date": "2026-12-01T11:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "The 2027 Pantone Color of the Year Is a Watery, Hopeful Hue",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/pantone-color-of-the-year-2027-aqua-splash",
+   "date": "2026-12-01T11:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
    "title": "Stella McCartney Pre-Fall 2027",
    "source": "Vogue",
    "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/stella-mccartney",
@@ -22,6 +740,14 @@
    "source": "Highsnobiety",
    "url": "https://www.highsnobiety.com/p/cncpts-new-balance-204l-pied/",
    "date": "2026-12-01T10:04:34+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "TVR Taps Lotus to Finally Bring the V8 Griffith to Life",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/tvr-griffith-v8-lotus-revival-info",
+   "date": "2026-12-01T10:03:33+00:00",
    "brands": [],
    "topics": []
   },
@@ -68,6 +794,14 @@
    "source": "Vogue",
    "url": "https://www.vogue.com/article/has-ai-pushed-fashion-to-its-humanwashing-era",
    "date": "2026-12-01T10:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Inside HAPPENING: How Oscar Wang Is Building Shanghai’s Next Cultural Landmark for Future Toy Collectibles",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/oscar-wang-happening-shanghai-opening-interview",
+   "date": "2026-12-01T09:45:03+00:00",
    "brands": [],
    "topics": []
   },
@@ -432,6 +1166,14 @@
    "title": "What’s Fueling Dermocosmetics’ Boom?",
    "source": "WWD",
    "url": "https://wwd.com/beauty-industry-news/beauty-features/what-is-fueling-dermocosmetics-boom-1239464347/",
+   "date": "2026-12-01T05:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Instagram Reels and product demos are coming out ahead in creator content",
+   "source": "Glossy",
+   "url": "https://www.glossy.co/beauty/instagram-reels-and-product-demos-are-coming-out-ahead-in-creator-content/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
    "date": "2026-12-01T05:00:00+00:00",
    "brands": [],
    "topics": []
@@ -1505,6 +2247,19 @@
    ]
   },
   {
+   "title": "자라(ZARA), 영국 키즈 브랜드 ‘카라멜(Caramel)’과 협업 컬렉션 공개",
+   "source": "패션포스트",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tbV9zRGVFS3pXeEwtOTJfam9GNkZuZi15N2FPZmVqVmhfbC13bkVZWVVaQk5TcjJ4Zm9VNzduRTcwN21uMkItblRyQ0ctY2h6U3NVdGRsZGtFVVVOalkyQzVzTGdpR2ljSGl3bjhWcEJZdmxVZVBteEx3?oc=5",
+   "date": "2026-11-30T07:55:12+00:00",
+   "brands": [
+    "Zara"
+   ],
+   "topics": [
+    "collab",
+    "korea"
+   ]
+  },
+  {
    "title": "atmos x Merrell Camouflage the Moab 3 Synthetic GTX in \"Foxtail Camo\"",
    "source": "Hypebeast",
    "url": "https://hypebeast.com/2026/11/atmos-merrell-moab-3-synthetic-gore-tex-foxtail-camo-collaboration-release-info",
@@ -1871,6 +2626,17 @@
    "date": "2026-11-29T18:21:14+00:00",
    "brands": [],
    "topics": [
+    "korea"
+   ]
+  },
+  {
+   "title": "헬로선라이즈, 푸마와 두번째 협업 컬렉션 공개",
+   "source": "패션포스트",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsZmk2dEU5ZU5SUmtFcDBjS2lsVnQ1YndGdm1jdVlYbjhsSkVpMUNCQkZTTGZ5VkEwTkw5eno2OV9sRkNVVTVCcVRVN0E2SDROSmgtZW9uNEx2eW81Y2liMjV4NFRZTUI3OG02dkM4TUE5YTUzSm9ZSkNB?oc=5",
+   "date": "2026-11-29T18:11:03+00:00",
+   "brands": [],
+   "topics": [
+    "collab",
     "korea"
    ]
   },
@@ -3395,6 +4161,17 @@
    ]
   },
   {
+   "title": "코닥어패럴, 서울시가 패션으로! 서울시와 협업 ‘Seoul, My soul’ 컬렉션 출시",
+   "source": "패션엔",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01aEx2VjZVdmFVUE95cTZGYXlSRXYyR2RCR1FSQVF3eGJPMF9aR21CazVDVWhlcDB3WXR0bUU4cXF1U0dWTmNaT05SLVRFSDcyNjlzUi1VMmNDTzVSWm5QbDdEZUZweXZ1eGVpU2FaWmNmUlB5aDVZ?oc=5",
+   "date": "2026-11-27T00:58:43+00:00",
+   "brands": [],
+   "topics": [
+    "collab",
+    "korea"
+   ]
+  },
+  {
    "title": "팀버랜드 에메 레온 도르 협업 컬렉션 11월 28일 발매, 위트·블랙 2종",
    "source": "PAP Magazine",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQalpqVjl6eTRZa3Z0c0N5UTJTeEtvbU53OUlDZWhLbzcwMnZLNFhOU1I4NTF3T0xPRkUzUkJ1SGxzYXluSTBMX2o3b2pnelpUY0hOZXZ0eFVNU01TR0RuMFl1SjA5REJndHFQaXdoRG01bUZhWERJdEEyQy1ZbkNZamJZcld0NU1kREJoVFJzNlo?oc=5",
@@ -3424,19 +4201,6 @@
    "brands": [],
    "topics": [
     "sale"
-   ]
-  },
-  {
-   "title": "자라(ZARA), 영국 키즈 브랜드 ‘카라멜(Caramel)’과 협업 컬렉션 공개",
-   "source": "패션포스트",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tbV9zRGVFS3pXeEwtOTJfam9GNkZuZi15N2FPZmVqVmhfbC13bkVZWVVaQk5TcjJ4Zm9VNzduRTcwN21uMkItblRyQ0ctY2h6U3NVdGRsZGtFVVVOalkyQzVzTGdpR2ljSGl3bjhWcEJZdmxVZVBteEx3?oc=5",
-   "date": "2026-11-26T19:19:55+00:00",
-   "brands": [
-    "Zara"
-   ],
-   "topics": [
-    "collab",
-    "korea"
    ]
   },
   {
@@ -5829,596 +6593,6 @@
    "source": "Hypebeast",
    "url": "https://hypebeast.com/2026/11/kfc-spain-offers-fried-chicken-gta-6-replacement-disc",
    "date": "2026-11-24T03:05:26+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "The Best Boots Under $500—From Everyday Classics to Seasonal Statements",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/best-boots-under-500",
-   "date": "2026-11-24T02:23:51+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "A24's Elizabeth Holmes 'You Can See Everything' Documentary Crosses the $100 Million USD Mark",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/11/a24-elizabeth-holmes-you-can-see-everything-documentary-crosses-100-million-usd-mark-global-box-office",
-   "date": "2026-11-24T02:18:59+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "CASIO G-SHOCK and HIDDEN Unite for the Limited-Edition 2110HDN-8A",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/11/casio-g-shock-hidden-ny-limited-edition-2110hdn-8a-release-info",
-   "date": "2026-11-24T02:01:18+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Hailee Steinfeld Officially Confirms Her Return as Kate Bishop in 'Avengers: Doomsday'",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/11/hailee-steinfeld-officially-confirms-her-return-kate-bishop-avengers-doomsday-news",
-   "date": "2026-11-24T01:31:07+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Nvidia Reinstates Jensen Huang as CEO",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/11/nvidia-reinstates-jensen-huang-as-ceo-announcement",
-   "date": "2026-11-24T01:09:04+00:00",
-   "brands": [],
-   "topics": [
-    "business"
-   ]
-  },
-  {
-   "title": "A Visit to the Heart of Accra’s Thriving Art Scene",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/accra-cultural-week-2026-dispatch",
-   "date": "2026-11-24T01:00:00+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "New Arrivals From HBX: ANACHRONORM",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/11/new-arrivals-from-hbx-anachronorm",
-   "date": "2026-11-24T00:38:20+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Playa Society’s *Other* Nike Hoops Sneaker Is Even Sweeter",
-   "source": "Highsnobiety",
-   "url": "https://www.highsnobiety.com/p/playa-society-nike-atwo-dark-russet/",
-   "date": "2026-11-23T23:47:56+00:00",
-   "brands": [
-    "Nike"
-   ],
-   "topics": []
-  },
-  {
-   "title": "Nike’s Slim Suede Sneaker Proves It's the Sibling With Good Taste",
-   "source": "Highsnobiety",
-   "url": "https://www.highsnobiety.com/p/nike-sprint-sister-flax/",
-   "date": "2026-11-23T23:46:15+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "This Ain’t Your Normal Nike Sneaker-Boot — It’s Better",
-   "source": "Highsnobiety",
-   "url": "https://www.highsnobiety.com/p/nike-air-max-goadome-low-foam-black/",
-   "date": "2026-11-23T23:38:54+00:00",
-   "brands": [
-    "Nike"
-   ],
-   "topics": []
-  },
-  {
-   "title": "All the Best Shoes Look Like Your Grandma’s Couch",
-   "source": "Highsnobiety",
-   "url": "https://www.highsnobiety.com/p/clarks-kith-grandma-shoes/",
-   "date": "2026-11-23T22:37:03+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Nike’s Mind-Altering Slip-on Veers Into New Territory With Leopard Print",
-   "source": "Footwear News",
-   "url": "https://wwd.com/footwear-news/sneaker-news/nike-mind-001-safari-ix5079-001-release-date-1239463171/",
-   "date": "2026-11-23T22:23:12+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Experts on How to Brighten Under Eyes",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/how-to-brighten-lift-under-eyes",
-   "date": "2026-11-23T22:13:18+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Anthony Boyle and Julia Garner Reunited at the Paris Theater as The Altruists Hits Netflix",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/slideshow/anthony-boyle-julia-garner-the-paris-theatre-the-altruists-netflix",
-   "date": "2026-11-23T22:09:40+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Justin Jefferson’s Latest Tunnel-Walk Fit Is an Homage to Mexican Fashion",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/slideshow/justin-jefferson-patricio-campillo-game-day-outfit",
-   "date": "2026-11-23T22:05:16+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "74 Thoughts I Had While Watching Clashing ‘Through the Snow’",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/74-thoughts-i-had-while-watching-clashing-through-the-snow",
-   "date": "2026-11-23T21:50:21+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Ugg Opens Third London Store in Covent Garden",
-   "source": "Footwear News",
-   "url": "https://wwd.com/footwear-news/shoe-industry-news/ugg-covent-garden-london-store-details-1239463219/",
-   "date": "2026-11-23T21:44:47+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "10+ Winter Looks to Re-create From Fashion’s Beloved Style Icons",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/style-icons-winter-outfit-ideas",
-   "date": "2026-11-23T21:31:56+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Rihanna and A$AP Rocky Are in Physical and Sartorial Lockstep",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/rihanna-asap-rocky-outfit-formula-2026-11-23",
-   "date": "2026-11-23T21:29:14+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "What Went Down at CYBEX’s Platinum S-Line Launch With Nico Rosberg",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/11/what-went-down-at-cybexs-platinum-s-line-launch-with-nico-rosberg",
-   "date": "2026-11-23T21:24:45+00:00",
-   "brands": [],
-   "topics": [
-    "collab"
-   ]
-  },
-  {
-   "title": "The Menswear Store That Only Wants to Sell You a Good Time",
-   "source": "Highsnobiety",
-   "url": "https://www.highsnobiety.com/p/million-goods-store-interview/",
-   "date": "2026-11-23T21:20:37+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Inside the Season’s Best Friendsgiving Parties",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/friendsgiving-parties-november-2026",
-   "date": "2026-11-23T21:04:47+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Black Friday, Cyber Monday shopping projected to slip",
-   "source": "Retail Dive",
-   "url": "https://www.retaildive.com/news/black-friday-cyber-monday-shopping-projected-to-slip/875473/",
-   "date": "2026-11-23T20:39:00+00:00",
-   "brands": [],
-   "topics": [
-    "sale"
-   ]
-  },
-  {
-   "title": "The Best Sunscreens for Mature Skin Are Your First Line of Defense Against Aging",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/sunscreens-for-mature-skin",
-   "date": "2026-11-23T20:34:19+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Shoe Show Inc.’s Holiday Campaign Leans Into Emotional Storytelling",
-   "source": "Footwear News",
-   "url": "https://wwd.com/footwear-news/shoe-industry-news/shoe-show-inc-campaign-platform-emotional-storytelling-1239428628/",
-   "date": "2026-11-23T20:26:53+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Everything That Went Down During Hypebeast LATAM's 2026 Latin GRAMMY Week Activations",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/11/hypebeast-latam-2026-latin-grammy-week-activations-info",
-   "date": "2026-11-23T20:07:51+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Foot Locker Is a Focus for Analysts When Dick’s Reports Q3 Results on Tuesday",
-   "source": "Footwear News",
-   "url": "https://wwd.com/footwear-news/shoe-industry-news/dicks-q3-report-wall-street-foot-locker-nike-jordan-brand-1239462436/",
-   "date": "2026-11-23T20:01:02+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "A Ma Maniére Just Released Its Six Nike Air Force 1s — but You Can’t Buy Them Online",
-   "source": "Footwear News",
-   "url": "https://wwd.com/footwear-news/sneaker-news/a-ma-maniere-nike-air-force-1-never-launching-release-info-1239462658/",
-   "date": "2026-11-23T19:54:55+00:00",
-   "brands": [
-    "Nike"
-   ],
-   "topics": []
-  },
-  {
-   "title": "Will Gen Z Finally Come Around to a Millennial Footwear Staple?",
-   "source": "Footwear News",
-   "url": "https://wwd.com/footwear-news/shoe-trends/socks-heels-sneakers-footwear-trend-millennials-gen-z-1239412512/",
-   "date": "2026-11-23T19:51:45+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Gwyneth Paltrow Gave Us Two Holiday Outfits for the Price of One",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/gwyneth-paltrow-two-holiday-outfits-2026-11-23",
-   "date": "2026-11-23T19:43:03+00:00",
-   "brands": [],
-   "topics": [
-    "sale"
-   ]
-  },
-  {
-   "title": "Miley Cyrus and Maxx Morando Are Married! See All the Photos Here",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/miley-cyrus-and-maxx-morando-are-married",
-   "date": "2026-11-23T19:34:53+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "AISTE HONG Is Hiring Social Media & Digital Content Producer In New York, NY",
-   "source": "Fashionista",
-   "url": "https://fashionista.com/2026/11/aiste-hong-is-hiring-social-media-digital-content-producer-in-new-york-ny",
-   "date": "2026-11-23T19:33:56+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "The Best Golf Clothes Don’t Look Like Golf Clothes",
-   "source": "Highsnobiety",
-   "url": "https://www.highsnobiety.com/p/pierre-golf-brand/",
-   "date": "2026-11-23T19:33:02+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "How Amazon is becoming a discovery platform for beauty and wellness brands",
-   "source": "Glossy",
-   "url": "https://www.glossy.co/sponsored/how-amazon-is-becoming-a-discovery-platform-for-beauty-and-wellness-brands/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-11-23T19:20:29+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Who Is Miley Cyrus’s New Husband, Maxx Morando?",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/who-is-miley-cyrus-boyfriend-2025-oscars",
-   "date": "2026-11-23T19:00:00+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Author Josh Silver’s Brooch Game? It’s Strong",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/author-josh-silver-celine-national-book-awards",
-   "date": "2026-11-23T18:36:25+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Shop the Best Hoop Earrings—No Jewelry Box Is Complete Without a Pair",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/best-everyday-hoop-earrings",
-   "date": "2026-11-23T18:18:11+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "The Best Bridal Shops in NYC to Find Your Dream Wedding Dress",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/the-best-bridal-shops-in-nyc",
-   "date": "2026-11-23T18:03:40+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Adidas Scores Partial Legal Victory, But Liable for $1.23 Million on a Racial Claim by a Former Manager",
-   "source": "Footwear News",
-   "url": "https://wwd.com/footwear-news/shoe-industry-news/adidas-racial-discrimination-former-manager-lawsuit-jury-1239427974/",
-   "date": "2026-11-23T17:52:45+00:00",
-   "brands": [
-    "Adidas"
-   ],
-   "topics": []
-  },
-  {
-   "title": "Solefly’s Aqua-tinged Air Jordan 5 Is Dropping in Just Over a Week",
-   "source": "Footwear News",
-   "url": "https://wwd.com/footwear-news/sneaker-news/solfly-air-jordan-5-release-date-december-iu0734-001-1239462301/",
-   "date": "2026-11-23T17:08:59+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "How Dibs Beauty uses heat maps to optimize its Ulta Beauty presence",
-   "source": "Modern Retail",
-   "url": "https://www.modernretail.co/operations/how-dibs-beauty-uses-heat-maps-to-optimize-its-ulta-beauty-presence/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-11-23T17:05:05+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Must Read: Ssense Responds to Accusations of Using AI-Generated Photos, Italian Jeweler Paolo Bulgari Dies",
-   "source": "Fashionista",
-   "url": "https://fashionista.com/2026/11/ssense-ai-photos-accusations-response",
-   "date": "2026-11-23T17:00:00+00:00",
-   "brands": [
-    "SSENSE"
-   ],
-   "topics": []
-  },
-  {
-   "title": "Connor Storrie Mixes a “Mezcal Mandy”—and Addresses His Controversial Buzzcut—for Vogue’s Now Serving",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/now-serving-connor-storrie",
-   "date": "2026-11-23T17:00:00+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Katy Perry and Justin Trudeau Have Very Different Approaches to Travel Style",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/katy-perry-justin-trudeau-couple-travel-style",
-   "date": "2026-11-23T16:55:28+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "27 Luxurious (and Truly Over-the-Top) Beauty and Wellness Gifts",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/wellness-beauty-luxurious-gift-guide-2026",
-   "date": "2026-11-23T16:43:47+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Majority of states now battling Dollar General over pricing practices",
-   "source": "Retail Dive",
-   "url": "https://www.retaildive.com/news/dollar-general-battles-states-ftc-pricing-practices/875454/",
-   "date": "2026-11-23T16:42:00+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Chain-Strap Bags Are Back in the Spotlight—The Best to Invest In",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/slideshow/best-chain-handbags",
-   "date": "2026-11-23T16:34:45+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Amazon enlists customers in fight against NYC delivery worker bill",
-   "source": "Retail Dive",
-   "url": "https://www.retaildive.com/news/amazon-enlists-customers-in-fight-against-nyc-delivery-protection-act/875451/",
-   "date": "2026-11-23T16:33:00+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "People Have Been Lacing Up These Kris Van Assche Sneakers Since 2009",
-   "source": "Footwear News",
-   "url": "https://wwd.com/footwear-news/sneaker-news/kris-van-assche-sneaker-multi-lace-comeback-1239462014/",
-   "date": "2026-11-23T16:11:46+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "All That Glitters: Jewelry Highlights from Vogue’s Best Dressed List",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/jewelry-highlights-from-the-vogue-2026-best-dressed-list",
-   "date": "2026-11-23T16:00:00+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Meet the 2026 Next Gen Style Stars",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/2026-best-dressed-next-gen-style-stars",
-   "date": "2026-11-23T16:00:00+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "2026 Was the Year of the Fashion Bride",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/2026-was-the-year-of-the-fashion-bride",
-   "date": "2026-11-23T16:00:00+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Vogue’s Best Dressed People of 2026",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/best-dressed-2026",
-   "date": "2026-11-23T16:00:00+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Meet the Stylists Who Shaped Vogue’s Best-Dressed List",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/meet-the-stylists-who-shaped-vogue-2026-best-dressed-list",
-   "date": "2026-11-23T16:00:00+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Backcountry acquires winter sports retailer Christy Sports",
-   "source": "Retail Dive",
-   "url": "https://www.retaildive.com/news/backcountry-acquires-christy-sports-ski-retailer/875323/",
-   "date": "2026-11-23T15:44:00+00:00",
-   "brands": [],
-   "topics": [
-    "business"
-   ]
-  },
-  {
-   "title": "David’s Bridal tests dress rental",
-   "source": "Retail Dive",
-   "url": "https://www.retaildive.com/news/davids-bridal-tests-dress-rental-something-borrowed/875262/",
-   "date": "2026-11-23T15:37:00+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Introducing HypeAwards: The People, Products, and Brands That Defined 2026",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/11/introducing-hypeawards-the-people-products-and-brands-that-defined-2026",
-   "date": "2026-11-23T15:05:30+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "How Home Depot built the missing logistics piece for its Pro business",
-   "source": "Retail Dive",
-   "url": "https://www.retaildive.com/news/home-depot-logistics-pro-business/875396/",
-   "date": "2026-11-23T15:03:00+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Shop Skin1004's Black Friday and Cyber Monday Bundle Deals",
-   "source": "Fashionista",
-   "url": "https://fashionista.com/2026/11/skin1004-black-friday-cyber-monday-skin-care-sales",
-   "date": "2026-11-23T15:00:00+00:00",
-   "brands": [],
-   "topics": [
-    "sale"
-   ]
-  },
-  {
-   "title": "AI Tools Help Brands Curb Black Friday Deals, From Clothes to Skincare",
-   "source": "Business of Fashion",
-   "url": "https://www.businessoffashion.com/news/retail/ai-tools-help-brands-curb-black-friday-deals-from-clothes-to-skincare/",
-   "date": "2026-11-23T14:19:22+00:00",
-   "brands": [],
-   "topics": [
-    "sale"
-   ]
-  },
-  {
-   "title": "Next Supplier Hit by Cyberattack",
-   "source": "Business of Fashion",
-   "url": "https://www.businessoffashion.com/news/retail/next-supplier-hit-by-cyberattack/",
-   "date": "2026-11-23T13:34:13+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "TOMORROW X TOGETHER Find Upheaval Worth Running Toward on 'PERFECT STORM'",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/11/tomorrow-x-together-perfect-storm-new-mini-album-interview",
-   "date": "2026-11-23T13:30:27+00:00",
-   "brands": [],
-   "topics": [
-    "collab"
-   ]
-  },
-  {
-   "title": "American Airlines and Alpha Industries Reimagine the MA-1 Flight Jacket for Airline’s 100th Anniversary",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/11/american-airlines-alpha-industries-ma-1-release",
-   "date": "2026-11-23T13:00:33+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Luckyscent Appoints Bernard Zion as CEO",
-   "source": "Business of Fashion",
-   "url": "https://www.businessoffashion.com/news/fragrance/luckyscent-appoints-bernard-zion-as-ceo/",
-   "date": "2026-11-23T13:00:00+00:00",
-   "brands": [],
-   "topics": [
-    "business"
-   ]
-  },
-  {
-   "title": "$200 Goes a Long Way When You Skip the Boring Gifts",
-   "source": "Highsnobiety",
-   "url": "https://www.highsnobiety.com/p/gifts-under-200/",
-   "date": "2026-11-23T12:37:32+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Palace Skateboards Unveils Holiday 2026 Lookbook",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/11/palace-skateboards-holiday-2026-lookbook",
-   "date": "2026-11-23T12:30:45+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Supreme and The North Face Unveil Fall 2026 Bones Collection",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/11/supreme-the-north-face-fall-2026-bones-collection-release-info",
-   "date": "2026-11-23T11:30:06+00:00",
-   "brands": [
-    "Supreme"
-   ],
-   "topics": []
-  },
-  {
-   "title": "Inside Mike Ashley’s Harvey Nichols Makeover",
-   "source": "Business of Fashion",
-   "url": "https://www.businessoffashion.com/news/retail/mike-ashleys-harvey-nichols-makeover/",
-   "date": "2026-11-23T11:26:14+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "How the Wellness Industry Is Exploiting Menopause",
-   "source": "Business of Fashion",
-   "url": "https://www.businessoffashion.com/articles/beauty/wellness-industry-menopause-mushroom-supplements/",
-   "date": "2026-11-23T11:12:12+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "SR_A Unveils New GRIND Editorial Collection",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/11/sra-grind-editorial-collection-release",
-   "date": "2026-11-23T11:06:02+00:00",
    "brands": [],
    "topics": []
   }

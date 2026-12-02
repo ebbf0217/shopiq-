@@ -1,7 +1,259 @@
 {
- "fetched_at": "2026-12-01T10:13:48+00:00",
+ "fetched_at": "2026-12-02T02:43:37+00:00",
  "min_pct": 20,
  "brands": [
+  {
+   "brand": "Everlane",
+   "domain": "www.everlane.com",
+   "cat": "american",
+   "currency": "USD",
+   "checked": 2000,
+   "on_sale": 1849,
+   "max_pct": 80,
+   "median_pct": 60,
+   "top": [
+    {
+     "title": "The ’90s Cheeky® Jean | Deep Atlantic | 26.5\" Inseam",
+     "pct": 80,
+     "price": 26.0,
+     "compare": 128.0,
+     "url": "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-ankle-deep-atlantic",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/ec4e9ff8_80c0.jpg?v=1753411486&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "The Way-High® Skinny Jean | Mid Blue | 26 3/4\" Inseam",
+     "pct": 80,
+     "price": 18.0,
+     "compare": 88.0,
+     "url": "https://www.everlane.com/products/womens-mcj-way-high-skinny-jean-ankle-authentic-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/bb0ebfba_e3db.jpg?v=1753411440&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Ultrasoft Polo Sweater | Heather Mid Charcoal",
+     "pct": 80,
+     "price": 30.0,
+     "compare": 148.0,
+     "url": "https://www.everlane.com/products/mens-ultrasoft-polo-sweater-heather-mid-charcoal",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/7ee2053a_3e3c.jpg?v=1765994406&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "The ’90s Cheeky® Jean | Deep Atlantic | 30.5\" Inseam",
+     "pct": 80,
+     "price": 26.0,
+     "compare": 128.0,
+     "url": "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-tall-deep-atlantic",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/ec4e9ff8_dbe6.jpg?v=1753411539&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "The Way-High® Skinny Jean | Mid Blue | 28 3/4\" Inseam",
+     "pct": 80,
+     "price": 18.0,
+     "compare": 88.0,
+     "url": "https://www.everlane.com/products/womens-mcj-way-high-skinny-jean-authentic-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/bb0ebfba_e36f.jpg?v=1753411404&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "The ’90s Cheeky® Jean | Vintage Sunbleached Blue | 28.5\" Inseam",
+     "pct": 80,
+     "price": 26.0,
+     "compare": 128.0,
+     "url": "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-vintage-sbblue",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/83c168e4_db01.jpg?v=1753411464&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "The Wide-Leg Pant in Stretch Linen | Trench Coat Khaki",
+     "pct": 80,
+     "price": 32.0,
+     "compare": 158.0,
+     "url": "https://www.everlane.com/products/womens-wide-leg-pant-stretch-linen-trench-coat-khaki",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/ea0c96a3_b410.jpg?v=1753411845&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Paneled Ultra Wide-Leg Jean | Twilight",
+     "pct": 80,
+     "price": 34.0,
+     "compare": 168.0,
+     "url": "https://www.everlane.com/products/womens-paneled-wide-leg-jean-twilight",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/02b4988f_e5c1.jpg?v=1768514403&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "'90s Baggy Cargo Pant | Olive",
+     "pct": 80,
+     "price": 30.0,
+     "compare": 148.0,
+     "url": "https://www.everlane.com/products/mens-90s-baggy-cargo-pant-olive",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/bc7b7312_3eff.jpg?v=1762190904&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "'90s Baggy Cargo Pant | Washed Black",
+     "pct": 80,
+     "price": 30.0,
+     "compare": 148.0,
+     "url": "https://www.everlane.com/products/mens-90s-baggy-cargo-pant-washed-black",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/73d40a48_1a9c.jpg?v=1763510419&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "The Cargo Mini Skirt | Soft Brown",
+     "pct": 80,
+     "price": 24.0,
+     "compare": 118.0,
+     "url": "https://www.everlane.com/products/womens-cargo-mini-skirt-soft-brown",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/4b1e43c6_4b7d.jpg?v=1762450063&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "The Cargo Mini Skirt | Black",
+     "pct": 80,
+     "price": 24.0,
+     "compare": 118.0,
+     "url": "https://www.everlane.com/products/womens-cargo-mini-skirt-black",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/c97741a8_fa9e.jpg?v=1753411746&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "The Circle Mini Skirt | Warm Trench",
+     "pct": 80,
+     "price": 24.0,
+     "compare": 118.0,
+     "url": "https://www.everlane.com/products/womens-circle-mini-skirt-warm-trench",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/082a0994_36c7.jpg?v=1762450064&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Carpenter Jean | Ermine Wash",
+     "pct": 80,
+     "price": 30.0,
+     "compare": 148.0,
+     "url": "https://www.everlane.com/products/mens-workwear-jean-ermine-wash",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/0760b6c8_8ac7.jpg?v=1756349176&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Carpenter Jean | Hanoi Stone",
+     "pct": 80,
+     "price": 30.0,
+     "compare": 148.0,
+     "url": "https://www.everlane.com/products/mens-workwear-jean-hanoi-stone",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/802e289b_017a.jpg?v=1756954098&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Ultrasoft Button-Down Sweater | Heather Beech",
+     "pct": 80,
+     "price": 34.0,
+     "compare": 168.0,
+     "url": "https://www.everlane.com/products/mens-ultrasoft-button-down-sweater-heather-beech",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/8e1b835f_2822.jpg?v=1761672103&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Relaxed Cargo Pant | Aged Brass",
+     "pct": 80,
+     "price": 30.0,
+     "compare": 148.0,
+     "url": "https://www.everlane.com/products/mens-relaxed-cargo-pant-aged-brass",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/02b77678_824e.jpg?v=1756867651&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Relaxed Cargo Pant | Kalamata",
+     "pct": 80,
+     "price": 30.0,
+     "compare": 148.0,
+     "url": "https://www.everlane.com/products/mens-relaxed-cargo-pant-kalamata",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/96019a59_09b3.jpg?v=1754621059&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "The Organic Cotton Slim-Fit Jean | Coffee Bean",
+     "pct": 80,
+     "price": 26.0,
+     "compare": 128.0,
+     "url": "https://www.everlane.com/products/mens-organic-slim-fit-jean-coffee-bean",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/40b359c9_cf6b.jpg?v=1756954062&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Ultrasoft Button-Down Sweater | Heather Mid Charcoal",
+     "pct": 80,
+     "price": 34.0,
+     "compare": 168.0,
+     "url": "https://www.everlane.com/products/mens-ultrasoft-button-down-sweater-heather-mid-charcoal",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/1eefab25_80e4.jpg?v=1763510409&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Utility Shirt Jacket | Aged Brass",
+     "pct": 80,
+     "price": 30.0,
+     "compare": 148.0,
+     "url": "https://www.everlane.com/products/mens-utility-shirt-jacket-aged-brass",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/b955b8dd_d88f.jpg?v=1754621060&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Baggy Rigid Jean | Washed Black | 30\"",
+     "pct": 80,
+     "price": 34.0,
+     "compare": 168.0,
+     "url": "https://www.everlane.com/products/mens-baggy-rigid-jean-washed-black",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/8dad3d19_0449.jpg?v=1762536521&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "The Circle Mini Skirt | Navy",
+     "pct": 80,
+     "price": 24.0,
+     "compare": 118.0,
+     "url": "https://www.everlane.com/products/womens-circle-mini-skirt-navy",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/21f18904_03ed.jpg?v=1753411748&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Transit Recycled Nylon Jogger | Dark Forest",
+     "pct": 80,
+     "price": 26.0,
+     "compare": 128.0,
+     "url": "https://www.everlane.com/products/mens-transit-recycled-nylon-jogger-dark-forest",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/3d64e545_e699.jpg?v=1754621061&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    }
+   ]
+  },
   {
    "brand": "STAUD",
    "domain": "www.staud.clothing",
@@ -255,264 +507,12 @@
    ]
   },
   {
-   "brand": "Everlane",
-   "domain": "www.everlane.com",
-   "cat": "american",
-   "currency": "USD",
-   "checked": 2000,
-   "on_sale": 1846,
-   "max_pct": 80,
-   "median_pct": 60,
-   "top": [
-    {
-     "title": "The Way-High® Skinny Jean | Mid Blue | 26 3/4\" Inseam",
-     "pct": 80,
-     "price": 18.0,
-     "compare": 88.0,
-     "url": "https://www.everlane.com/products/womens-mcj-way-high-skinny-jean-ankle-authentic-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/bb0ebfba_e3db.jpg?v=1753411440&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Ultrasoft Polo Sweater | Heather Mid Charcoal",
-     "pct": 80,
-     "price": 30.0,
-     "compare": 148.0,
-     "url": "https://www.everlane.com/products/mens-ultrasoft-polo-sweater-heather-mid-charcoal",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/7ee2053a_3e3c.jpg?v=1765994406&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "The ’90s Cheeky® Jean | Deep Atlantic | 30.5\" Inseam",
-     "pct": 80,
-     "price": 26.0,
-     "compare": 128.0,
-     "url": "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-tall-deep-atlantic",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/ec4e9ff8_dbe6.jpg?v=1753411539&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "The Way-High® Skinny Jean | Mid Blue | 28 3/4\" Inseam",
-     "pct": 80,
-     "price": 18.0,
-     "compare": 88.0,
-     "url": "https://www.everlane.com/products/womens-mcj-way-high-skinny-jean-authentic-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/bb0ebfba_e36f.jpg?v=1753411404&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "The ’90s Cheeky® Jean | Vintage Sunbleached Blue | 28.5\" Inseam",
-     "pct": 80,
-     "price": 26.0,
-     "compare": 128.0,
-     "url": "https://www.everlane.com/products/womens-90s-cheeky-straight-jean-vintage-sbblue",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/83c168e4_db01.jpg?v=1753411464&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "The Wide-Leg Pant in Stretch Linen | Trench Coat Khaki",
-     "pct": 80,
-     "price": 32.0,
-     "compare": 158.0,
-     "url": "https://www.everlane.com/products/womens-wide-leg-pant-stretch-linen-trench-coat-khaki",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/ea0c96a3_b410.jpg?v=1753411845&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Paneled Ultra Wide-Leg Jean | Twilight",
-     "pct": 80,
-     "price": 34.0,
-     "compare": 168.0,
-     "url": "https://www.everlane.com/products/womens-paneled-wide-leg-jean-twilight",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/02b4988f_e5c1.jpg?v=1768514403&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "'90s Baggy Cargo Pant | Olive",
-     "pct": 80,
-     "price": 30.0,
-     "compare": 148.0,
-     "url": "https://www.everlane.com/products/mens-90s-baggy-cargo-pant-olive",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/bc7b7312_3eff.jpg?v=1762190904&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "'90s Baggy Cargo Pant | Washed Black",
-     "pct": 80,
-     "price": 30.0,
-     "compare": 148.0,
-     "url": "https://www.everlane.com/products/mens-90s-baggy-cargo-pant-washed-black",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/73d40a48_1a9c.jpg?v=1763510419&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "The Cargo Mini Skirt | Soft Brown",
-     "pct": 80,
-     "price": 24.0,
-     "compare": 118.0,
-     "url": "https://www.everlane.com/products/womens-cargo-mini-skirt-soft-brown",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/4b1e43c6_4b7d.jpg?v=1762450063&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "The Cargo Mini Skirt | Black",
-     "pct": 80,
-     "price": 24.0,
-     "compare": 118.0,
-     "url": "https://www.everlane.com/products/womens-cargo-mini-skirt-black",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/c97741a8_fa9e.jpg?v=1753411746&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "The Circle Mini Skirt | Warm Trench",
-     "pct": 80,
-     "price": 24.0,
-     "compare": 118.0,
-     "url": "https://www.everlane.com/products/womens-circle-mini-skirt-warm-trench",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/082a0994_36c7.jpg?v=1762450064&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Carpenter Jean | Ermine Wash",
-     "pct": 80,
-     "price": 30.0,
-     "compare": 148.0,
-     "url": "https://www.everlane.com/products/mens-workwear-jean-ermine-wash",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/0760b6c8_8ac7.jpg?v=1756349176&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Carpenter Jean | Hanoi Stone",
-     "pct": 80,
-     "price": 30.0,
-     "compare": 148.0,
-     "url": "https://www.everlane.com/products/mens-workwear-jean-hanoi-stone",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/802e289b_017a.jpg?v=1756954098&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Ultrasoft Button-Down Sweater | Heather Beech",
-     "pct": 80,
-     "price": 34.0,
-     "compare": 168.0,
-     "url": "https://www.everlane.com/products/mens-ultrasoft-button-down-sweater-heather-beech",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/8e1b835f_2822.jpg?v=1761672103&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Relaxed Cargo Pant | Aged Brass",
-     "pct": 80,
-     "price": 30.0,
-     "compare": 148.0,
-     "url": "https://www.everlane.com/products/mens-relaxed-cargo-pant-aged-brass",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/02b77678_824e.jpg?v=1756867651&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Relaxed Cargo Pant | Kalamata",
-     "pct": 80,
-     "price": 30.0,
-     "compare": 148.0,
-     "url": "https://www.everlane.com/products/mens-relaxed-cargo-pant-kalamata",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/96019a59_09b3.jpg?v=1754621059&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "The Organic Cotton Slim-Fit Jean | Coffee Bean",
-     "pct": 80,
-     "price": 26.0,
-     "compare": 128.0,
-     "url": "https://www.everlane.com/products/mens-organic-slim-fit-jean-coffee-bean",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/40b359c9_cf6b.jpg?v=1756954062&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Ultrasoft Button-Down Sweater | Heather Mid Charcoal",
-     "pct": 80,
-     "price": 34.0,
-     "compare": 168.0,
-     "url": "https://www.everlane.com/products/mens-ultrasoft-button-down-sweater-heather-mid-charcoal",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/1eefab25_80e4.jpg?v=1763510409&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Utility Shirt Jacket | Aged Brass",
-     "pct": 80,
-     "price": 30.0,
-     "compare": 148.0,
-     "url": "https://www.everlane.com/products/mens-utility-shirt-jacket-aged-brass",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/b955b8dd_d88f.jpg?v=1754621060&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Baggy Rigid Jean | Washed Black | 30\"",
-     "pct": 80,
-     "price": 34.0,
-     "compare": 168.0,
-     "url": "https://www.everlane.com/products/mens-baggy-rigid-jean-washed-black",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/8dad3d19_0449.jpg?v=1762536521&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "The Circle Mini Skirt | Navy",
-     "pct": 80,
-     "price": 24.0,
-     "compare": 118.0,
-     "url": "https://www.everlane.com/products/womens-circle-mini-skirt-navy",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/21f18904_03ed.jpg?v=1753411748&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Transit Recycled Nylon Jogger | Dark Forest",
-     "pct": 80,
-     "price": 26.0,
-     "compare": 128.0,
-     "url": "https://www.everlane.com/products/mens-transit-recycled-nylon-jogger-dark-forest",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/3d64e545_e699.jpg?v=1754621061&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Baggy Rigid Jean | Mid Indigo | 30\"",
-     "pct": 80,
-     "price": 34.0,
-     "compare": 168.0,
-     "url": "https://www.everlane.com/products/mens-baggy-rigid-jean-mid-indigo",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/320f54b0_02d2.jpg?v=1755830708&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    }
-   ]
-  },
-  {
    "brand": "Kith",
    "domain": "www.kith.com",
    "cat": "multi",
    "currency": "USD",
    "checked": 2000,
-   "on_sale": 1423,
+   "on_sale": 1205,
    "max_pct": 80,
    "median_pct": 40,
    "top": [
@@ -763,10 +763,10 @@
    "domain": "www.loveshackfancy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1849,
-   "on_sale": 918,
+   "checked": 1646,
+   "on_sale": 722,
    "max_pct": 86,
-   "median_pct": 40,
+   "median_pct": 30,
    "top": [
     {
      "title": "Loeffler Randall Rivka Platform Sandal",
@@ -999,14 +999,14 @@
      "c": "Knitwear"
     },
     {
-     "title": "Martti Stretch Pointelle Cardigan",
+     "title": "BOGNER FIRE+ICE x LoveShackFancy Azra Pullover",
      "pct": 70,
-     "price": 105.0,
-     "compare": 345.0,
-     "url": "https://www.loveshackfancy.com/products/martti-cardigan-k1997-2757",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/MARTTICARDIGAN-BLACK-K1997-2757_4521.jpg?v=1759437656&width=400",
+     "price": 117.0,
+     "compare": 390.0,
+     "url": "https://www.loveshackfancy.com/products/azra3-pullover-84528499",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/BABY_BOW_FLURRY_PINK_261114_LSF_BOGNER_MAMMOTH_SHOT_10_1837.jpg?v=1795213792&width=400",
      "g": "W",
-     "c": "Knitwear"
+     "c": "Tops"
     }
    ]
   },
@@ -1015,8 +1015,8 @@
    "domain": "www.faithfullthebrand.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 831,
-   "on_sale": 692,
+   "checked": 833,
+   "on_sale": 647,
    "max_pct": 81,
    "median_pct": 50,
    "top": [
@@ -1267,250 +1267,250 @@
    "domain": "www.ullajohnson.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1285,
-   "on_sale": 519,
-   "max_pct": 60,
-   "median_pct": 60,
+   "checked": 1305,
+   "on_sale": 487,
+   "max_pct": 50,
+   "median_pct": 40,
    "top": [
     {
-     "title": "Marlie Knit Pullover with Embellishment - Militaire",
-     "pct": 60,
-     "price": 356.0,
-     "compare": 890.0,
-     "url": "https://www.ullajohnson.com/products/marlie-cropped-knit-pullover-with-embell-militaire",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_MarlieCroppedKnitPulloverwithEmbellishment_FA260736_MILITAIRE_01_Main.jpg?v=1787681328&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Vidri Cami Cotton Dress - Chamomile",
-     "pct": 60,
-     "price": 188.0,
-     "compare": 470.0,
-     "url": "https://www.ullajohnson.com/products/vidri-cami-cotton-dress-chamomile",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_VidriCamiCottonDress_FA260159_CHAMOMILE_01_MAIN.jpg?v=1782997897&width=400",
+     "title": "Kamaria Ruched Waist Dress - Water Blossoms",
+     "pct": 50,
+     "price": 325.0,
+     "compare": 650.0,
+     "url": "https://www.ullajohnson.com/products/kamaria-sl-ruched-waist-dress-water-blossoms",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/KamariaSLRuchedWaistDress-WaterBlossoms.jpg?v=1789522092&width=400",
      "g": "W",
      "c": "Dresses"
     },
     {
-     "title": "Ursula V Neck Jersey Dress - Celeste Floral",
-     "pct": 60,
-     "price": 236.0,
+     "title": "Palermo Deep V Midi Dress - Noir",
+     "pct": 50,
+     "price": 295.0,
      "compare": 590.0,
-     "url": "https://www.ullajohnson.com/products/ursula-v-neck-jersey-dress-celeste-floral",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_UrsulaV-NeckJerseyDress_FA260817_CELESTEFLORAL_new_01_Main_83b0e489-85a7-4307-ae73-4e452935d556.jpg?v=1784658227&width=400",
+     "url": "https://www.ullajohnson.com/products/palermo-deep-v-midi-dress-noir",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_PalermoDeepVDress_NOIR_PS260116_03.jpg?v=1789521725&width=400",
      "g": "W",
      "c": "Dresses"
     },
     {
-     "title": "Una Short Sleeve Cotton Top - Orchid",
-     "pct": 60,
-     "price": 108.0,
-     "compare": 270.0,
-     "url": "https://www.ullajohnson.com/products/una-ss-cotton-top-orchid",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_UnaSSCottonTop_FA260225_ORCHID_NEW_01_Main.jpg?v=1783692228&width=400",
+     "title": "Bianca Crystal T Strap Ballerina - Gold Python",
+     "pct": 50,
+     "price": 398.0,
+     "compare": 795.0,
+     "url": "https://www.ullajohnson.com/products/bianca-crystal-t-strap-ballerina-gold-python",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/UJ45120A_BIANCACRYSTALT-STRAPBALLERINA_GOLDEMBOSSEDPYTHON_a_web.jpg?v=1789521838&width=400",
      "g": "W",
-     "c": "Tops"
+     "c": "Shoes"
     },
     {
-     "title": "Tallis Cotton Dress - Noir",
-     "pct": 60,
-     "price": 220.0,
-     "compare": 550.0,
-     "url": "https://www.ullajohnson.com/products/tallis-cotton-dress-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_TallisCottonDress_FA260802_NOIR_01_MAIN_1.jpg?v=1786711101&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Pearl Long Sleeve Silk Blouse - Noir Mille Fleur",
-     "pct": 60,
-     "price": 248.0,
-     "compare": 620.0,
-     "url": "https://www.ullajohnson.com/products/pearl-ls-silk-blouse-noir-mille-fleur",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_PearlLSSilkBlouse_FA260214_NOIRMILLE-FLEUR_01_MAIN.jpg?v=1783522630&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Pastel Long Sleeve Cotton Blouse - Midnight",
-     "pct": 60,
-     "price": 140.0,
-     "compare": 350.0,
-     "url": "https://www.ullajohnson.com/products/pastel-ls-cotton-blouse-midnight",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_PastelLSCottonBlouse_FA260241_MIDNIGHT_01_MAIN.jpg?v=1782997611&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Orla Sleeveless Jersey Dress - Noir Floral",
-     "pct": 60,
-     "price": 168.0,
-     "compare": 420.0,
-     "url": "https://www.ullajohnson.com/products/orla-sl-jersey-dress-noir-floral",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_OrlaSLJerseyDress_FA260818_NOIRFLORAL_01_MAIN.jpg?v=1783962058&width=400",
+     "title": "Ames Barrell Leg Trouser - Cinder",
+     "pct": 50,
+     "price": 295.0,
+     "compare": 590.0,
+     "url": "https://www.ullajohnson.com/products/ames-barrell-leg-trouser-cinder",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/PS260406_CINDER.jpg?v=1795016805&width=400",
      "g": "W",
      "c": "Dresses"
     },
     {
-     "title": "Olivia Knit Cardigan with Embellishment - Pearl",
-     "pct": 60,
-     "price": 340.0,
-     "compare": 850.0,
-     "url": "https://www.ullajohnson.com/products/olivia-ss-knit-cardigan-with-embellishme-pearl",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_OliviaSSKnitCardiganwithEmbellishment_FA260734_PEARL_01_Main.jpg?v=1787681360&width=400",
+     "title": "Elisa Jacquard Pullover - Ivory",
+     "pct": 50,
+     "price": 295.0,
+     "compare": 590.0,
+     "url": "https://www.ullajohnson.com/products/elisa-ls-jacquard-pullover-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/PS260737_IVORY_1.jpg?v=1795016721&width=400",
      "g": "W",
      "c": "Knitwear"
     },
     {
-     "title": "Mila Short Sleeve Cotton Top - Pearl",
-     "pct": 60,
-     "price": 128.0,
-     "compare": 320.0,
-     "url": "https://www.ullajohnson.com/products/mila-ss-cotton-top-pearl",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_MilaSSCottonTop_FA260803_PEARL_01_MAIN.jpg?v=1784898623&width=400",
+     "title": "Mariana Top with Peplum - Lichen",
+     "pct": 50,
+     "price": 145.0,
+     "compare": 290.0,
+     "url": "https://www.ullajohnson.com/products/mariana-ss-top-with-peplum-lichen",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/SP260814_LICHEN_1.jpg?v=1795013358&width=400",
      "g": "W",
      "c": "Tops"
     },
     {
-     "title": "Lune Long Sleeve Silk Mini Dress - Eclipse",
-     "pct": 60,
-     "price": 340.0,
-     "compare": 850.0,
-     "url": "https://www.ullajohnson.com/products/lune-ls-silk-mini-dress-eclipse",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_LuneLSSilkMiniDress_FA260128_ECLIPSE_01_MAIN.jpg?v=1783962227&width=400",
+     "title": "Dalila Ruched Maillot - Urchin",
+     "pct": 50,
+     "price": 145.0,
+     "compare": 290.0,
+     "url": "https://www.ullajohnson.com/products/dalila-ruched-maillot-urchin",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/SP261717_URCHIN_1.jpg?v=1795013229&width=400",
      "g": "W",
-     "c": "Dresses"
+     "c": "Other"
     },
     {
-     "title": "Karina Cotton Bow Dress - Midnight",
-     "pct": 60,
-     "price": 228.0,
-     "compare": 570.0,
-     "url": "https://www.ullajohnson.com/products/karina-cotton-bow-dress-midnight",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_KarinaCottonBowDress_FA260161_MIDNIGHT_01_MAIN.jpg?v=1782997220&width=400",
+     "title": "Ibiza One Shoulder Maillot - Cowrie",
+     "pct": 50,
+     "price": 185.0,
+     "compare": 370.0,
+     "url": "https://www.ullajohnson.com/products/ibiza-one-shoulder-maillot-cowrie",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/IbizaOneShoulderMaillotCowrie.jpg?v=1794964096&width=400",
      "g": "W",
-     "c": "Dresses"
+     "c": "Other"
     },
     {
-     "title": "Karina Cotton Bow Dress - Chartreuse",
-     "pct": 60,
-     "price": 228.0,
-     "compare": 570.0,
-     "url": "https://www.ullajohnson.com/products/karina-cotton-bow-dress-chartreuse",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_KarinaCottonBowDress_FA260161_CHARTREUSE_01_MAIN.jpg?v=1782997185&width=400",
+     "title": "Dalila Ruched Maillot - Coral",
+     "pct": 50,
+     "price": 145.0,
+     "compare": 290.0,
+     "url": "https://www.ullajohnson.com/products/dalila-ruched-maillot-coral",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/DalilaSwimsuitCoral_1.jpg?v=1794963866&width=400",
      "g": "W",
-     "c": "Dresses"
+     "c": "Other"
     },
     {
-     "title": "Effie Sleeveless Silk Top - Noir Mille Fleur",
-     "pct": 60,
-     "price": 180.0,
-     "compare": 450.0,
-     "url": "https://www.ullajohnson.com/products/effie-sl-silk-top-noir-mille-fleur",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_EffieSLSilkTop_FA260237_NOIRMILLEFLEUR_01_MAIN.jpg?v=1783523423&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Effie Sleeveless Silk Top - Blush Mille Fleur",
-     "pct": 60,
-     "price": 180.0,
-     "compare": 450.0,
-     "url": "https://www.ullajohnson.com/products/effie-sl-silk-top-blush-mille-fleur",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_EffieSLSilkTop_FA260237_BLUSHMILLE-FLEUR_new_01_main.jpg?v=1784907428&width=400",
+     "title": "Ines Jersey Top - Prism",
+     "pct": 50,
+     "price": 85.0,
+     "compare": 170.0,
+     "url": "https://www.ullajohnson.com/products/ines-sl-jersey-top-prism",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/SP260826_PRISM_1.jpg?v=1794956609&width=400",
      "g": "W",
      "c": "Tops"
     },
     {
-     "title": "Dorothea Sleeveless Silk Gown - Noir Mille Fleur",
-     "pct": 60,
-     "price": 640.0,
-     "compare": 1600.0,
-     "url": "https://www.ullajohnson.com/products/dorothea-sl-silk-gown-noir-mille-fleur",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_DorotheaSLSilkGown_FA260125_NOIRMILLE-FLEUR_01_MAIN.jpg?v=1783522840&width=400",
+     "title": "Lakshmi Eyelet Knit Dress - Coral Peony",
+     "pct": 50,
+     "price": 445.0,
+     "compare": 890.0,
+     "url": "https://www.ullajohnson.com/products/lakshmi-eyelet-knit-dress-coral-peony",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/SP260702_CORALPEONY_1.jpg?v=1794956508&width=400",
      "g": "W",
-     "c": "Dresses"
+     "c": "Knitwear"
     },
     {
-     "title": "Dorothea Sleeveless Silk Gown - Cerise",
-     "pct": 60,
-     "price": 640.0,
-     "compare": 1600.0,
-     "url": "https://www.ullajohnson.com/products/dorothea-sl-silk-gown-cerise",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_DorotheaSLSilkGown_FA260125_CERISE_01_MAIN.jpg?v=1783522755&width=400",
+     "title": "Adonis Silk Applique Blouse - Dandelion",
+     "pct": 50,
+     "price": 445.0,
+     "compare": 890.0,
+     "url": "https://www.ullajohnson.com/products/adonis-blouse-dandelion",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/SP260217_DANDELION_1.jpg?v=1794956371&width=400",
      "g": "W",
-     "c": "Dresses"
+     "c": "Tops"
     },
     {
-     "title": "Clarisse Trumpet Midi Skirt - Midnight",
-     "pct": 60,
-     "price": 156.0,
-     "compare": 390.0,
-     "url": "https://www.ullajohnson.com/products/clarisse-trumpet-midi-skirt-midnight",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_ClarisseTrumpetMidiSkirt_FA260321_MIDNIGHT_01_MAIN.jpg?v=1782996133&width=400",
+     "title": "Giselle Top - Oatmeal",
+     "pct": 50,
+     "price": 125.0,
+     "compare": 250.0,
+     "url": "https://www.ullajohnson.com/products/giselle-top-oatmeal",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLA_JOHNSON_Giselle-Top__Oatmeal_01_MAIN.jpg?v=1704394590&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "The Odette Jacket - Danube",
+     "pct": 50,
+     "price": 295.0,
+     "compare": 590.0,
+     "url": "https://www.ullajohnson.com/products/the-odette-jacket-danube-blue-denim",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/UJ990503_TheOdetteJacket_DANUBE_a_web.jpg?v=1762354181&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Brielle Cashmere Tank - Driftwood",
-     "pct": 60,
-     "price": 140.0,
-     "compare": 350.0,
-     "url": "https://www.ullajohnson.com/products/brielle-cashmere-tank-driftwood",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_BrielleCashmereTank_FA260714_DRIFTWOOD_01_MAIN.jpg?v=1788187480&width=400",
+     "title": "Dani Bikini Bottom - Urchin",
+     "pct": 50,
+     "price": 75.0,
+     "compare": 150.0,
+     "url": "https://www.ullajohnson.com/products/dani-bikini-bottom-urchin",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLA_JOHNSON_DaniBikiniBottom_URCHIN_SP251737_01_MAIN.jpg?v=1739200848&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Kiele Bikini Bottom - Noir",
+     "pct": 50,
+     "price": 80.0,
+     "compare": 160.0,
+     "url": "https://www.ullajohnson.com/products/kiele-bikini-bottom-noir",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLA_JOHNSON_KieleBikiniBottom_NOIR_SP251708_01_MAIN.jpg?v=1739201022&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Zahara Bikini Top - Lazuli",
+     "pct": 50,
+     "price": 110.0,
+     "compare": 220.0,
+     "url": "https://www.ullajohnson.com/products/zahara-bikini-top-lazuli",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLA_JOHNSON_ZaharaBikiniTop_LAZULI_SP251733_01_MAIN.jpg?v=1739201201&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Ravello Bikini Top - Cowrie",
+     "pct": 50,
+     "price": 125.0,
+     "compare": 250.0,
+     "url": "https://www.ullajohnson.com/products/ravello-bikini-top-cowrie",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLA_JOHNSON_RavelloBikiniTop_COWRIE_SP251705_01_MAIN.jpg?v=1739201145&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Etiana Bikini Top - Cowrie",
+     "pct": 50,
+     "price": 135.0,
+     "compare": 270.0,
+     "url": "https://www.ullajohnson.com/products/etiana-bikini-top-cowrie",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLA_JOHNSON_EtianaBikiniTop_COWRIE_SP251710_01_MAIN.jpg?v=1739200881&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Monterey Maillot - Urchin",
+     "pct": 50,
+     "price": 185.0,
+     "compare": 370.0,
+     "url": "https://www.ullajohnson.com/products/monterey-maillot-urchin",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLA_JOHNSON_MontereyMaillot_URCHIN_SP251731_01_MAIN.jpg?v=1739201107&width=400",
+     "g": "W",
+     "c": "Other"
+    },
+    {
+     "title": "Estrella Dress - Noir",
+     "pct": 50,
+     "price": 975.0,
+     "compare": 1950.0,
+     "url": "https://www.ullajohnson.com/products/estrella-dress-noir",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_EstrellaDress_Noir_PF250137_01_MAIN.jpg?v=1744046327&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "The Agnes Cropped Jean - Danube",
+     "pct": 50,
+     "price": 190.0,
+     "compare": 380.0,
+     "url": "https://www.ullajohnson.com/products/the-agnes-cropped-jean-danube",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/UJ9904030_TheAgnesCroppedJean_DANUBE_a_web.jpg?v=1759245795&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Danica Cashmere Pants - Melange",
+     "pct": 50,
+     "price": 260.0,
+     "compare": 520.0,
+     "url": "https://www.ullajohnson.com/products/danica-cashmere-pants-melange",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_DanicaCashmerePants_MELANGE_FA250730_01_Main_cd886293-3847-44e0-9298-71c7d27f184a.jpg?v=1753715389&width=400",
      "g": "W",
      "c": "Knitwear"
     },
     {
-     "title": "Brielle Cashmere Tank - Cerulean",
-     "pct": 60,
-     "price": 140.0,
-     "compare": 350.0,
-     "url": "https://www.ullajohnson.com/products/brielle-cashmere-tank-cerulean",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_BrielleCashmereTank_FA260714_CERULEAN_01_MAIN.jpg?v=1788187443&width=400",
+     "title": "Remi Sleeveless Pullover - Moontide",
+     "pct": 50,
+     "price": 550.0,
+     "compare": 1100.0,
+     "url": "https://www.ullajohnson.com/products/remi-knitted-embroidered-sleeveless-pullover",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_RemiSleevelessPullover_MOONTIDE_SP260726_01_MAIN.jpg?v=1768933802&width=400",
      "g": "W",
      "c": "Knitwear"
-    },
-    {
-     "title": "Ardis Long Sleeve Silk Dress - Noir",
-     "pct": 60,
-     "price": 480.0,
-     "compare": 1200.0,
-     "url": "https://www.ullajohnson.com/products/ardis-ls-silk-dress-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_ArdisLSSilkDress_FA260123_NOIR_01_MAIN.jpg?v=1784898666&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Anastasia Silk Gown - Noir",
-     "pct": 60,
-     "price": 560.0,
-     "compare": 1400.0,
-     "url": "https://www.ullajohnson.com/products/anastasia-silk-gown-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_AnastasiaSilkGown_FA260129_NOIR_01_MAIN.jpg?v=1784898757&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Anastasia Silk Gown - Beryl",
-     "pct": 60,
-     "price": 560.0,
-     "compare": 1400.0,
-     "url": "https://www.ullajohnson.com/products/anastasia-silk-gown-beryl",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_AnastasiaSilkGown_FA260129_BERYL_01_Main_1.jpg?v=1786061115&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Briar Glasses - Sand Tortoise",
-     "pct": 60,
-     "price": 128.0,
-     "compare": 320.0,
-     "url": "https://www.ullajohnson.com/products/briar-glasses-sand-tortoise",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA261308UNRETOUCHED_web.jpg?v=1784060486&width=400",
-     "g": "W",
-     "c": "Accessories"
     }
    ]
   },
@@ -2023,11 +2023,31 @@
    "domain": "www.outdoorvoices.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 425,
-   "on_sale": 296,
+   "checked": 465,
+   "on_sale": 328,
    "max_pct": 83,
-   "median_pct": 41,
+   "median_pct": 42,
    "top": [
+    {
+     "title": "Doing Things 2.5\" Short",
+     "pct": 83,
+     "price": 9.95,
+     "compare": 58.0,
+     "url": "https://www.outdoorvoices.com/products/w-doing-things-2-5in-short-ov-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W700447-NTR-ROY_Doing_Things_2.5in_Short_OV_Blue_206_Oxslhve_81e947f1-a125-4d29-aa00-d32a5dae0dfb.jpg?v=1759272299&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "RecFleece Kids Snap Up",
+     "pct": 83,
+     "price": 9.95,
+     "compare": 58.0,
+     "url": "https://www.outdoorvoices.com/products/recfleece-kids-snap-up-oyster",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/K502329-STF-OYS_RecFleece_Kids_Snap_Up_Oyster_001_EXP241012_8AWjqV7_269d274f-89f1-4f98-af63-71ce4dfd2f18.jpg?v=1762269395&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
     {
      "title": "Court Dress",
      "pct": 83,
@@ -2039,12 +2059,62 @@
      "c": "Dresses"
     },
     {
+     "title": "Jog Pant",
+     "pct": 82,
+     "price": 19.95,
+     "compare": 108.0,
+     "url": "https://www.outdoorvoices.com/products/m-jog-pant-reservoir",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/M702412-WTS-RSR_Jog_Pant_Reservoir_CH_2193_1_cd25a2e9-7b5b-4aeb-a604-2c6880e7bc21.jpg?v=1762269311&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Jog Pant",
+     "pct": 82,
+     "price": 19.95,
+     "compare": 108.0,
+     "url": "https://www.outdoorvoices.com/products/m-jog-pant-dark-olive",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/M702412-WTS-DKO_Jog_Pant_Dark_Olive_CH_1774_1_adfde6e5-df7f-4eec-a5a9-f6baad5d9880.jpg?v=1762269309&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
      "title": "Zephyr 29\" Pant",
      "pct": 82,
      "price": 17.97,
      "compare": 98.0,
      "url": "https://www.outdoorvoices.com/products/w-zephyr-longer-inseam-laurel-wreath",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W702097-REC-LWR_Zephyr_Longer_Inseam_RESHOOT_Laurel_Wreath_095_14d1ec76-1547-46cc-b021-9365090dd473.jpg?v=1762269570&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "RecTrek 26\" Pant",
+     "pct": 80,
+     "price": 19.97,
+     "compare": 98.0,
+     "url": "https://www.outdoorvoices.com/products/w-rectrek-pant-laurel-wreath",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W700126-DCW-LWR_RecTrek_Pant_Laurel_Wreath_024_EXP240520_04b3bad1-9212-4495-baaa-2f3dbfc8db2f.jpg?v=1759272509&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "FrostKnit 7/8 Legging",
+     "pct": 80,
+     "price": 19.95,
+     "compare": 98.0,
+     "url": "https://www.outdoorvoices.com/products/w-frostknit-7-8-legging-ov-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W101670-PLM-ROY_FrostKnit_7_8_Legging_OV_Blue_031_x1QeLSn_dda4d7f8-5448-4ce7-ae0f-3befd9d538a1.jpg?v=1742251752&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "SuperForm Rib Kick Flare",
+     "pct": 80,
+     "price": 19.95,
+     "compare": 98.0,
+     "url": "https://www.outdoorvoices.com/products/w-superformtm-rib-kick-flare-java",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W702014-SFR-JAV_SuperForm_Rib_Kick_Flare_Java_038_EXP240810_d3ff1420-ba4a-4631-86e3-43eb560209f2.jpg?v=1762269542&width=400",
      "g": "U",
      "c": "Bottoms"
     },
@@ -2059,6 +2129,26 @@
      "c": "Bottoms"
     },
     {
+     "title": "PrimoFleece Full Zip",
+     "pct": 77,
+     "price": 29.95,
+     "compare": 128.0,
+     "url": "https://www.outdoorvoices.com/products/m-primofleece-full-zip-2-pickle-olive-branch",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/Light_Green_1_668e6f3a-0e4e-4bcd-b650-52bd42015ddd.jpg?v=1759272147&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "RecTrek Zip-Off Pant",
+     "pct": 75,
+     "price": 29.95,
+     "compare": 118.0,
+     "url": "https://www.outdoorvoices.com/products/w-rectrek-zip-off-pant-kelp-khaki-bone",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W701046-DCW-KKB_Rectrek_Zip-Off_Pant_Kelp-Khaki-Bone_067_271e400d-93a1-4eef-9582-a1aadfa18055.jpg?v=1762269697&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
      "title": "LightSpeed Minimal 3\" Skort",
      "pct": 75,
      "price": 11.97,
@@ -2066,6 +2156,26 @@
      "url": "https://www.outdoorvoices.com/products/w-lightspeed-minimal-3-skort-rainstorm-blur",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/lightspeed-minimal-outdoor-voices-3-inch-skort-cloudknit-phone-pocket.jpg?v=1776647910&width=400",
      "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "CloudKnit Wide Leg Pant",
+     "pct": 74,
+     "price": 19.95,
+     "compare": 78.0,
+     "url": "https://www.outdoorvoices.com/products/w-cloudknit-wide-pant-oatmeal",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W702062-HLM-OAT_CloudKnit_Wide_Leg_Pant_Oatmeal_020_EXP241109_55bb990c-6131-4bfe-aaa1-1dcd1ae2f08f.jpg?v=1762269593&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "SeamlessSmooth 7/8 Legging",
+     "pct": 74,
+     "price": 19.95,
+     "compare": 78.0,
+     "url": "https://www.outdoorvoices.com/products/w-seamlesssmooth-78-legging-black-evergreen",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W102035-SLS-BVG_SeamlessSmooth_7_8_Legging_Black_Evergreen_242_1_494f799f-cedc-4c3d-9534-38d79cc54d90.jpg?v=1762269321&width=400",
+     "g": "U",
      "c": "Bottoms"
     },
     {
@@ -2097,6 +2207,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/club-polo-outdoor-voices-burgundy-yarn-dyed-rugby_2.jpg?v=1776644612&width=400",
      "g": "W",
      "c": "Tops"
+    },
+    {
+     "title": "Zephyr 3\" Skort",
+     "pct": 71,
+     "price": 16.97,
+     "compare": 58.0,
+     "url": "https://www.outdoorvoices.com/products/w-zephyr-3-skort-mojave-haze",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W702386-REC-MJH_Zephyr_3_Skort_Mojave_Haze_CH_0866_13df9feb-21c1-4b55-a470-e6389baea303.jpg?v=1759271744&width=400",
+     "g": "U",
+     "c": "Bottoms"
     },
     {
      "title": "SuperForm Crop Top",
@@ -2147,126 +2267,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/ODV00038.jpg?v=1762269400&width=400",
      "g": "U",
      "c": "Bottoms"
-    },
-    {
-     "title": "SuperForm Rib Longsleeve",
-     "pct": 71,
-     "price": 19.97,
-     "compare": 68.0,
-     "url": "https://www.outdoorvoices.com/products/w-superform-rib-longsleeve-black",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W301662-SFR-BLK_SuperFormRibLongsleeve_Black_000.jpg?v=1757814721&width=400",
-     "g": "U",
-     "c": "Tops"
-    },
-    {
-     "title": "Stratus Sweatpant",
-     "pct": 71,
-     "price": 22.97,
-     "compare": 78.0,
-     "url": "https://www.outdoorvoices.com/products/stratus-sweatpant-dark-sky",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/stratus-sweatpant-outdoor-voices-navy-cloudknit-comfort_5.jpg?v=1776648470&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Stratus Sweatshirt",
-     "pct": 71,
-     "price": 22.97,
-     "compare": 78.0,
-     "url": "https://www.outdoorvoices.com/products/stratus-sweatshirt-dark-sky",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/stratus-sweatshirt-outdoor-voices-navy-cloudknit-ultra-soft_1.jpg?v=1776647886&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Stratus Sweatpant",
-     "pct": 71,
-     "price": 22.97,
-     "compare": 78.0,
-     "url": "https://www.outdoorvoices.com/products/stratus-sweatpant-black",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/stratus-sweatpant-outdoor-voices-black-cloudknit-comfort_1.jpg?v=1776648493&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Stratus Sweatshirt",
-     "pct": 71,
-     "price": 22.97,
-     "compare": 78.0,
-     "url": "https://www.outdoorvoices.com/products/stratus-sweatshirt-black",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/stratus-sweatshirt-outdoor-voices-black-ultra-soft-cloudknit_2.jpg?v=1776647863&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "SuperForm Crop Top",
-     "pct": 71,
-     "price": 16.97,
-     "compare": 58.0,
-     "url": "https://www.outdoorvoices.com/products/w-superform-crop-top-dark-sky",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/superform-crop-top-outdoor-voices-navy-light-support_1.jpg?v=1776644745&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Washed Hat",
-     "pct": 71,
-     "price": 10.97,
-     "compare": 38.0,
-     "url": "https://www.outdoorvoices.com/products/washed-hat-washed-canvas",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/washed-hat-outdoor-voices-beige-topstitching_4.jpg?v=1776645318&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Trucker Hat",
-     "pct": 71,
-     "price": 10.97,
-     "compare": 38.0,
-     "url": "https://www.outdoorvoices.com/products/trucker-hat-ov-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/trucker-hat-doing-things-blue-activewear-performance-fabric_1.jpg?v=1776645291&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Volley Dress",
-     "pct": 70,
-     "price": 31.97,
-     "compare": 108.0,
-     "url": "https://www.outdoorvoices.com/products/w-the-volley-dress-sea-green",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W402143-BIT-SEN_The_Volley_Dress_Sea_Green_014_2a69219a-30cc-4178-b208-a0c8c69c807a.jpg?v=1742254668&width=400",
-     "g": "U",
-     "c": "Dresses"
-    },
-    {
-     "title": "Volley Dress",
-     "pct": 70,
-     "price": 31.97,
-     "compare": 108.0,
-     "url": "https://www.outdoorvoices.com/products/w-the-volley-dress-camellia",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/Volley_Dress_Camellia_Liner_w7LTcVL_9ad6730d-d5b4-4ad2-8d22-54da349df5b2.jpg?v=1742251743&width=400",
-     "g": "U",
-     "c": "Dresses"
-    },
-    {
-     "title": "Warmup Dress",
-     "pct": 70,
-     "price": 31.97,
-     "compare": 108.0,
-     "url": "https://www.outdoorvoices.com/products/w-warmup-dress-seafoam",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/OV_WARMUP_0772_fd32eb1e-ee88-44d9-8d2d-b8f93ec02105.jpg?v=1762269517&width=400",
-     "g": "U",
-     "c": "Dresses"
-    },
-    {
-     "title": "Cross Back Dress",
-     "pct": 70,
-     "price": 29.97,
-     "compare": 100.0,
-     "url": "https://www.outdoorvoices.com/products/w-cross-back-dress-grasshopper",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W401885-WTS-GSP_Cross_Back_Dress_Grasshopper_063_1_332622e5-05b5-4762-88d3-63a9524b4ba4.jpg?v=1762269447&width=400",
-     "g": "U",
-     "c": "Dresses"
     }
    ]
   },
@@ -2275,11 +2275,31 @@
    "domain": "www.loefflerrandall.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1061,
-   "on_sale": 267,
+   "checked": 1074,
+   "on_sale": 280,
    "max_pct": 60,
    "median_pct": 40,
    "top": [
+    {
+     "title": "Sora Skirt",
+     "pct": 60,
+     "price": 158.0,
+     "compare": 395.0,
+     "url": "https://www.loefflerrandall.com/products/sora-black-tiered-skirt",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/SORA-TA-BLACK_082.jpg?v=1761857039&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Maxwell Dress",
+     "pct": 60,
+     "price": 140.0,
+     "compare": 350.0,
+     "url": "https://www.loefflerrandall.com/products/maxwell-black-floral-dress",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/MAXWELL-ECD-BLKFL_032.jpg?v=1727971392&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
     {
      "title": "Everett Denim Short",
      "pct": 60,
@@ -2289,6 +2309,116 @@
      "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/EVERETT-DEN-BLACK_2619.jpg?v=1755016120&width=400",
      "g": "W",
      "c": "Bottoms"
+    },
+    {
+     "title": "Winona Black/Crystal Denim Pant",
+     "pct": 40,
+     "price": 177.0,
+     "compare": 295.0,
+     "url": "https://www.loefflerrandall.com/products/winona-black-crystal-denim-pant",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/WINONA-DEN-BLKCR_036_97e67910-12c4-4576-b710-969f8858f93b.jpg?v=1761856918&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Suki Dress",
+     "pct": 40,
+     "price": 297.0,
+     "compare": 495.0,
+     "url": "https://www.loefflerrandall.com/products/suki-black-bubble-dress",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/SUKI-JE-BLACK_081.jpg?v=1761857162&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Nuri Mesh Dress",
+     "pct": 40,
+     "price": 297.0,
+     "compare": 495.0,
+     "url": "https://www.loefflerrandall.com/products/nuri-black-crystal-mesh-dress",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/NURI-MESH-BLKCR_041.jpg?v=1761857329&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Inaya Dress",
+     "pct": 40,
+     "price": 237.0,
+     "compare": 395.0,
+     "url": "https://www.loefflerrandall.com/products/inaya-leopard-jersey-dress",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/INAYA-JE-LEPRD_013.jpg?v=1761857471&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Quincy Jacket",
+     "pct": 40,
+     "price": 237.0,
+     "compare": 395.0,
+     "url": "https://www.loefflerrandall.com/products/quincy-dark-camo-jacket",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/QUINCY-DEN-DCAMO_029.jpg?v=1761237961&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Pippa Puffer Coat",
+     "pct": 40,
+     "price": 357.0,
+     "compare": 595.0,
+     "url": "https://www.loefflerrandall.com/products/pippa-navy-brown-puffer-coat",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/PIPPA-KNYL-NAVBR_039.jpg?v=1761238468&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Quincy Jacket",
+     "pct": 40,
+     "price": 237.0,
+     "compare": 395.0,
+     "url": "https://www.loefflerrandall.com/products/quincy-tan-brown-jacket",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/QUINCY-DEN-BLKPK_617.jpg?v=1757510248&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Quincy Jacket",
+     "pct": 40,
+     "price": 237.0,
+     "compare": 395.0,
+     "url": "https://www.loefflerrandall.com/products/quincy-black-pink-jacket",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/QUINCY-DEN-BLKPK_114.jpg?v=1757510232&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Kennedy Jacket",
+     "pct": 40,
+     "price": 177.0,
+     "compare": 295.0,
+     "url": "https://www.loefflerrandall.com/products/kennedy-natural-brown-jacket",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/KENNEDY-CV-NATBR_202.jpg?v=1749589385&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Mae Sleeveless Top",
+     "pct": 40,
+     "price": 150.0,
+     "compare": 250.0,
+     "url": "https://www.loefflerrandall.com/products/mae-black-sleeveless-top",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/MAE-TA-BLACK_026.jpg?v=1727794924&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Idris Intarsia Cardigan",
+     "pct": 40,
+     "price": 177.0,
+     "compare": 295.0,
+     "url": "https://www.loefflerrandall.com/products/idris-leopard-cardigan",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/IDRIS-WOI-LEOPA_002.jpg?v=1724167227&width=400",
+     "g": "W",
+     "c": "Knitwear"
     },
     {
      "title": "Mallory Toffee Woven Suede Crossbody",
@@ -2389,388 +2519,258 @@
      "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/kay-blue-striped-lace-trimmed-denim-shorts_2.jpg?v=1777656617&width=400",
      "g": "W",
      "c": "Bottoms"
-    },
-    {
-     "title": "Demi Pant",
-     "pct": 40,
-     "price": 150.0,
-     "compare": 250.0,
-     "url": "https://www.loefflerrandall.com/products/demi-pant",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/DEMI-CV-TAN_015.jpg?v=1769551256&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Prescott Crochet Top",
-     "pct": 40,
-     "price": 117.0,
-     "compare": 195.0,
-     "url": "https://www.loefflerrandall.com/products/prescott-yellow-navy-red-crochet-top",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/prescott-yellow-navy-red-crochet-top_1.jpg?v=1781705067&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Lela Crochet Skirt",
-     "pct": 40,
-     "price": 177.0,
-     "compare": 295.0,
-     "url": "https://www.loefflerrandall.com/products/lela-yellow-navy-red-crochet-skirt",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/lela-yellow-navy-red-crochet-skirt_1.jpg?v=1781705101&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Helena Crochet Dress",
-     "pct": 40,
-     "price": 177.0,
-     "compare": 295.0,
-     "url": "https://www.loefflerrandall.com/products/helena-yellow-navy-red-crochet-dress",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/HELENA-CCTN-YENRS_022.jpg?v=1781704585&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Mika Brown/Cream Sport Sandal",
-     "pct": 40,
-     "price": 111.0,
-     "compare": 185.0,
-     "url": "https://www.loefflerrandall.com/products/mika-brown-cream-sport-sandal",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/mika-brown-cream-sport-sandal_1.jpg?v=1780522418&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Mika Maroon/Yellow Sport Sandal",
-     "pct": 40,
-     "price": 111.0,
-     "compare": 185.0,
-     "url": "https://www.loefflerrandall.com/products/mika-maroon-yellow-sport-sandal",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/mika-maroon-yellow-sport-sandal_1.jpg?v=1780522366&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Arlo Maroon/Yellow Sport Sandal",
-     "pct": 40,
-     "price": 177.0,
-     "compare": 295.0,
-     "url": "https://www.loefflerrandall.com/products/arlo-maroon-yellow-sport-sandal",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/arlo-maroon-yellow-sport-sandal_1.jpg?v=1780430922&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Nico Snake Two-Band Sandal",
-     "pct": 40,
-     "price": 225.0,
-     "compare": 375.0,
-     "url": "https://www.loefflerrandall.com/products/nico-snake-two-band-sandal",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/nico-snake-two-band-sandal_1.jpg?v=1780603495&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Nico Chocolate/Natural Two-Band Sandal",
-     "pct": 40,
-     "price": 225.0,
-     "compare": 375.0,
-     "url": "https://www.loefflerrandall.com/products/nico-chocolate-natural-two-band-sandal",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/nico-chocolate-natural-two-band-sandal_1.jpg?v=1780603244&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Minna Snake Leather Heeled Sandal",
-     "pct": 40,
-     "price": 225.0,
-     "compare": 375.0,
-     "url": "https://www.loefflerrandall.com/products/minna-snake-leather-heeled-sandal",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/minna-snake-leather-heeled-sandal_6.jpg?v=1790184945&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Mareka Snake Leather Heeled Sandal",
-     "pct": 40,
-     "price": 237.0,
-     "compare": 395.0,
-     "url": "https://www.loefflerrandall.com/products/mareka-snake-leather-heeled-sandal",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/mareka-snake-leather-heeled-sandal_6.jpg?v=1790183690&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Serena Snake Leather Gathered Clutch",
-     "pct": 40,
-     "price": 195.0,
-     "compare": 325.0,
-     "url": "https://www.loefflerrandall.com/products/serena-snake-leather-gathered-clutch",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/serena-snake-leather-gathered-clutch_1.jpg?v=1780605972&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Kylie Green/Yellow Raffia Drawstring Pouch",
-     "pct": 40,
-     "price": 105.0,
-     "compare": 175.0,
-     "url": "https://www.loefflerrandall.com/products/kylie-green-yellow-raffia-drawstring-pouch",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/kylie-green-yellow-raffia-drawstring-pouch_1.jpg?v=1780435602&width=400",
-     "g": "W",
-     "c": "Bags"
     }
    ]
   },
   {
-   "brand": "Rouje",
-   "domain": "www.rouje.com",
-   "cat": "french",
-   "currency": "EUR",
-   "checked": 752,
-   "on_sale": 177,
-   "max_pct": 48,
-   "median_pct": 30,
+   "brand": "Allbirds",
+   "domain": "www.allbirds.com",
+   "cat": "american",
+   "currency": "USD",
+   "checked": 321,
+   "on_sale": 188,
+   "max_pct": 63,
+   "median_pct": 32,
    "top": [
     {
-     "title": "Le Stylo Margaux",
-     "pct": 48,
-     "price": 15.0,
-     "compare": 29.0,
-     "url": "https://www.rouje.com/products/lesfillesenrouje-le-stylo-margaux-cherry-red",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/MAKESTYLO-MARGAUX-1_70bd5fe8-70ae-46cf-8f99-b523b888eba9.jpg?v=1689245042&width=400",
-     "g": "W",
-     "c": "Other"
-    },
-    {
-     "title": "Blouse HAZEL",
-     "pct": 40,
-     "price": 93.0,
-     "compare": 155.0,
-     "url": "https://www.rouje.com/products/hazel-shirt-pois-lolita-prune",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/HAZEL_2096.jpg?v=1757435993&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Top HAZEL",
-     "pct": 40,
-     "price": 105.0,
-     "compare": 175.0,
-     "url": "https://www.rouje.com/products/hazel-shirt-j-embrasse-pas-marron",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/HAZEL_LAST_CHANCE.jpg?v=1771259759&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Bottines DORIA",
-     "pct": 40,
-     "price": 195.0,
-     "compare": 325.0,
-     "url": "https://www.rouje.com/products/doria-boots-suede-tempete",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/DORIA_SUEDE_TEMPETE_2559.jpg?v=1757512079&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Escarpins MILANAISE",
-     "pct": 40,
-     "price": 150.0,
-     "compare": 250.0,
-     "url": "https://www.rouje.com/products/milanese-pumps-glace-creme",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/MILANAISE_GLACECREME_2290.jpg?v=1736846332&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Jupe CALYPSO",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://www.rouje.com/products/calypso-skirt-uni-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/ANGELIA_CALYPSO_D1_0001_1.jpg?v=1740760890&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Top HUGO",
-     "pct": 40,
-     "price": 75.0,
-     "compare": 125.0,
-     "url": "https://www.rouje.com/products/hugo-top-uni-blush",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/HUGO_ISADORA_0513.jpg?v=1755163064&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Top DALEYA",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://www.rouje.com/products/daleya-top-uni-rouge",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/DALEYA_ROMUALD_0010_CROP.jpg?v=1737113352&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Cardigan RANDY",
-     "pct": 40,
-     "price": 138.0,
-     "compare": 230.0,
-     "url": "https://www.rouje.com/products/randy-cardigan-uni-anthracite",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/RANDY_PARIGOT_CEINTURE_0028.jpg?v=1737045514&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Cardigan ASTREE",
-     "pct": 40,
-     "price": 138.0,
-     "compare": 230.0,
-     "url": "https://www.rouje.com/products/astree-cardigan-raye-ecru",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/ASTREE_D1_0017.jpg?v=1740742250&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Cardigan ANGELIA",
-     "pct": 40,
-     "price": 138.0,
-     "compare": 230.0,
-     "url": "https://www.rouje.com/products/angelia-cardigan-uni-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/ANGELIA_CALYPSO_D1_1263_70ea4b00-7367-4863-a32d-b855bd6848b1.jpg?v=1740764786&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Veste JASON",
-     "pct": 40,
-     "price": 168.0,
-     "compare": 280.0,
-     "url": "https://www.rouje.com/products/jason-jacket-uni-asphalte",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/JASON_0842.jpg?v=1756484593&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Robe TIMOTHEA",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://www.rouje.com/products/timothea-dress-uni-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/TIMOTHEA_0008.jpg?v=1737382505&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Pantalon ROMUALD",
-     "pct": 40,
-     "price": 99.0,
-     "compare": 165.0,
-     "url": "https://www.rouje.com/products/romuald-pants-uni-marine",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/DALEYA_ROMUALD_0021.jpg?v=1737113352&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Barette YACINTHE",
-     "pct": 40,
-     "price": 15.0,
-     "compare": 25.0,
-     "url": "https://www.rouje.com/products/yacinthe-hair-clip-uni-blush",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/YACITNHE_BLUSH_011_4d4cf134-9690-4c32-91c5-1f155cf0e948.jpg?v=1767996975&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Jean RIVOLI",
-     "pct": 40,
-     "price": 75.0,
-     "compare": 125.0,
-     "url": "https://www.rouje.com/products/rivoli-jeans-denim-indigo-original",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/RIVOLI_YUNA_1009.jpg?v=1742822419&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Jean ODEON",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://www.rouje.com/products/odeon-jeans-uni-indigo-rinse",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/odeonrinse_4365.jpg?v=1737133217&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Jean ODEON",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://www.rouje.com/products/odeon-jeans-uni-indigo-double-stone",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/odeonindigodoublestone_4319.jpg?v=1737538796&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Jean GERMAIN",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://www.rouje.com/products/germain-jeans-uni-noir-stone-simple",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/germainnoir_2299.jpg?v=1737132407&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Ceinture COOPER",
-     "pct": 40,
-     "price": 78.0,
-     "compare": 130.0,
-     "url": "https://www.rouje.com/products/cooper-belt-python-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/COOPER-PYTHONNOIR-1_87495392-dd0d-4e4b-a8f1-38645ac9e25e.jpg?v=1705656547&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Jean GERMAIN",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://www.rouje.com/products/germain-jeans-uni-noir-stone-simple-1",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/GERMAIN-NOIR_LAURE-NOIR_3310.jpg?v=1724667654&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Jean GERMAIN",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://www.rouje.com/products/germain-jeans-uni-creme-1",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/RESHOOT_GERMAIN_3179.jpg?v=1713443156&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Ceinture LAURE",
-     "pct": 40,
-     "price": 66.0,
-     "compare": 110.0,
-     "url": "https://www.rouje.com/products/laure-belt-python-naturel",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/LAURE-PYTHON-NATUREL-1.jpg?v=1705658474&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Top THOMAS",
-     "pct": 40,
-     "price": 81.0,
+     "title": "Women's Cruiser Terralux™ - Light Grey (Light Gum Sole)",
+     "pct": 63,
+     "price": 50.5,
      "compare": 135.0,
-     "url": "https://www.rouje.com/products/thomas-top-boutonne-imprime-floral-bleu",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/THOMAS_1219.jpg?v=1768382593&width=400",
+     "url": "https://www.allbirds.com/products/womens-cruiser-terralux-light-grey",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12527_26Q1_Cruiser-Terralux-Light-Grey-Light-Gum-Sole_PDP_LEFT_e200bbf7-14f7-45c4-acb1-231e419b3048.png?v=1768947806&width=400",
      "g": "W",
-     "c": "Tops"
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Varsity Airy - Blizzard (Blizzard Sole)",
+     "pct": 62,
+     "price": 46.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/womens-varsity-airy-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12444_26Q2_Womens-Varsity-Airy-Blizzard-Blizzard-Sole_PDP_LEFT.png?v=1770677960&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Varsity Strap - Multi (Natural White Sole)",
+     "pct": 61,
+     "price": 44.5,
+     "compare": 115.0,
+     "url": "https://www.allbirds.com/products/womens-varsity-strap",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12590_26Q2_Womens-Varsity-Strap-Multi-Natural-White-Sole_PDP_LEFT.png?v=1766771238&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Cruiser Slip On Terry - Warm White (Warm White Sole)",
+     "pct": 61,
+     "price": 43.0,
+     "compare": 110.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-terry",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12372_26Q1_Cruiser-Slip-On-Terry-Warm-White-Warm-White_PDP_LEFT.png?v=1774566113&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Varsity Strap - Mushroom (Blizzard Sole)",
+     "pct": 61,
+     "price": 44.5,
+     "compare": 115.0,
+     "url": "https://www.allbirds.com/products/womens-varsity-strap-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12584_26Q2_Womens-Varsity-Strap-Mushroom-Blizzard-Sole_PDP_LEFT.png?v=1766771105&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Varsity Strap - Blizzard (Blizzard Sole)",
+     "pct": 61,
+     "price": 44.5,
+     "compare": 115.0,
+     "url": "https://www.allbirds.com/products/womens-varsity-strap-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12441_26Q2_Womens-Varsity-Strap-Blizzard-Blizzard-Sole_PDP_LEFT.png?v=1766770213&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Breezer - Jet Black (Black Sole)",
+     "pct": 60,
+     "price": 41.5,
+     "compare": 105.0,
+     "url": "https://www.allbirds.com/products/womens-tree-breezers-jet-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TB1WJBK_SHOE_LEFT_GLOBAL_WOMENS_TREE_BREEZER_JET_BLACK_BLACK.png?v=1751060487&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Cruiser Canvas - Auburn (Warm White Sole)",
+     "pct": 57,
+     "price": 32.5,
+     "compare": 75.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-auburn",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12438_26Q1_Cruiser-Canvas-Auburn-Warm-White_PDP_LEFT_cceb74e2-4e2c-42cb-91b4-4b23348c9baa.png?v=1768946300&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Canvas Cruiser - Dusty Pink (Warm White Sole)",
+     "pct": 57,
+     "price": 32.5,
+     "compare": 75.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-dusty-pink",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12511_26Q1_Cruiser-Canvas-Dusty-Pink-Warm-White_PDP_LEFT_b68bd20a-0ad7-4406-9579-d8f852b91e0f.png?v=1774476314&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Canvas Cruiser Slip On - Blizzard (Blizzard Sole)",
+     "pct": 57,
+     "price": 32.5,
+     "compare": 75.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-canvas-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12697_26Q1_Cruiser-Slip-On-Canvas-Blizzard-Blizzard_PDP_LEFT.png?v=1768946765&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Allbirds Slide Terry - Ochre/Warm White (Ochre Sole)",
+     "pct": 53,
+     "price": 28.0,
+     "compare": 60.0,
+     "url": "https://www.allbirds.com/products/womens-allbirds-slide-terry-ochre-warm-white",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12668_26Q2_Allbirds-Slide-Terry-Ochre-Warm-White-Ochre-Sole_PDP_LEFT.png?v=1774474916&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Allbirds Slide Terry - Warm White",
+     "pct": 53,
+     "price": 28.0,
+     "compare": 60.0,
+     "url": "https://www.allbirds.com/products/womens-allbirds-slide-terry",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12675_26Q2_Allbirds-Slide-Terry-Warm-White_PDP_LEFT.png?v=1774475042&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Slide - Verdant Green",
+     "pct": 52,
+     "price": 26.5,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-slide-verdant-green",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12659_26Q1_Allbirds-Slide-Verdant-Green_PDP_LEFT.png?v=1769463080&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Slide - Spice",
+     "pct": 52,
+     "price": 26.5,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-slide",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12655_26Q1_Allbirds-Slide-Spice_PDP_LEFT.png?v=1769463077&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Slide - Anthracite",
+     "pct": 52,
+     "price": 26.5,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-slide-anthracite",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12411_26Q1_Allbirds-Slide-Anthracite_PDP_LEFT_24dca340-50d5-49fb-8f78-4b8ccb83cfcd.png?v=1769735331&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Slide - Natural Black",
+     "pct": 52,
+     "price": 26.5,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-slide-natural-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12650_26Q1_Allbirds-Slide-Natural-Black_PDP_LEFT.png?v=1769463077&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Slide - Mushroom",
+     "pct": 52,
+     "price": 26.5,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-slide-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12589_26Q1_Allbirds-Slide-Mushroom_PDP_LEFT.png?v=1769463080&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Allbirds Slide - Natural Black",
+     "pct": 52,
+     "price": 26.5,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/womens-allbirds-slide-natural-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12650_26Q1_Allbirds-Slide-Natural-Black_PDP_LEFT_3ec961d2-c588-4a68-8a4a-b93aa44ecb42.png?v=1769463781&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Allbirds Slide - Mushroom",
+     "pct": 52,
+     "price": 26.5,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/womens-allbirds-slide-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12589_26Q1_Allbirds-Slide-Mushroom_PDP_LEFT_7c5fc76e-d7a3-45ac-bf42-c44de7032dd9.png?v=1769463783&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Allbirds Slide - Anthracite",
+     "pct": 52,
+     "price": 26.5,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/womens-allbirds-slide-anthracite",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12411_26Q1_Allbirds-Slide-Anthracite_PDP_LEFT.png?v=1769463781&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Allbirds Wool Slipper - Light Tan",
+     "pct": 51,
+     "price": 25.6,
+     "compare": 52.0,
+     "url": "https://www.allbirds.com/products/allbirds-slipper",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12022_25Q4_Wool-Slipper-Light-Tan-Light-Tan-Sole_PDP_LEFT.png?v=1759335798&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "Anytime Ankle Sock - Natural Grey Heather",
+     "pct": 50,
+     "price": 8.0,
+     "compare": 16.0,
+     "url": "https://www.allbirds.com/products/anytime-ankle-sock-natural-grey-heather",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12163_25Q3_Anytime-Ankle-Sock-Natural-Grey-Heather_PDP_F.png?v=1770421448&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Anytime Crew Sock - Ochre (Blizzard Sole)",
+     "pct": 50,
+     "price": 9.0,
+     "compare": 18.0,
+     "url": "https://www.allbirds.com/products/anytime-crew-sock-heathered-ochre",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12702_front_1600x1600_fcf2357e-0b8b-4d50-af4f-2b48f90e956c.png?v=1770399951&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Anytime Ankle Sock - Blizzard (Spice Sole)",
+     "pct": 50,
+     "price": 8.0,
+     "compare": 16.0,
+     "url": "https://www.allbirds.com/products/anytime-ankle-sock-heathered-blizzard-spice",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12699-front-2400x2400.png?v=1769025823&width=400",
+     "g": "U",
+     "c": "Accessories"
     }
    ]
   },
@@ -3567,7 +3567,7 @@
    "domain": "madhappy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 837,
+   "checked": 842,
    "on_sale": 1,
    "max_pct": 75,
    "median_pct": 75,
@@ -3589,7 +3589,18 @@
    "domain": "www.apc.fr",
    "cat": "french",
    "currency": "EUR",
-   "checked": 979,
+   "checked": 988,
+   "on_sale": 0,
+   "max_pct": 0,
+   "median_pct": 0,
+   "top": []
+  },
+  {
+   "brand": "Rouje",
+   "domain": "www.rouje.com",
+   "cat": "french",
+   "currency": "EUR",
+   "checked": 644,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -3600,7 +3611,7 @@
    "domain": "www.agolde.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 664,
+   "checked": 632,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -3622,7 +3633,7 @@
    "domain": "www.citizensofhumanity.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 924,
+   "checked": 933,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -3633,7 +3644,7 @@
    "domain": "www.toteme.com",
    "cat": "scandi",
    "currency": "SEK",
-   "checked": 1951,
+   "checked": 1947,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -3644,7 +3655,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1499,
+   "checked": 984,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -3662,22 +3673,11 @@
    "top": []
   },
   {
-   "brand": "Allbirds",
-   "domain": "www.allbirds.com",
-   "cat": "american",
-   "currency": "USD",
-   "checked": 323,
-   "on_sale": 0,
-   "max_pct": 0,
-   "median_pct": 0,
-   "top": []
-  },
-  {
    "brand": "Cuyana",
    "domain": "www.cuyana.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 959,
+   "checked": 962,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,

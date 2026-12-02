@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T10:13:48+00:00",
+ "fetched_at": "2026-12-02T02:43:37+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -9,26 +9,6 @@
    "currency": "USD",
    "collection": "https://www.aloyoga.com/collections/new-arrivals",
    "items": [
-    {
-     "title": "Seamless High-Waist Two Tone Rib Legging - Java Brown",
-     "price": 128.0,
-     "compare": null,
-     "type": "Women:Bottoms:Leggings",
-     "url": "https://www.aloyoga.com/products/w54268r-seamless-high-waist-two-tone-rib-legging-java-brown",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54268R_08194_b2_s1_a1_dFA26_m264_1.jpg?v=1791353818&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cashmere Wool Low-Rise Harmony Trouser (Regular) - Black",
-     "price": 388.0,
-     "compare": null,
-     "type": "Women:Bottoms:Pants",
-     "url": "https://www.aloyoga.com/products/w54426r-cashmere-wool-low-rise-harmony-trouser-regular-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54426R_01_b1_s1_a1_dFA26_m161.jpg?v=1788168283&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
     {
      "title": "5\" Airbrush Double Up Short - Black/White",
      "price": 88.0,
@@ -248,6 +228,26 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54324R_04064_b2_s1_a2_m18.jpg?v=1784833515&width=400",
      "g": "W",
      "c": "Bottoms"
+    },
+    {
+     "title": "ALO Softsculpt Foldover Flare Legging (Regular) - Espresso",
+     "price": 144.0,
+     "compare": null,
+     "type": "Women:Bottoms:Leggings",
+     "url": "https://www.aloyoga.com/products/w54304r-alo-softsculpt-foldover-flare-legging-espresso",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54304R_04064_b2_s1_a1_dFA26_m191_641e7d8b-e7f2-40a2-b51a-50c001bb2e7b.jpg?v=1790189852&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Alpha Shell Overshirt - Monument",
+     "price": 298.0,
+     "compare": null,
+     "type": "Women:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/m4220r-alpha-shell-overshirt-monument-womens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4220R_03497_b1_s1_a1_dFA26_m161.jpg?v=1786031458&width=400",
+     "g": "U",
+     "c": "Outerwear"
     }
    ]
   },
@@ -1007,6 +1007,36 @@
      "c": "Knitwear"
     },
     {
+     "title": "Pantalon en laine mélangée",
+     "price": 395.0,
+     "compare": null,
+     "type": "Prêt-à-porter",
+     "url": "https://www.apc.fr/products/pantalon-en-laine-melangee-lag-psanf-h08054",
+     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/PSANF-H08054LAG_00.jpg?v=1794567791&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Slip-on en cuir",
+     "price": 250.0,
+     "compare": null,
+     "type": "Chaussure",
+     "url": "https://www.apc.fr/products/slip-on-en-cuir-lzz-pxbvk-h53348",
+     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/PXBVK-H53348LZZ_00.jpg?v=1794222800&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Pull en laine",
+     "price": 395.0,
+     "compare": null,
+     "type": "Prêt-à-porter",
+     "url": "https://www.apc.fr/products/pull-en-laine-pla-wvbfc-h23529",
+     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/WVBFC-H23529PLA_00.jpg?v=1794567788&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
      "title": "Pantalon en laine",
      "price": 370.0,
      "compare": null,
@@ -1027,14 +1057,24 @@
      "c": "Shoes"
     },
     {
-     "title": "Pull en laine",
-     "price": 395.0,
+     "title": "Pull en cachemire",
+     "price": 495.0,
      "compare": null,
      "type": "Prêt-à-porter",
-     "url": "https://www.apc.fr/products/pull-en-laine-pla-wvbfc-h23529",
-     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/WVBFC-H23529PLA_00.jpg?v=1794567788&width=400",
+     "url": "https://www.apc.fr/products/pull-en-cachemire-iak-wsabc-h23537",
+     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/WSABC-H23537IAK_00.jpg?v=1794567789&width=400",
      "g": "M",
      "c": "Knitwear"
+    },
+    {
+     "title": "T-shirt APC Printemps 27",
+     "price": 95.0,
+     "compare": null,
+     "type": "Prêt-à-porter",
+     "url": "https://www.apc.fr/products/t-shirt-apc-printemps-27-iav-cohbs-m26508",
+     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHBS-M26508IAV_00.jpg?v=1794567141&width=400",
+     "g": "M",
+     "c": "Tops"
     },
     {
      "title": "Jean Aaron",
@@ -1045,16 +1085,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COZZI-H09182IAI_03_2.jpg?v=1794574854&width=400",
      "g": "M",
      "c": "Bottoms"
-    },
-    {
-     "title": "Montre A.P.C. Casio AQ 240",
-     "price": 120.0,
-     "compare": null,
-     "type": "Accessoire",
-     "url": "https://www.apc.fr/products/montre-apc-casio-aq-240-raa-meaef-m71016",
-     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/MEAEF-M71016RAA_03.jpg?v=1794307599&width=400",
-     "g": "M",
-     "c": "Accessories"
     },
     {
      "title": "Pull en cachemire",
@@ -1087,26 +1117,6 @@
      "c": "Bags"
     },
     {
-     "title": "Pull en cachemire",
-     "price": 495.0,
-     "compare": null,
-     "type": "Prêt-à-porter",
-     "url": "https://www.apc.fr/products/pull-en-cachemire-iak-wsabc-h23537",
-     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/WSABC-H23537IAK_00.jpg?v=1794567789&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "T-shirt APC Printemps 27",
-     "price": 95.0,
-     "compare": null,
-     "type": "Prêt-à-porter",
-     "url": "https://www.apc.fr/products/t-shirt-apc-printemps-27-iav-cohbs-m26508",
-     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHBS-M26508IAV_00.jpg?v=1794567141&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
      "title": "Cabas Jardin",
      "price": 290.0,
      "compare": null,
@@ -1137,16 +1147,6 @@
      "c": "Bags"
     },
     {
-     "title": "Besace Journal Small",
-     "price": 170.0,
-     "compare": null,
-     "type": "Sac",
-     "url": "https://www.apc.fr/products/besace-journal-small-laa-psanl-m67010",
-     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/PSANL-M67010LAA_00.jpg?v=1795013760&width=400",
-     "g": "M",
-     "c": "Bags"
-    },
-    {
      "title": "Chemise en coton",
      "price": 250.0,
      "compare": null,
@@ -1167,12 +1167,12 @@
      "c": "Bottoms"
     },
     {
-     "title": "Besace Journal",
-     "price": 210.0,
+     "title": "Besace Journal Small",
+     "price": 170.0,
      "compare": null,
      "type": "Sac",
-     "url": "https://www.apc.fr/products/besace-journal-laa-psanl-m61939",
-     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/PSANL-M61939LAA_00.jpg?v=1795013759&width=400",
+     "url": "https://www.apc.fr/products/besace-journal-small-laa-psanl-m67010",
+     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/PSANL-M67010LAA_00.jpg?v=1795013760&width=400",
      "g": "M",
      "c": "Bags"
     },
@@ -1217,22 +1217,22 @@
      "c": "Tops"
     },
     {
+     "title": "Besace Journal",
+     "price": 210.0,
+     "compare": null,
+     "type": "Sac",
+     "url": "https://www.apc.fr/products/besace-journal-laa-psanl-m61939",
+     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/PSANL-M61939LAA_00.jpg?v=1795013759&width=400",
+     "g": "M",
+     "c": "Bags"
+    },
+    {
      "title": "Polo en jersey de coton",
      "price": 220.0,
      "compare": null,
      "type": "Prêt-à-porter",
      "url": "https://www.apc.fr/products/polo-en-jersey-de-coton-laa-cohuf-h26648",
      "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHUF-H26648LAA_00.jpg?v=1794567141&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "T-shirt en jersey de coton",
-     "price": 120.0,
-     "compare": null,
-     "type": "Prêt-à-porter",
-     "url": "https://www.apc.fr/products/t-shirt-en-jersey-de-coton-aac-cohuf-m26510",
-     "img": "https://cdn.shopify.com/s/files/1/0900/0973/1459/files/COHUF-M26510AAC_00.jpg?v=1794567141&width=400",
      "g": "M",
      "c": "Tops"
     }
@@ -1993,6 +1993,36 @@
    "collection": "https://www.citizensofhumanity.com/collections/womens-new-arrivals",
    "items": [
     {
+     "title": "Nora Trouser Leg in Jupiter",
+     "price": 268.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.citizensofhumanity.com/products/nora-trouser-leg-jupiter",
+     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/2284-3066_NORA_JUPITER_0220.jpg?v=1793995580&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Nora Trouser Leg in Vintage White",
+     "price": 238.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.citizensofhumanity.com/products/nora-trouser-leg-vintage-white",
+     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/2284-1248_NORA_VINTAGE_WHITE_0605.jpg?v=1794000204&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Winslow Boyfriend in Soft White",
+     "price": 248.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.citizensofhumanity.com/products/winslow-boyfriend-soft-white",
+     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/2254-1248_WINSLOW_LONG_SOFT_WHITE_0676.jpg?v=1794002178&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
      "title": "Petite Ayla Baggy in Dynasty",
      "price": 258.0,
      "compare": null,
@@ -2203,36 +2233,6 @@
      "c": "Outerwear"
     },
     {
-     "title": "Kimberly 70's Stretch Velvet Flare in Chambord",
-     "price": 278.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.citizensofhumanity.com/products/kimberly-70s-flare-chambord",
-     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/2245-1184_KIMBERLY_70S_FLARE_VELVET_CHAMBORD_0425.jpg?v=1783707433&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Kimberly 70's Stretch Velvet Flare in Onyx",
-     "price": 278.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.citizensofhumanity.com/products/kimberly-70s-flare-onyx",
-     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/2245-1184_KIMBERLY_70S_FLARE_VELVET_ONYX_3273.jpg?v=1783703515&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Kimberly 70's Stretch Velvet Flare in Moss",
-     "price": 278.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.citizensofhumanity.com/products/kimberly-70s-flare-moss",
-     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/2245-1184_KIMBERLY_70S_FLARE_VELVET_MOSS_2682.jpg?v=1783707427&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "Elijah Straight Perform in Hyde",
      "price": 198.0,
      "compare": null,
@@ -2243,6 +2243,16 @@
      "c": "Bottoms"
     },
     {
+     "title": "Utility Jacket in Brown",
+     "price": 458.0,
+     "compare": null,
+     "type": "Jackets",
+     "url": "https://www.citizensofhumanity.com/products/utility-jacket-polished-twill-brown",
+     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/M550-1839_UTILITYJACKET_BROWN.jpg?v=1790893862&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
      "title": "Elijah Straight Perform in Dark Storm",
      "price": 238.0,
      "compare": null,
@@ -2251,6 +2261,76 @@
      "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/6511-1149_ELIJAH_PERFORM_DENIM_DARK_STORM_0027.jpg?v=1794006939&width=400",
      "g": "M",
      "c": "Bottoms"
+    },
+    {
+     "title": "Carpenter Trouser Polished Twill in Dark Olive",
+     "price": 238.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.citizensofhumanity.com/products/carpenter-trouser-polished-twill-dark-olive",
+     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/7037B-1839._CARPENTERTROUSER_DARKOLIVEtif.jpg?v=1790891820&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Everyday Long Sleeve Tee in Volcanic",
+     "price": 138.0,
+     "compare": null,
+     "type": "Tops",
+     "url": "https://www.citizensofhumanity.com/products/everyday-long-sleeve-tee-volcanic",
+     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/MT148-1611_LONGSLEEVEEVERYDAYTEE_VOLCANIC_web.jpg?v=1794941461&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Everyday Long Sleeve Tee in Quiet Blue",
+     "price": 138.0,
+     "compare": null,
+     "type": "Tops",
+     "url": "https://www.citizensofhumanity.com/products/everyday-long-sleeve-tee-quiet-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/MT148-1611_LONGSLEEVEEVERYDAYTEE_QUIETBLUE_web.jpg?v=1794941914&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Everyday Long Sleeve Tee in Pelican",
+     "price": 138.0,
+     "compare": null,
+     "type": "Tops",
+     "url": "https://www.citizensofhumanity.com/products/everyday-long-sleeve-tee-pelican",
+     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/MT148-1611_LONGSLEEVEEVERYDAYTEE_PELICAN_web.jpg?v=1794941917&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Everyday Long Sleeve Tee in Ecru",
+     "price": 138.0,
+     "compare": null,
+     "type": "Tops",
+     "url": "https://www.citizensofhumanity.com/products/everyday-long-sleeve-tee-ecru",
+     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/MT148-1611_LONGSLEEVEEVERYDAYTEE_ECRU_web.jpg?v=1794941920&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Everyday Short Sleeve Tee in Quiet Blue",
+     "price": 98.0,
+     "compare": null,
+     "type": "Tops",
+     "url": "https://www.citizensofhumanity.com/products/everyday-short-sleeve-tee-quiet-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/MT131-1611_EVERYDAYTEE_QUIETBLUE_web.jpg?v=1794959618&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Everyday Short Sleeve Tee in Clay",
+     "price": 98.0,
+     "compare": null,
+     "type": "Tops",
+     "url": "https://www.citizensofhumanity.com/products/everyday-short-sleeve-tee-clay",
+     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/MT131-1611_EVERYDAYTEE_CLAY_web.jpg?v=1794959612&width=400",
+     "g": "M",
+     "c": "Tops"
     },
     {
      "title": "Gage Slim Straight Perform Denim in Decade",
@@ -2264,7 +2344,7 @@
     },
     {
      "title": "London Tapered Slim Perform in After All",
-     "price": 198.0,
+     "price": 228.0,
      "compare": null,
      "type": "Pants",
      "url": "https://www.citizensofhumanity.com/products/london-slim-taper-after-all",
@@ -2274,7 +2354,7 @@
     },
     {
      "title": "London Tapered Slim Premium Vintage in Whidbey",
-     "price": 198.0,
+     "price": 268.0,
      "compare": null,
      "type": "Pants",
      "url": "https://www.citizensofhumanity.com/products/london-tapered-slim-fit-whidbey",
@@ -2284,7 +2364,7 @@
     },
     {
      "title": "Adler Slim Perform in Seville",
-     "price": 198.0,
+     "price": 228.0,
      "compare": null,
      "type": "Pants",
      "url": "https://www.citizensofhumanity.com/products/adler-tapered-classic-in-seville",
@@ -2294,7 +2374,7 @@
     },
     {
      "title": "Adler Slim Perform in After All",
-     "price": 198.0,
+     "price": 228.0,
      "compare": null,
      "type": "Pants",
      "url": "https://www.citizensofhumanity.com/products/adler-tapered-classic-after-all",
@@ -2389,86 +2469,6 @@
      "type": "Pants",
      "url": "https://www.citizensofhumanity.com/products/gage-slim-straight-perform-burgundy",
      "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/6180-1898_GAGE_BURGUNDY.jpg?v=1790891984&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Half Button Pullover in Burgundy",
-     "price": 258.0,
-     "compare": null,
-     "type": "Tops",
-     "url": "https://www.citizensofhumanity.com/products/half-button-pullover-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/MT145-1336_HALFBUTTONUPPULLOVER_BURGUNDY.jpg?v=1790893006&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Belgian Corduroy Chino in Camel",
-     "price": 248.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.citizensofhumanity.com/products/belgian-chino-corduroy-camel",
-     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/7045-1856_BELGIANCHINO_CAMEL_web.jpg?v=1780005692&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Gage Slim Straight Corduroy in Camel",
-     "price": 248.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.citizensofhumanity.com/products/gage-slim-straight-corduroy-camel",
-     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/6180B-1856_GAGE_CORDUROY_CAMEL.jpg?v=1789517773&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Long Sleeve Cairo Shirt in Catalina",
-     "price": 278.0,
-     "compare": null,
-     "type": "Tops",
-     "url": "https://www.citizensofhumanity.com/products/long-sleeve-cairo-shirt-catalina",
-     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/M9038-1506_LONGSLEEVECAIRO_CATALINA_web.jpg?v=1786386783&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Long Sleeve Cairo Shirt in Cascade Plaid",
-     "price": 348.0,
-     "compare": null,
-     "type": "Tops",
-     "url": "https://www.citizensofhumanity.com/products/long-sleeve-cairo-shirt-cascade-plaid",
-     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/M9038-1986_LS_CAIRO_SHIRT_CASCADE_PLAID.jpg?v=1789574585&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Elijah Straight Corduroy in Camel",
-     "price": 248.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.citizensofhumanity.com/products/elijah-straight-corduroy-camel",
-     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/6510B-1856_ELIJAHCORDUROY_CAMEL_web.jpg?v=1780696390&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Gage Slim Straight Corduroy in Dark Blue",
-     "price": 248.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.citizensofhumanity.com/products/gage-slim-straight-corduroy-dark-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/6180B-1856_GAGECORDUROY_DARKBLUE_web.jpg?v=1780961643&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Gage Slim Straight Corduroy in Charcoal",
-     "price": 248.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.citizensofhumanity.com/products/gage-slim-straight-corduroy-charcoal",
-     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/6180B-1856_GAGECORDUROY_CHARCOAL_web.jpg?v=1780961695&width=400",
      "g": "M",
      "c": "Bottoms"
     }
@@ -3508,7 +3508,7 @@
      "c": "Tops"
     },
     {
-     "title": "Falo Signature Logo Pocket Longsleeve - Camo Woodland",
+     "title": "Falo Bold Logo Pocket Longsleeve - Camo Woodland",
      "price": 135.0,
      "compare": null,
      "type": "Long Sleeves T-Shirt",
@@ -3558,24 +3558,24 @@
      "c": "Bottoms"
     },
     {
-     "title": "Driss Bold Logo Techfur Jacket - Faded Black/White",
-     "price": 315.0,
+     "title": "Gwen Bold Logo Crisp Track Jacket - Faded Black/White",
+     "price": 245.0,
      "compare": null,
-     "type": "Reversible Zipped Jacket",
-     "url": "https://www.sportyandrich.com/products/driss-bold-logo-techfur-jacket-faded-black-white-fw26-90s-streetwear",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/FW26-W22-1.jpg?v=1795037413&width=400",
+     "type": "Zipped Jacket",
+     "url": "https://www.sportyandrich.com/products/gwen-bold-logo-crisp-track-jacket-faded-black-white-fw26-90s-streetwear",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/BOLDLOGOTECHFURJACKETFADEDBLACK_WHITE-1.jpg?v=1795041434&width=400",
      "g": "U",
      "c": "Outerwear"
     },
     {
-     "title": "Vinnie Bold Logo Move Tee - Faded Black",
-     "price": 95.0,
+     "title": "Baki Bold Logo Crisp Track Pant - Faded Black/White",
+     "price": 195.0,
      "compare": null,
-     "type": "V Neck Tee",
-     "url": "https://www.sportyandrich.com/products/vinnie-bold-logo-move-tee-faded-black-fw26-90s-streetwear",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/01.VinnieBoldLogoMoveTee-FadedBlack_f7bf0e85-bdd5-420c-9fcd-e2e29d1dd5cc.jpg?v=1795205203&width=400",
+     "type": "Tracksuit Pants",
+     "url": "https://www.sportyandrich.com/products/baki-bold-logo-crisp-track-pant-faded-black-white-fw26-90s-streetwear",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/BOLDLOGOCRISPTRACKPANTFADEDBLACK_WHITE-1.png?v=1795041366&width=400",
      "g": "U",
-     "c": "Tops"
+     "c": "Bottoms"
     },
     {
      "title": "Emmett Sporting Club Crewneck - Faded Black",
@@ -3608,12 +3608,12 @@
      "c": "Outerwear"
     },
     {
-     "title": "Polly Sporting Club Essential Tee - White",
-     "price": 95.0,
+     "title": "Cameron Signature NY Tshirt - White",
+     "price": 85.0,
      "compare": null,
-     "type": "Essential Tee",
-     "url": "https://www.sportyandrich.com/products/polly-sporting-club-essential-tee-white-fw26-90s-streetwear",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/01.PollySportingClubEssentialTee-White.jpg?v=1795035221&width=400",
+     "type": "Unisex T-Shirt",
+     "url": "https://www.sportyandrich.com/products/fema-signature-ny-tshirt-white-fw26-90s-streetwear",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/01.CameronSignatureNYTshirt-White.jpg?v=1795035124&width=400",
      "g": "U",
      "c": "Tops"
     },
@@ -4579,7 +4579,7 @@
      "compare": null,
      "type": "Woven Tops",
      "url": "https://www.everlane.com/products/f-btdn-sic-evry-ls-brnst",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_F-BTDN-SIC-EVRY-LS-BRNST_flat.jpg?v=1795596074&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_F-BTDN-SIC-EVRY-LS-BRNST_01.jpg?v=1796172278&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -4589,7 +4589,7 @@
      "compare": null,
      "type": "Woven Tops",
      "url": "https://www.everlane.com/products/f-btdn-sic-evry-ls-cab",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_F-BTDN-SIC-EVRY-LS-CAB_flat.jpg?v=1795596108&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_F-BTDN-SIC-EVRY-LS-CAB_01.jpg?v=1796172328&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -4619,7 +4619,7 @@
      "compare": null,
      "type": "Woven Tops",
      "url": "https://www.everlane.com/products/f-btdn-sic-twst-ls-ylwst",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-15_F-BTDN-SIC-TWST-LS-YLWST_flat.jpg?v=1795628946&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-15_F-BTDN-SIC-TWST-LS-YLWST_01.jpg?v=1796172515&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -4629,7 +4629,7 @@
      "compare": null,
      "type": "Woven Tops",
      "url": "https://www.everlane.com/products/f-btdn-sic-twst-ls-grnst",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-15_F-BTDN-SIC-TWST-LS-GRNST_flat.jpg?v=1795628868&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-15_F-BTDN-SIC-TWST-LS-GRNST_01.jpg?v=1796172427&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -4639,7 +4639,7 @@
      "compare": null,
      "type": "Woven Tops",
      "url": "https://www.everlane.com/products/f-btdn-sic-twst-ls-wht",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-15_F-BTDN-SIC-TWST-LS-WHT_flat.jpg?v=1795628888&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-15_F-BTDN-SIC-TWST-LS-WHT_01.jpg?v=1796172484&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -4853,8 +4853,8 @@
    "items": [
     {
      "title": "Women's Allbirds Flip Flop - Natural Black",
-     "price": 50.0,
-     "compare": null,
+     "price": 40.0,
+     "compare": 50.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-flip-flop-natural-black",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12629_26Q1_Allbirds-Flip-Flop-Natural-Black_PDP_LEFT_fc9ee9c3-2231-49fb-ba23-4cecd162c329.png?v=1769462491&width=400",
@@ -4863,8 +4863,8 @@
     },
     {
      "title": "Women's Allbirds Flip Flop - Anthracite",
-     "price": 50.0,
-     "compare": null,
+     "price": 40.0,
+     "compare": 50.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-flip-flop-anthracite",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12409_26Q1_Allbirds-Flip-Flop-Anthracite_PDP_LEFT_45863880-83b7-4730-9bad-9866d78b9983.png?v=1769462491&width=400",
@@ -4873,8 +4873,8 @@
     },
     {
      "title": "Women's Allbirds Flip Flop - Mushroom",
-     "price": 50.0,
-     "compare": null,
+     "price": 40.0,
+     "compare": 50.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-flip-flop",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12596_26Q1_Allbirds-Flip-Flop-Mushroom_PDP_LEFT_e7ef9acc-17af-4f49-a8da-3e10a3ac43c6.png?v=1769462489&width=400",
@@ -4883,8 +4883,8 @@
     },
     {
      "title": "Women's Allbirds Flip Flop - Mid Yellow",
-     "price": 50.0,
-     "compare": null,
+     "price": 17.5,
+     "compare": 25.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-flip-flop-mid-yellow",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12597_26Q1_Allbirds-Flip-Flop-Mid-Yellow_PDP_LEFT_66633991-78de-44df-b084-35953755bd0f.png?v=1769462493&width=400",
@@ -4903,8 +4903,8 @@
     },
     {
      "title": "Women's Cruiser Terralux™ - Light Grey (Light Gum Sole)",
-     "price": 135.0,
-     "compare": null,
+     "price": 50.5,
+     "compare": 135.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-cruiser-terralux-light-grey",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12527_26Q1_Cruiser-Terralux-Light-Grey-Light-Gum-Sole_PDP_LEFT_e200bbf7-14f7-45c4-acb1-231e419b3048.png?v=1768947806&width=400",
@@ -4953,8 +4953,8 @@
     },
     {
      "title": "Women's Allbirds Slide Terry - Warm White",
-     "price": 60.0,
-     "compare": null,
+     "price": 28.0,
+     "compare": 60.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-slide-terry",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12675_26Q2_Allbirds-Slide-Terry-Warm-White_PDP_LEFT.png?v=1774475042&width=400",
@@ -4963,8 +4963,8 @@
     },
     {
      "title": "Women's Allbirds Slide Terry - Ochre/Warm White (Ochre Sole)",
-     "price": 60.0,
-     "compare": null,
+     "price": 28.0,
+     "compare": 60.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-slide-terry-ochre-warm-white",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12668_26Q2_Allbirds-Slide-Terry-Ochre-Warm-White-Ochre-Sole_PDP_LEFT.png?v=1774474916&width=400",
@@ -4973,8 +4973,8 @@
     },
     {
      "title": "Women's Allbirds Slide - Natural Black",
-     "price": 55.0,
-     "compare": null,
+     "price": 26.5,
+     "compare": 55.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-slide-natural-black",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12650_26Q1_Allbirds-Slide-Natural-Black_PDP_LEFT_3ec961d2-c588-4a68-8a4a-b93aa44ecb42.png?v=1769463781&width=400",
@@ -4983,8 +4983,8 @@
     },
     {
      "title": "Anytime No Show Heel Grip Sock - Ochre (Blizzard Sole)",
-     "price": 14.0,
-     "compare": null,
+     "price": 7.0,
+     "compare": 14.0,
      "type": "Apparel",
      "url": "https://www.allbirds.com/products/anytime-no-show-heel-grip-heathered-ochre",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12710-front-2400x2400_2.png?v=1770422212&width=400",
@@ -4993,8 +4993,8 @@
     },
     {
      "title": "Anytime Ankle Sock - Blizzard (Spice Sole)",
-     "price": 16.0,
-     "compare": null,
+     "price": 8.0,
+     "compare": 16.0,
      "type": "Socks",
      "url": "https://www.allbirds.com/products/anytime-ankle-sock-heathered-blizzard-spice",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12699-front-2400x2400.png?v=1769025823&width=400",
@@ -5003,8 +5003,8 @@
     },
     {
      "title": "Anytime Crew Sock - Ochre (Blizzard Sole)",
-     "price": 18.0,
-     "compare": null,
+     "price": 9.0,
+     "compare": 18.0,
      "type": "Socks",
      "url": "https://www.allbirds.com/products/anytime-crew-sock-heathered-ochre",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12702_front_1600x1600_fcf2357e-0b8b-4d50-af4f-2b48f90e956c.png?v=1770399951&width=400",
@@ -5013,8 +5013,8 @@
     },
     {
      "title": "Women's Allbirds Slide - Mushroom",
-     "price": 55.0,
-     "compare": null,
+     "price": 26.5,
+     "compare": 55.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-slide-mushroom",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12589_26Q1_Allbirds-Slide-Mushroom_PDP_LEFT_7c5fc76e-d7a3-45ac-bf42-c44de7032dd9.png?v=1769463783&width=400",
@@ -5023,8 +5023,8 @@
     },
     {
      "title": "Women's Allbirds Slide - Anthracite",
-     "price": 55.0,
-     "compare": null,
+     "price": 26.5,
+     "compare": 55.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-slide-anthracite",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12411_26Q1_Allbirds-Slide-Anthracite_PDP_LEFT.png?v=1769463781&width=400",
@@ -5033,8 +5033,8 @@
     },
     {
      "title": "Women's Runner NZ Jersey - Light Grey/Anthracite (Blizzard Sole)",
-     "price": 110.0,
-     "compare": null,
+     "price": 87.0,
+     "compare": 110.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-runner-nz-jersey-light-grey-anthracite",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12561_26Q1_Runner-NZ-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT_6325abf4-1f99-49af-adde-63c95a8741c8.png?v=1774566541&width=400",
@@ -5043,8 +5043,8 @@
     },
     {
      "title": "Women's Runner NZ Jersey - Light Grey/Verdant Green (Blizzard Sole)",
-     "price": 110.0,
-     "compare": null,
+     "price": 76.0,
+     "compare": 110.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-runner-nz-jersey-light-grey-verdant-green",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12554_26Q1_Runner-NZ-Jersey-Light-Grey-Verdant-Green-Blizzard-Sole_PDP_LEFT_6a0226a3-f1d8-41bd-ba3c-ddc930ae9809.png?v=1774566542&width=400",
@@ -5053,8 +5053,8 @@
     },
     {
      "title": "Women's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole)",
-     "price": 110.0,
-     "compare": null,
+     "price": 76.0,
+     "compare": 110.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-runner-nz-jersey",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12548_26Q1_Runner-NZ-Jersey-Light-Grey-Syrah-Bizzard-Sole_PDP_LEFT_65c0d657-b972-4d15-8ddb-833d1d36d012.png?v=1774566542&width=400",
@@ -5083,8 +5083,8 @@
     },
     {
      "title": "Women's Cruiser Jersey - Light Grey/Anthracite (Blizzard Sole)",
-     "price": 115.0,
-     "compare": null,
+     "price": 79.0,
+     "compare": 115.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-cruiser-jersey-light-grey-anthracite",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12559_26Q1_Cruiser-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT.png?v=1774561273&width=400",
@@ -5103,8 +5103,8 @@
     },
     {
      "title": "Men's Allbirds Slide - Natural Black",
-     "price": 55.0,
-     "compare": null,
+     "price": 26.5,
+     "compare": 55.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-slide-natural-black",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12650_26Q1_Allbirds-Slide-Natural-Black_PDP_LEFT.png?v=1769463077&width=400",
@@ -5113,8 +5113,8 @@
     },
     {
      "title": "Men's Allbirds Slide - Anthracite",
-     "price": 55.0,
-     "compare": null,
+     "price": 26.5,
+     "compare": 55.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-slide-anthracite",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12411_26Q1_Allbirds-Slide-Anthracite_PDP_LEFT_24dca340-50d5-49fb-8f78-4b8ccb83cfcd.png?v=1769735331&width=400",
@@ -5123,8 +5123,8 @@
     },
     {
      "title": "Men's Allbirds Slide - Spice",
-     "price": 55.0,
-     "compare": null,
+     "price": 26.5,
+     "compare": 55.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-slide",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12655_26Q1_Allbirds-Slide-Spice_PDP_LEFT.png?v=1769463077&width=400",
@@ -5133,8 +5133,8 @@
     },
     {
      "title": "Men's Allbirds Slide - Verdant Green",
-     "price": 55.0,
-     "compare": null,
+     "price": 26.5,
+     "compare": 55.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-slide-verdant-green",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12659_26Q1_Allbirds-Slide-Verdant-Green_PDP_LEFT.png?v=1769463080&width=400",
@@ -5143,8 +5143,8 @@
     },
     {
      "title": "Men's Allbirds Slide - Mushroom",
-     "price": 55.0,
-     "compare": null,
+     "price": 26.5,
+     "compare": 55.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-slide-mushroom",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12589_26Q1_Allbirds-Slide-Mushroom_PDP_LEFT.png?v=1769463080&width=400",
@@ -5153,8 +5153,8 @@
     },
     {
      "title": "Men's Allbirds Flip Flop - Natural Black",
-     "price": 50.0,
-     "compare": null,
+     "price": 35.0,
+     "compare": 50.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-flip-flop-natural-black",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12629_26Q1_Allbirds-Flip-Flop-Natural-Black_PDP_LEFT.png?v=1769462015&width=400",
@@ -5163,8 +5163,8 @@
     },
     {
      "title": "Men's Allbirds Flip Flop - Anthracite",
-     "price": 50.0,
-     "compare": null,
+     "price": 40.0,
+     "compare": 50.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-flip-flop-anthracite",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12409_26Q1_Allbirds-Flip-Flop-Anthracite_PDP_LEFT.png?v=1769462015&width=400",
@@ -5173,8 +5173,8 @@
     },
     {
      "title": "Men's Allbirds Flip Flop - Mushroom",
-     "price": 50.0,
-     "compare": null,
+     "price": 40.0,
+     "compare": 50.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-flip-flop",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12596_26Q1_Allbirds-Flip-Flop-Mushroom_PDP_LEFT.png?v=1769462014&width=400",
@@ -5183,8 +5183,8 @@
     },
     {
      "title": "Men's Allbirds Flip Flop - Mid Yellow",
-     "price": 50.0,
-     "compare": null,
+     "price": 35.0,
+     "compare": 50.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-flip-flop-mid-yellow",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12597_26Q1_Allbirds-Flip-Flop-Mid-Yellow_PDP_LEFT.png?v=1769462015&width=400",
@@ -5193,8 +5193,8 @@
     },
     {
      "title": "Men's Runner NZ Terralux™ - Anthracite (Dark Anthracite Sole)",
-     "price": 135.0,
-     "compare": null,
+     "price": 104.5,
+     "compare": 135.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-runner-nz-terralux",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12422_26Q1_Runner-NZ-Terralux-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768955022&width=400",
@@ -5203,8 +5203,8 @@
     },
     {
      "title": "Men's Runner NZ Terralux™ - Toasted Coconut (Natural White Sole)",
-     "price": 135.0,
-     "compare": null,
+     "price": 104.5,
+     "compare": 135.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-runner-nz-terralux-toasted-coconut",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12312_26Q1_Runner-NZ-Terralux-Toasted-Coconut-Natural-White_PDP_LEFT.png?v=1768955118&width=400",
@@ -5213,8 +5213,8 @@
     },
     {
      "title": "Men's Varsity Terralux™ - Light Grey (Light Grey Sole)",
-     "price": 145.0,
-     "compare": null,
+     "price": 97.0,
+     "compare": 145.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-varsity-terralux-light-grey",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12526_26Q2_Varsity-Terralux-Light-Grey-Light-Grey-Sole_PDP_LEFT.png?v=1769456516&width=400",
@@ -5223,8 +5223,8 @@
     },
     {
      "title": "Men's Varsity Terralux™ - Toasted Coconut (Toasted Coconut Sole)",
-     "price": 145.0,
-     "compare": null,
+     "price": 97.0,
+     "compare": 145.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-varsity-terralux-toasted-coconut",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12317_26Q2_Varsity-Terralux-Toasted-Coconut-Toasted-Coconut-Sole_PDP_LEFT.png?v=1769456542&width=400",
@@ -5233,8 +5233,8 @@
     },
     {
      "title": "Men's Varsity Terralux™ - Anthracite (Dark Anthracite Sole)",
-     "price": 145.0,
-     "compare": null,
+     "price": 111.5,
+     "compare": 145.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-varsity-terralux",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12419_26Q3_Varsity-Terralux-Anthracite-Dark-Anthracite-Sole_PDP_LEFT.png?v=1768955197&width=400",
@@ -5303,8 +5303,8 @@
     },
     {
      "title": "Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole)",
-     "price": 110.0,
-     "compare": null,
+     "price": 76.0,
+     "compare": 110.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-runner-nz-jersey-light-grey-syrah",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12548_26Q1_Runner-NZ-Jersey-Light-Grey-Syrah-Bizzard-Sole_PDP_LEFT.png?v=1774551568&width=400",
@@ -5313,8 +5313,8 @@
     },
     {
      "title": "Men's Runner NZ Jersey - Light Grey/Verdant Green (Blizzard Sole)",
-     "price": 110.0,
-     "compare": null,
+     "price": 76.0,
+     "compare": 110.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-runner-nz-jersey-light-grey-verdant-green",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12554_26Q1_Runner-NZ-Jersey-Light-Grey-Verdant-Green-Blizzard-Sole_PDP_LEFT.png?v=1774551569&width=400",
@@ -5323,8 +5323,8 @@
     },
     {
      "title": "Men's Runner NZ Jersey - Light Grey/Anthracite (Blizzard Sole)",
-     "price": 110.0,
-     "compare": null,
+     "price": 87.0,
+     "compare": 110.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-runner-nz-jersey",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12561_26Q1_Runner-NZ-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT.png?v=1774551567&width=400",
@@ -5839,244 +5839,244 @@
    "collection": "https://www.ullajohnson.com/collections/new-arrivals",
    "items": [
     {
-     "title": "Cleo Patchwork Coat - Sable",
-     "price": 1500.0,
+     "title": "Valentine Flutter Sleeve Dress - Bali",
+     "price": 590.0,
      "compare": null,
-     "type": "Outerwear",
-     "url": "https://www.ullajohnson.com/products/cleo-patchwork-coat-sable",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_CleoPatchworkCoat_PS271204_SABLE_01_Main_728792cf-8169-4ca4-94d8-4f73e5ffaa37.jpg?v=1793039761&width=400",
+     "type": "Dresses",
+     "url": "https://www.ullajohnson.com/products/valentine-flutter-sleeve-dress-bali",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_ValentineFlutterSleeveDress_PS270801_BALI_01_MAIN.jpg?v=1794236748&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "The Bobbi Jacquard Jacket - Washed Tigris",
+     "price": 690.0,
+     "compare": null,
+     "type": "Jackets & Vests",
+     "url": "https://www.ullajohnson.com/products/the-bobbi-jacquard-jacket-washed-tigris-1",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/UJ9905063_WASHEDTIGRIS_FL_a_web.jpg?v=1795444562&width=400",
      "g": "W",
      "c": "Outerwear"
     },
     {
-     "title": "Tilla Crochet Cardigan - Pearled Ivory/Noir",
-     "price": 450.0,
-     "compare": null,
-     "type": "Knits",
-     "url": "https://www.ullajohnson.com/products/tilla-ls-knit-cardigan-pearled-ivory-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_TillaLSKnitCardigan_PS270737_PEARLEDIVORY_NOIR_01_MAIN.jpg?v=1794234003&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Rosenne Midi Skirt - Fawn Stripe",
-     "price": 390.0,
-     "compare": null,
-     "type": "Skirts",
-     "url": "https://www.ullajohnson.com/products/rosenne-midi-skirt-fawn-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_RosenneMidiSkirt_PS270325_FAWNSTRIPE_01_MAIN.jpg?v=1792147856&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Twyla Ruched Top - Canyon",
-     "price": 390.0,
-     "compare": null,
-     "type": "Tops",
-     "url": "https://www.ullajohnson.com/products/twyla-sl-ruched-top-canyon",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_TwylaSLRuchedTop_PS270204_CANYON_new_01_Main.jpg?v=1792177160&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Maja Cami Ruffled Top - Noir",
-     "price": 320.0,
-     "compare": null,
-     "type": "Tops",
-     "url": "https://www.ullajohnson.com/products/maja-cami-ruffled-top-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_MajaCamiRuffledTop_PS270241_NOIR_01_MAIN.jpg?v=1794234971&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Remi Crochet Polo - Pearled Ivory/Noir",
-     "price": 450.0,
-     "compare": null,
-     "type": "Knits",
-     "url": "https://www.ullajohnson.com/products/remi-ss-knit-polo-pearled-ivory-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_RemiSSKnitPolo_PS270740_PEARLEDIVORYNOIR_01_MAIN.jpg?v=1794233857&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Nova Blouse - Canyon",
-     "price": 450.0,
-     "compare": null,
-     "type": "Tops",
-     "url": "https://www.ullajohnson.com/products/nova-ls-blouse-canyon",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_NovaLSBlouse_PS270202_CANYON_01_MAIN.jpg?v=1790630949&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Cressida Top w/ Removable Tie - Fawn Stripe",
-     "price": 320.0,
-     "compare": null,
-     "type": "Tops",
-     "url": "https://www.ullajohnson.com/products/cressida-sl-top-w-removable-tie-fawn-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_CressidaSLTopwRemovableTie_PS270253_FAWNSTRIPE_01_Main.jpg?v=1792148072&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Motherwell Wide Leg Trouser - Noir",
-     "price": 550.0,
+     "title": "The Bianca Jacquard Jean - Washed Tigris",
+     "price": 590.0,
      "compare": null,
      "type": "Pants & Jumpsuits",
-     "url": "https://www.ullajohnson.com/products/motherwell-wide-leg-trouser-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_MotherwellWideLegTrouser_PS270409_NOIR_01_MAIN_ae9d6891-ad9d-486e-8517-4863af7ea2b1.jpg?v=1792147882&width=400",
+     "url": "https://www.ullajohnson.com/products/the-bianca-jacquard-jean-washed-tigris-1",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/UJ9904119_WASHEDTIGRIS_FL_a_web_1.jpg?v=1795444600&width=400",
      "g": "W",
      "c": "Dresses"
     },
     {
-     "title": "Helaine Crochet Cami - Pearled Ivory/Noir",
-     "price": 350.0,
+     "title": "Ida Ruched Turtleneck Dress - Bali",
+     "price": 650.0,
      "compare": null,
-     "type": "Knits",
-     "url": "https://www.ullajohnson.com/products/helaine-sl-knit-cami-pearled-ivory-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_HelaineSLKnitCami_PS270739_PEARLEDIVORY_NOIR_01_MAIN.jpg?v=1794233961&width=400",
+     "type": "Dresses",
+     "url": "https://www.ullajohnson.com/products/ida-ruched-turtleneck-dress-bali",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_IdaRuchedTurtleneckDress_PS270830_BALI_01_MAIN.jpg?v=1794236322&width=400",
      "g": "W",
-     "c": "Knitwear"
+     "c": "Dresses"
     },
     {
-     "title": "Noah Midi Ruffle Skirt - Noir",
-     "price": 390.0,
+     "title": "Giuletta Midi Skirt - Bali",
+     "price": 420.0,
      "compare": null,
      "type": "Skirts",
-     "url": "https://www.ullajohnson.com/products/noah-midi-ruffle-skirt-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_NoahMidiRuffleSkirt_PS270302_NOIR_01_MAIN.jpg?v=1794234434&width=400",
+     "url": "https://www.ullajohnson.com/products/giuletta-midi-skirt-bali",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_GiulettaMidiSkirt_PS270804_BALI_01_MAIN.jpg?v=1795097500&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Milo Jacket with Fur Lined Hood - Noir",
-     "price": 1100.0,
+     "title": "The Bobbi Crystal Jacket - Tigris",
+     "price": 850.0,
      "compare": null,
-     "type": "Outerwear",
-     "url": "https://www.ullajohnson.com/products/milo-jacket-w-fur-lined-hood-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_MiloJacketwFurLinedHood_PS271206_NOIR_01_MAIN_1556cbd3-53ea-4778-ac15-b3b6c3ae8760.jpg?v=1793040668&width=400",
+     "type": "Jackets & Vests",
+     "url": "https://www.ullajohnson.com/products/the-bobbi-crystal-jacket-tigris",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_TheBobbiCrystalJacket_UJ9905064_TIGRIS_01_MAIN_bd47d377-ef93-46f7-8997-573bee4b55af.jpg?v=1793372901&width=400",
      "g": "W",
      "c": "Outerwear"
     },
     {
-     "title": "Finley Crochet Pullover - Petal",
-     "price": 620.0,
-     "compare": null,
-     "type": "Knits",
-     "url": "https://www.ullajohnson.com/products/finley-ls-knit-pullover-petal",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_FinleyLSKnitPullover_PS270723_PETAL_01_MAIN.jpg?v=1794234335&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Philipa Dress - Tuberose",
-     "price": 750.0,
-     "compare": null,
-     "type": "Dresses",
-     "url": "https://www.ullajohnson.com/products/philipa-ss-dress-tuberose",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_PhilipaSSDress_PS270829_TUBEROSE_01_MAIN.jpg?v=1793975839&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Anise Tank Dress - Tuberose",
-     "price": 590.0,
-     "compare": null,
-     "type": "Dresses",
-     "url": "https://www.ullajohnson.com/products/anise-tank-dress-tuberose",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_AniseTankDress_PS270128_TUBEROSE_01_MAIN.jpg?v=1793976203&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "The Esti Denim Shirtdress - Petal",
-     "price": 590.0,
-     "compare": null,
-     "type": "Dresses",
-     "url": "https://www.ullajohnson.com/products/the-esti-denim-shirtdress-petal",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/UJ9901017_PETAL_FL_web_r.jpg?v=1794867187&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "The Axel Barrel Jean - Petal",
+     "title": "The Stretch Valory Jean - Tigris",
      "price": 520.0,
      "compare": null,
      "type": "Pants & Jumpsuits",
-     "url": "https://www.ullajohnson.com/products/the-axel-barrel-jean-petal-1",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_TheAxelBarrelJean_UJ9904121_PETAL_01_MAIN.jpg?v=1794233416&width=400",
+     "url": "https://www.ullajohnson.com/products/the-stretch-valory-jean-tigris",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/UJ9904127_TIGRIS_FL_web.jpg?v=1792424226&width=400",
      "g": "W",
      "c": "Dresses"
     },
     {
-     "title": "Blair Mini Dress with Removable Tie - Tuberose",
-     "price": 490.0,
-     "compare": null,
-     "type": "Dresses",
-     "url": "https://www.ullajohnson.com/products/blair-ls-mini-dress-w-removable-tie-tuberose",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_BlairLSMiniDresswRemovableTie_PS270129_TUBEROSE_01_MAIN.jpg?v=1793976146&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Adria Small Crossbody with Chain - Noir",
-     "price": 690.0,
-     "compare": null,
-     "type": "Handbags",
-     "url": "https://www.ullajohnson.com/products/adria-small-crossbody-w-chain-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/PS271155_ADRIASMALLCROSSBODY_NOIR_a_web.jpg?v=1794243401&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Adria Small Crossbody with Chain - Platinum",
-     "price": 720.0,
-     "compare": null,
-     "type": "Handbags",
-     "url": "https://www.ullajohnson.com/products/adria-small-crossbody-w-chain-platinum",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/PS271156_ADRIASMALLCROSSBODY_PLATINUM_a_web.jpg?v=1794415470&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Sofia Dress w/ Removable Tie - Ecru Stripe",
-     "price": 590.0,
-     "compare": null,
-     "type": "Dresses",
-     "url": "https://www.ullajohnson.com/products/sofia-ls-dress-w-removable-tie-ecru-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_SofiaLSDresswRemovableTie_PS270162_ECRUSTRIPE_01_MAIN_742407c2-a829-42f6-b997-e10b7ce5b6e8.jpg?v=1793039116&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Delilah Crochet Top - Hydrangea",
-     "price": 390.0,
-     "compare": null,
-     "type": "Knits",
-     "url": "https://www.ullajohnson.com/products/delilah-sl-knit-top-hydrangea",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_DelilahSLKnitTop_PS270736_HYDRANGEA_03.jpg?v=1794234075&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Angelina Top - Noir",
+     "title": "Angelina Top - Bali",
      "price": 290.0,
      "compare": null,
      "type": "Tops",
-     "url": "https://www.ullajohnson.com/products/angelina-ls-top-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_AngelinaLSTop_PS270803_NOIR_01_MAIN.jpg?v=1793306647&width=400",
+     "url": "https://www.ullajohnson.com/products/angelina-ls-top-bali",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_AngelinaLSTop_PS270803_BALI_01_MAIN_1.jpg?v=1794261842&width=400",
      "g": "W",
      "c": "Tops"
     },
     {
-     "title": "Rosenne Midi Skirt - Ecru Stripe",
-     "price": 390.0,
+     "title": "Paloma Flap Tassel Bag - Zebra",
+     "price": 990.0,
+     "compare": null,
+     "type": "Handbags",
+     "url": "https://www.ullajohnson.com/products/paloma-flap-tassel-bag-zebra",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/PS271150_PALOMAFLAPTASSELBAG_ZEBRA_a_web.jpg?v=1794414921&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Adria Small Shoulder Bag - Zebra",
+     "price": 990.0,
+     "compare": null,
+     "type": "Handbags",
+     "url": "https://www.ullajohnson.com/products/adria-small-shoulder-bag-zebra",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/PS271162_ADRIASMALLSHOULDERBAG_ZEBRA_a_web.jpg?v=1794415024&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Adeline Dress - Amaranthus",
+     "price": 990.0,
+     "compare": null,
+     "type": "Dresses",
+     "url": "https://www.ullajohnson.com/products/adeline-dress-amaranthus",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_AdelineDress_PS270165_AMARANTHUS_01_MAIN.jpg?v=1790630969&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Maribel Knit Dress - Garnet",
+     "price": 790.0,
+     "compare": null,
+     "type": "Knits",
+     "url": "https://www.ullajohnson.com/products/maribel-ls-knit-dress-garnet",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_MaribelLSKnitDress_PS270750_GARNET_01_MAIN.jpg?v=1792085870&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Avelina Knit Cape Top - Garnet",
+     "price": 420.0,
+     "compare": null,
+     "type": "Knits",
+     "url": "https://www.ullajohnson.com/products/avelina-ss-knit-cape-top-garnet",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_AvelinaSSKnitCapeTop_PS270751_GARNET_01_MAIN.jpg?v=1792086233&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Elenora Blouse - Amaranthus",
+     "price": 470.0,
+     "compare": null,
+     "type": "Tops",
+     "url": "https://www.ullajohnson.com/products/elenora-ls-blouse-amaranthus",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_ElenoraLSBlouse_PS270216_AMARANTHUS_01_MAIN.jpg?v=1790630764&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Gaelle Maxi Skirt - Amaranthus",
+     "price": 690.0,
      "compare": null,
      "type": "Skirts",
-     "url": "https://www.ullajohnson.com/products/rosenne-midi-skirt-ecru-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_RosenneMidiSkirt_PS270325_ECRUSTRIPE_01_MAIN.jpg?v=1792147862&width=400",
+     "url": "https://www.ullajohnson.com/products/gaelle-maxi-skirt-amaranthus",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_GaelleMaxiSkirt_PS270323_AMARANTHUS_01_MAIN_00b3da83-b642-478d-8552-c476dfe8dd34.jpg?v=1791599559&width=400",
      "g": "W",
      "c": "Bottoms"
+    },
+    {
+     "title": "Lilah Midi Knit Skirt - Garnet",
+     "price": 520.0,
+     "compare": null,
+     "type": "Knits",
+     "url": "https://www.ullajohnson.com/products/lilah-midi-knit-skirt-garnet",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_LilahMidiKnitSkirt_PS270748_GARNET_01_MAIN.jpg?v=1792085388&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Mariselle Mini Dress - Amaranthus",
+     "price": 750.0,
+     "compare": null,
+     "type": "Dresses",
+     "url": "https://www.ullajohnson.com/products/mariselle-ls-mini-dress-amaranthus",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_MariselleLSMiniDress_PS270122_AMARANTHUS_01_Main.jpg?v=1790618565&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Tahlia Knit Mini Dress - Noir",
+     "price": 850.0,
+     "compare": null,
+     "type": "Knits",
+     "url": "https://www.ullajohnson.com/products/tahlia-ss-knit-mini-dress-noir",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_TahliaSSKnitMiniDress_PS270759_NOIR_01_MAIN.jpg?v=1792147234&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Adria Shoulder Bag - Rust",
+     "price": 850.0,
+     "compare": null,
+     "type": "Handbags",
+     "url": "https://www.ullajohnson.com/products/adria-small-shoulder-bag-rust",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA261163_ADRIANEWCROSSBODY_RUST_a_web_b8bb2918-953a-4a0e-a3c1-aea8f8619bbf.jpg?v=1788291459&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Adria Large Tote - Rust",
+     "price": 990.0,
+     "compare": null,
+     "type": "Handbags",
+     "url": "https://www.ullajohnson.com/products/adria-large-tote-rust",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA261161_ADRIALARGETOTE_RUST_a_web.jpg?v=1785860632&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Oona Shearling Zip Coat - Sienna",
+     "price": 2800.0,
+     "compare": null,
+     "type": "Outerwear",
+     "url": "https://www.ullajohnson.com/products/oona-shearling-zip-coat-sienna",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_OonaShearlingZipCoat_PS271202_SIENNA_new_01_main.jpg?v=1794262917&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Marina Dress - Primrose",
+     "price": 890.0,
+     "compare": null,
+     "type": "Dresses",
+     "url": "https://www.ullajohnson.com/products/marina-ls-dress-primrose",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_MarinaLSDress_PS270118_PRIMROSE_01_MAIN.jpg?v=1790618646&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Luz Cami Top - Noir",
+     "price": 390.0,
+     "compare": null,
+     "type": "Tops",
+     "url": "https://www.ullajohnson.com/products/luz-sl-cami-top-noir",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_LuzSLCamiTop_PS270817_NOIR_01_MAIN.jpg?v=1791283002&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Finley Crochet Pullover - Maple",
+     "price": 620.0,
+     "compare": null,
+     "type": "Knits",
+     "url": "https://www.ullajohnson.com/products/finley-ls-knit-pullover-maple",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_FinleyLSKnitPullover_PS270723_MAPLE_01_MAIN.jpg?v=1794234342&width=400",
+     "g": "W",
+     "c": "Knitwear"
     }
    ]
   },
