@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T06:09:28+00:00",
+ "fetched_at": "2026-12-02T08:56:18+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -70,26 +70,6 @@
      "c": "Tops"
     },
     {
-     "title": "Travel Size Hypochlorous Clarity Mist",
-     "price": 16.0,
-     "compare": null,
-     "type": "Beauty:Body",
-     "url": "https://www.aloyoga.com/products/b35ac2t-us-can-hypochlorous-acid-clarity-mist-travel",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/B35AC2T_b1_s1_a3_dSU26_jpg.jpg?v=1781127922&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Hypochlorous Clarity Mist",
-     "price": 32.0,
-     "compare": null,
-     "type": "Beauty:Body",
-     "url": "https://www.aloyoga.com/products/b35ac2f-us-can-hypochlorous-acid-clarity-mist-rtl",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/B35AC2F_b1_s1_a5_dSU26_b0c9f4d4-6dad-46e7-8857-52cdb8208970.jpg?v=1781115505&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
      "title": "Unisex Half-Crew Throwback Sock - White Heather/Grey",
      "price": 34.0,
      "compare": null,
@@ -137,7 +117,7 @@
      "url": "https://www.aloyoga.com/products/w8321r-airbrush-love-match-tennis-dress-white",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8321R_00_b1_s1_a1_dSU26_m177.jpg?v=1784063352&width=400",
      "g": "W",
-     "c": "Dresses"
+     "c": "Swim"
     },
     {
      "title": "Airbrush Love Match Tennis Dress - Black",
@@ -147,7 +127,7 @@
      "url": "https://www.aloyoga.com/products/w8321r-airbrush-love-match-tennis-dress-black",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8321R_01_b1_s1_a2_dSU26_m246.jpg?v=1784063646&width=400",
      "g": "W",
-     "c": "Dresses"
+     "c": "Swim"
     },
     {
      "title": "Ribbed Delicate Lounge Tank - Black",
@@ -217,7 +197,7 @@
      "url": "https://www.aloyoga.com/products/w8295r-airbrush-one-and-done-onesie-espresso",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8295R_04064_b1_s1_a1_dSU26_m54.jpg?v=1784930028&width=400",
      "g": "W",
-     "c": "Other"
+     "c": "Swim"
     },
     {
      "title": "ALO Softsculpt Foldover Flare Legging (Short) - Espresso",
@@ -2732,8 +2712,8 @@
    "items": [
     {
      "title": "James Silk Dress | Coast",
-     "price": 517.0,
-     "compare": 795.0,
+     "price": 795.0,
+     "compare": null,
      "type": "DRESSES",
      "url": "https://www.staud.clothing/products/james-silk-dress-coast",
      "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/R27R2185SC-CST-4_2027_web_4699d246-b8f4-44a2-8c1f-14b6d3e1d562.jpg?v=1790843110&width=400",
@@ -2742,8 +2722,8 @@
     },
     {
      "title": "Cyrus Short | Pear Gilded",
-     "price": 276.0,
-     "compare": 425.0,
+     "price": 425.0,
+     "compare": null,
      "type": "SHORTS",
      "url": "https://www.staud.clothing/products/cyrus-short-pear-gilded",
      "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/R27R4273LA-PRGD-XS_0413_web.jpg?v=1793239824&width=400",
@@ -2752,8 +2732,8 @@
     },
     {
      "title": "Sterling Dress | Still Life",
-     "price": 582.0,
-     "compare": 895.0,
+     "price": 895.0,
+     "compare": null,
      "type": "DRESSES",
      "url": "https://www.staud.clothing/products/sterling-dress-still-life",
      "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/R27R2213OZ-STLI-XS_0132_web_e520bae8-97a2-42d7-b423-f5b877beb571.jpg?v=1790816212&width=400",
@@ -2762,8 +2742,8 @@
     },
     {
      "title": "Liam Relaxed Tee | Washed Black",
-     "price": 107.0,
-     "compare": 165.0,
+     "price": 165.0,
+     "compare": null,
      "type": "TOPS",
      "url": "https://www.staud.clothing/products/liam-relaxed-tee-washed-black",
      "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/R27R5412DJ-WBLK-XS_1019_web_163b5fb9-2c33-4f34-858e-3917014753e7.jpg?v=1790842743&width=400",
@@ -2772,8 +2752,8 @@
     },
     {
      "title": "Vatolla Top | Black",
-     "price": 72.0,
-     "compare": 110.0,
+     "price": 110.0,
+     "compare": null,
      "type": "TOPS",
      "url": "https://www.staud.clothing/products/vatolla-top-black",
      "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/R27R5417BK-BLK-XS_0100_web.jpg?v=1792456563&width=400",
@@ -2782,8 +2762,8 @@
     },
     {
      "title": "Portia Silk Dress | Tapestry Midnight",
-     "price": 471.0,
-     "compare": 725.0,
+     "price": 725.0,
+     "compare": null,
      "type": "DRESSES",
      "url": "https://www.staud.clothing/products/portia-silk-dress-tapestry-midnight",
      "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/portia-silk-dress-tapestry-midnight_crop_cc94da50-7be2-407a-9c7f-cd7a452597fa.jpg?v=1785784838&width=400",
@@ -2792,8 +2772,8 @@
     },
     {
      "title": "Charli Silk Dress | Tapestry Midnight",
-     "price": 488.0,
-     "compare": 750.0,
+     "price": 750.0,
+     "compare": null,
      "type": "DRESSES",
      "url": "https://www.staud.clothing/products/charli-silk-dress-tapestry-midnight",
      "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/charli-silk-dress-tapestry-midnight_crop_8d4ebf13-039c-4f0e-8292-9d33c8e3077e.jpg?v=1785785016&width=400",
@@ -2802,8 +2782,8 @@
     },
     {
      "title": "Muse Clutch | Black",
-     "price": 192.0,
-     "compare": 295.0,
+     "price": 295.0,
+     "compare": null,
      "type": "FASHION HANDBAGS",
      "url": "https://www.staud.clothing/products/muse-clutch-black",
      "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/H26F2047SA-BLK-OS_1.jpg?v=1785533768&width=400",
@@ -2812,8 +2792,8 @@
     },
     {
      "title": "Blake Mule | Seafoam Suede",
-     "price": 244.0,
-     "compare": 375.0,
+     "price": 375.0,
+     "compare": null,
      "type": "SHOES",
      "url": "https://www.staud.clothing/products/blake-mule-seafoam",
      "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/F26F5043BG-SEF-36_1.jpg?v=1784084497&width=400",
@@ -2882,8 +2862,8 @@
     },
     {
      "title": "Brigitte Satin Mule | Cashew",
-     "price": 192.0,
-     "compare": 295.0,
+     "price": 295.0,
+     "compare": null,
      "type": "SHOES",
      "url": "https://www.staud.clothing/products/brigitte-mule-cashew",
      "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/F25P6001ST-CASH-36_1.jpg?v=1784084266&width=400",
@@ -2892,8 +2872,8 @@
     },
     {
      "title": "Viviana Dress | Earth",
-     "price": 452.0,
-     "compare": 695.0,
+     "price": 695.0,
+     "compare": null,
      "type": "DRESSES",
      "url": "https://www.staud.clothing/products/viviana-dress-earth",
      "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/viviana-dress-earth_crop_22dd589b-14ea-49b4-bd53-30ca3863de22.jpg?v=1785785013&width=400",
@@ -2902,8 +2882,8 @@
     },
     {
      "title": "Selene Silk Dress | Pear",
-     "price": 452.0,
-     "compare": 695.0,
+     "price": 695.0,
+     "compare": null,
      "type": "DRESSES",
      "url": "https://www.staud.clothing/products/selene-silk-dress-pear",
      "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/selene-silk-dress-pear_crop_5dd121af-e62e-4f8f-94e5-398096a9cf7c.jpg?v=1785785106&width=400",
@@ -2912,8 +2892,8 @@
     },
     {
      "title": "Phare Silk Dress | Pear",
-     "price": 452.0,
-     "compare": 695.0,
+     "price": 695.0,
+     "compare": null,
      "type": "DRESSES",
      "url": "https://www.staud.clothing/products/phare-silk-dress-pear",
      "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/phare-silk-dress-pear_crop_7e276700-5f6f-4779-aa8a-f2973939da21.jpg?v=1785784830&width=400",
@@ -2922,8 +2902,8 @@
     },
     {
      "title": "Wells Dress | Pear",
-     "price": 185.0,
-     "compare": 285.0,
+     "price": 285.0,
+     "compare": null,
      "type": "DRESSES",
      "url": "https://www.staud.clothing/products/wells-dress-pear",
      "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/wells-dress-pear_df8c92a7-7d29-4145-af99-59a61e95000b.jpg?v=1790284001&width=400",
@@ -2932,8 +2912,8 @@
     },
     {
      "title": "Lara Silk Dress | Pear",
-     "price": 387.0,
-     "compare": 595.0,
+     "price": 595.0,
+     "compare": null,
      "type": "DRESSES",
      "url": "https://www.staud.clothing/products/lara-silk-dress-pear",
      "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/lara-silk-dress-pear_crop_26eeceb7-a82d-450c-85d8-9141bbe9e312.jpg?v=1785785149&width=400",
@@ -2952,8 +2932,8 @@
     },
     {
      "title": "Winslow Bag | Black",
-     "price": 257.0,
-     "compare": 395.0,
+     "price": 395.0,
+     "compare": null,
      "type": "FASHION HANDBAGS",
      "url": "https://www.staud.clothing/products/winslow-bag-black",
      "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/H26F4032DB-BLK-OS_1.jpg?v=1785816561&width=400",
@@ -3937,16 +3917,6 @@
      "c": "Knitwear"
     },
     {
-     "title": "Unisphere Sculptural Candle",
-     "price": 150.0,
-     "compare": null,
-     "type": "Lifestyle",
-     "url": "https://www.aimeleondore.com/products/unisphere-sculptural-candle",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6af5f17a4f4dc26af5f17a4f6c4.612805846af5f17a4f6c4.jpg?v=1794598838&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
      "title": "Monogram Cashwool Scarf",
      "price": 250.0,
      "compare": null,
@@ -4225,6 +4195,46 @@
    "collection": "https://www.kith.com/collections/new-arrivals",
    "items": [
     {
+     "title": "Emanuele Bicocchi Multi-Cross Avelli Bracelet - Gold",
+     "price": 394.0,
+     "compare": null,
+     "type": "Bracelets",
+     "url": "https://www.kith.com/products/ebsfcb3g",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/EBSFCB3G-FRONT.jpg?v=1719261758&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Emanuele Bicocchi Round Braid Bracelet Small - Silver",
+     "price": 340.0,
+     "compare": null,
+     "type": "Bracelets",
+     "url": "https://www.kith.com/products/ebrtb3",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/EBRTB3-FRONT.jpg?v=1719261808&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Emanuele Bicocchi Multi-Cross Avelli Bracelet - Silver",
+     "price": 390.0,
+     "compare": null,
+     "type": "Bracelets",
+     "url": "https://www.kith.com/products/ebsfcb3",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/EBSFCB3-FRONT_8386d136-1c61-46f6-9f84-80df146198b5.jpg?v=1745252543&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Emanuele Bicocchi Crest + Crystal Necklace - Silver",
+     "price": 288.0,
+     "compare": null,
+     "type": "Necklaces",
+     "url": "https://www.kith.com/products/ebmlcp4",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/EBMLCP4-FRONT.jpg?v=1719261593&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
      "title": "Kith Tiger Camo Braxton Zip Up Hoodie - Buckwheat",
      "price": 225.0,
      "compare": null,
@@ -4255,16 +4265,6 @@
      "c": "Accessories"
     },
     {
-     "title": "STAR WARS™ | Kith Mug - Black",
-     "price": 40.0,
-     "compare": null,
-     "type": "Decor & Accessories",
-     "url": "https://www.kith.com/products/khla150177-001",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHLA150177-001-Detail.jpg?v=1795212505&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
      "title": "STAR WARS™ | Kith Mouse Pad - Multi",
      "price": 25.0,
      "compare": null,
@@ -4281,36 +4281,6 @@
      "type": "Decor & Accessories",
      "url": "https://www.kith.com/products/khla150183-906",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHLA150183-906-Detail.jpg?v=1795212511&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "STAR WARS™ | Kith Lenticular Movie Poster - Multi",
-     "price": 35.0,
-     "compare": null,
-     "type": "Decor & Accessories",
-     "url": "https://www.kith.com/products/khla150172-906",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHLA150172-906-Detail.jpg?v=1795101405&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "STAR WARS™ | Kith Movie Poster - Multi",
-     "price": 25.0,
-     "compare": null,
-     "type": "Decor & Accessories",
-     "url": "https://www.kith.com/products/khla150168-906",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHLA150168-906-Detail.jpg?v=1795212511&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "STAR WARS™ | Kith Movie Poster - Multi",
-     "price": 25.0,
-     "compare": null,
-     "type": "Decor & Accessories",
-     "url": "https://www.kith.com/products/khla150170-906",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHLA150170-906-Detail.jpg?v=1795212510&width=400",
      "g": "M",
      "c": "Accessories"
     },
@@ -4423,46 +4393,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA050176-001-Detail.jpg?v=1795101375&width=400",
      "g": "M",
      "c": "Accessories"
-    },
-    {
-     "title": "STAR WARS™ | Kith Order 66 Classic Cap - Black",
-     "price": 60.0,
-     "compare": null,
-     "type": "Caps",
-     "url": "https://www.kith.com/products/khma050175-001",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA050175-001-Detail.jpg?v=1795214129&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "STAR WARS™ | Kith Squadron Nolan Trucker Hat - Black",
-     "price": 55.0,
-     "compare": null,
-     "type": "Trucker Hats",
-     "url": "https://www.kith.com/products/khma050181-001",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA050181-001-Detail.jpg?v=1795214153&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "STAR WARS™ | Kith Empire Strikes Back Nolan Trucker Hat - Black",
-     "price": 55.0,
-     "compare": null,
-     "type": "Trucker Hats",
-     "url": "https://www.kith.com/products/khma050180-001",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA050180-001-Detail.jpg?v=1795214154&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "ASPESI Water Repellent Nylon Blend Shirt - Military",
-     "price": 815.0,
-     "compare": null,
-     "type": "Button Up Shirts",
-     "url": "https://www.kith.com/products/asei-5i13-1024-85393",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/ASEI-5I13-1024-85393-Detail.jpg?v=1795542745&width=400",
-     "g": "M",
-     "c": "Tops"
     }
    ]
   },
@@ -4475,7 +4405,7 @@
    "items": [
     {
      "title": "Oversized Turtleneck Sweater in Cotton Merino | Canvas",
-     "price": 64.0,
+     "price": 77.0,
      "compare": 128.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-ocm-tnck-hnly-whp",
@@ -4485,7 +4415,7 @@
     },
     {
      "title": "Oversized Turtleneck Sweater in Cotton Merino | Heather Soft Taupe",
-     "price": 64.0,
+     "price": 77.0,
      "compare": 128.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-ocm-tnck-hnly-tpe",
@@ -4495,7 +4425,7 @@
     },
     {
      "title": "Oversized Turtleneck Sweater in Cotton Merino | Halogen Blue/Marine Stripe",
-     "price": 64.0,
+     "price": 77.0,
      "compare": 128.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-ocm-tnck-hnly-strp",
@@ -4505,7 +4435,7 @@
     },
     {
      "title": "Novelty Crew Cardigan in Cotton Merino | Halogen Blue/Whipped Cream",
-     "price": 64.0,
+     "price": 77.0,
      "compare": 128.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-ocm-cdgn-strp-hblu",
@@ -4515,7 +4445,7 @@
     },
     {
      "title": "Deep V-Neck Cardigan in Cotton Merino | Halogen Blue",
-     "price": 64.0,
+     "price": 77.0,
      "compare": 128.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-ocm-dpv-cdgn-hblu",
@@ -4525,7 +4455,7 @@
     },
     {
      "title": "Oversized Turtleneck Sweater in Cotton Merino | Marine Blue",
-     "price": 64.0,
+     "price": 77.0,
      "compare": 128.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-ocm-tnck-hnly-mrn",
@@ -4535,7 +4465,7 @@
     },
     {
      "title": "Novelty Crew Cardigan in Cotton Merino | Halogen Blue/Whipped Cream",
-     "price": 64.0,
+     "price": 77.0,
      "compare": 128.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-ocm-cdgn-strp-mrn",
@@ -4545,7 +4475,7 @@
     },
     {
      "title": "Deep V-Neck Cardigan in Cotton Merino | Heather Soft Taupe",
-     "price": 64.0,
+     "price": 77.0,
      "compare": 128.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-ocm-dpv-cdgn-tpe",
@@ -4853,8 +4783,8 @@
    "items": [
     {
      "title": "Women's Allbirds Flip Flop - Natural Black",
-     "price": 40.0,
-     "compare": 50.0,
+     "price": 50.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-flip-flop-natural-black",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12629_26Q1_Allbirds-Flip-Flop-Natural-Black_PDP_LEFT_fc9ee9c3-2231-49fb-ba23-4cecd162c329.png?v=1769462491&width=400",
@@ -4863,8 +4793,8 @@
     },
     {
      "title": "Women's Allbirds Flip Flop - Anthracite",
-     "price": 40.0,
-     "compare": 50.0,
+     "price": 50.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-flip-flop-anthracite",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12409_26Q1_Allbirds-Flip-Flop-Anthracite_PDP_LEFT_45863880-83b7-4730-9bad-9866d78b9983.png?v=1769462491&width=400",
@@ -4873,8 +4803,8 @@
     },
     {
      "title": "Women's Allbirds Flip Flop - Mushroom",
-     "price": 40.0,
-     "compare": 50.0,
+     "price": 50.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-flip-flop",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12596_26Q1_Allbirds-Flip-Flop-Mushroom_PDP_LEFT_e7ef9acc-17af-4f49-a8da-3e10a3ac43c6.png?v=1769462489&width=400",
@@ -4883,8 +4813,8 @@
     },
     {
      "title": "Women's Allbirds Flip Flop - Mid Yellow",
-     "price": 17.5,
-     "compare": 25.0,
+     "price": 50.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-flip-flop-mid-yellow",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12597_26Q1_Allbirds-Flip-Flop-Mid-Yellow_PDP_LEFT_66633991-78de-44df-b084-35953755bd0f.png?v=1769462493&width=400",
@@ -4903,8 +4833,8 @@
     },
     {
      "title": "Women's Cruiser Terralux™ - Light Grey (Light Gum Sole)",
-     "price": 50.5,
-     "compare": 135.0,
+     "price": 135.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-cruiser-terralux-light-grey",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12527_26Q1_Cruiser-Terralux-Light-Grey-Light-Gum-Sole_PDP_LEFT_e200bbf7-14f7-45c4-acb1-231e419b3048.png?v=1768947806&width=400",
@@ -4919,7 +4849,7 @@
      "url": "https://www.allbirds.com/products/womens-cruiser-coastal-natural-white-medium-gum-sole",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/All-birds_009W.png?v=1783536965&width=400",
      "g": "W",
-     "c": "Other"
+     "c": "Shoes"
     },
     {
      "title": "Women's Cruiser Coastal - True Navy (Blizzard Sole)",
@@ -4929,7 +4859,7 @@
      "url": "https://www.allbirds.com/products/womens-cruiser-coastal-true-navy-blizzard-sole",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/All-birds_0003.png?v=1783532196&width=400",
      "g": "W",
-     "c": "Other"
+     "c": "Shoes"
     },
     {
      "title": "Women's Cruiser Coastal - Brick (Blizzard Sole)",
@@ -4939,7 +4869,7 @@
      "url": "https://www.allbirds.com/products/womens-cruiser-coastal-brick-blizzard-sole",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/All-birds_008W.png?v=1783537336&width=400",
      "g": "W",
-     "c": "Other"
+     "c": "Shoes"
     },
     {
      "title": "Women's Tree Runner NZ - Burlwood (Burlwood Sole)",
@@ -4953,8 +4883,8 @@
     },
     {
      "title": "Women's Allbirds Slide Terry - Warm White",
-     "price": 28.0,
-     "compare": 60.0,
+     "price": 60.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-slide-terry",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12675_26Q2_Allbirds-Slide-Terry-Warm-White_PDP_LEFT.png?v=1774475042&width=400",
@@ -4963,8 +4893,8 @@
     },
     {
      "title": "Women's Allbirds Slide Terry - Ochre/Warm White (Ochre Sole)",
-     "price": 28.0,
-     "compare": 60.0,
+     "price": 60.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-slide-terry-ochre-warm-white",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12668_26Q2_Allbirds-Slide-Terry-Ochre-Warm-White-Ochre-Sole_PDP_LEFT.png?v=1774474916&width=400",
@@ -4973,8 +4903,8 @@
     },
     {
      "title": "Women's Allbirds Slide - Natural Black",
-     "price": 26.5,
-     "compare": 55.0,
+     "price": 55.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-slide-natural-black",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12650_26Q1_Allbirds-Slide-Natural-Black_PDP_LEFT_3ec961d2-c588-4a68-8a4a-b93aa44ecb42.png?v=1769463781&width=400",
@@ -4983,8 +4913,8 @@
     },
     {
      "title": "Anytime No Show Heel Grip Sock - Ochre (Blizzard Sole)",
-     "price": 7.0,
-     "compare": 14.0,
+     "price": 14.0,
+     "compare": null,
      "type": "Apparel",
      "url": "https://www.allbirds.com/products/anytime-no-show-heel-grip-heathered-ochre",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12710-front-2400x2400_2.png?v=1770422212&width=400",
@@ -4993,8 +4923,8 @@
     },
     {
      "title": "Anytime Ankle Sock - Blizzard (Spice Sole)",
-     "price": 8.0,
-     "compare": 16.0,
+     "price": 16.0,
+     "compare": null,
      "type": "Socks",
      "url": "https://www.allbirds.com/products/anytime-ankle-sock-heathered-blizzard-spice",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12699-front-2400x2400.png?v=1769025823&width=400",
@@ -5003,8 +4933,8 @@
     },
     {
      "title": "Anytime Crew Sock - Ochre (Blizzard Sole)",
-     "price": 9.0,
-     "compare": 18.0,
+     "price": 18.0,
+     "compare": null,
      "type": "Socks",
      "url": "https://www.allbirds.com/products/anytime-crew-sock-heathered-ochre",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12702_front_1600x1600_fcf2357e-0b8b-4d50-af4f-2b48f90e956c.png?v=1770399951&width=400",
@@ -5013,8 +4943,8 @@
     },
     {
      "title": "Women's Allbirds Slide - Mushroom",
-     "price": 26.5,
-     "compare": 55.0,
+     "price": 55.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-slide-mushroom",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12589_26Q1_Allbirds-Slide-Mushroom_PDP_LEFT_7c5fc76e-d7a3-45ac-bf42-c44de7032dd9.png?v=1769463783&width=400",
@@ -5023,8 +4953,8 @@
     },
     {
      "title": "Women's Allbirds Slide - Anthracite",
-     "price": 26.5,
-     "compare": 55.0,
+     "price": 55.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-allbirds-slide-anthracite",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12411_26Q1_Allbirds-Slide-Anthracite_PDP_LEFT.png?v=1769463781&width=400",
@@ -5033,8 +4963,8 @@
     },
     {
      "title": "Women's Runner NZ Jersey - Light Grey/Anthracite (Blizzard Sole)",
-     "price": 87.0,
-     "compare": 110.0,
+     "price": 110.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-runner-nz-jersey-light-grey-anthracite",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12561_26Q1_Runner-NZ-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT_6325abf4-1f99-49af-adde-63c95a8741c8.png?v=1774566541&width=400",
@@ -5043,8 +4973,8 @@
     },
     {
      "title": "Women's Runner NZ Jersey - Light Grey/Verdant Green (Blizzard Sole)",
-     "price": 76.0,
-     "compare": 110.0,
+     "price": 110.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-runner-nz-jersey-light-grey-verdant-green",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12554_26Q1_Runner-NZ-Jersey-Light-Grey-Verdant-Green-Blizzard-Sole_PDP_LEFT_6a0226a3-f1d8-41bd-ba3c-ddc930ae9809.png?v=1774566542&width=400",
@@ -5053,8 +4983,8 @@
     },
     {
      "title": "Women's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole)",
-     "price": 76.0,
-     "compare": 110.0,
+     "price": 110.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-runner-nz-jersey",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12548_26Q1_Runner-NZ-Jersey-Light-Grey-Syrah-Bizzard-Sole_PDP_LEFT_65c0d657-b972-4d15-8ddb-833d1d36d012.png?v=1774566542&width=400",
@@ -5083,8 +5013,8 @@
     },
     {
      "title": "Women's Cruiser Jersey - Light Grey/Anthracite (Blizzard Sole)",
-     "price": 79.0,
-     "compare": 115.0,
+     "price": 115.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/womens-cruiser-jersey-light-grey-anthracite",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12559_26Q1_Cruiser-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT.png?v=1774561273&width=400",
@@ -5103,8 +5033,8 @@
     },
     {
      "title": "Men's Allbirds Slide - Natural Black",
-     "price": 26.5,
-     "compare": 55.0,
+     "price": 55.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-slide-natural-black",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12650_26Q1_Allbirds-Slide-Natural-Black_PDP_LEFT.png?v=1769463077&width=400",
@@ -5113,8 +5043,8 @@
     },
     {
      "title": "Men's Allbirds Slide - Anthracite",
-     "price": 26.5,
-     "compare": 55.0,
+     "price": 55.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-slide-anthracite",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12411_26Q1_Allbirds-Slide-Anthracite_PDP_LEFT_24dca340-50d5-49fb-8f78-4b8ccb83cfcd.png?v=1769735331&width=400",
@@ -5123,8 +5053,8 @@
     },
     {
      "title": "Men's Allbirds Slide - Spice",
-     "price": 26.5,
-     "compare": 55.0,
+     "price": 55.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-slide",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12655_26Q1_Allbirds-Slide-Spice_PDP_LEFT.png?v=1769463077&width=400",
@@ -5133,8 +5063,8 @@
     },
     {
      "title": "Men's Allbirds Slide - Verdant Green",
-     "price": 26.5,
-     "compare": 55.0,
+     "price": 55.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-slide-verdant-green",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12659_26Q1_Allbirds-Slide-Verdant-Green_PDP_LEFT.png?v=1769463080&width=400",
@@ -5143,8 +5073,8 @@
     },
     {
      "title": "Men's Allbirds Slide - Mushroom",
-     "price": 26.5,
-     "compare": 55.0,
+     "price": 55.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-slide-mushroom",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12589_26Q1_Allbirds-Slide-Mushroom_PDP_LEFT.png?v=1769463080&width=400",
@@ -5153,8 +5083,8 @@
     },
     {
      "title": "Men's Allbirds Flip Flop - Natural Black",
-     "price": 35.0,
-     "compare": 50.0,
+     "price": 50.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-flip-flop-natural-black",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12629_26Q1_Allbirds-Flip-Flop-Natural-Black_PDP_LEFT.png?v=1769462015&width=400",
@@ -5163,8 +5093,8 @@
     },
     {
      "title": "Men's Allbirds Flip Flop - Anthracite",
-     "price": 40.0,
-     "compare": 50.0,
+     "price": 50.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-flip-flop-anthracite",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12409_26Q1_Allbirds-Flip-Flop-Anthracite_PDP_LEFT.png?v=1769462015&width=400",
@@ -5173,8 +5103,8 @@
     },
     {
      "title": "Men's Allbirds Flip Flop - Mushroom",
-     "price": 40.0,
-     "compare": 50.0,
+     "price": 50.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-flip-flop",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12596_26Q1_Allbirds-Flip-Flop-Mushroom_PDP_LEFT.png?v=1769462014&width=400",
@@ -5183,8 +5113,8 @@
     },
     {
      "title": "Men's Allbirds Flip Flop - Mid Yellow",
-     "price": 35.0,
-     "compare": 50.0,
+     "price": 50.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-allbirds-flip-flop-mid-yellow",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12597_26Q1_Allbirds-Flip-Flop-Mid-Yellow_PDP_LEFT.png?v=1769462015&width=400",
@@ -5193,8 +5123,8 @@
     },
     {
      "title": "Men's Runner NZ Terralux™ - Anthracite (Dark Anthracite Sole)",
-     "price": 104.5,
-     "compare": 135.0,
+     "price": 135.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-runner-nz-terralux",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12422_26Q1_Runner-NZ-Terralux-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768955022&width=400",
@@ -5203,8 +5133,8 @@
     },
     {
      "title": "Men's Runner NZ Terralux™ - Toasted Coconut (Natural White Sole)",
-     "price": 104.5,
-     "compare": 135.0,
+     "price": 135.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-runner-nz-terralux-toasted-coconut",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12312_26Q1_Runner-NZ-Terralux-Toasted-Coconut-Natural-White_PDP_LEFT.png?v=1768955118&width=400",
@@ -5213,8 +5143,8 @@
     },
     {
      "title": "Men's Varsity Terralux™ - Light Grey (Light Grey Sole)",
-     "price": 97.0,
-     "compare": 145.0,
+     "price": 145.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-varsity-terralux-light-grey",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12526_26Q2_Varsity-Terralux-Light-Grey-Light-Grey-Sole_PDP_LEFT.png?v=1769456516&width=400",
@@ -5223,8 +5153,8 @@
     },
     {
      "title": "Men's Varsity Terralux™ - Toasted Coconut (Toasted Coconut Sole)",
-     "price": 97.0,
-     "compare": 145.0,
+     "price": 145.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-varsity-terralux-toasted-coconut",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12317_26Q2_Varsity-Terralux-Toasted-Coconut-Toasted-Coconut-Sole_PDP_LEFT.png?v=1769456542&width=400",
@@ -5233,8 +5163,8 @@
     },
     {
      "title": "Men's Varsity Terralux™ - Anthracite (Dark Anthracite Sole)",
-     "price": 111.5,
-     "compare": 145.0,
+     "price": 145.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-varsity-terralux",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12419_26Q3_Varsity-Terralux-Anthracite-Dark-Anthracite-Sole_PDP_LEFT.png?v=1768955197&width=400",
@@ -5249,7 +5179,7 @@
      "url": "https://www.allbirds.com/products/mens-cruiser-coastal-natural-white-medium-gum-sole",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/All-birds_0011.png?v=1783535948&width=400",
      "g": "M",
-     "c": "Other"
+     "c": "Shoes"
     },
     {
      "title": "Men's Cruiser Coastal - True Navy (Blizzard Sole)",
@@ -5259,7 +5189,7 @@
      "url": "https://www.allbirds.com/products/mens-cruiser-coastal-true-navy-blizzard-sole",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/All-birds_0003_a8260506-8351-4619-94b0-7ea9d8c5d0e2.png?v=1783536377&width=400",
      "g": "M",
-     "c": "Other"
+     "c": "Shoes"
     },
     {
      "title": "Men's Cruiser Coastal - Light Anthracite (Medium Gum Sole)",
@@ -5269,7 +5199,7 @@
      "url": "https://www.allbirds.com/products/mens-cruiser-coastal-light-anthracite-medium-gum-sole",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/All-birds_0001.png?v=1783536691&width=400",
      "g": "M",
-     "c": "Other"
+     "c": "Shoes"
     },
     {
      "title": "Men's Cruiser Coastal - Brick (Blizzard Sole)",
@@ -5279,7 +5209,7 @@
      "url": "https://www.allbirds.com/products/mens-cruiser-coastal-brick-blizzard-sole",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/All-birds_0013.png?v=1783531173&width=400",
      "g": "M",
-     "c": "Other"
+     "c": "Shoes"
     },
     {
      "title": "Men's Varsity Cruiser - Natural Black (Medium Gum Sole)",
@@ -5303,8 +5233,8 @@
     },
     {
      "title": "Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole)",
-     "price": 76.0,
-     "compare": 110.0,
+     "price": 110.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-runner-nz-jersey-light-grey-syrah",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12548_26Q1_Runner-NZ-Jersey-Light-Grey-Syrah-Bizzard-Sole_PDP_LEFT.png?v=1774551568&width=400",
@@ -5313,8 +5243,8 @@
     },
     {
      "title": "Men's Runner NZ Jersey - Light Grey/Verdant Green (Blizzard Sole)",
-     "price": 76.0,
-     "compare": 110.0,
+     "price": 110.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-runner-nz-jersey-light-grey-verdant-green",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12554_26Q1_Runner-NZ-Jersey-Light-Grey-Verdant-Green-Blizzard-Sole_PDP_LEFT.png?v=1774551569&width=400",
@@ -5323,8 +5253,8 @@
     },
     {
      "title": "Men's Runner NZ Jersey - Light Grey/Anthracite (Blizzard Sole)",
-     "price": 87.0,
-     "compare": 110.0,
+     "price": 110.0,
+     "compare": null,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-runner-nz-jersey",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12561_26Q1_Runner-NZ-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT.png?v=1774551567&width=400",
@@ -5340,6 +5270,26 @@
    "currency": "USD",
    "collection": "https://www.cuyana.com/collections/new-arrivals",
    "items": [
+    {
+     "title": "Travel Case Set (Limited Edition)",
+     "price": 198.0,
+     "compare": null,
+     "type": "Small Leather Goods",
+     "url": "https://www.cuyana.com/products/travel-case-set-limited-edition",
+     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_TravelCaseSet_BlackSmoothSparkle_7337_abc.jpg?v=1793224352&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Travel Case Set",
+     "price": 178.0,
+     "compare": null,
+     "type": "Small Leather Goods",
+     "url": "https://www.cuyana.com/products/travel-case-set-v3",
+     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_1080x1350_SU23_TravelCaseSet_Black_Detail_0881.jpg?v=1760538303&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
     {
      "title": "Structured Tote",
      "price": 358.0,
@@ -5557,26 +5507,6 @@
      "type": "Small Leather Goods",
      "url": "https://www.cuyana.com/products/baguette-pouch",
      "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_BaguettePouch_Cappuccino_10588.jpg?v=1791833999&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Croissant Pouch",
-     "price": 128.0,
-     "compare": null,
-     "type": "Small Leather Goods",
-     "url": "https://www.cuyana.com/products/croissant-pouch",
-     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_CroissantPouch_Mocha_10579.jpg?v=1791834202&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Lemon Beaded Charm",
-     "price": 68.0,
-     "compare": null,
-     "type": "Small Leather Goods",
-     "url": "https://www.cuyana.com/products/lemon-beaded-charm",
-     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_2000x2500_HO26_LemonBeadedCharm_Daffodil_10753.jpg?v=1793391548&width=400",
      "g": "W",
      "c": "Accessories"
     }
@@ -7089,7 +7019,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-curved-hem-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11007.101WHT_Pima-Curved-Hem-Tee_WHITE_4652.jpg?v=1765851702&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11007.578HGR_Pima-Curved-Hem-Tee_Heather-Grey_4943.jpg?v=1765851536&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7119,7 +7049,7 @@
      "compare": null,
      "type": "Jeans",
      "url": "https://www.buckmason.com/products/japanese-denim-ford-standard-jean",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12125.105_JAPANESEDENIMFORDSTANDARDJEAN_L063_83151_1_3164e229-6bb0-43e1-86ea-12ac8bc12bd1.jpg?v=1793903790&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12125.1010M049_JAPANESE-DENIM-FORD-STANDARD-JEAN_M049_197_2.jpg?v=1743726729&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -7129,7 +7059,7 @@
      "compare": null,
      "type": "Coats",
      "url": "https://www.buckmason.com/products/felted-chore-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16003.403_FELTED-CHORE-COAT_NAVY_0437.jpg?v=1763759987&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16003.487MDC_Felted_Wool_Chore_Coat_Marled_Deep_Charcoal_1754.jpg?v=1730497849&width=400",
      "g": "M",
      "c": "Outerwear"
     },
@@ -7159,7 +7089,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/slub-classic-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.102BLK_BLACK-SLUB-CLASSIC-TEE_2022.jpg?v=1740692721&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.102COLVW_SLUB-CLASSIC-TEE_COAL-VENICE-WASH_1269.jpg?v=1764201521&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7189,7 +7119,7 @@
      "compare": null,
      "type": "Shirts",
      "url": "https://www.buckmason.com/products/draped-twill-one-pocket-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM13366.137_DRAPED-TWILL-ONE-POCKET-SHIRT_IRONWOOD_54291_1.jpg?v=1788891689&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM13366.137_DRAPED-TWILL-ONE-POCKET-SHIRT_DEEP-OIVE_56908_1.jpg?v=1788893164&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7199,7 +7129,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/field-spec-cotton-heavy-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11049.549_FIELD-SPEC-COTTON-HEAVY-TEE_COASTAL-GRAVEL_56720_1.jpg?v=1788197152&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11049.549DNY_FIELD-SPEC_HEAVY_TEE_DRESS_NAVY_2492.jpg?v=1716316815&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7209,7 +7139,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/field-spec-rugby-crew",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11125.582_FIELD-SPEC-RUGBY-CREW_HEATHER-CHARCOAL_51655_1.jpg?v=1788284414&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11125.549_FIELD-SPEC-RUGBY-CREW_BLACK_51038_1.jpg?v=1784224448&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7269,7 +7199,7 @@
      "compare": null,
      "type": "Sweaters",
      "url": "https://www.buckmason.com/products/seafarer-cotton-rib-crew",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16351.999SDR_SEAFARER-COTTON-RIB-CREW_SAND-DOLLAR_4464.jpg?v=1769199783&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/RC_BM16351.999INI_Seafarer_Cotton_Rib_Crew_India_Ink_4261_2.jpg?v=1766183416&width=400",
      "g": "M",
      "c": "Knitwear"
     },
@@ -7429,7 +7359,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/surplus-rib-l-s-crew",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/LOOK-6_BW11231.543BLK_SURPLUS-RIB-LS-CREW_BLACK_592.jpg?v=1741320893&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11231.680_SURPLUS_RIB_LS_CREW_HEATHER_FAWN_62850_3.jpg?v=1790807018&width=400",
      "g": "W",
      "c": "Tops"
     },

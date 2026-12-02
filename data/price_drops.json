@@ -1,11 +1,24 @@
 {
- "fetched_at": "2026-12-02T06:09:28+00:00",
+ "fetched_at": "2026-12-02T08:56:18+00:00",
  "tracking_since": "2026-11-24T07:03:45+00:00",
- "runs_compared": 34,
- "products_tracked": 40121,
- "new_this_run": 0,
- "total": 300,
+ "runs_compared": 35,
+ "products_tracked": 40035,
+ "new_this_run": 1,
+ "total": 299,
  "items": [
+  {
+   "title": "Italian Doeskin Station Jacket",
+   "brand": "Buck Mason",
+   "g": "W",
+   "c": "Outerwear",
+   "currency": "USD",
+   "url": "https://www.buckmason.com/products/italian-doeskin-station-jacket",
+   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/fw26-lookbook-pdp_0021_S04_AvD_BM_FLB26_117.jpg?v=1790873913&width=400",
+   "old": 298.0,
+   "new": 278.0,
+   "pct": 7,
+   "detected_at": "2026-12-02T08:56:18+00:00"
+  },
   {
    "title": "Women's Canvas Cruiser - Dusty Pink (Warm White Sole)",
    "brand": "Allbirds",
@@ -1619,19 +1632,6 @@
    "detected_at": "2026-12-02T02:43:37+00:00"
   },
   {
-   "title": "Women's Cruiser Slip On - Mist (Blizzard Sole)",
-   "brand": "Allbirds",
-   "g": "W",
-   "c": "Shoes",
-   "currency": "USD",
-   "url": "https://www.allbirds.com/products/womens-cruiser-slip-on",
-   "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12595_26Q1_Cruiser-Slip-On-Mist-Blizzard-Sole_PDP_LEFT_6b7e8e17-a8d0-41f3-9529-98fa14281e87.png?v=1768947439&width=400",
-   "old": 100.0,
-   "new": 70.0,
-   "pct": 30,
-   "detected_at": "2026-12-02T02:43:37+00:00"
-  },
-  {
    "title": "Men's Cruiser Slip On - Deep Navy (Natural White Sole)",
    "brand": "Allbirds",
    "g": "M",
@@ -2343,19 +2343,6 @@
    "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12614_26Q1_Tree-Runner-NZ-Mushroom-Mushroom_PDP_LEFT_4e9c238b-c1f7-40da-91bf-51fb62b2c113.png?v=1765242423&width=400",
    "old": 100.0,
    "new": 80.0,
-   "pct": 20,
-   "detected_at": "2026-12-02T02:43:37+00:00"
-  },
-  {
-   "title": "Women's Tree Breezer - Mist (Dark Grey Sole)",
-   "brand": "Allbirds",
-   "g": "W",
-   "c": "Shoes",
-   "currency": "USD",
-   "url": "https://www.allbirds.com/products/womens-tree-breezers-mist",
-   "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TB1WMST_SHOE_LEFT_GLOBAL_WOMENS_TREE_BREEZERS_MIST_DARK_GREY.png?v=1751060586&width=400",
-   "old": 105.0,
-   "new": 83.5,
    "pct": 20,
    "detected_at": "2026-12-02T02:43:37+00:00"
   },
