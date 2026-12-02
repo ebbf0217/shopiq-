@@ -4,25 +4,27 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SHOPIQ · Fashion Price Tracker</title>
-<meta name="description" content="Price drops, new arrivals and sales from 38 official fashion brand stores, plus Supreme and Palace drops and luxury collab news.">
+<meta name="description" content="Price cuts, new arrivals and sales from 38 official fashion brand stores, with what each costs delivered to Korea.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Noto+Serif+KR:wght@500;600&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%23111%22/%3E%3Ctext x=%2216%22 y=%2223%22 font-family=%22Arial%22 font-weight=%22700%22 font-size=%2220%22 fill=%22%23fff%22 text-anchor=%22middle%22%3ES%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%23141414%22/%3E%3Ctext x=%2216%22 y=%2223%22 font-family=%22Georgia%22 font-weight=%22700%22 font-size=%2220%22 fill=%22%23fff%22 text-anchor=%22middle%22%3ES%3C/text%3E%3C/svg%3E">
 </head>
 <body>
+
+<div class="bar">38 official stores · Korea totals with duty included</div>
 
 <nav class="nav">
   <a class="logo" href="#home">SHOPIQ</a>
   <div class="tabs">
     <a href="#home" data-page="home">Home</a>
-    <a href="#drops" data-page="drops">Price cuts</a>
     <a href="#new" data-page="new">New In</a>
     <a href="#sale" data-page="sale">Sale</a>
+    <a href="#drops" data-page="drops">Price cuts</a>
     <a href="#releases" data-page="releases">Drops</a>
-    <a href="#news" data-page="news">News</a>
     <a href="#weekly" data-page="weekly">Weekly</a>
+    <a href="#news" data-page="news">News</a>
     <a href="#korea" data-page="korea">KRW Cost</a>
     <a href="#about" data-page="about">About</a>
   </div>
@@ -30,84 +32,62 @@
     <div class="seg gsw" id="gsw" role="group" aria-label="Women or men"><button data-g="all">All</button><button data-g="W">Women</button><button data-g="M">Men</button></div>
     <div class="seg" id="cur-sw" role="group" aria-label="Currency"><button data-cur="USD">USD</button><button data-cur="KRW">KRW</button></div>
     <button class="icon-btn" id="lang-btn" title="한국어">KO</button>
-    <button class="icon-btn" id="theme-btn" title="Dark mode" aria-label="Dark mode" aria-pressed="false"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path class="moon" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><g class="sun" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button>
+    <button class="icon-btn" id="theme-btn" title="Dark mode" aria-label="Dark mode" aria-pressed="false"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path class="moon" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><g class="sun" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button>
   </div>
 </nav>
 
-<!-- HOME: a store front with ways in by gender, category, style and brand -->
+<!-- HOME -->
 <main class="page" id="pg-home">
-  <section class="h-intro">
-    <h1>38 official stores, <em>checked every 3 hours.</em></h1>
-    <p class="lead">What got cheaper, what is new, and what an order really costs once it reaches Korea.</p>
-  </section>
   <section class="h-hero">
     <a class="h-panel" href="#new?g=W" data-g="W"><div class="h-panel-img" id="h-w"></div>
       <div class="h-panel-txt"><span>Women</span><b>Browse new in</b></div></a>
     <a class="h-panel" href="#new?g=M" data-g="M"><div class="h-panel-img" id="h-m"></div>
       <div class="h-panel-txt"><span>Men</span><b>Browse new in</b></div></a>
   </section>
-  <div class="h-strip">
-    <span class="live" id="home-sync">Loading…</span>
-    <a href="#drops"><b id="t-drops">–</b> price cuts · 7 days</a>
-    <a href="#new"><b id="t-new">–</b> new arrivals</a>
-    <a href="#sale"><b id="t-sale">–</b> items 20%+ off</a>
-    <span id="home-rate"></span>
-  </div>
-
-  <section class="section">
-    <div class="section-h"><h2>Shop by category</h2><a href="#new">All new in</a></div>
-    <div class="h-cats" id="home-cats"></div>
+  <section class="h-intro">
+    <h1>Sales, new arrivals and price cuts from 38 official stores</h1>
   </section>
 
   <section class="section">
-    <div class="section-h"><h2>Just got cheaper</h2><a href="#drops">All price cuts</a></div>
+    <div class="sh"><h2>Just got cheaper</h2><a href="#drops">Shop all price cuts</a></div>
     <div id="home-drops"></div>
   </section>
 
+  <section class="section">
+    <div class="sh"><h2>Shop by category</h2><a href="#new">Shop all new in</a></div>
+    <div class="h-cats" id="home-cats"></div>
+  </section>
+
   <a class="h-krw" href="#korea">
-    <span class="m-kicker">Korea cost</span>
-    <b>Will your order pass the $200 duty-free limit?</b>
-    <span>Every product shows its Korea total. Shipping, duty and VAT in won, store by store →</span>
+    <b>What it really costs in Korea</b>
+    <span>Shipping, duty and VAT in won, store by store</span>
+    <em>Open the calculator</em>
   </a>
 
   <section class="section">
-    <div class="section-h"><h2>Sale by style</h2><a href="#sale">All sale</a></div>
+    <div class="sh"><h2>Sale by style</h2><a href="#sale">Shop all sale</a></div>
     <div class="h-styles" id="home-styles"></div>
   </section>
-
 
   <section class="h-feature">
     <a class="h-mag" href="#weekly" id="home-mag"></a>
     <div class="h-drops">
-      <div class="section-h"><h2>This week's drops</h2><a href="#releases">All drops</a></div>
+      <div class="sh"><h2>This week's drops</h2><a href="#releases">All drops</a></div>
       <div class="h-rel" id="home-rel"></div>
-      <div class="section-h" style="margin-top:1.6rem"><h2>Luxury collabs</h2><a href="#releases">More</a></div>
+      <div class="sh" style="margin-top:2.4rem"><h2>Luxury collabs</h2><a href="#news">All news</a></div>
       <div class="list" id="home-lux"></div>
     </div>
   </section>
 
-
   <section class="section">
-    <div class="section-h"><h2>Brands A–Z</h2><a href="#new">All new in</a></div>
+    <div class="sh"><h2>Brands A–Z</h2></div>
     <div class="h-az" id="home-az"></div>
   </section>
-
 </main>
 
-<!-- PRICE DROPS -->
+<!-- PRICE CUTS -->
 <main class="page" id="pg-drops">
-  <section class="hero">
-    <div>
-      <div class="eyebrow">Price cuts · compared every 3 hours</div>
-      <h1>Cheaper than <em>last time we looked.</em></h1>
-      <p class="lead">Each check compares every product's lowest price with the previous check. A drop of 5% or more is listed here for 7 days.</p>
-    </div>
-    <div class="stats">
-      <div class="stat"><b id="d-count">–</b><span>Price cuts · 7 days</span></div>
-      <div class="stat"><b id="d-tracked">–</b><span>Products tracked</span></div>
-    </div>
-  </section>
-  <div class="note"><span class="live" id="d-sync">Loading…</span><span id="d-since"></span></div>
+  <header class="ph"><h1>Price Cuts</h1><p>At least 5% cheaper in the last 7 days</p></header>
   <div class="tools" id="d-tools"></div>
   <div class="chips cats"></div>
   <div class="chips" id="d-filter"></div>
@@ -116,15 +96,7 @@
 
 <!-- NEW IN -->
 <main class="page" id="pg-new">
-  <section class="hero">
-    <div>
-      <div class="eyebrow">New in · official stores</div>
-      <h1>Just in. <em>Straight from the brand.</em></h1>
-      <p class="lead">The newest products from each brand's own New Arrivals collection, in the order the brand shows them. Stores without such a collection show their most recently added products.</p>
-    </div>
-    <div class="stats"><div class="stat"><b id="n-brands">–</b><span>Brands</span></div></div>
-  </section>
-  <div class="note"><span class="live" id="n-sync">Loading…</span></div>
+  <header class="ph"><h1>New In</h1><p>The latest arrivals at each brand's own store</p></header>
   <div class="chips cats"></div>
   <div class="chips" id="n-filter"></div>
   <div id="n-body"></div>
@@ -132,18 +104,7 @@
 
 <!-- SALE -->
 <main class="page" id="pg-sale">
-  <section class="hero">
-    <div>
-      <div class="eyebrow">Sale · official stores</div>
-      <h1>Every discount. <em>By kind of product.</em></h1>
-      <p class="lead">Products at least 20% below the store's own original price, grouped by kind of product. Pick a discount range, then a category. Buck Mason does not publish an original price, so its markdowns cannot show here; its price drops still do.</p>
-    </div>
-    <div class="stats">
-      <div class="stat"><b id="s-stores">–</b><span>Stores</span></div>
-      <div class="stat"><b id="s-items">–</b><span>Items 20%+ off</span></div>
-    </div>
-  </section>
-  <div class="note"><span class="live" id="s-sync">Loading…</span><span id="s-shown"></span></div>
+  <header class="ph"><h1>Sale</h1><p>20% or more off the store's own price</p></header>
   <div class="tools" id="s-tools"></div>
   <div class="chips" id="s-filter"></div>
   <div class="chips" id="s-style"></div>
@@ -151,43 +112,22 @@
   <div id="s-body"></div>
 </main>
 
-<!-- RELEASES -->
+<!-- DROPS -->
 <main class="page" id="pg-releases">
-  <section class="hero">
-    <div>
-      <div class="eyebrow">Drops · streetwear releases and luxury collabs</div>
-      <h1>What's dropping. <em>Street and luxury.</em></h1>
-      <p class="lead">The weekly Supreme and Palace droplists, the newest pieces from 12 US streetwear stores, and news on luxury collaborations and limited editions.</p>
-    </div>
-    <div class="stats">
-      <div class="stat"><b id="r-items">–</b><span>Supreme + Palace this week</span></div>
-      <div class="stat"><b id="r-street">–</b><span>Streetwear stores</span></div>
-      <div class="stat"><b id="r-lux">–</b><span>Luxury collab stories</span></div>
-    </div>
-  </section>
-  <div class="note"><span class="live" id="r-sync">Loading…</span><span id="r-src"></span></div>
+  <header class="ph"><h1>Drops</h1><p>Supreme, Palace, US streetwear and luxury collabs</p></header>
   <div class="chips" id="r-brand"></div>
   <div class="chips" id="r-week"></div>
   <div class="section" id="r-body"></div>
   <section class="section">
-    <div class="section-h"><h2>Luxury collabs and limited editions</h2><a href="#news">All news</a></div>
-    <p class="sub">Headlines that name a luxury house (Louis Vuitton, Balenciaga, Gucci, Dior, Chanel, Hermès, Prada, Miu Miu, Loewe, Bottega Veneta, Moncler and others) together with a collaboration, capsule or limited-edition release. News only, linked to the original article.</p>
-    <div class="chips" id="r-lux-filter" style="margin:0 0 1rem"></div>
+    <div class="sh"><h2>Luxury collabs and limited editions</h2><a href="#news">All news</a></div>
+    <div class="chips" id="r-lux-filter" style="margin:0 0 1.2rem"></div>
     <div class="list" id="r-lux-list"></div>
   </section>
 </main>
 
 <!-- NEWS -->
 <main class="page" id="pg-news">
-  <section class="hero">
-    <div>
-      <div class="eyebrow">News · fashion and retail</div>
-      <h1>What's happening. <em>Brand by brand.</em></h1>
-      <p class="lead">Headlines from 10 fashion and retail publications, plus Korean fashion news and luxury collab stories found through Google News. Each one links to the original article.</p>
-    </div>
-    <div class="stats"><div class="stat"><b id="w-count">–</b><span>Headlines</span></div></div>
-  </section>
-  <div class="note"><span class="live" id="w-sync">Loading…</span><span>WWD · BoF · Vogue · Hypebeast · Highsnobiety · Glossy · Modern Retail · Retail Dive · Fashionista · Footwear News · Google News (Korean, luxury collabs)</span></div>
+  <header class="ph"><h1>News</h1><p>Fashion and retail, linked to the original story</p></header>
   <div class="chips" id="w-filter">
     <button class="chip on" data-f="all">All</button>
     <button class="chip" data-f="brands">Brands we track</button>
@@ -216,15 +156,14 @@
       <figure class="m-cover-img" id="wk-cover"></figure>
     </div>
   </section>
-  <div class="note"><span class="live" id="wk-sync">Loading…</span><span id="wk-model"></span></div>
 
   <section class="m-open">
     <div class="m-letter">
-      <div class="m-kicker">From the editor</div>
-      <p id="wk-intro">A weekly round-up of fashion news, price drops and sales from the stores SHOPIQ follows.</p>
+      <h3 class="m-h">From the editor</h3>
+      <p id="wk-intro">A weekly round-up of fashion news, price cuts and sales.</p>
     </div>
     <div class="m-toc">
-      <div class="m-kicker">In this issue</div>
+      <h3 class="m-h">In this issue</h3>
       <ol id="wk-toc"></ol>
     </div>
   </section>
@@ -233,20 +172,20 @@
   <section class="m-features" id="wk-stories"></section>
 
   <section class="m-sec">
-    <div class="m-sec-h"><span class="m-kicker">The Edit</span><h2>Cheaper this week</h2><a href="#drops">All price cuts</a></div>
+    <div class="m-sec-h"><h2>Cheaper this week</h2><a href="#drops">All price cuts</a></div>
     <div class="m-edit" id="wk-drop-grid"></div>
   </section>
 
   <section class="m-sec" id="wk-drops-sec">
-    <div class="m-sec-h"><span class="m-kicker">Drops</span><h2>What came out</h2><a href="#releases">All drops</a></div>
+    <div class="m-sec-h"><h2>What came out</h2><a href="#releases">All drops</a></div>
     <div class="m-drops">
       <div id="wk-rel"></div>
-      <div><div class="m-kicker">Luxury collabs</div><div class="list" id="wk-lux"></div></div>
+      <div><h3 class="m-rel-h">Luxury collabs</h3><div class="list" id="wk-lux"></div></div>
     </div>
   </section>
 
   <section class="m-sec">
-    <div class="m-sec-h"><span class="m-kicker">By the numbers</span><h2>The week in figures</h2></div>
+    <div class="m-sec-h"><h2>The week in figures</h2></div>
     <div class="m-nums">
       <div><b id="wk-heads">–</b><span>headlines read</span></div>
       <div><b id="wk-drops">–</b><span>price cuts of 5% or more</span></div>
@@ -256,29 +195,21 @@
   </section>
 
   <section class="m-sec">
-    <div class="m-sec-h"><span class="m-kicker">Still on sale</span><h2>Deepest discounts</h2><a href="#sale">Sale</a></div>
+    <div class="m-sec-h"><h2>Deepest discounts</h2><a href="#sale">Sale</a></div>
     <div class="grid" id="wk-best"></div>
   </section>
 
   <section class="m-sec">
-    <div class="m-sec-h"><span class="m-kicker">Archive</span><h2>Back issues</h2></div>
+    <div class="m-sec-h"><h2>Back issues</h2></div>
     <div class="m-back" id="wk-issues"></div>
   </section>
 </main>
 
 <!-- KOREA COST -->
 <main class="page" id="pg-korea">
-  <section class="hero">
-    <div>
-      <div class="eyebrow">Korea cost · live exchange rate</div>
-      <h1>The real total. <em>In KRW.</em></h1>
-      <p class="lead">Price, shipping to Korea, customs duty and VAT, in won. Every product card on SHOPIQ shows this total and opens the calculator below already filled in.</p>
-    </div>
-    <div class="stats"><div class="stat"><b id="k-rate">–</b><span>USD / KRW</span></div></div>
-  </section>
+  <header class="ph"><h1>Korea Cost</h1><p>Price, shipping, duty and VAT, added up in won · 1 USD = <span id="k-rate">–</span></p></header>
   <section class="section" id="duty">
-    <div class="section-h"><h2>Duty calculator by store</h2></div>
-    <p class="sub">Pick a store and enter your cart. It adds the store's shipping fee to Korea and, once the goods pass Korea's duty-free limit ($200 from the US, $150 from elsewhere), customs duty and VAT on the whole order. If the store ships free above a set amount, it also shows what the order would cost if you topped up to that amount.</p>
+    <div class="sh"><h2>Duty calculator by store</h2></div>
     <div class="panel">
       <div class="form">
         <div><label for="t-brand">Store</label><select id="t-brand"></select></div>
@@ -288,11 +219,9 @@
       <div class="trap-out" id="t-result" hidden></div>
     </div>
     <div class="trap-table" id="t-table"></div>
-    <p class="note" style="border:none" id="t-note">Store terms checked by hand from each store's shipping page; the date is shown per store. Duty-free limits are judged on the goods price in USD. Estimate only: customs uses its own weekly exchange rate, and some stores show different prices to Korea.</p>
   </section>
   <section class="section">
-    <div class="section-h"><h2>Other stores, through a forwarder</h2></div>
-    <p class="sub">For a store that does not ship to Korea: the price, a forwarding service's fee, and duty and VAT once the goods pass the limit.</p>
+    <div class="sh"><h2>Other stores, through a forwarder</h2></div>
     <div class="panel">
       <div class="form">
         <div><label for="c-price">Original price</label><input id="c-price" type="number" min="0" inputmode="decimal" placeholder="e.g. 495"></div>
@@ -305,54 +234,44 @@
       </div>
       <div class="result" id="c-result" hidden></div>
     </div>
-    <p class="note" style="border:none">Estimate only. Duty and VAT apply to the whole order once the goods pass the limit, on the goods plus international shipping; actual customs decisions can differ.</p>
   </section>
   <section class="section">
-    <div class="section-h"><h2>Forwarding services</h2></div>
+    <div class="sh"><h2>Forwarding services</h2></div>
     <div class="fwd">
-      <div class="panel"><h3>Malltail</h3><p>Oregon address (no state sales tax), Korean customer service, consolidation.</p><p><a href="https://www.malltail.com" target="_blank" rel="noopener">malltail.com</a></p></div>
-      <div class="panel"><h3>Shipnow</h3><p>Oregon address, lower per-pound rate for heavy items like coats and boots.</p><p><a href="https://www.shipnow.com" target="_blank" rel="noopener">shipnow.com</a></p></div>
-      <div class="panel"><h3>Planet Express</h3><p>Oregon address, English interface, flexible plans.</p><p><a href="https://www.planetexpress.com" target="_blank" rel="noopener">planetexpress.com</a></p></div>
+      <a class="panel" href="https://www.malltail.com" target="_blank" rel="noopener"><h3>Malltail</h3><p>Oregon address (no state sales tax), Korean customer service, consolidation.</p></a>
+      <a class="panel" href="https://www.shipnow.com" target="_blank" rel="noopener"><h3>Shipnow</h3><p>Oregon address, lower per-pound rate for heavy items like coats and boots.</p></a>
+      <a class="panel" href="https://www.planetexpress.com" target="_blank" rel="noopener"><h3>Planet Express</h3><p>Oregon address, English interface, flexible plans.</p></a>
     </div>
-  </section>
-  <section class="section">
-    <div class="section-h"><h2>Tips</h2></div>
-    <ul class="tips">
-      <li>Stay under the duty-free threshold<span>$200 for orders shipped from the US (FTA), $150 from most other countries.</span></li>
-      <li>Use an Oregon forwarding address<span>Oregon has no state sales tax, so US orders cost less before shipping.</span></li>
-      <li>Consolidate orders<span>Combining packages at the forwarder before shipping to Korea usually lowers the shipping cost per item.</span></li>
-    </ul>
   </section>
 </main>
 
 <!-- ABOUT -->
 <main class="page" id="pg-about">
   <div class="about">
-    <div class="eyebrow">About</div>
-    <h1>One place <em>to check.</em></h1>
-    <p>Following overseas fashion brands from Korea meant checking each store for sales, new products and price changes one by one. SHOPIQ collects that in one place.</p>
-    <p>How it works:</p>
+    <h1>About SHOPIQ</h1>
+    <p>Following overseas brands from Korea meant checking every store one by one. SHOPIQ puts sales, new arrivals and price cuts from 38 official stores in one place, with what each costs delivered to Korea.</p>
     <ul>
-      <li>Every 3 hours, a GitHub Actions job reads the public product data of 38 brand stores, 37 of them through the standard Shopify product feed. Buck Mason does not publish the usual product feed, so its Markdown product pages for agents are read instead.</li>
-      <li><b>Price cuts</b>: each product's lowest price is compared with the previous check.</li>
-      <li><b>New in</b>: the brand's own New Arrivals collection, or the most recently added products where a store has none.</li>
-      <li><b>Sale</b>: current price against the store's own compare-at price.</li>
-      <li><b>Drops</b>: Supreme and Palace block automated requests to their own stores, so their weekly droplists come from the community sites SupremeCommunity and PalaceCommunity, refreshed twice a week. The 12 US streetwear stores show their newest products from the same 3-hourly check. Luxury collab news is picked from Google News searches: a headline must name a luxury house and a collaboration, capsule or limited edition.</li>
-      <li><b>News</b>: headlines from 10 publications' RSS feeds and Google News searches. Only the headline, the link and the address of the picture the feed provides are stored; the picture is shown from the publisher's own server.</li>
-      <li><b>Language</b>: headlines and Weekly stories are translated between English and Korean by Claude when they are collected; menus and labels are translated by hand.</li>
-      <li><b>Weekly</b>: every Monday, Claude (Anthropic's model) reads the week's headlines and picks the stories that matter, linking only to the original articles. The numbers come straight from the data.</li>
+      <li><b>Data</b>: public product feeds of 38 stores, read every 3 hours by GitHub Actions.</li>
+      <li><b>Price cuts</b>: 5% or more below the previous check, kept for 7 days.</li>
+      <li><b>Sale</b>: 20% or more below the store's own compare-at price.</li>
+      <li><b>Drops</b>: Supreme and Palace droplists from SupremeCommunity and PalaceCommunity.</li>
+      <li><b>Korea cost</b>: each store's shipping terms checked by hand; duty and VAT above the $200 (US) or $150 limit.</li>
+      <li><b>News and Weekly</b>: headlines from 10 publications and Google News. Claude translates them and picks the Weekly stories.</li>
     </ul>
-    <p>Prices are shown in each store's currency. Always check the final price on the store before buying.</p>
-    <p style="font-size:13px;color:var(--mu)">An independent, non-commercial project · <a href="https://github.com/ebbf0217/shopiq-" target="_blank" rel="noopener">source code</a></p>
+    <p>Estimates only. Check the final price at the store before buying.</p>
+    <p class="about-src">An independent, non-commercial project · <a href="https://github.com/ebbf0217/shopiq-" target="_blank" rel="noopener">source code</a></p>
   </div>
 </main>
 
-<footer>SHOPIQ · data from official brand stores, SupremeCommunity, PalaceCommunity and public news feeds · not affiliated with any brand</footer>
+<footer>
+  <div class="f-logo">SHOPIQ</div>
+  <div class="f-row"><span>Data from official brand stores, SupremeCommunity, PalaceCommunity and public news feeds. Not affiliated with any brand.</span><span id="upd"></span></div>
+</footer>
 
 <nav class="tabbar" aria-label="Pages">
   <a href="#home" data-page="home">Home</a>
-  <a href="#sale" data-page="sale">Sale</a>
   <a href="#new" data-page="new">New</a>
+  <a href="#sale" data-page="sale">Sale</a>
   <a href="#weekly" data-page="weekly">Weekly</a>
   <button id="more-btn" aria-expanded="false" aria-controls="more-sheet">More</button>
 </nav>

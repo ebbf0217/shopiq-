@@ -1,7 +1,8 @@
 // SHOPIQ front end. All data comes from data/*.json, written by scripts/ in GitHub Actions.
 'use strict';
 
-const $ = id => document.getElementById(id);
+// a page that no longer shows a label simply drops it: writes to a missing element go nowhere
+const $ = id => document.getElementById(id) || document.createElement('div');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const when = iso => {
   const d = new Date(iso);
@@ -193,7 +194,7 @@ function brandTiles(tiles, empty) {
 // the Women/Men switch is remembered across visits; say so wherever it hides products
 function genderNote() {
   if (S.g === 'all') return '';
-  return `<div class="g-note">${S.g === 'W' ? "Showing women's and unisex items only" : "Showing men's and unisex items only"} · <button class="linkbtn" data-g-all>Show everyone</button></div>`;
+  return `<div class="g-note"><span>${S.g === 'W' ? "Showing women's and unisex items only" : "Showing men's and unisex items only"}</span> · <button class="linkbtn" data-g-all>Show everyone</button></div>`;
 }
 // Overview / All / <brand> chips above a page; picking one also cleans the address bar
 function viewChips(el, page, current, allLabel, onPick) {
@@ -248,9 +249,7 @@ function renderDrops(f = S.dropF || 'summary') {
     const meanwhile = saleItems().slice(0, 12);
     $('d-body').innerHTML = `
       <div class="empty">
-        <b>No price cuts in the last 7 days yet.</b><br>
-        ${d.products_tracked.toLocaleString()} products are compared every 3 hours. Price tracking started ${day(d.tracking_since)}, and the last check was ${when(d.fetched_at)}. A price cut appears here as soon as any of these products gets 5% cheaper.
-        <div class="small">Price cuts cluster around big sale events such as Black Friday, end-of-season sales and holiday promotions.</div>
+        <b>No price cuts in the last 7 days.</b> <span>Checking ${d.products_tracked.toLocaleString()} products every 3 hours.</span>
       </div>
       ${meanwhile.length ? `<div class="section"><div class="section-h"><h2>Already marked down</h2><a href="#sale">Sale</a></div>
         <div class="grid">${meanwhile.map(card).join('')}</div></div>` : ''}`;
@@ -320,17 +319,15 @@ const catLabel = c => { const t = String(c || '').split('-').pop().trim(); retur
 const relCard = (b, i) => ({ ...i, brand: i.brand || b.brand, currency: i.currency || b.currency || 'USD',
   meta: [catLabel(i.category), i.votes ? `${i.votes.toLocaleString()} votes` : ''].filter(Boolean).join(' · ') });
 const relDay = d => day(d.length > 10 ? d : d + 'T12:00:00');
-// the US streetwear stores we track, as one list: their newest products, taken in turn from each store
+// streetwear stores we track: their newest products, shaped like a one-week droplist, one entry per brand
 function streetLists() {
   const a = S.arrivals;
   if (!a) return [];
-  const bs = a.brands.filter(b => b.cat === 'street' && b.items.length);
-  if (!bs.length) return [];
-  const rows = bs.map(b => b.items.map(i => ({ ...i, brand: b.brand, currency: b.currency, category: i.c && i.c !== 'Other' ? i.c : (i.type || '') })));
-  const items = [];
-  for (let k = 0; rows.some(r => r[k]); k++) rows.forEach(r => r[k] && items.push(r[k]));
-  return [{ brand: 'US streetwear', stores: bs.length, street: true,
-            weeks: [{ date: a.fetched_at, season: 'Newest from the stores', week: null, url: '#new', items }] }];
+  return a.brands.filter(b => b.cat === 'street' && b.items.length).map(b => ({
+    brand: b.brand, source: b.domain.replace('www.', ''), currency: b.currency, street: true,
+    weeks: [{ date: a.fetched_at, season: 'Newest from the store', week: null, url: b.collection,
+              items: b.items.map(i => ({ ...i, category: i.c && i.c !== 'Other' ? i.c : (i.type || '') })) }],
+  }));
 }
 const luxNews = () => (S.news?.articles || []).filter(a => a.topics.includes('luxury'));
 function renderReleases() {
@@ -342,8 +339,8 @@ function renderReleases() {
     $('r-src').textContent = '';
     $('r-body').innerHTML = brandTiles(all.map(b => {
       const w = b.weeks[0];
-      return { name: b.brand, tr: b.street, href: `#releases?b=${encodeURIComponent(b.brand)}`, imgs: imgsOf(w.items),
-               lines: b.street ? [`${w.items.length} newest products`, `${b.stores} stores`] : [`${w.season} week ${w.week} · ${relDay(w.date)}`, `${w.items.length} items`] };
+      return { name: b.brand, href: `#releases?b=${encodeURIComponent(b.brand)}`, imgs: imgsOf(w.items),
+               lines: b.street ? [`${w.items.length} newest products`, b.source] : [`${w.season} week ${w.week} · ${relDay(w.date)}`, `${w.items.length} items`] };
     }), 'Supreme and Palace lists not available right now.');
     return;
   }
@@ -353,16 +350,15 @@ function renderReleases() {
   const checked = b.street ? S.arrivals?.fetched_at : (b.checked || S.releases?.fetched_at);
   $('r-sync').textContent = checked ? `${b.brand} checked ${when(checked)}` : '';
   $('r-src').textContent = b.street
-    ? `Newest products from ${b.stores} US streetwear stores · checked every 3 hours`
+    ? `Newest products from ${b.source} · checked every 3 hours`
     : `Droplist from ${b.source} · US retail prices · ranked by community votes`;
   $('r-body').innerHTML = b.street
-    ? `<div class="section-h"><h2>US streetwear · Newest from the stores</h2><a href="#new">All new in</a></div>
-       <div class="grid">${w.items.slice(0, 96).map(i => card(relCard(b, i))).join('')}</div>
-       <p class="note" style="border:none">Straight from the brands' own stores, checked every 3 hours. Each card shows the Korea total where the store ships to Korea.</p>`
+    ? `<div class="section-h"><h2><span class="no-tr">${esc(b.brand)}</span> · Newest from the store</h2><a href="${esc(w.url)}" target="_blank" rel="noopener">Open on ${esc(b.source)}</a></div>
+       <div class="grid">${w.items.map(i => card(relCard(b, i))).join('')}</div>`
     : `<div class="section-h"><h2>${esc(b.brand)} · ${esc(w.season)}${w.week ? ` week ${w.week}` : ''} · ${relDay(w.date)}</h2>
        <a href="${esc(w.url)}" target="_blank" rel="noopener">Full droplist on ${esc(b.source)}</a></div>
        <div class="grid">${w.items.map(i => card(relCard(b, i))).join('')}</div>
-       <p class="note" style="border:none">Release on ${esc(b.shop.replace('https://', ''))}. Items and prices come from the community list before the drop and can change on the day.</p>`;
+       <p class="note" style="border:none">Prices from the community list; they can change on drop day.</p>`;
 }
 function renderLux(f = S.luxF || 'all') {
   S.luxF = f;
@@ -378,9 +374,9 @@ function initReleases() {
     history.replaceState(null, '', f === 'summary' ? '#releases' : `#releases?b=${encodeURIComponent(f)}`);
     S.relBrand = f; S.relWeek = 0; renderReleases();
   }, S.relBrand);
-  $('r-brand').querySelectorAll('.chip').forEach(c => { if (!['summary', 'US streetwear'].includes(c.dataset.f)) c.classList.add('no-tr'); });
+  $('r-brand').querySelectorAll('.chip').forEach(c => { if (c.dataset.f !== 'summary') c.classList.add('no-tr'); });
   $('r-items').textContent = (r?.brands || []).reduce((n, b) => n + (b.weeks[0]?.items.length || 0), 0);
-  $('r-street').textContent = S.relAll.filter(b => b.street).reduce((n, b) => n + b.stores, 0);
+  $('r-street').textContent = S.relAll.filter(b => b.street).length;
   renderReleases();
 }
 
@@ -413,7 +409,7 @@ function renderHome() {
       if (!bs.length) return '';
       const top = bs.flatMap(b => b.top).filter(t => t.img).sort((x, y) => y.pct - x.pct)[0];
       const n = bs.reduce((m, b) => m + b.on_sale, 0);
-      const inner = `<div class="h-style-img">${top ? `<img src="${esc(thumb(top.img))}" alt="" loading="lazy">` : ''}</div>
+      const inner = `<div class="h-style-img">${top ? `<img src="${esc(top.img)}" alt="" loading="lazy">` : ''}</div>
         <div class="h-style-txt"><b>${label}</b><span>${n ? `${n.toLocaleString()} on sale · up to ${Math.max(...bs.map(b => b.max_pct))}% off` : 'No markdowns right now'}</span>
         <span class="h-style-brands no-tr">${bs.map(b => esc(b.brand)).join(', ')}</span></div>`;
       return n ? `<a class="h-style" href="#sale?f=${k}">${inner}</a>` : `<div class="h-style off">${inner}</div>`;
@@ -430,7 +426,7 @@ function renderHome() {
     const list = oneEach(byGender(d.items)).slice(0, 4);
     $('home-drops').innerHTML = d.items.length
       ? (list.length ? `<div class="grid h-four">${list.map(card).join('')}</div>` : emptyBox('No price cuts in this filter.'))
-      : `<div class="empty"><b>No price cuts yet.</b> ${d.products_tracked.toLocaleString()} products are compared every 3 hours; price cuts show up here first.</div>`;
+      : `<div class="empty"><b>No price cuts in the last 7 days.</b> <span>Checking ${d.products_tracked.toLocaleString()} products every 3 hours.</span></div>`;
   }
   if (a) {
     const items = allNew();
@@ -459,8 +455,8 @@ function renderHome() {
   const iss = S.wkIdx?.issues?.[0];
   $('home-mag').innerHTML = iss ? `<div class="h-mag-cover">${iss.cover ? `<img src="${esc(iss.cover)}" alt="SHOPIQ Weekly cover" loading="lazy">` : ''}
       <div class="h-mag-mast no-tr">SHOPIQ <em>Weekly</em></div><span class="h-mag-no">No. ${iss.number || 1}</span></div>
-    <div class="h-mag-txt"><span class="m-kicker">The magazine · ${day(iss.date + 'T00:00:00')}</span><b>${esc(iss.headline)}</b><span class="h-mag-cta">Read the issue →</span></div>`
-    : `<div class="h-mag-txt"><span class="m-kicker">The magazine</span><b>SHOPIQ Weekly comes out every Monday.</b></div>`;
+    <div class="h-mag-txt"><b>${esc(iss.headline)}</b><span class="h-mag-cta">Read the issue</span></div>`
+    : `<div class="h-mag-txt"><b>SHOPIQ Weekly comes out every Monday.</b></div>`;
 }
 
 // ---------- weekly: one issue laid out like a magazine
@@ -491,15 +487,14 @@ async function showIssue(date) {
     : `On the cover: ${esc(coverProduct.brand)} ${esc(coverProduct.title)}, ${coverProduct.pct}% cheaper this week`}</figcaption>` : '';
 
   $('wk-sync').textContent = `Published ${when(w.generated_at)}`;
-  $('wk-model').textContent = w.model ? `Stories picked and summarized by Claude (${w.model}) from headlines only` : 'Headlines only (no AI summary this week)';
   $('wk-intro').textContent = w.intro || 'The most relevant headlines of the week, with price cuts and sales from the stores SHOPIQ follows.';
-  $('wk-toc').innerHTML = w.stories.map((s, i) => `<li><b>${String(i + 1).padStart(2, '0')}</b><span>${esc(s.section || 'News')}</span>${esc(s.title)}</li>`).join('');
+  $('wk-toc').innerHTML = w.stories.map(s => `<li><span>${esc(s.section || 'News')}</span>${esc(s.title)}</li>`).join('');
 
   // lead story: big picture, drop cap, the "why" as a pull quote
   $('wk-lead').innerHTML = lead ? `
     ${storyImg(lead) ? `<figure class="m-lead-img">${pic(storyImg(lead), '', lead.title)}</figure>` : ''}
     <div class="m-lead-text${storyImg(lead) ? '' : ' wide'}">
-      <div class="m-kicker">01 · ${esc(lead.section || 'Cover story')}</div>
+      <div class="m-cat">${esc(lead.section || 'Cover story')}</div>
       <h2>${esc(lead.title)}</h2>
       ${lead.summary ? `<p class="m-drop">${esc(lead.summary)}</p>` : ''}
       ${lead.why ? `<blockquote>${esc(lead.why)}</blockquote>` : ''}
@@ -507,7 +502,7 @@ async function showIssue(date) {
     </div>` : '';
   $('wk-stories').innerHTML = rest.map((s, i) => `<article class="m-story">
     ${pic(storyImg(s), 'm-story-img', s.title)}
-    <div class="m-kicker">${String(i + 2).padStart(2, '0')} · ${esc(s.section || 'News')}</div>
+    <div class="m-cat">${esc(s.section || 'News')}</div>
     <h3>${esc(s.title)}</h3>${s.summary ? `<p>${esc(s.summary)}</p>` : ''}
     ${s.why ? `<p class="m-why">${esc(s.why)}</p>` : ''}
     <div class="m-src">${srcLinks(s)}</div></article>`).join('');
@@ -525,7 +520,7 @@ async function showIssue(date) {
   // drops page: frozen into the issue, so older issues have none
   const rel = w.releases || [], lux = w.luxury || [];
   $('wk-drops-sec').hidden = !rel.length && !lux.length;
-  $('wk-rel').innerHTML = rel.map(r => `<div class="m-kicker">${esc(r.brand)} · ${relDay(r.date)} <a href="${esc(r.url)}" target="_blank" rel="noopener">list ↗</a></div>
+  $('wk-rel').innerHTML = rel.map(r => `<h3 class="m-rel-h"><span class="no-tr">${esc(r.brand)}</span> · ${relDay(r.date)}</h3>
     <div class="m-rel">${r.items.map(i => card({ ...i, brand: r.brand, currency: 'USD', meta: i.votes ? `${i.votes} votes` : '' })).join('')}</div>`).join('');
   $('wk-lux').innerHTML = newsRows(lux.map(a => ({ ...a, brands: a.brands || [] }))) || '<div class="empty">No luxury collab headlines that week.</div>';
 
@@ -764,7 +759,7 @@ function setLabels() {
     const total = S.sales.brands.reduce((n, b) => n + b.on_sale, 0);
     $('s-items').textContent = total.toLocaleString();
     $('s-sync').textContent = `Last checked ${when(S.sales.fetched_at)}` + (S.sales.failed.length ? ` · ${S.sales.failed.length} store(s) did not answer` : '');
-    $('s-shown').textContent = `${allSale().length.toLocaleString()} of ${total.toLocaleString()} shown: the deepest discounts in each store`;
+    $('s-shown').textContent = `Showing the deepest ${allSale().length.toLocaleString()} of ${total.toLocaleString()}`;
   }
   if (S.drops) {
     $('d-count').textContent = (S.drops.total ?? S.drops.items.length).toLocaleString();
@@ -777,6 +772,7 @@ function setLabels() {
     $('n-sync').textContent = `Last checked ${when(S.arrivals.fetched_at)} · up to ${S.arrivals.per_brand} items per brand`;
   }
   if (S.news) { $('w-count').textContent = S.news.articles.length; $('w-sync').textContent = `Collected ${when(S.news.fetched_at)}`; }
+  if (S.sales) $('upd').textContent = `Updated ${when(S.sales.fetched_at)}`;
 }
 
 // ---------- load
