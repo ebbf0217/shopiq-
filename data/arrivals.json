@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T04:47:51+00:00",
+ "fetched_at": "2026-12-02T05:41:28+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -240,14 +240,14 @@
      "c": "Bottoms"
     },
     {
-     "title": "Alpha Shell Overshirt - Monument",
-     "price": 298.0,
+     "title": "ALO Malibu Low Boot - Espresso",
+     "price": 275.0,
      "compare": null,
-     "type": "Women:Outerwear:Jackets",
-     "url": "https://www.aloyoga.com/products/m4220r-alpha-shell-overshirt-monument-womens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4220R_03497_b1_s1_a1_dFA26_m161.jpg?v=1786031458&width=400",
+     "type": "Accessories:Shoes:Boots",
+     "url": "https://www.aloyoga.com/products/a1229u-alo-recovery-low-boot-espresso",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A1229U_04064_b1_s1_a11_dFA26_1.jpg?v=1789506150&width=400",
      "g": "U",
-     "c": "Outerwear"
+     "c": "Shoes"
     }
    ]
   },
@@ -7364,16 +7364,6 @@
      "c": "Tops"
     },
     {
-     "title": "Vintage Interloop Wide Leg Sweatpant",
-     "price": 108.0,
-     "compare": null,
-     "type": "Sweats",
-     "url": "https://www.buckmason.com/products/vintage-interloop-wide-leg-sweatpant",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW15219.1176NATVW_VINTAGEINTERLOOPOVERSIZEDCREW_NATURALVENICEWASHBW15071.1176NATVW_VINTAGEINTERLOOPWIDELEGSWEATPANT_NATURALVENICEWASH_2035_1.jpg?v=1773680856&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "Vintage Interloop Oversized Crew",
      "price": 128.0,
      "compare": null,
@@ -7562,6 +7552,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW17247.403_FELTEDWOOLWRAPCOAT_CLOVE_35172.jpg?v=1787084368&width=400",
      "g": "W",
      "c": "Outerwear"
+    },
+    {
+     "title": "California Oxford Shrunken Prep Shirt",
+     "price": 148.0,
+     "compare": null,
+     "type": "Shirts",
+     "url": "https://www.buckmason.com/products/california-oxford-shrunken-prep-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW13455.1657_CALIFORNIAOXFORDPREPSHIRT_WHITEKHAKIBROOKSTRIPE_59781_912ec26c-2cd2-4900-bb43-974b5b76f9f5.jpg?v=1787349735&width=400",
+     "g": "W",
+     "c": "Tops"
     }
    ]
   },
@@ -9505,22 +9505,22 @@
      "c": "Knitwear"
     },
     {
-     "title": "Diamonds & Dollars Duffle",
-     "price": 275.0,
-     "compare": null,
-     "type": "Accessories",
-     "url": "https://bbcicecream.com/products/diamonds-_-dollars-duffle-120-82-321-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BBC-D_D-DFFRONT.png?v=1794340216&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
      "title": "Diamonds & Dollars Sneaker Case",
      "price": 40.0,
      "compare": null,
      "type": "Accessories",
      "url": "https://bbcicecream.com/products/diamonds-_-dollars-sneaker-case-120-82-322-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BBC-D_D-SC.png?v=1795540751&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Diamonds & Dollars Duffle",
+     "price": 275.0,
+     "compare": null,
+     "type": "Accessories",
+     "url": "https://bbcicecream.com/products/diamonds-_-dollars-duffle-120-82-321-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BBC-D_D-DFFRONT.png?v=1794340216&width=400",
      "g": "U",
      "c": "Accessories"
     },

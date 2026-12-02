@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T04:47:51+00:00",
+ "fetched_at": "2026-12-02T05:41:28+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -7,11 +7,41 @@
    "domain": "www.everlane.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 2000,
-   "on_sale": 1849,
-   "max_pct": 80,
-   "median_pct": 60,
+   "checked": 4998,
+   "on_sale": 4816,
+   "max_pct": 85,
+   "median_pct": 50,
    "top": [
+    {
+     "title": "The Ribbed Scoopneck Dress | Black",
+     "pct": 85,
+     "price": 30.0,
+     "compare": 198.0,
+     "url": "https://www.everlane.com/products/womens-ribbed-scoopneck-dress-black",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/4d17bd53_76d8.jpg?v=1753411640&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "The Short-Sleeve Puff Midi Dress | Bone",
+     "pct": 85,
+     "price": 27.0,
+     "compare": 178.0,
+     "url": "https://www.everlane.com/products/womens-short-sleeve-puff-midi-dress-bone",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/8cb5fe03_05cf.jpg?v=1753411694&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "The Dream '90s Shift Dress | Sage Green",
+     "pct": 85,
+     "price": 15.0,
+     "compare": 98.0,
+     "url": "https://www.everlane.com/products/womens-dream-shift-dress-sage-green",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/5084cb3d_509f_901f15b5-3ed9-4e2e-98a4-3d7e8d761009.jpg?v=1753411594&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
     {
      "title": "The ’90s Cheeky® Jean | Deep Atlantic | 26.5\" Inseam",
      "pct": 80,
@@ -221,36 +251,258 @@
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/b955b8dd_d88f.jpg?v=1754621060&width=400",
      "g": "M",
      "c": "Tops"
-    },
+    }
+   ]
+  },
+  {
+   "brand": "Kith",
+   "domain": "www.kith.com",
+   "cat": "multi",
+   "currency": "USD",
+   "checked": 5000,
+   "on_sale": 2373,
+   "max_pct": 80,
+   "median_pct": 40,
+   "top": [
     {
-     "title": "Baggy Rigid Jean | Washed Black | 30\"",
+     "title": "Birkenstock 1774 WMNS Sylt Padded Leather Azalea - Pink",
      "pct": 80,
-     "price": 34.0,
-     "compare": 168.0,
-     "url": "https://www.everlane.com/products/mens-baggy-rigid-jean-washed-black",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/8dad3d19_0449.jpg?v=1762536521&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "The Circle Mini Skirt | Navy",
-     "pct": 80,
-     "price": 24.0,
-     "compare": 118.0,
-     "url": "https://www.everlane.com/products/womens-circle-mini-skirt-navy",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/21f18904_03ed.jpg?v=1753411748&width=400",
+     "price": 78.0,
+     "compare": 390.0,
+     "url": "https://www.kith.com/products/br1025961",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/BR1025961Birkenstock1774SyltPaddedLeatherAzaleaPinkWmns_2164.jpg?v=1794856275&width=400",
      "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Nike Air Max 1 PRM - Summit White / White / Sail / Coconut Milk",
+     "pct": 70,
+     "price": 48.0,
+     "compare": 160.0,
+     "url": "https://www.kith.com/products/nkdz5317-121",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKDZ5317-121NikeAirMax1PRMSummitWhiteWhiteSailCoconutMilk_26034.jpg?v=1794856292&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "GUIZIO Low Rise Paillette Skirt - Chocolate",
+     "pct": 70,
+     "price": 89.4,
+     "compare": 298.0,
+     "url": "https://www.kith.com/products/dgf23313w020-choco",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/DGF23313W020-CHOCO-Detail.jpg?v=1793213943&width=400",
+     "g": "U",
      "c": "Bottoms"
     },
     {
-     "title": "Transit Recycled Nylon Jogger | Dark Forest",
-     "pct": 80,
+     "title": "Nike Cortez - Midnight Navy / Sail / Noise Aqua",
+     "pct": 69,
      "price": 26.0,
-     "compare": 128.0,
-     "url": "https://www.everlane.com/products/mens-transit-recycled-nylon-jogger-dark-forest",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/3d64e545_e699.jpg?v=1754621061&width=400",
+     "compare": 85.0,
+     "url": "https://www.kith.com/products/nkdm4044-400",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKDM4044-400-Front.jpg?v=1794590506&width=400",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Tops"
+    },
+    {
+     "title": "Visvim FKT Runner - Light Brown",
+     "pct": 60,
+     "price": 527.0,
+     "compare": 1317.0,
+     "url": "https://www.kith.com/products/vs125201001004",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/P01098272.jpg?v=1764620823&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Rick Owens Boat Sneaks Scarpe - Denim Black / Milk / Milk",
+     "pct": 60,
+     "price": 294.0,
+     "compare": 735.0,
+     "url": "https://www.kith.com/products/rodu01e3804-scf-911",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/RODU01E3804-SCF-911RickOwensBoatSneaksScarpeInDenimBlackMilkMilk_4081_c468001f-15b2-478f-a2ec-bf6c9957a594.jpg?v=1794590469&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "VINNY's Yardee Mocassin Loafer - Polido Leather Black",
+     "pct": 60,
+     "price": 140.0,
+     "compare": 350.0,
+     "url": "https://www.kith.com/products/vy0125-01-24",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/VN0125-01-24VinnysYardeeMocassinLoaferPolidoLeatherBlack_6501.jpg?v=1794856268&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Nike Dunk High Retro BTTYS - Orange / Deep Royal Blue / White",
+     "pct": 60,
+     "price": 46.0,
+     "compare": 115.0,
+     "url": "https://www.kith.com/products/nkdd1399-800",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKDD1399-800NikeDunkHiRetroBTTYSOrangeOrangeDeepRoyalBlueWhite_11225.jpg?v=1794856289&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "adidas WMNS Cow Print Samba Long Tongue - Off White / Lucid Pink / Gum",
+     "pct": 50,
+     "price": 65.0,
+     "compare": 130.0,
+     "url": "https://www.kith.com/products/aajs3931",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/JS3931_1_FOOTWEAR_Photography_SideLateralCenterView_white_03d29baa-501e-47a8-9d5d-ee4c5ae79342.jpg?v=1794531357&width=400",
+     "g": "U",
+     "c": "Tops"
+    },
+    {
+     "title": "Julie Tubular Sandal Vanilla",
+     "pct": 50,
+     "price": 248.0,
+     "compare": 495.0,
+     "url": "https://www.kith.com/products/aw30321s033-273a",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/30321S033273AF.jpg?v=1794531355&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "Delvy 105mm Sandal Black",
+     "pct": 50,
+     "price": 375.0,
+     "compare": 750.0,
+     "url": "https://www.kith.com/products/aw30425s013-008",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/192722645376_MAIN_tye1av95uw_600x_671890de-93af-4220-874b-4d1d8ea9d824.jpg?v=1794531355&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "Nike x LEGO® Collection GS Dunk Low - White / Multi-Color / Brave Blue",
+     "pct": 50,
+     "price": 64.0,
+     "compare": 127.0,
+     "url": "https://www.kith.com/products/nkim1448-100",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/IM1448-100NikeLegoDunkBlue_15234.jpg?v=1794531353&width=400",
+     "g": "U",
+     "c": "Tops"
+    },
+    {
+     "title": "VANS GS Loafer 53 - Incense / Marshmallow",
+     "pct": 50,
+     "price": 30.0,
+     "compare": 60.0,
+     "url": "https://www.kith.com/products/vn000z3pd7e1",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/VN000Z3PD7E1.jpg?v=1787763301&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "Dr. Martens San Patchwork Mule - Butterscotch / Dark Brown",
+     "pct": 50,
+     "price": 80.0,
+     "compare": 160.0,
+     "url": "https://www.kith.com/products/drm43200960",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-17160923.jpg?v=1787763299&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Jimmy Choo Jelly Drop 50 - Amber",
+     "pct": 50,
+     "price": 298.0,
+     "compare": 595.0,
+     "url": "https://www.kith.com/products/jchj000183901",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-18141959.jpg?v=1787666071&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "Jimmy Choo Jelly Drop 50 - Glitter Silver",
+     "pct": 50,
+     "price": 298.0,
+     "compare": 595.0,
+     "url": "https://www.kith.com/products/jchj000183903",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-18142315.jpg?v=1787666041&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "Jimmy Choo Jelly Drop 50 - Light Lagoon",
+     "pct": 50,
+     "price": 298.0,
+     "compare": 595.0,
+     "url": "https://www.kith.com/products/jchj000183900",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-18141703.jpg?v=1787666040&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "Jordan GS Air Jordan 1 Retro Low OG - Black / Palomino / Summit White / Multicolor",
+     "pct": 50,
+     "price": 60.0,
+     "compare": 120.0,
+     "url": "https://www.kith.com/products/jbiv7010-001",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AIR_JORDAN_1_RETRO_LOW_OG_GS.jpg?v=1787343515&width=400",
+     "g": "U",
+     "c": "Tops"
+    },
+    {
+     "title": "PUMA WMNS Speedcat Wedge Lustre - PUMA Silver / Vapor Gray",
+     "pct": 50,
+     "price": 65.0,
+     "compare": 130.0,
+     "url": "https://www.kith.com/products/pu408366-01",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU408366-01SpeedcatWedgeLustreWnsPUMASilverVaporGray_6066.jpg?v=1788357852&width=400",
+     "g": "U",
+     "c": "Tops"
+    },
+    {
+     "title": "PUMA Speedcat Embellished - PUMA Black / Frosted Ivory",
+     "pct": 50,
+     "price": 55.0,
+     "compare": 110.0,
+     "url": "https://www.kith.com/products/pu407256-01",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU407256-01SpeedcatEmbellishedPUMABlack-FrostedIvory_31.jpg?v=1788966197&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "PUMA Suede Vibram® - PUMA Black",
+     "pct": 50,
+     "price": 75.0,
+     "compare": 150.0,
+     "url": "https://www.kith.com/products/pu40692004",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU40692004PumaSuedeVibramPumaBlack.jpg?v=1792061965&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "PUMA Achillium - Shadow Gray / PUMA Black",
+     "pct": 50,
+     "price": 65.0,
+     "compare": 130.0,
+     "url": "https://www.kith.com/products/pu40716702",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU40716702AchilliumPumaBlack-FlatDarkGray_37.jpg?v=1788966365&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "PUMA Suede Vibram® - Chocotart / PUMA Black",
+     "pct": 50,
+     "price": 75.0,
+     "compare": 150.0,
+     "url": "https://www.kith.com/products/pu40692001",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU40692001PumaSuedeVibramChocotart-PUMABlack.jpg?v=1792061875&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "PUMA Achillium - Pistachio / Deep Olive",
+     "pct": 50,
+     "price": 65.0,
+     "compare": 130.0,
+     "url": "https://www.kith.com/products/pu40716701",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU40716701PumaAchilliumPistachio-DeepOlive_46.jpg?v=1788966284&width=400",
+     "g": "M",
+     "c": "Tops"
     }
    ]
   },
@@ -507,253 +759,253 @@
    ]
   },
   {
-   "brand": "Kith",
-   "domain": "www.kith.com",
-   "cat": "multi",
+   "brand": "Alo Yoga",
+   "domain": "www.aloyoga.com",
+   "cat": "active",
    "currency": "USD",
-   "checked": 2000,
-   "on_sale": 1205,
-   "max_pct": 80,
-   "median_pct": 40,
+   "checked": 1491,
+   "on_sale": 782,
+   "max_pct": 75,
+   "median_pct": 31,
    "top": [
     {
-     "title": "Birkenstock 1774 WMNS Sylt Padded Leather Azalea - Pink",
-     "pct": 80,
-     "price": 78.0,
-     "compare": 390.0,
-     "url": "https://www.kith.com/products/br1025961",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/BR1025961Birkenstock1774SyltPaddedLeatherAzaleaPinkWmns_2164.jpg?v=1794856275&width=400",
+     "title": "Triumph Long Sleeve Tee - Grey Heather",
+     "pct": 75,
+     "price": 17.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/m3079r-triumph-long-sleeve-tee-grey-heather",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/M3079R_01502_b1_s4_a1_1_M17.jpg?v=1605586298&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Amplify Seamless Long Sleeve - Black",
+     "pct": 60,
+     "price": 35.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/m3071r-amplify-seamless-long-sleeve-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/M3071R_01_b1_s3_a1_1_m93.jpg?v=1664320566&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Seamless Cable Knit Long Sleeve Top - Black",
+     "pct": 60,
+     "price": 35.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/w3675r-seamless-cable-knit-long-sleeve-top-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W3675R_01_b1_s1_a1_1_m89.jpg?v=1677276402&width=400",
      "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Nike Air Max 1 PRM - Summit White / White / Sail / Coconut Milk",
-     "pct": 70,
-     "price": 48.0,
-     "compare": 160.0,
-     "url": "https://www.kith.com/products/nkdz5317-121",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKDZ5317-121NikeAirMax1PRMSummitWhiteWhiteSailCoconutMilk_26034.jpg?v=1794856292&width=400",
-     "g": "M",
      "c": "Tops"
     },
     {
-     "title": "Nike Cortez - Midnight Navy / Sail / Noise Aqua",
-     "pct": 69,
-     "price": 26.0,
-     "compare": 85.0,
-     "url": "https://www.kith.com/products/nkdm4044-400",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKDM4044-400-Front.jpg?v=1794590506&width=400",
-     "g": "M",
+     "title": "High-Waist Airlift Legging - Chartreuse",
+     "pct": 56,
+     "price": 59.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-chartreuse",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W5561R_03503_b1_s1_a1_m18.jpg?v=1605921680&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airmesh Venus Bralette - Pink Summer Crush",
+     "pct": 42,
+     "price": 28.0,
+     "compare": 48.0,
+     "url": "https://www.aloyoga.com/products/w9514r-airmesh-venus-bralette-pink-summer-crush",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9514R_05443_b1_s1_a1_1_m18.jpg?v=1724267363&width=400",
+     "g": "W",
+     "c": "Other"
+    },
+    {
+     "title": "Bead It Oversized Scrunchie - Chestnut",
+     "pct": 42,
+     "price": 22.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-chestnut",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_03500_b1_s1_a1.jpg?v=1718915072&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Women's Strappy Siren Grip Sock - Soft Mulberry",
+     "pct": 42,
+     "price": 28.0,
+     "compare": 48.0,
+     "url": "https://www.aloyoga.com/products/a0411w-womens-strappy-siren-grip-sock-soft-mulberry",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0411W_05276_b1_s1_a1.jpg?v=1705688067&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Ribbed Sea Coast Scoop Neck Tank - Lilac Blue",
+     "pct": 42,
+     "price": 28.0,
+     "compare": 48.0,
+     "url": "https://www.aloyoga.com/products/w2757r-ribbed-sea-coast-scoop-neck-tank-lilac-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2757R_05135_b1_s1_a1_1_m54.jpg?v=1704842855&width=400",
+     "g": "W",
      "c": "Tops"
     },
     {
-     "title": "Visvim FKT Runner - Light Brown",
-     "pct": 60,
-     "price": 527.0,
-     "compare": 1317.0,
-     "url": "https://www.kith.com/products/vs125201001004",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/P01098272.jpg?v=1764620823&width=400",
-     "g": "M",
-     "c": "Tops"
+     "title": "Airmesh Venus Bralette - Soft Mulberry",
+     "pct": 42,
+     "price": 28.0,
+     "compare": 48.0,
+     "url": "https://www.aloyoga.com/products/w9514r-airmesh-venus-bralette-soft-mulberry",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9514R_05276_b1_s1_a1_1_m18.jpg?v=1704254573&width=400",
+     "g": "W",
+     "c": "Other"
     },
     {
-     "title": "Rick Owens Boat Sneaks Scarpe - Denim Black / Milk / Milk",
-     "pct": 60,
-     "price": 294.0,
-     "compare": 735.0,
-     "url": "https://www.kith.com/products/rodu01e3804-scf-911",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/RODU01E3804-SCF-911RickOwensBoatSneaksScarpeInDenimBlackMilkMilk_4081_c468001f-15b2-478f-a2ec-bf6c9957a594.jpg?v=1794590469&width=400",
-     "g": "M",
-     "c": "Tops"
+     "title": "Bead It Oversized Scrunchie - Lilac Blue",
+     "pct": 42,
+     "price": 22.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-lilac-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_05135_b1_s1_a1.jpg?v=1704846606&width=400",
+     "g": "W",
+     "c": "Accessories"
     },
     {
-     "title": "VINNY's Yardee Mocassin Loafer - Polido Leather Black",
-     "pct": 60,
-     "price": 140.0,
-     "compare": 350.0,
-     "url": "https://www.kith.com/products/vy0125-01-24",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/VN0125-01-24VinnysYardeeMocassinLoaferPolidoLeatherBlack_6501.jpg?v=1794856268&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Nike Dunk High Retro BTTYS - Orange / Deep Royal Blue / White",
-     "pct": 60,
-     "price": 46.0,
-     "compare": 115.0,
-     "url": "https://www.kith.com/products/nkdd1399-800",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKDD1399-800NikeDunkHiRetroBTTYSOrangeOrangeDeepRoyalBlueWhite_11225.jpg?v=1794856289&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "adidas WMNS Cow Print Samba Long Tongue - Off White / Lucid Pink / Gum",
-     "pct": 50,
-     "price": 65.0,
-     "compare": 130.0,
-     "url": "https://www.kith.com/products/aajs3931",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/JS3931_1_FOOTWEAR_Photography_SideLateralCenterView_white_03d29baa-501e-47a8-9d5d-ee4c5ae79342.jpg?v=1794531357&width=400",
-     "g": "U",
-     "c": "Tops"
-    },
-    {
-     "title": "Julie Tubular Sandal Vanilla",
-     "pct": 50,
-     "price": 248.0,
-     "compare": 495.0,
-     "url": "https://www.kith.com/products/aw30321s033-273a",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/30321S033273AF.jpg?v=1794531355&width=400",
-     "g": "U",
-     "c": "Shoes"
-    },
-    {
-     "title": "Delvy 105mm Sandal Black",
-     "pct": 50,
-     "price": 375.0,
-     "compare": 750.0,
-     "url": "https://www.kith.com/products/aw30425s013-008",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/192722645376_MAIN_tye1av95uw_600x_671890de-93af-4220-874b-4d1d8ea9d824.jpg?v=1794531355&width=400",
-     "g": "U",
-     "c": "Shoes"
-    },
-    {
-     "title": "Nike x LEGO® Collection GS Dunk Low - White / Multi-Color / Brave Blue",
-     "pct": 50,
+     "title": "Goddess Ribbed Go-To Dress - Ivory",
+     "pct": 41,
      "price": 64.0,
-     "compare": 127.0,
-     "url": "https://www.kith.com/products/nkim1448-100",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/IM1448-100NikeLegoDunkBlue_15234.jpg?v=1794531353&width=400",
-     "g": "U",
-     "c": "Tops"
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/w8207r-goddess-ribbed-go-to-dress-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8207R_03299_b1_s1_a1_1_m76.jpg?v=1698428314&width=400",
+     "g": "W",
+     "c": "Dresses"
     },
     {
-     "title": "VANS GS Loafer 53 - Incense / Marshmallow",
-     "pct": 50,
-     "price": 30.0,
-     "compare": 60.0,
-     "url": "https://www.kith.com/products/vn000z3pd7e1",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/VN000Z3PD7E1.jpg?v=1787763301&width=400",
-     "g": "U",
-     "c": "Shoes"
+     "title": "Blaze Trouser Pant - Black",
+     "pct": 41,
+     "price": 94.0,
+     "compare": 158.0,
+     "url": "https://www.aloyoga.com/products/w51206r-blaze-trouser-pant-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W51206R_01_b1_s1_a1_1_m89.jpg?v=1677274158&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
-     "title": "Dr. Martens San Patchwork Mule - Butterscotch / Dark Brown",
-     "pct": 50,
-     "price": 80.0,
-     "compare": 160.0,
-     "url": "https://www.kith.com/products/drm43200960",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-17160923.jpg?v=1787763299&width=400",
+     "title": "7/8 High-Waist Airbrush Legging - Red Hot Summer",
+     "pct": 41,
+     "price": 70.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/w5604r-7-8-high-waist-airbrush-legging-red-hot-summer",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5604R_04356_b1_s1_a3_1_m174.jpg?v=1716502084&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Conquer Reform Crewneck Short Sleeve - Chestnut",
+     "pct": 41,
+     "price": 46.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-chestnut",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_03500_b1_s1_a1_1_m93.jpg?v=1720628038&width=400",
      "g": "M",
-     "c": "Shoes"
+     "c": "Bottoms"
     },
     {
-     "title": "Jimmy Choo Jelly Drop 50 - Amber",
-     "pct": 50,
-     "price": 298.0,
-     "compare": 595.0,
-     "url": "https://www.kith.com/products/jchj000183901",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-18141959.jpg?v=1787666071&width=400",
-     "g": "U",
-     "c": "Shoes"
+     "title": "Goddess Ribbed Go-To Dress - Espresso",
+     "pct": 41,
+     "price": 64.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/w8207r-goddess-ribbed-go-to-dress-espresso",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8207R_04046_b1_s1_a2_1_m177.jpg?v=1703713744&width=400",
+     "g": "W",
+     "c": "Dresses"
     },
     {
-     "title": "Jimmy Choo Jelly Drop 50 - Glitter Silver",
-     "pct": 50,
-     "price": 298.0,
-     "compare": 595.0,
-     "url": "https://www.kith.com/products/jchj000183903",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-18142315.jpg?v=1787666041&width=400",
-     "g": "U",
-     "c": "Shoes"
+     "title": "Airbrush High-Waist Flare Legging - Black",
+     "pct": 41,
+     "price": 76.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/w51407r-airbrush-high-waist-flare-legging-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51407R_01_b1_s1_a1_1_m18.jpg?v=1701472424&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
-     "title": "Jimmy Choo Jelly Drop 50 - Light Lagoon",
-     "pct": 50,
-     "price": 298.0,
-     "compare": 595.0,
-     "url": "https://www.kith.com/products/jchj000183900",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-18141703.jpg?v=1787666040&width=400",
-     "g": "U",
-     "c": "Shoes"
+     "title": "Cropped Double Take Hoodie - Black",
+     "pct": 41,
+     "price": 64.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/w3713r-cropped-double-take-hoodie-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3713R_01_b1_s1_a1_1_m89.jpg?v=1716398143&width=400",
+     "g": "W",
+     "c": "Outerwear"
     },
     {
-     "title": "Jordan GS Air Jordan 1 Retro Low OG - Black / Palomino / Summit White / Multicolor",
-     "pct": 50,
-     "price": 60.0,
-     "compare": 120.0,
-     "url": "https://www.kith.com/products/jbiv7010-001",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AIR_JORDAN_1_RETRO_LOW_OG_GS.jpg?v=1787343515&width=400",
-     "g": "U",
-     "c": "Tops"
+     "title": "International Anorak Hoodie - Black",
+     "pct": 41,
+     "price": 88.0,
+     "compare": 148.0,
+     "url": "https://www.aloyoga.com/products/w3691r-international-anorak-hoodie-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W3691R_01_b1_s1_a1_1_m18.jpg?v=1677286135&width=400",
+     "g": "W",
+     "c": "Outerwear"
     },
     {
-     "title": "PUMA WMNS Speedcat Wedge Lustre - PUMA Silver / Vapor Gray",
-     "pct": 50,
-     "price": 65.0,
-     "compare": 130.0,
-     "url": "https://www.kith.com/products/pu408366-01",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU408366-01SpeedcatWedgeLustreWnsPUMASilverVaporGray_6066.jpg?v=1788357852&width=400",
-     "g": "U",
-     "c": "Tops"
+     "title": "Airlift Fly Dress - Black",
+     "pct": 41,
+     "price": 76.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/w8155r-airlift-fly-dress-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8155R_01_b1_s1_a1_1_m91.jpg?v=1731181534&width=400",
+     "g": "W",
+     "c": "Dresses"
     },
     {
-     "title": "PUMA Speedcat Embellished - PUMA Black / Frosted Ivory",
-     "pct": 50,
-     "price": 55.0,
-     "compare": 110.0,
-     "url": "https://www.kith.com/products/pu407256-01",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU407256-01SpeedcatEmbellishedPUMABlack-FrostedIvory_31.jpg?v=1788966197&width=400",
+     "title": "Charmed Tennis Dress - Magenta Crush",
+     "pct": 41,
+     "price": 70.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/w8141r-charmed-tennis-dress-magenta-crush",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W8141R_04355_b1_s1_a1_1_m100.jpg?v=1654558256&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Idol Performance Tee - ALO Blue",
+     "pct": 41,
+     "price": 52.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/m1179r-idol-performance-tee-alo-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/M1179R_03848_b1_s3_a1_m28.jpg?v=1622754644&width=400",
      "g": "M",
-     "c": "Tops"
+     "c": "Bottoms"
     },
     {
-     "title": "PUMA Suede Vibram® - PUMA Black",
-     "pct": 50,
-     "price": 75.0,
-     "compare": 150.0,
-     "url": "https://www.kith.com/products/pu40692004",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU40692004PumaSuedeVibramPumaBlack.jpg?v=1792061965&width=400",
+     "title": "Aces Tennis Skirt - Black",
+     "pct": 41,
+     "price": 44.0,
+     "compare": 74.0,
+     "url": "https://www.aloyoga.com/products/w6235r-aces-tennis-skirt-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6235R_01_b1_s1_a1_1_m125.jpg?v=1704221494&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "The Conquer Hoodie - Ox Blood Heather",
+     "pct": 41,
+     "price": 58.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/m3065r-the-conquer-hoodie-ox-blood-heather",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/M3065R_02689_b1_s4_a1_1_M17.jpg?v=1606187018&width=400",
      "g": "M",
-     "c": "Tops"
+     "c": "Outerwear"
     },
     {
-     "title": "PUMA Achillium - Shadow Gray / PUMA Black",
-     "pct": 50,
-     "price": 65.0,
-     "compare": 130.0,
-     "url": "https://www.kith.com/products/pu40716702",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU40716702AchilliumPumaBlack-FlatDarkGray_37.jpg?v=1788966365&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "PUMA Suede Vibram® - Chocotart / PUMA Black",
-     "pct": 50,
-     "price": 75.0,
-     "compare": 150.0,
-     "url": "https://www.kith.com/products/pu40692001",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU40692001PumaSuedeVibramChocotart-PUMABlack.jpg?v=1792061875&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "PUMA Achillium - Pistachio / Deep Olive",
-     "pct": 50,
-     "price": 65.0,
-     "compare": 130.0,
-     "url": "https://www.kith.com/products/pu40716701",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU40716701PumaAchilliumPistachio-DeepOlive_46.jpg?v=1788966284&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "PUMA WMNS Speedcat Ballet Etoile - Créme De Mint / Gum",
-     "pct": 50,
-     "price": 50.0,
-     "compare": 100.0,
-     "url": "https://www.kith.com/products/pu407681-01",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU407681-01PumaSpeedcatBalletEtoileWnsCremeDeMint-Gum_56.jpg?v=1789059749&width=400",
-     "g": "U",
+     "title": "Alosoft Ribbed Revelation Tank - Steel Grey",
+     "pct": 41,
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-steel-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05541_b1_s1_a1_1_m76.jpg?v=1734054623&width=400",
+     "g": "W",
      "c": "Tops"
     }
    ]
@@ -1005,258 +1257,6 @@
      "compare": 390.0,
      "url": "https://www.loveshackfancy.com/products/azra3-pullover-84528499",
      "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/BABY_BOW_FLURRY_PINK_261114_LSF_BOGNER_MAMMOTH_SHOT_10_1837.jpg?v=1795213792&width=400",
-     "g": "W",
-     "c": "Tops"
-    }
-   ]
-  },
-  {
-   "brand": "Alo Yoga",
-   "domain": "www.aloyoga.com",
-   "cat": "active",
-   "currency": "USD",
-   "checked": 1246,
-   "on_sale": 721,
-   "max_pct": 42,
-   "median_pct": 31,
-   "top": [
-    {
-     "title": "Airmesh Venus Bralette - Pink Summer Crush",
-     "pct": 42,
-     "price": 28.0,
-     "compare": 48.0,
-     "url": "https://www.aloyoga.com/products/w9514r-airmesh-venus-bralette-pink-summer-crush",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9514R_05443_b1_s1_a1_1_m18.jpg?v=1724267363&width=400",
-     "g": "W",
-     "c": "Other"
-    },
-    {
-     "title": "Bead It Oversized Scrunchie - Chestnut",
-     "pct": 42,
-     "price": 22.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-chestnut",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_03500_b1_s1_a1.jpg?v=1718915072&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Women's Strappy Siren Grip Sock - Soft Mulberry",
-     "pct": 42,
-     "price": 28.0,
-     "compare": 48.0,
-     "url": "https://www.aloyoga.com/products/a0411w-womens-strappy-siren-grip-sock-soft-mulberry",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0411W_05276_b1_s1_a1.jpg?v=1705688067&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Ribbed Sea Coast Scoop Neck Tank - Lilac Blue",
-     "pct": 42,
-     "price": 28.0,
-     "compare": 48.0,
-     "url": "https://www.aloyoga.com/products/w2757r-ribbed-sea-coast-scoop-neck-tank-lilac-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2757R_05135_b1_s1_a1_1_m54.jpg?v=1704842855&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airmesh Venus Bralette - Soft Mulberry",
-     "pct": 42,
-     "price": 28.0,
-     "compare": 48.0,
-     "url": "https://www.aloyoga.com/products/w9514r-airmesh-venus-bralette-soft-mulberry",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9514R_05276_b1_s1_a1_1_m18.jpg?v=1704254573&width=400",
-     "g": "W",
-     "c": "Other"
-    },
-    {
-     "title": "Bead It Oversized Scrunchie - Lilac Blue",
-     "pct": 42,
-     "price": 22.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-lilac-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_05135_b1_s1_a1.jpg?v=1704846606&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Alosoft Ribbed Revelation Tank - Steel Grey",
-     "pct": 41,
-     "price": 40.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05541_b1_s1_a1_1_m76.jpg?v=1734054623&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Satin Off-Duty Cap - Winter Ivy",
-     "pct": 41,
-     "price": 58.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/a0637u-satin-off-duty-cap-winter-ivy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0637U_05819_b1_s1_a2.jpg?v=1732650113&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Women's Plush Lush Sock - Celestial Blue",
-     "pct": 41,
-     "price": 19.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0429w-plush-lush-sock-celestial-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0429W_05816_b1_s1_a1.jpg?v=1729299819&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Micro Corduroy Cropped Dreamer Button Down - Black",
-     "pct": 41,
-     "price": 70.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/w3881r-micro-corduroy-cropped-dreamer-button-down-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3881R_01_b1_s1_a1_1_m18.jpg?v=1729226164&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Fresh Mini Scrunchie 3-Pack - Celestial Blue/Winter Ivy/Ivory",
-     "pct": 41,
-     "price": 20.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0290u-fresh-mini-scrunchie-3-pack-celestial-blue-winter-ivy-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0290U_06242_b1_s1_a1.jpg?v=1729295110&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Fresh Mini Scrunchie 3-Pack - Bold Red/Sweet Pink/White",
-     "pct": 41,
-     "price": 20.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0290u-fresh-mini-scrunchie-3-pack-bold-red-sweet-pink-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0290U_06243_b1_s1_a1_1.jpg?v=1733508613&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Alolux High-Waist Me Time Short - Winter Ivy",
-     "pct": 41,
-     "price": 38.0,
-     "compare": 64.0,
-     "url": "https://www.aloyoga.com/products/w6368r-alolux-high-waist-me-time-short-winter-ivy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6368R_05819_b1_s1_a1_1_m54.jpg?v=1739423712&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Chill Short - Oceanic Teal",
-     "pct": 41,
-     "price": 46.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m6122r-chill-short-oceanic-teal-womens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_05445_b1_s1_a1_1_m191.jpg?v=1717104914&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Chill Short - Chestnut",
-     "pct": 41,
-     "price": 46.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m6122r-chill-short-chestnut-womens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_03500_b1_s1_a1_1_m161.jpg?v=1720628143&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Playmaker Dolphin Short - Pink Summer Crush",
-     "pct": 41,
-     "price": 46.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6405r-playmaker-dolphin-short-pink-summer-crush",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6405R_05443_b1_s1_a4_1_m174.jpg?v=1724774992&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Double Trouble Bra - Botanical Green",
-     "pct": 41,
-     "price": 40.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9782r-airlift-double-trouble-bra-botanical-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9782R_05444_b1_s1_a1_1_m191.jpg?v=1712878466&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Sheer Glow Bra - Chestnut",
-     "pct": 41,
-     "price": 26.0,
-     "compare": 44.0,
-     "url": "https://www.aloyoga.com/products/w9760r-sheer-glow-bra-chestnut",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9760R_05300_b1_s1_a4_1_m161.jpg?v=1724775160&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Alosoft Head Start Bra - Athletic Heather Grey",
-     "pct": 41,
-     "price": 40.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9744r-alosoft-head-start-bra-athletic-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9744R_02910_b1_s1_a3_1_m184.jpg?v=1724271114&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airlift Mesh Coastline Bra - Botanical Green",
-     "pct": 41,
-     "price": 44.0,
-     "compare": 74.0,
-     "url": "https://www.aloyoga.com/products/w9754r-airlift-mesh-coastline-bra-botanical-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9754R_05444_b1_s1_a1_1_m184_3ee7df51-0c94-4661-8e1b-01d7edee3534.jpg?v=1715811557&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Alosoft Head Start Bra - Botanical Green",
-     "pct": 41,
-     "price": 40.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9744r-alosoft-head-start-bra-botanical-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9744R_05444_b1_s1_a1_1_m54.jpg?v=1724271122&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Alosoft Head Start Bra - Gravel",
-     "pct": 41,
-     "price": 40.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9744r-alosoft-head-start-bra-gravel",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9744R_05438_b1_s1_a3_1_m191.jpg?v=1724271134&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airbrush Real Bra Tank - Pink Summer Crush",
-     "pct": 41,
-     "price": 46.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9587r-real-bra-tank-pink-summer-crush",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9587R_05443_b1_s1_a5_1_m18.jpg?v=1714935354&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airlift Intrigue Bra - Pink Summer Crush",
-     "pct": 41,
-     "price": 46.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-pink-summer-crush",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9557R_05443_b1_s1_a1_1_m174.jpg?v=1724774809&width=400",
      "g": "W",
      "c": "Tops"
     }
