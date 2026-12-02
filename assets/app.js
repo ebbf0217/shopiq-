@@ -448,8 +448,9 @@ function renderHome() {
     }).join('');
   }
   if (S.news) $('home-lux').innerHTML = newsRows(luxNews().slice(0, 4)) || '<div class="empty">No luxury collab headlines right now.</div>';
-  if (S.releases) {   // the two most-voted items of each brand's latest list
-    const out = S.releases.brands.flatMap(b => (b.weeks[0]?.items || []).slice(0, 2).map(i => relCard(b, i)));
+  if (S.releases || S.arrivals) {   // Supreme and Palace's two most-voted items, then the newest piece of four streetwear brands
+    const out = [...(S.releases?.brands || []).flatMap(b => (b.weeks[0]?.items || []).slice(0, 2).map(i => relCard(b, i))),
+                 ...streetLists().map(b => b.weeks[0].items.find(i => i.img) && relCard(b, b.weeks[0].items.find(i => i.img))).filter(Boolean).slice(0, 4)];
     $('home-rel').innerHTML = out.map(card).join('') || '<div class="empty">No droplists loaded.</div>';
   }
   const iss = S.wkIdx?.issues?.[0];
