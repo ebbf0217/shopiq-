@@ -135,9 +135,10 @@ function newMix(n) {
 
 // ---------- news
 function newsRows(list) {
-  return list.map(a => `<a href="${esc(a.url)}" target="_blank" rel="noopener">
+  return list.map(a => `<a href="${esc(a.url)}" target="_blank" rel="noopener"${a.img ? ' class="has-img"' : ''}>
     <div class="when">${day(a.date)}<br>${esc(a.source)}</div>
     <div><div class="ttl">${esc(a.title)}</div>${a.brands.map(b => `<span class="tag">${esc(b)}</span>`).join('')}</div>
+    ${a.img ? `<img class="th" src="${esc(a.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
     <div class="side">Read ↗</div></a>`).join('');
 }
 function renderNews(f = 'all') {
@@ -223,7 +224,11 @@ async function showIssue(date) {
   $('wk-drops').textContent = w.counts.drops.toLocaleString();
   $('wk-sync').textContent = `Published ${when(w.generated_at)}`;
   $('wk-model').textContent = w.model ? `Stories picked and summarized by Claude (${w.model}) from headlines only` : 'Headlines only (no AI summary this week)';
-  $('wk-stories').innerHTML = w.stories.map((s, i) => `<div class="story"><div class="n">${i + 1}</div>
+  // issues written before stories carried a picture: borrow it from the news data by link
+  const imgByUrl = new Map((S.news?.articles || []).filter(a => a.img).map(a => [a.url, a.img]));
+  const storyImg = s => s.img || s.links.map(l => imgByUrl.get(l.url)).find(Boolean) || '';
+  $('wk-stories').innerHTML = w.stories.map((s, i) => `<div class="story${storyImg(s) ? ' has-img' : ''}"><div class="n">${i + 1}</div>
+    ${storyImg(s) ? `<img class="th" src="${esc(storyImg(s))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
     <h3>${esc(s.title)}</h3>${s.summary ? `<p>${esc(s.summary)}</p>` : ''}${s.why ? `<p class="why"><b>Why it matters</b> · ${esc(s.why)}</p>` : ''}
     <div class="src">${s.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.source)} ↗</a>`).join(' · ')}</div></div>`).join('');
   $('wk-drop-grid').innerHTML = grid(w.drops, 'No price drops this week.');

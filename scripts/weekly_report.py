@@ -161,14 +161,18 @@ def build_stories(ai, news):
                 a = news[i]
                 links.append({"title": a["title"], "source": a["source"], "url": a["url"]})
         if links:
-            stories.append({"title": s["title"], "summary": s["summary"], "why": s["why"], "links": links[:3]})
+            # the picture of the first linked article whose feed shipped one
+            img = next((news[i].get("img") for i in s.get("ids", [])
+                        if isinstance(i, int) and 0 <= i < len(news) and news[i].get("img")), "")
+            stories.append({"title": s["title"], "summary": s["summary"], "why": s["why"], "links": links[:3], "img": img})
     return stories
 
 
 def fallback_stories(news):
     """No AI: the most relevant headlines (brand or topic tagged first)."""
     ranked = sorted(news, key=lambda a: (len(a.get("brands", [])) * 2 + len(a.get("topics", []))), reverse=True)
-    return [{"title": a["title"], "summary": "", "why": "", "links": [{"title": a["title"], "source": a["source"], "url": a["url"]}]}
+    return [{"title": a["title"], "summary": "", "why": "", "img": a.get("img", ""),
+             "links": [{"title": a["title"], "source": a["source"], "url": a["url"]}]}
             for a in ranked[:MAX_STORIES]]
 
 

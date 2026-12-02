@@ -1,7 +1,7 @@
 """Collect recent fashion and retail news from public RSS feeds.
 
 Runs with fetch_sales.py in GitHub Actions. Each article keeps only its
-headline, source, date and link (no article text or images), plus tags:
+headline, source, date, link and the URL of the picture the feed ships with (no article text, no copied images), plus tags:
 brands SHOPIQ follows that the headline mentions, and a topic
 (sale/retail, collab/launch). Output: data/news.json.
 """
@@ -108,6 +108,45 @@ def luxury_of(title):
     return [b for b, rx, ko in LUX_RE if rx.search(t) or any(k in title for k in ko)]
 
 
+IMG_EXT = re.compile(r"\.(jpe?g|png|webp)(\?|$)", re.I)
+
+
+def thumbnail(it):
+    """URL of the picture a feed item ships with (media:thumbnail, media:content, enclosure,
+    or the first <img> in its HTML), or "". Only the URL is stored: the page shows the
+    publisher's own image and links to the article."""
+    return small(_thumbnail(it))
+
+
+def small(u):
+    """Ask the publisher's image CDN for a thumbnail-sized copy where it supports one."""
+    if "assets.vogue.com/photos/" in u:
+        return u.replace("/master/pass/", "/master/w_480,c_limit/")
+    if u.startswith("https://image-cdn.hypb.st/") and "?" not in u:
+        return u + "?w=480&q=80"
+    return u
+
+
+def _thumbnail(it):
+    els = list(it.iter())
+    tag = lambda el: el.tag.split("}")[-1]
+    for el in els:
+        if tag(el) == "thumbnail" and el.get("url"):
+            return el.get("url")
+    for el in els:
+        u = el.get("url") or ""
+        if tag(el) == "content" and u and (el.get("medium") == "image" or el.get("type", "").startswith("image") or IMG_EXT.search(u)):
+            return u
+        if tag(el) == "enclosure" and u and el.get("type", "").startswith("image"):
+            return u
+    for el in els:
+        if tag(el) in ("encoded", "description") and el.text:
+            m = re.search(r'<img[^>]+src="(https?://[^"]+)"', el.text)
+            if m:
+                return html.unescape(m.group(1))
+    return ""
+
+
 def parse_date(s):
     try:
         return email.utils.parsedate_to_datetime(s).astimezone(timezone.utc)
@@ -157,7 +196,10 @@ def main():
                 "date": dt.replace(microsecond=0).isoformat(),
                 "brands": brands,
                 "topics": topics,
+                "img": thumbnail(it) if it is not None else "",
             })
+            if not out[-1]["img"].startswith("https://"):
+                out[-1].pop("img")
     out.sort(key=lambda a: a["date"], reverse=True)
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     now = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
