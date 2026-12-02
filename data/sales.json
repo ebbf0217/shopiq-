@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T02:43:37+00:00",
+ "fetched_at": "2026-12-02T03:55:07+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -3682,7 +3682,31 @@
    "max_pct": 0,
    "median_pct": 0,
    "top": []
+  },
+  {
+   "brand": "Stüssy",
+   "domain": "www.stussy.com",
+   "cat": "street",
+   "currency": "USD",
+   "checked": 1040,
+   "on_sale": 0,
+   "max_pct": 0,
+   "median_pct": 0,
+   "top": []
+  },
+  {
+   "brand": "Buck Mason",
+   "domain": "www.buckmason.com",
+   "cat": "american",
+   "currency": "USD",
+   "checked": 429,
+   "on_sale": 0,
+   "max_pct": 0,
+   "median_pct": 0,
+   "top": []
   }
  ],
- "failed": []
+ "failed": [
+  "www.toddsnyder.com"
+ ]
 }
