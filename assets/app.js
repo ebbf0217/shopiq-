@@ -169,9 +169,12 @@ function renderReleases() {
   if (!all.length) return;
   const b = all.find(x => x.brand === S.relBrand) || all[0];
   const w = b.weeks[S.relWeek] || b.weeks[0];
+  // the check time and source of the brand picked above, not of every list at once
+  const checked = b.street ? S.arrivals?.fetched_at : (b.checked || S.releases?.fetched_at);
+  $('r-sync').textContent = checked ? `${b.brand} checked ${when(checked)}` : '';
   $('r-src').textContent = b.street
-    ? `${b.brand}: newest products from ${b.source}, checked every 3 hours`
-    : `${b.brand}: droplist from ${b.source} · US retail prices · ranked by community votes`;
+    ? `Newest products from ${b.source} · checked every 3 hours`
+    : `Droplist from ${b.source} · US retail prices · ranked by community votes`;
   $('r-body').innerHTML = `<div class="section-h"><h2>${esc(b.brand)} · ${esc(w.season)}${w.week ? ` week ${w.week}` : ''} · ${relDay(w.date)}</h2>
     <a href="${esc(w.url)}" target="_blank" rel="noopener">${b.street ? `Open on ${esc(b.source)}` : `Full droplist on ${esc(b.source)}`}</a></div>
     <div class="grid">${w.items.map(i => card(relCard(b, i))).join('')}</div>
@@ -198,10 +201,6 @@ function initReleases() {
   weekChips();
   $('r-items').textContent = (r?.brands || []).reduce((n, b) => n + (b.weeks[0]?.items.length || 0), 0);
   $('r-street').textContent = S.relAll.filter(b => b.street).length;
-  const parts = [];
-  if (r) parts.push(`Supreme and Palace lists checked ${when(r.brands.map(b => b.checked || r.fetched_at).sort()[0])}`);
-  if (S.arrivals) parts.push(`stores checked ${when(S.arrivals.fetched_at)}`);
-  $('r-sync').textContent = parts.join(' · ');
   renderReleases();
 }
 
