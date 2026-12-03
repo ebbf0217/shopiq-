@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T02:27:10+00:00",
+ "fetched_at": "2026-12-03T02:45:24+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -513,6 +513,46 @@
      "c": "Knitwear"
     },
     {
+     "title": "The Essential Organic Long-Sleeve Tee | Heathered Charcoal",
+     "pct": 46,
+     "price": 26.0,
+     "compare": 48.0,
+     "url": "https://www.everlane.com/products/mens-essential-organic-ls-tee-uniform-heathered-charcoal",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/b7b7b254_1030.jpg?v=1753411683&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "The Essential Organic Long-Sleeve Tee | Kalamata",
+     "pct": 46,
+     "price": 26.0,
+     "compare": 48.0,
+     "url": "https://www.everlane.com/products/mens-essential-organic-ls-tee-uniform-kalamata",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/b7e6359f_7e5b.jpg?v=1753411684&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "The Felted Merino Half-Zip Sweater | Kalamata",
+     "pct": 45,
+     "price": 92.0,
+     "compare": 168.0,
+     "url": "https://www.everlane.com/products/mens-felted-merino-half-zip-sweater-kalamata",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/437dc406_fddb.jpg?v=1753411671&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "The Waffle Long-Sleeve Crew Tee | Heathered Light Grey",
+     "pct": 45,
+     "price": 33.0,
+     "compare": 60.0,
+     "url": "https://www.everlane.com/products/mens-waffle-knit-ls-crew-hthr-lt-grey",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/03e6e3dc_ef88.jpg?v=1750093712&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
      "title": "Luxe Rib Boatneck Top |  Black",
      "pct": 29,
      "price": 41.0,
@@ -761,6 +801,106 @@
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/0641fe5a_4a4a.jpg?v=1774389605&width=400",
      "g": "W",
      "c": "Knitwear"
+    },
+    {
+     "title": "Textured Knit Tank | Bone",
+     "pct": 29,
+     "price": 55.0,
+     "compare": 78.0,
+     "url": "https://www.everlane.com/products/mens-textured-knit-tank-bone",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/a14d4112_038c.jpg?v=1781035220&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Textured Knit Tank | Black",
+     "pct": 29,
+     "price": 55.0,
+     "compare": 78.0,
+     "url": "https://www.everlane.com/products/mens-textured-knit-tank-black",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/e24ceefc_7868.jpg?v=1781035211&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Archive Standard-Fit Cotton Crew | Aleutian",
+     "pct": 29,
+     "price": 27.0,
+     "compare": 38.0,
+     "url": "https://www.everlane.com/products/mens-archive-standard-fit-cotton-crew-aleutian-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/dcc7283e_e221.jpg?v=1781031613&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Archive Relaxed-Fit Cotton Crew | Agave Green",
+     "pct": 29,
+     "price": 27.0,
+     "compare": 38.0,
+     "url": "https://www.everlane.com/products/mens-archive-cotton-relaxed-fit-crew-agave-green",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/0fdc58e2_ae73.jpg?v=1774378815&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Archive Standard-Fit Cotton Crew | Agave Green",
+     "pct": 29,
+     "price": 27.0,
+     "compare": 38.0,
+     "url": "https://www.everlane.com/products/mens-archive-standard-fit-cotton-crew-agave-green",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/7c4bfa31_45ca.jpg?v=1774375215&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Luxe Fleece Crew Pullover | Estate Blue",
+     "pct": 29,
+     "price": 60.0,
+     "compare": 85.0,
+     "url": "https://www.everlane.com/products/mens-luxe-fleece-crew-pullover-estate-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/e07c8004_5d92.jpg?v=1769540412&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Classic Piqué Polo | Heathered Open Air",
+     "pct": 29,
+     "price": 48.0,
+     "compare": 68.0,
+     "url": "https://www.everlane.com/products/mens-classic-pique-polo-heathered-open-air",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/31918894_05dd.jpg?v=1769644817&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Everlane x Peace & Quiet Cashmere Socks | Wine",
+     "pct": 29,
+     "price": 41.0,
+     "compare": 58.0,
+     "url": "https://www.everlane.com/products/mens-peace-and-quiet-cashmere-socks-wine",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/f1970f6b_f46d.jpg?v=1762882094&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Vintage Rugby Pullover | Overdye Olive Night",
+     "pct": 25,
+     "price": 89.0,
+     "compare": 118.0,
+     "url": "https://www.everlane.com/products/mens-vintage-rugby-pullover-overdye-olive-night",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/d408a459_2d58.jpg?v=1770066007&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Vintage Rugby Pullover | Navy / Black",
+     "pct": 25,
+     "price": 89.0,
+     "compare": 118.0,
+     "url": "https://www.everlane.com/products/mens-vintage-rugby-pullover-overdye-navy",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/ad3dcbaa_96f6.jpg?v=1769548861&width=400",
+     "g": "M",
+     "c": "Knitwear"
     }
    ]
   },
@@ -851,7 +991,7 @@
      "compare": 130.0,
      "url": "https://www.kith.com/products/aajs3931",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/JS3931_1_FOOTWEAR_Photography_SideLateralCenterView_white_03d29baa-501e-47a8-9d5d-ee4c5ae79342.jpg?v=1794531357&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -861,7 +1001,7 @@
      "compare": 495.0,
      "url": "https://www.kith.com/products/aw30321s033-273a",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/30321S033273AF.jpg?v=1794531355&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -871,7 +1011,7 @@
      "compare": 750.0,
      "url": "https://www.kith.com/products/aw30425s013-008",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/192722645376_MAIN_tye1av95uw_600x_671890de-93af-4220-874b-4d1d8ea9d824.jpg?v=1794531355&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -881,7 +1021,7 @@
      "compare": 127.0,
      "url": "https://www.kith.com/products/nkim1448-100",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/IM1448-100NikeLegoDunkBlue_15234.jpg?v=1794531353&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -891,7 +1031,7 @@
      "compare": 60.0,
      "url": "https://www.kith.com/products/vn000z3pd7e1",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/VN000Z3PD7E1.jpg?v=1787763301&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -911,7 +1051,7 @@
      "compare": 595.0,
      "url": "https://www.kith.com/products/jchj000183901",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-18141959.jpg?v=1787666071&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -921,7 +1061,7 @@
      "compare": 595.0,
      "url": "https://www.kith.com/products/jchj000183903",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-18142315.jpg?v=1787666041&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -931,7 +1071,7 @@
      "compare": 595.0,
      "url": "https://www.kith.com/products/jchj000183900",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-18141703.jpg?v=1787666040&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -941,7 +1081,7 @@
      "compare": 120.0,
      "url": "https://www.kith.com/products/jbiv7010-001",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AIR_JORDAN_1_RETRO_LOW_OG_GS.jpg?v=1787343515&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -951,7 +1091,7 @@
      "compare": 130.0,
      "url": "https://www.kith.com/products/pu408366-01",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU408366-01SpeedcatWedgeLustreWnsPUMASilverVaporGray_6066.jpg?v=1788357852&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -1011,7 +1151,7 @@
      "compare": 100.0,
      "url": "https://www.kith.com/products/pu407681-01",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU407681-01PumaSpeedcatBalletEtoileWnsCremeDeMint-Gum_56.jpg?v=1789059749&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -1023,6 +1163,96 @@
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-13at3.24.41PM.jpg?v=1786709126&width=400",
      "g": "M",
      "c": "Tops"
+    },
+    {
+     "title": "Femme LA Ale Sandal - Nude",
+     "pct": 50,
+     "price": 100.0,
+     "compare": 199.0,
+     "url": "https://www.kith.com/products/fealesandal-nde",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Ale-Sandal-Nude-1.jpg?v=1769698745&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Femme LA Saint Slipper - Chocolate",
+     "pct": 50,
+     "price": 100.0,
+     "compare": 199.0,
+     "url": "https://www.kith.com/products/fesaint-brn",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/SaintSlipper-NappaChocolate1.jpg?v=1769698722&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Femma LA Vienna Boot - Chocolate",
+     "pct": 50,
+     "price": 125.0,
+     "compare": 249.0,
+     "url": "https://www.kith.com/products/fevienna-brn",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/FEVIENNA-BRNViennaBootChocolate_1565.jpg?v=1773141011&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Rick Owens WMNS Beatle Bogun Chelsea Boots - Dark Dust",
+     "pct": 50,
+     "price": 880.0,
+     "compare": 1760.0,
+     "url": "https://www.kith.com/products/rp01f6832-loo-78",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/RP01F6832_LOO_78_01.jpg?v=1769625704&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Femme LA Akira Slipper - Dulce Crema",
+     "pct": 50,
+     "price": 100.0,
+     "compare": 199.0,
+     "url": "https://www.kith.com/products/feakira-crm",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AkiraSlipper-Cream1.jpg?v=1769011518&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Rick Owens Concordians Calf Pull On Bogun Boots - Black",
+     "pct": 50,
+     "price": 1198.0,
+     "compare": 2395.0,
+     "url": "https://www.kith.com/products/rp02e4834-lge-09",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/RP02E4834-LGE-09StivaliInPelleCalfPullOnBogunBlack_12559.jpg?v=1766422554&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Femme LA Xanden Mule - Black",
+     "pct": 50,
+     "price": 100.0,
+     "compare": 199.0,
+     "url": "https://www.kith.com/products/fexanden-blk",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/xaden-mule-black-femme-la-9835304.jpg?v=1765903186&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Rick Owens WMNS DRKSHDW Mega Bumper Knee High Lunar Boots - Black / Milk",
+     "pct": 50,
+     "price": 660.0,
+     "compare": 1320.0,
+     "url": "https://www.kith.com/products/rods02e7833-do-91",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/RODS02E7833-DO-91MegaBumperKneeHighLunarOverdyedDenimBlackMilk_12929.jpg?v=1757017881&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Femme LA Marsielle Slipper - Celestial Sage",
+     "pct": 50,
+     "price": 100.0,
+     "compare": 199.0,
+     "url": "https://www.kith.com/products/femariselle-sage",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/FEMARISELLE-SAGEFemmeLAMarsielleSlipperCelestialSage_6433.jpg?v=1794590458&width=400",
+     "g": "W",
+     "c": "Shoes"
     },
     {
      "title": "Nike Blazy - Pine Green / Sail / White",
@@ -1041,7 +1271,7 @@
      "compare": 64.95,
      "url": "https://www.kith.com/products/vn000z14cjk1",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Big-Kids-Super-Lowpro-Shoe-VANS-HERO_38a70217-9fc2-4ef0-82f6-9b2ac887ded5.jpg?v=1781708549&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -1051,7 +1281,7 @@
      "compare": 75.0,
      "url": "https://www.kith.com/products/ug1019066t-myw",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/1019066T-MYW_1.jpg?v=1774964553&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -1061,7 +1291,7 @@
      "compare": 35.0,
      "url": "https://www.kith.com/products/br1026753",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/1026753_side.jpg?v=1771599287&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -1071,7 +1301,7 @@
      "compare": 85.0,
      "url": "https://www.kith.com/products/nbpz740sa",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PZ740SA_2.jpg?v=1765990829&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -1081,7 +1311,7 @@
      "compare": 75.0,
      "url": "https://www.kith.com/products/ug1019066t-pblm",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/1019066T-PBLM_1.jpg?v=1764091858&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -1091,7 +1321,7 @@
      "compare": 55.0,
      "url": "https://www.kith.com/products/nkfb9107-011",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_FB9107-011_PHSRH000-2000.jpg?v=1764091739&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -1121,7 +1351,7 @@
      "compare": 85.0,
      "url": "https://www.kith.com/products/vn000d83o3n1",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Premium-Mary-Jane-Super-Lowpro-Shoe.jpg?v=1757617521&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -1131,7 +1361,7 @@
      "compare": 95.0,
      "url": "https://www.kith.com/products/ug1166552k-blk",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/6552KBLK_01.jpg?v=1794590467&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -1141,7 +1371,7 @@
      "compare": 95.0,
      "url": "https://www.kith.com/products/ug1166552k-mdsd",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/1166552k-mdsd-inset_1800x1800_f11d2ef4-519f-494e-8714-39172dc368d1.jpg?v=1794590468&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -1151,7 +1381,7 @@
      "compare": 65.0,
      "url": "https://www.kith.com/products/nkfn4891-100",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/6F189CBA-4C04-48CC-B226-96EA209D03AD.jpg?v=1794856282&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -1171,7 +1401,7 @@
      "compare": 9.0,
      "url": "https://www.kith.com/products/ph9780714861876",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PH9780714861876-FRONT_ab9e63dd-7b85-47b4-92f6-b1c7307038a1.jpg?v=1747425591&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -1181,7 +1411,7 @@
      "compare": 19.0,
      "url": "https://www.kith.com/products/ss-9781665917544",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/SS-9781665917544-FRONT.jpg?v=1716231077&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -1191,7 +1421,7 @@
      "compare": 19.0,
      "url": "https://www.kith.com/products/chr-9781646141715",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/CHR-9781646141715-FRONT.jpg?v=1694024816&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -1201,7 +1431,7 @@
      "compare": 22.0,
      "url": "https://www.kith.com/products/kgg-k001-gr",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KGG-K001-GR-FRONT.jpg?v=1749238850&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -1211,7 +1441,7 @@
      "compare": 22.0,
      "url": "https://www.kith.com/products/kgg-k001-or",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KGG-K001-OR-FRONT.jpg?v=1749238867&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -1231,7 +1461,7 @@
      "compare": 22.0,
      "url": "https://www.kith.com/products/ss-9781735311524",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/SS-9781735311524-FRONT.jpg?v=1700607665&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -1251,7 +1481,7 @@
      "compare": 22.0,
      "url": "https://www.kith.com/products/kgg-k001-pk",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/products/KGG-K001-PK_1.jpg?v=1647032595&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -1275,13 +1505,113 @@
      "c": "Tops"
     },
     {
+     "title": "Femme LA Sicilian Slipper - Mauve",
+     "pct": 40,
+     "price": 119.0,
+     "compare": 199.0,
+     "url": "https://www.kith.com/products/fesicilian-mau",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/FESICILIAN-MAUFemmeSicilianSlipperMauve_158.jpg?v=1787763300&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Femme LA Tokyo Thong Sandal - Nude",
+     "pct": 40,
+     "price": 119.0,
+     "compare": 199.0,
+     "url": "https://www.kith.com/products/fetokyo-nude",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Previews_FETOKYO-NUDEFemmeTokyoThongSandalNude_231.jpg?v=1782488243&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Femme LA GG Sandal - Mirrored Silver",
+     "pct": 40,
+     "price": 149.0,
+     "compare": 249.0,
+     "url": "https://www.kith.com/products/feggsandal-slv",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/gg-heel-mirrored-silver-femme-la-8805101.jpg?v=1765903236&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Femme LA G63 Slingblack - Burgundy",
+     "pct": 40,
+     "price": 119.0,
+     "compare": 199.0,
+     "url": "https://www.kith.com/products/feg63sling-brg",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/G63Slingback120-Burgundy1.jpg?v=1769011735&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Nike Shox R4 - Black / Metallic Silver / Light Crimson",
+     "pct": 40,
+     "price": 90.0,
+     "compare": 150.0,
+     "url": "https://www.kith.com/products/nkar3565-011",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKAR3565-011-Front.jpg?v=1794590487&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Nike Air Force 1 '07 - Mini Jewel White / Gorge Green / Metallic Gold",
+     "pct": 40,
+     "price": 72.0,
+     "compare": 120.0,
+     "url": "https://www.kith.com/products/nkib6543-102",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKIB6543-102NikeAirForce107MiniJewelWhiteGorgeGreenMetallicGold_1165.jpg?v=1755526664&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Femme LA Sicilian Slipper - Black",
+     "pct": 40,
+     "price": 119.0,
+     "compare": 199.0,
+     "url": "https://www.kith.com/products/fesicilian-black",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/FESICILIAN-BLACKFemmeLASicilianSlipperBlack_6440.jpg?v=1794590457&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Femme LA Sicilian Slipper - Latte Lizard",
+     "pct": 40,
+     "price": 119.0,
+     "compare": 199.0,
+     "url": "https://www.kith.com/products/fesicilian-latte",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/FESICILIAN-LATTEFemmeSicilianSlipperLatteLizard_10333.jpg?v=1794590458&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Birkenstock WMNS Tokio Suede - Black",
+     "pct": 40,
+     "price": 96.0,
+     "compare": 160.0,
+     "url": "https://www.kith.com/products/br1028348",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/BR1028348-Front.jpg?v=1794590475&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Femme LA Maeve Slipper - Champagne",
+     "pct": 40,
+     "price": 119.0,
+     "compare": 199.0,
+     "url": "https://www.kith.com/products/femaeve-cha",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/FEMAEVE-CHAFemmeMaeveSlipperChampagne_8363.jpg?v=1794590628&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
      "title": "Jordan PS Jordan 3 Retro - Obsidian / Track Red / Chalk / Chalk",
      "pct": 29,
      "price": 67.0,
      "compare": 95.0,
      "url": "https://www.kith.com/products/jorhq0783-400",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_HQ0783-400_PHSRH001-2000.jpg?v=1795617727&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     }
    ]
@@ -1797,6 +2127,16 @@
      "c": "Knitwear"
     },
     {
+     "title": "MR FANCY Kai Blue Floral Swim Shorts",
+     "pct": 30,
+     "price": 102.0,
+     "compare": 145.0,
+     "url": "https://www.loveshackfancy.com/products/kai-shorts-1-mw001-3266",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/MENS_LOOK_01_019CHAPPARAL_BLUE.jpg?v=1772470384&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
      "title": "Girls Decker Cotton Floral Dress",
      "pct": 29,
      "price": 125.0,
@@ -2045,6 +2385,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/STRAWBERRY_MACAROON20260511_FA26_Robes_PJ_Ecomm_SKomarovski_SKO_26034_LSF_PRYMPJSET-STRAWBERRYMACAROON-LX020-3817_015.jpg?v=1787155272&width=400",
      "g": "W",
      "c": "Dresses"
+    },
+    {
+     "title": "Mens Kai Printed Swim Shorts",
+     "pct": 20,
+     "price": 116.0,
+     "compare": 145.0,
+     "url": "https://www.loveshackfancy.com/products/kai-short-mw001-3443",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/PDP-2026-06-08T124329.146BLUE_MARINA.jpg?v=1780937083&width=400",
+     "g": "M",
+     "c": "Bottoms"
     }
    ]
   },
@@ -2827,7 +3177,7 @@
      "compare": 330.0,
      "url": "https://bbcicecream.com/products/diamonds-_-dollars-check-padded-overshirt-b25415-multi-check",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/B25415_MULTI_01.png?v=1760979403&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -2837,7 +3187,7 @@
      "compare": 45.0,
      "url": "https://bbcicecream.com/products/bears-ss-tee-863-6201-treetop",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5925.png?v=1788498755&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -2847,7 +3197,7 @@
      "compare": 95.0,
      "url": "https://bbcicecream.com/products/runner-ss-polo-863-6302-navy-blazer",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5868.png?v=1788499181&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -2857,7 +3207,7 @@
      "compare": 165.0,
      "url": "https://bbcicecream.com/products/oak-pant-863-6101-whisper-white",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5847.png?v=1788499482&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -2867,7 +3217,7 @@
      "compare": 185.0,
      "url": "https://bbcicecream.com/products/mars-pant-861-6108-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/RP55_FA1_861-6108-BLACK_LAY-FRONT_1.png?v=1785880215&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -2877,7 +3227,7 @@
      "compare": 145.0,
      "url": "https://bbcicecream.com/products/scholar-pants-853-8100-inca-gold",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BBC069_0361_9d82d01b-ecf4-4de2-b7d3-16ef60b3f630.png?v=1783373729&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -2887,7 +3237,7 @@
      "compare": 95.0,
      "url": "https://bbcicecream.com/products/captain-short-863-3106-olympian-blue",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_863-3106-olympianblue_LAY-FRONT_1.png?v=1782747915&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -2897,7 +3247,7 @@
      "compare": 95.0,
      "url": "https://bbcicecream.com/products/legacy-short-863-3103-fiery-red",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_863-3103-fieryred_LAY-FRONT_1.png?v=1782748244&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -2907,7 +3257,7 @@
      "compare": 95.0,
      "url": "https://bbcicecream.com/products/chant-ss-polo-863-3301-fiery-red",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_863-3301-fieryred_LAY-FRONT_1.png?v=1782747944&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -2917,7 +3267,7 @@
      "compare": 140.0,
      "url": "https://bbcicecream.com/products/popsicle-nylon-shorts-461-4108-sycamore",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_461-4108-sycamore_LAY-FRONT_1.png?v=1782232526&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -2927,7 +3277,7 @@
      "compare": 45.0,
      "url": "https://bbcicecream.com/products/maintenance-ss-tee-853-6204-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/FA25_FA1_853-6204-BLACK_FRONT_1_6dfe8454-1894-4931-842a-01d283df0208.png?v=1755192558&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -2937,7 +3287,7 @@
      "compare": 60.0,
      "url": "https://bbcicecream.com/products/droid-ls-knit-853-6303-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/FA25_FA1_853-6303-BLACK_FRONT_1.png?v=1755097116&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -2947,7 +3297,7 @@
      "compare": 85.0,
      "url": "https://bbcicecream.com/products/ufo-ss-knit-851-6313-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/FA25_FA1_851-6313-BLACK_LAY-FRONT_1.png?v=1755097059&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -2957,7 +3307,7 @@
      "compare": 150.0,
      "url": "https://bbcicecream.com/products/vertical-jumbo-running-dog-popover-hood-ic25133-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC25133_BLACK_01.png?v=1736352646&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -2967,7 +3317,7 @@
      "compare": 330.0,
      "url": "https://bbcicecream.com/products/hooded-bomber-jacket-ic25103-navy",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC25103_NAVY_01.png?v=1736357724&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -2977,7 +3327,7 @@
      "compare": 160.0,
      "url": "https://bbcicecream.com/products/embroidered-logo-hoodie-120-14-178-sand",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/MG_0401_79e5975e-f005-45c4-a9e7-f15c25803b18.png?v=1727470043&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -2987,7 +3337,7 @@
      "compare": 60.0,
      "url": "https://bbcicecream.com/products/embroidered-logo-tee-120-10-485-sand",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/MG_0403.png?v=1727469727&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -2997,7 +3347,7 @@
      "compare": 60.0,
      "url": "https://bbcicecream.com/products/seeing-cones-ss-tee-441-9205-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H24_H2_441-9205-BLACK_LAY-FRONT_1.png?v=1733422399&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3007,7 +3357,7 @@
      "compare": 95.0,
      "url": "https://bbcicecream.com/products/coneman-sweatshirt-441-8314-antique-white",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H24_H1_441-8314-ANTIQUEWHITE_LAY-FRONT_1.png?v=1730223166&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -3017,7 +3367,7 @@
      "compare": 165.0,
      "url": "https://bbcicecream.com/products/shooting-star-sweatshirt-841-8301-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H24_H1_841-8301-BLACK_LAY-FRONT_1.png?v=1730221301&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -3027,7 +3377,7 @@
      "compare": 130.0,
      "url": "https://bbcicecream.com/products/embroidered-logo-sweatpant-120-15-014-forest-green",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/MG_0412_12green.png?v=1727791156&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -3037,7 +3387,7 @@
      "compare": 210.0,
      "url": "https://bbcicecream.com/products/mountain-cycling-top-b24458-multi",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/B24458_MULTI_01.png?v=1730838975&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3047,7 +3397,7 @@
      "compare": 130.0,
      "url": "https://bbcicecream.com/products/embroidered-logo-sweatpant-120-15-014-sand",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/MG_0412_1_53c20262-6be6-43b6-aa95-70b9c746a16c.png?v=1727804369&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -3057,7 +3407,7 @@
      "compare": 135.0,
      "url": "https://bbcicecream.com/products/rays-shorts-861-4103-jade-lime",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_861-4103-jadelime_LAY-FRONT_1.png?v=1782163518&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -3067,8 +3417,78 @@
      "compare": 185.0,
      "url": "https://bbcicecream.com/products/camo-cargo-shorts-861-4106-sesame",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_861-4106-sesame_LAY-FRONT_1.png?v=1782162163&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
+    },
+    {
+     "title": "Womens Soft Serve Nylon Track Pant",
+     "pct": 60,
+     "price": 64.0,
+     "compare": 160.0,
+     "url": "https://bbcicecream.com/products/soft-serve-nylon-track-pant-icww25306-greypink",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25306_GREYPINK_01.png?v=1750975440&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Womens Cone Sweatpant",
+     "pct": 60,
+     "price": 56.0,
+     "compare": 140.0,
+     "url": "https://bbcicecream.com/products/cone-sweatpant-icww25312-navy",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25312_NAVY_01.png?v=1750975400&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Womens Beaded Running Dog Ribbed Vest Top",
+     "pct": 60,
+     "price": 28.0,
+     "compare": 70.0,
+     "url": "https://bbcicecream.com/products/beaded-running-dog-ribbed-vest-top-icww25319-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25319_BLACK_01.png?v=1750975323&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "crystal soft serve baby tee",
+     "pct": 50,
+     "price": 27.5,
+     "compare": 55.0,
+     "url": "https://bbcicecream.com/products/crystal-soft-serve-baby-tee-icww25317-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25317_BLACK_01_1400x_3fff7f9a-1a80-497d-b023-92772fc18d23.png?v=1770761687&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Womens Crystal Zip Through Hood",
+     "pct": 50,
+     "price": 80.0,
+     "compare": 160.0,
+     "url": "https://bbcicecream.com/products/crystal-zip-through-hood-icww26110-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW26110_BLACK_01.png?v=1770077917&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Womens Samba LT",
+     "pct": 50,
+     "price": 60.0,
+     "compare": 120.0,
+     "url": "https://bbcicecream.com/products/samba-lt-w-js3937-cblack-crewht-gum4",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JS3937_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1754514525&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Womens Handball Spezial",
+     "pct": 50,
+     "price": 55.0,
+     "compare": 110.0,
+     "url": "https://bbcicecream.com/products/handball-spezial-w-jh5658-skyrus-syello-lucpnk",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JH5658_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1744130438&width=400",
+     "g": "W",
+     "c": "Shoes"
     },
     {
      "title": "Motorhead SS Knit",
@@ -3077,7 +3497,7 @@
      "compare": 95.0,
      "url": "https://bbcicecream.com/products/motorhead-ss-knit-461-7305-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/Fall2_461-7305_LAY-FRONT_1.png?v=1790120033&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3087,7 +3507,7 @@
      "compare": 95.0,
      "url": "https://bbcicecream.com/products/leaflet-ss-knit-461-7304-leaf-camo",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/Fall2_461-7304_LAY-FRONT_1.png?v=1790118803&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3097,7 +3517,7 @@
      "compare": 130.0,
      "url": "https://bbcicecream.com/products/bet-ss-polo-461-7313-slate-rose",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/Fall2_461-7313_LAY-FRONT_1.png?v=1790122290&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3107,7 +3527,7 @@
      "compare": 185.0,
      "url": "https://bbcicecream.com/products/celestial-pant-861-7101-duffel-bag",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/Fall2_861-7101_LAY-FRONT_1.png?v=1789664935&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -3117,7 +3537,7 @@
      "compare": 95.0,
      "url": "https://bbcicecream.com/products/presence-ss-knit-boxy-fit-861-7302-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/Fall2_861-7302_LAY-FRONT_1.png?v=1789678542&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3127,7 +3547,7 @@
      "compare": 110.0,
      "url": "https://bbcicecream.com/products/kiri-ls-polo-863-6303-navy-blazer",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5860.png?v=1788498713&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3137,7 +3557,7 @@
      "compare": 95.0,
      "url": "https://bbcicecream.com/products/dirt-ls-knit-863-6304-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5956.png?v=1788498793&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -3147,7 +3567,7 @@
      "compare": 45.0,
      "url": "https://bbcicecream.com/products/helmet-ss-tee-863-6203-white",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5905.png?v=1788498897&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3157,7 +3577,7 @@
      "compare": 45.0,
      "url": "https://bbcicecream.com/products/camo-curve-ss-tee-863-6202-persimmon",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5931.png?v=1788498938&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3167,7 +3587,7 @@
      "compare": 225.0,
      "url": "https://bbcicecream.com/products/storm-jacket-863-6400-ursa",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5994.png?v=1788499628&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -3177,7 +3597,7 @@
      "compare": 185.0,
      "url": "https://bbcicecream.com/products/lime-jacket-461-6400-antique-white",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/RP55_FA1_461-6400-ANTIQUEWHITE_LAY-FRONT_1.png?v=1785880362&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -3187,7 +3607,7 @@
      "compare": 215.0,
      "url": "https://bbcicecream.com/products/citrus-cargo-pant-461-6106-camo",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/RP55_FA1_461-6106-CAMO_LAY-FRONT_1.png?v=1785880580&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -3197,7 +3617,7 @@
      "compare": 135.0,
      "url": "https://bbcicecream.com/products/blackberry-ss-knit-461-6313-camo",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/RP55_FA1_461-6313-CAMO_LAY-FRONT_1.png?v=1785880384&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -3207,7 +3627,7 @@
      "compare": 160.0,
      "url": "https://bbcicecream.com/products/merit-shorts-861-6109-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/RP55_FA1_861-6109-BLACK_LAY-FRONT_1.png?v=1785880188&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -3217,7 +3637,7 @@
      "compare": 70.0,
      "url": "https://bbcicecream.com/products/unit-03-ss-knit-863-3304-whisper-white",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_863-3304-whisperwhite_LAY-FRONT_1.png?v=1782748297&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -3227,7 +3647,7 @@
      "compare": 60.0,
      "url": "https://bbcicecream.com/products/puzzle-game_-ss-tee-220-10-160-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_220-10-160-black_LAY-FRONT_1.png?v=1782769734&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3237,7 +3657,7 @@
      "compare": 70.0,
      "url": "https://bbcicecream.com/products/finals-03-ss-knit-863-3305-whisper-white",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_863-3305-whisperwhite_LAY-FRONT_1.png?v=1782748049&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -3247,7 +3667,7 @@
      "compare": 70.0,
      "url": "https://bbcicecream.com/products/boldy-ss-tee-461-4208-white",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_461-4208-white_LAY-FRONT_1.png?v=1782232396&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3267,7 +3687,7 @@
      "compare": 70.0,
      "url": "https://bbcicecream.com/products/spaceship-ss-tee-861-4207-jade-lime",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_861-4207-jadelime_LAY-FRONT_1.png?v=1782164227&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3277,7 +3697,7 @@
      "compare": 70.0,
      "url": "https://bbcicecream.com/products/digi-trucker-hat-861-4802-sesame",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_861-4802-sesame_TT-ANGLE_1.png?v=1782162365&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -3287,7 +3707,7 @@
      "compare": 80.0,
      "url": "https://bbcicecream.com/products/miami-ss-knit-861-4307-whisper-white",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_861-4307-whisperwhite_LAY-FRONT_1.png?v=1782162866&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3297,7 +3717,7 @@
      "compare": 65.0,
      "url": "https://bbcicecream.com/products/ic-trusted-flavor-ls-tee-220-11-013-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_220-11-013-black_LAY-FRONT_1.png?v=1782769996&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3307,7 +3727,7 @@
      "compare": 75.0,
      "url": "https://bbcicecream.com/products/cotton-t-shirt-billionaire-boys-club-bbcjp261t005-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BBCJP261T005_BLACK_001_1024x1024_2x_7a70362e-c6a1-47f7-bf13-78782884c1f0.png?v=1778168947&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3317,8 +3737,88 @@
      "compare": 220.0,
      "url": "https://bbcicecream.com/products/drippy-quilted-work-jacket-icou26204-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICOU26204_BLACK_01.png?v=1777997898&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
+    },
+    {
+     "title": "Womens SL 72 OG",
+     "pct": 40,
+     "price": 60.0,
+     "compare": 100.0,
+     "url": "https://bbcicecream.com/products/sl-72-og-w-js3981-prebrn-cblack-crewht",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JS3981_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1761682820&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Womens Samba OG",
+     "pct": 40,
+     "price": 60.0,
+     "compare": 100.0,
+     "url": "https://bbcicecream.com/products/samba-og-w-js1362-crewht-silvio-gum3",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JS1362_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1761682151&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Womens Gazelle Lo Pro",
+     "pct": 40,
+     "price": 66.0,
+     "compare": 110.0,
+     "url": "https://bbcicecream.com/products/gazelle-lo-pro-w-jr5744-betsca-ftwwht-gum3",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JR5744_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1761589822&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Womens Samba LT",
+     "pct": 40,
+     "price": 72.0,
+     "compare": 120.0,
+     "url": "https://bbcicecream.com/products/samba-lt-w-jp6143-crewht-cblack-gum4",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JP6143_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1755721504&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Womens Handball Spezial",
+     "pct": 40,
+     "price": 66.0,
+     "compare": 110.0,
+     "url": "https://bbcicecream.com/products/handball-spezial-w-jr7351-bluglo-byello-goldmt",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JR7351_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1754513594&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Womens Soft Serve Contrast Vest Top",
+     "pct": 40,
+     "price": 33.0,
+     "compare": 55.0,
+     "url": "https://bbcicecream.com/products/soft-serve-contrast-vest-top-icww25320-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25320_BLACK_01.png?v=1750975302&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Womens Soft Serve Boxer Short",
+     "pct": 40,
+     "price": 36.0,
+     "compare": 60.0,
+     "url": "https://bbcicecream.com/products/soft-serve-boxer-short-icww25322-blue-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25322_BLUE_01.png?v=1750975234&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Womens Samba OG",
+     "pct": 30,
+     "price": 70.0,
+     "compare": 100.0,
+     "url": "https://bbcicecream.com/products/samba-og-w-jr8848-crewht-crewht-cgreen",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JR8848_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1761588672&width=400",
+     "g": "W",
+     "c": "Shoes"
     },
     {
      "title": "Denim Jacket",
@@ -3327,7 +3827,7 @@
      "compare": 240.0,
      "url": "https://bbcicecream.com/products/denim-jacket-iss6jk001db-dark-blue",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/DSC00508_cb59163d-0fbb-4a1e-9841-251c2ca21294.png?v=1769706506&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -3337,7 +3837,7 @@
      "compare": 85.0,
      "url": "https://bbcicecream.com/products/chips-shorts-453-6103-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/FA25_FA1_453-6103-BLACK_FRONT_1.png?v=1755008009&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -3347,7 +3847,7 @@
      "compare": 60.0,
      "url": "https://bbcicecream.com/products/starfield-mia-astro-tee-120-10-559-white",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/mia_01.png?v=1752007998&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3357,7 +3857,7 @@
      "compare": 115.0,
      "url": "https://bbcicecream.com/products/stripe-ls-polo-ic25s33-greenblue",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC25S33_BLUEGREEN_01_1400x_cc785ae1-fd01-43f2-b10b-18e46e458763.png?v=1774992529&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3367,7 +3867,7 @@
      "compare": 90.0,
      "url": "https://bbcicecream.com/products/space-camo-arch-logo-t-shirt-b25s51-white",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/B25S21_WHITE_01_1400x_d7474f38-60b5-4b5f-8356-9a8a34de99f0.png?v=1774992781&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3377,7 +3877,7 @@
      "compare": 70.0,
      "url": "https://bbcicecream.com/products/choc-chip-bucket-hat-ic26153-camo",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC26153_CAMO_01.png?v=1774991670&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -3387,7 +3887,7 @@
      "compare": 90.0,
      "url": "https://bbcicecream.com/products/script-spray-fade-dad-cap-b26174-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/B26174_BLACK_01.png?v=1774292116&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -3397,7 +3897,7 @@
      "compare": 35.0,
      "url": "https://bbcicecream.com/products/diamonds-_-dollars-socks-b25464-white",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/B25464_WHITE_01_992ffd6f-678d-4400-b3ba-e5243f146c7c.png?v=1774287741&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -3407,7 +3907,7 @@
      "compare": 60.0,
      "url": "https://bbcicecream.com/products/space-camo-arch-logo-t-shirt-bk26105-white",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BK26105_WHITE_01.png?v=1771576026&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3417,7 +3917,7 @@
      "compare": 20.0,
      "url": "https://bbcicecream.com/products/cones-_-bones-marl-socks-ic25456-grey",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC25456_charcoal_01.png?v=1770766371&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -3427,7 +3927,7 @@
      "compare": 65.0,
      "url": "https://bbcicecream.com/products/tree-camo-ls-t-shirt-ic26139-blue",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC26139_BLUE_01.png?v=1769723346&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3437,7 +3937,7 @@
      "compare": 55.0,
      "url": "https://bbcicecream.com/products/ic-services-t-shirt-ic26141-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC26141_BLACK_01_f9c1155f-c6ac-4116-b73f-5408eb0ad05d.png?v=1770074881&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3447,7 +3947,7 @@
      "compare": 60.0,
      "url": "https://bbcicecream.com/products/crystal-running-dog-t-shirt-ic26178-white",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC26178_WHITE_01.png?v=1770074774&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3457,7 +3957,7 @@
      "compare": 90.0,
      "url": "https://bbcicecream.com/products/diamonds-_-dollars-jumble-t-shirt-b26157-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/B26157_BLACK_01_e4b0262f-c0a7-41a4-be53-0ab55faef43f.png?v=1769462919&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3467,7 +3967,7 @@
      "compare": 90.0,
      "url": "https://bbcicecream.com/products/damaged-cotton-ls-t-shirt-icecream-icejp253k006-black1",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H25_H2_ICEJP253K006-BLK1_FRONT_1.png?v=1764027387&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3477,7 +3977,7 @@
      "compare": 75.0,
      "url": "https://bbcicecream.com/products/cotton-t-shirt-ic-icejpex255t001-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H25_H2_ICEJPEX255T001-BLACK_FRONT_1.png?v=1764024642&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3487,7 +3987,7 @@
      "compare": 75.0,
      "url": "https://bbcicecream.com/products/cotton-t-shirt-arch-logo-bbcjpex255t004-white",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H25_H2_BBCJPEX255T004-WHITE_FRONT_1.png?v=1764021940&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3497,7 +3997,7 @@
      "compare": 70.0,
      "url": "https://bbcicecream.com/products/embroidered-logo-cotton-t-shirt-running-dog-icejp253t005-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICEJP253T005_BLACK_001.png?v=1754948597&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -3507,7 +4007,7 @@
      "compare": 155.0,
      "url": "https://bbcicecream.com/products/easy-shorts-icejp253p004-ivory",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICEJP253P004_IVORY_001.png?v=1754947380&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -3517,7 +4017,7 @@
      "compare": 75.0,
      "url": "https://bbcicecream.com/products/hat-icejp253g002-ivory",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICEJP253G002_IVORY_003.png?v=1754947066&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -3527,7 +4027,7 @@
      "compare": 185.0,
      "url": "https://bbcicecream.com/products/track-pants-bbcjp253p002-black",
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BBCJP253P002_BLACK_001_1024x1024_2x_403a6728-4ec7-446a-88dc-547f7ad88c6b.png?v=1759519749&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     }
    ]
@@ -4205,16 +4705,6 @@
      "c": "Tops"
     },
     {
-     "title": "7/8 High-Waist Airbrush Legging - Red Hot Summer",
-     "pct": 41,
-     "price": 70.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/w5604r-7-8-high-waist-airbrush-legging-red-hot-summer",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5604R_04356_b1_s1_a3_1_m174.jpg?v=1716502084&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "Alosoft Ribbed Revelation Tank - Steel Grey",
      "pct": 41,
      "price": 40.0,
@@ -4432,6 +4922,116 @@
      "url": "https://www.aloyoga.com/products/w51384r-alosoft-high-waist-head-start-legging-athletic-heather-grey",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51384R_02910_b1_s1_a1_1_m184.jpg?v=1724271145&width=400",
      "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Alosoft Ribbed Revelation Tank - Chestnut",
+     "pct": 41,
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-chestnut",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_03500_b1_s1_a1_1_m191.jpg?v=1718820951&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "7\" Key Mesh Basketball Short - Oceanic Teal",
+     "pct": 41,
+     "price": 52.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/m6151r-7-key-mesh-basketball-short-oceanic-teal",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6151R_05445_b1_s1_a1_1_m180_160ceae1-9f9b-4f8f-ad24-e3fc211fd5b9.jpg?v=1724457517&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7\" Key Mesh Basketball Short - Chestnut",
+     "pct": 41,
+     "price": 52.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/m6151r-7-key-mesh-basketball-short-chestnut",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6151R_03500_b1_s1_a1_1_m93_46e589df-c09d-4dde-a12c-211c214f6bf6.jpg?v=1724457301&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Renown Sleeveless Hoodie - Chestnut",
+     "pct": 41,
+     "price": 70.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m3216r-renown-sleeveless-hoodie-chestnut",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3216R_03500_b1_s1_a1_1_m93_dd756041-2d17-4871-9aba-85a106398321.jpg?v=1724457598&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Renown Sleeveless Hoodie - Oceanic Teal",
+     "pct": 41,
+     "price": 70.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m3216r-renown-sleeveless-hoodie-oceanic-teal",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3216R_05445_b1_s1_a1_1_m93.jpg?v=1717105319&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Block Pant - Black",
+     "pct": 41,
+     "price": 76.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/m5131r-block-pant-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/M5131R_01_b1_s3_a1_1_m93.jpg?v=1674086707&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7\" Conquer React Performance Short - Burgundy Truffle",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-burgundy-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_05815_b1_s1_a1_1_m221.jpg?v=1734455304&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Conquer React 2-In-1 Performance Short - Marathon Blue/Black",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6153r-conquer-react-2-in-1-performance-short-marathon-blue-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6153R_06113_b1_s1_a5_1_m214.jpg?v=1744466121&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7\" Repetition Short - Seashell Blue",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6154R_05442_b1_s1_a1_m236.jpg?v=1749788647&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Conquer Reform Long Sleeve With Hood - Seashell Blue",
+     "pct": 31,
+     "price": 75.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/m3199r-conquer-reform-long-sleeve-with-hood-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3199R_05442_b1_s1_a1_m236.jpg?v=1750065799&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "7\" Conquer React Performance Short - Charcoal Green Heather",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-charcoal-green-heather",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_06111_b1_s1_a1_1_m221.jpg?v=1738174109&width=400",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -4683,6 +5283,106 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_06464_b2_s1_a1_m176.jpg?v=1755864341&width=400",
      "g": "W",
      "c": "Bottoms"
+    },
+    {
+     "title": "7\" Repetition Short - Green Olive",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6154R_06464_b2_s1_a1_m257.jpg?v=1757355178&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7\" Conquer React Performance Short - Burgundy",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_06465_b1_s1_a3_m243.jpg?v=1758574962&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Triumph Tee - Burgundy",
+     "pct": 21,
+     "price": 46.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/m1257r-triumph-tee-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1257R_06465_b1_s1_a1_m253.jpg?v=1757925510&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Conquer Reform Crewneck Short Sleeve - Green Olive",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_06464_b2_s1_a1_m245.jpg?v=1757355949&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Conquer Reform Crewneck Short Sleeve - Italian Plum",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-italian-plum",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_05603_b1_s1_a4_1_m198_d3d9bb58-5918-4057-9e49-ad69543ced3b.jpg?v=1734054723&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7\" Repetition Short - Eclipse Blue",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-eclipse-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6154R_05600_b1_s1_a5_1_m203_a52b0638-bec0-47ee-9787-6078a04cea94.jpg?v=1734054419&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Conquer Reform Crewneck Short Sleeve - Bluestone",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-bluestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_04352_b2_s1_a2_m245_1787b5e6-9037-424c-aee3-6d43a9d60142.jpg?v=1760482753&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "5\" Adapt Running Short - Bluestone",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6141r-5-adapt-running-short-bluestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6141R_04352_b1_s3_a1_1_m93.jpg?v=1705599480&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Chill Short - Bluestone",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6122r-chill-short-bluestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_04352_b1_s1_a1_1_m93.jpg?v=1710287096&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7\" Double Take Short - Green Olive",
+     "pct": 20,
+     "price": 70.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/m6143r-7-double-take-short-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6143R_06464_b1_s1_a4_m221.jpg?v=1756917664&width=400",
+     "g": "M",
+     "c": "Bottoms"
     }
    ]
   },
@@ -4803,7 +5503,7 @@
      "compare": 80.0,
      "url": "https://fearofgod.com/products/essentials-kids-long-sleeve-tee-785ho251441k-crimson",
      "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0013_HO25_K_L73_3889.jpg?v=1762289802&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -4863,7 +5563,7 @@
      "compare": 160.0,
      "url": "https://fearofgod.com/products/essentials-kids-classic-fit-track-jacket-785ho256851k-vintage-black",
      "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0010_HO25_K_L69_3616.jpg?v=1762272338&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -4873,7 +5573,7 @@
      "compare": 80.0,
      "url": "https://fearofgod.com/products/essentials-kids-classic-short-785ho254481k-crimson",
      "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/785HO254481K_KIDS_CLASSIC_SHORT-CRIMSON_1_10419c76-4597-4944-be07-d7407b8a5985.jpg?v=1762556010&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -4883,7 +5583,7 @@
      "compare": 110.0,
      "url": "https://fearofgod.com/products/essentials-kids-classic-sweatpant-785ho253661k-oatmeal-heather",
      "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/785HO253661K_KIDS_CLASSIC_SWEATPANT-OATMEAL_HEATHER_1.jpg?v=1762271869&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -4893,7 +5593,7 @@
      "compare": 110.0,
      "url": "https://fearofgod.com/products/essentials-kids-flare-pant-785ho253172k-smoke-grey",
      "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0023_HO25_K_L72_3812copy_81aba230-99e3-4895-9102-d2c69719bc47.jpg?v=1762215997&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -4903,7 +5603,7 @@
      "compare": 140.0,
      "url": "https://fearofgod.com/products/essentials-kids-classic-hoodie-785ho252301k-crimson",
      "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/785HO252301K_KIDS_CLASSIC_HOODIE-CRIMSON_1_567a3f80-f012-48c8-b0f6-7a54729667a8.jpg?v=1762559088&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -4913,7 +5613,7 @@
      "compare": 150.0,
      "url": "https://fearofgod.com/products/essentials-womens-long-sleeve-hooded-rib-top-192ho259231fw-vintage-black",
      "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0038_HO25_FW_L04_0276.jpg?v=1762202094&width=400",
-     "g": "W",
+     "g": "U",
      "c": "Tops"
     },
     {
@@ -4933,7 +5633,7 @@
      "compare": 225.0,
      "url": "https://fearofgod.com/products/fw23-lounge-short-black-fglw40-005jer",
      "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/g29qxrriywg7laugy8de.jpg?v=1698095902&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -4943,8 +5643,58 @@
      "compare": 150.0,
      "url": "https://fearofgod.com/products/lw-24-base-layer-tank-top-fg2lw50-5121rib-white",
      "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW50-5121RIB-100-FRONT.jpg?v=1736293682&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
+    },
+    {
+     "title": "Womens Suede Ballerina",
+     "pct": 50,
+     "price": 345.0,
+     "compare": 690.0,
+     "url": "https://fearofgod.com/products/ballerina-fg980-9007sofs-dark-brown",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG980-9007SOFS-DARK_BROWN_1.jpg?v=1775668856&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Womens Viscose Oxford Worker Pants",
+     "pct": 50,
+     "price": 360.0,
+     "compare": 720.0,
+     "url": "https://fearofgod.com/products/worker-pants-fg9w65-656dvlo-brown",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG9W65-656DVLO_WORKER_PANTS-BROWN_1.jpg?v=1772058378&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Womens Wool Ripstop Drawstring Shorts",
+     "pct": 50,
+     "price": 300.0,
+     "compare": 600.0,
+     "url": "https://fearofgod.com/products/drawstring-shorts-fg9w65-655twr-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG9W65-655TWR_DRAWSTRING_SHORTS-BLACK_1.jpg?v=1775233193&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Womens Wool Ripstop Drawstring Pants",
+     "pct": 50,
+     "price": 425.0,
+     "compare": 850.0,
+     "url": "https://fearofgod.com/products/drawstring-pants-fg9w65-653twr-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG9W65-653TWR_DRAWSTRING_PANTS-BLACK_1.jpg?v=1775502249&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Womens Easy Care Wool Drawstring Pants",
+     "pct": 50,
+     "price": 395.0,
+     "compare": 790.0,
+     "url": "https://fearofgod.com/products/drawstring-pants-fg9w65-653ecw-oxblood",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0043_9CS26_WL17_1902_7e258b66-e94e-44b0-ba84-44585a72e0dd.jpg?v=1775227705&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
      "title": "Campus 90s Tee",
@@ -5194,6 +5944,76 @@
      "url": "https://fearofgod.com/products/essentials-magic-sports-fit-hoodie-192nb256419f-vintage-black-blue",
      "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/ctdqO7Sg.jpg?v=1758815068&width=400",
      "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Womens Fever Classic Tee",
+     "pct": 40,
+     "price": 42.0,
+     "compare": 70.0,
+     "url": "https://fearofgod.com/products/essentials-nbafever-womens-classic-fit-tee-125nb255004fw-concrete-heather",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/6BLkGaKA.jpg?v=1758659388&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Womens Sparks Classic Tee",
+     "pct": 40,
+     "price": 42.0,
+     "compare": 70.0,
+     "url": "https://fearofgod.com/products/essentials-wnba-sparks-womens-classic-fit-tee-125nb255003fw-heather-stone",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/vXf_hFvA.jpg?v=1758659283&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Womens Liberty Classic Tee",
+     "pct": 40,
+     "price": 42.0,
+     "compare": 70.0,
+     "url": "https://fearofgod.com/products/essentials-wnba-liberty-womens-classic-fit-tee-125nb255002fw-heather-stone",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/YS45XCUQ.jpg?v=1758659249&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Womens WNBA Classic Tee",
+     "pct": 40,
+     "price": 42.0,
+     "compare": 70.0,
+     "url": "https://fearofgod.com/products/essentials-nba-wnba-womens-classic-fit-tee-125nb255001fw-vintage-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/R5tvWiw.jpg?v=1758659212&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Womens WNBA Classic Crewneck",
+     "pct": 40,
+     "price": 81.0,
+     "compare": 135.0,
+     "url": "https://fearofgod.com/products/wnba-womens-classic-fit-crew-neck-192nb255101fw-vintage-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/4QPXtEuw.jpg?v=1758660609&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Womens Storm Pant",
+     "pct": 40,
+     "price": 108.0,
+     "compare": 180.0,
+     "url": "https://fearofgod.com/products/essentials-womens-storm-pant-rw00378-vintage-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00378_WOMENS_STORM_PANT-VINTAGE_BLACK_1_0762da81-c605-4e63-80da-a180fb5134df.jpg?v=1781108857&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Womens Soft Knit Classic Tank",
+     "pct": 40,
+     "price": 66.0,
+     "compare": 110.0,
+     "url": "https://fearofgod.com/products/essentials-womenos-classic-tank-rw00374-iron-grey",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00374_WOMENSCLASSICTANK_IRONGREY_1.jpg?v=1781120060&width=400",
+     "g": "W",
      "c": "Tops"
     }
    ]
@@ -5971,6 +6791,26 @@
      "c": "Tops"
     },
     {
+     "title": "Cropped Striped Rugby Pink Stripe",
+     "pct": 60,
+     "price": 63.2,
+     "compare": 158.0,
+     "url": "https://www.rowingblazers.com/products/womens-cropped-striped-rugby-pink-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/1770/6343/files/CroppedStripedRugbyPink.png?v=1792373025&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Women's Striped Polo Maxi Dress Green White Rugby Stripes",
+     "pct": 60,
+     "price": 91.2,
+     "compare": 228.0,
+     "url": "https://www.rowingblazers.com/products/womens-striped-polo-maxi-dress-green-white-rugby-stripes",
+     "img": "https://cdn.shopify.com/s/files/1/1770/6343/files/14_WSP26D12S08GWS_3140.jpg?v=1770386827&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
      "title": "Women's Cotton Poplin Plaid Asymmetrical Button Down Pink Plaid",
      "pct": 40,
      "price": 94.8,
@@ -6219,6 +7059,46 @@
      "img": "https://cdn.shopify.com/s/files/1/1770/6343/files/Men_sGothicRBBaseballCapBlue.png?v=1792433874&width=400",
      "g": "M",
      "c": "Accessories"
+    },
+    {
+     "title": "Women's Linen Tencel Crossed Halter Top With Ribbon White",
+     "pct": 40,
+     "price": 94.8,
+     "compare": 158.0,
+     "url": "https://www.rowingblazers.com/products/womens-linen-tencel-crossed-halter-top-with-ribbon-white",
+     "img": "https://cdn.shopify.com/s/files/1/1770/6343/files/WSU26T15W05WHT_459.jpg?v=1778197552&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Women's Linen Tencel Bomber Jacket With Ribbon White",
+     "pct": 40,
+     "price": 148.8,
+     "compare": 248.0,
+     "url": "https://www.rowingblazers.com/products/womens-linen-tencel-bomber-jacket-with-ribbon-white",
+     "img": "https://cdn.shopify.com/s/files/1/1770/6343/files/WSU26J03W05WHT_405.jpg?v=1778197813&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Women's Cotton Shirred Top White",
+     "pct": 40,
+     "price": 76.8,
+     "compare": 128.0,
+     "url": "https://www.rowingblazers.com/products/womens-cotton-shirred-top-white",
+     "img": "https://cdn.shopify.com/s/files/1/1770/6343/files/WSU26T02W01WHT_304.jpg?v=1778200189&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Women's Cotton Shirred Skirt White",
+     "pct": 40,
+     "price": 64.8,
+     "compare": 108.0,
+     "url": "https://www.rowingblazers.com/products/womens-cotton-shirred-skirt-white",
+     "img": "https://cdn.shopify.com/s/files/1/1770/6343/files/WSU26K02W01WHT_313.jpg?v=1778197849&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
      "title": "Sheep Cotton Scarf Blue",
@@ -6811,7 +7691,7 @@
      "compare": 108.0,
      "url": "https://www.outdoorvoices.com/products/w-court-dress-black",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W401725-TXC-BLK_Court_Dress_Black_049_555b15fa-c29d-47b9-8961-540c90532766.jpg?v=1762269288&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Dresses"
     },
     {
@@ -6821,7 +7701,7 @@
      "compare": 108.0,
      "url": "https://www.outdoorvoices.com/products/m-jog-pant-reservoir",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/M702412-WTS-RSR_Jog_Pant_Reservoir_CH_2193_1_cd25a2e9-7b5b-4aeb-a604-2c6880e7bc21.jpg?v=1762269311&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -6831,7 +7711,7 @@
      "compare": 108.0,
      "url": "https://www.outdoorvoices.com/products/m-jog-pant-dark-olive",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/M702412-WTS-DKO_Jog_Pant_Dark_Olive_CH_1774_1_adfde6e5-df7f-4eec-a5a9-f6baad5d9880.jpg?v=1762269309&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -6841,7 +7721,7 @@
      "compare": 98.0,
      "url": "https://www.outdoorvoices.com/products/w-zephyr-longer-inseam-laurel-wreath",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W702097-REC-LWR_Zephyr_Longer_Inseam_RESHOOT_Laurel_Wreath_095_14d1ec76-1547-46cc-b021-9365090dd473.jpg?v=1762269570&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -6861,7 +7741,7 @@
      "compare": 98.0,
      "url": "https://www.outdoorvoices.com/products/w-frostknit-7-8-legging-ov-blue",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W101670-PLM-ROY_FrostKnit_7_8_Legging_OV_Blue_031_x1QeLSn_dda4d7f8-5448-4ce7-ae0f-3befd9d538a1.jpg?v=1742251752&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -6871,7 +7751,7 @@
      "compare": 98.0,
      "url": "https://www.outdoorvoices.com/products/w-superformtm-rib-kick-flare-java",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W702014-SFR-JAV_SuperForm_Rib_Kick_Flare_Java_038_EXP240810_d3ff1420-ba4a-4631-86e3-43eb560209f2.jpg?v=1762269542&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -6891,7 +7771,7 @@
      "compare": 128.0,
      "url": "https://www.outdoorvoices.com/products/m-primofleece-full-zip-2-pickle-olive-branch",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/Light_Green_1_668e6f3a-0e4e-4bcd-b650-52bd42015ddd.jpg?v=1759272147&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -6921,7 +7801,7 @@
      "compare": 78.0,
      "url": "https://www.outdoorvoices.com/products/w-cloudknit-wide-pant-oatmeal",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W702062-HLM-OAT_CloudKnit_Wide_Leg_Pant_Oatmeal_020_EXP241109_55bb990c-6131-4bfe-aaa1-1dcd1ae2f08f.jpg?v=1762269593&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -6931,7 +7811,7 @@
      "compare": 78.0,
      "url": "https://www.outdoorvoices.com/products/w-seamlesssmooth-78-legging-black-evergreen",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W102035-SLS-BVG_SeamlessSmooth_7_8_Legging_Black_Evergreen_242_1_494f799f-cedc-4c3d-9534-38d79cc54d90.jpg?v=1762269321&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -6971,7 +7851,7 @@
      "compare": 58.0,
      "url": "https://www.outdoorvoices.com/products/w-zephyr-3-skort-mojave-haze",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W702386-REC-MJH_Zephyr_3_Skort_Mojave_Haze_CH_0866_13df9feb-21c1-4b55-a470-e6389baea303.jpg?v=1759271744&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -6981,7 +7861,7 @@
      "compare": 58.0,
      "url": "https://www.outdoorvoices.com/products/w-superform-crop-top-laurel-wreath",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W301761-BIT-LWR_SuperFormCropTop_LaurelWreath_000.jpg?v=1757812683&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Tops"
     },
     {
@@ -6991,7 +7871,7 @@
      "compare": 68.0,
      "url": "https://www.outdoorvoices.com/products/w-solarcool-3-short-unlined-stream",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/ODV00021-Cropped.jpg?v=1762269457&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -7011,7 +7891,7 @@
      "compare": 58.0,
      "url": "https://www.outdoorvoices.com/products/w-superform-crop-top-hot-coral",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W301761-BIT-HTC_SuperFormCropTop_HotCoral_000.jpg?v=1757812689&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Tops"
     },
     {
@@ -7021,7 +7901,7 @@
      "compare": 78.0,
      "url": "https://www.outdoorvoices.com/products/w-solarcool-camp-collar-stream",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/ODV00038.jpg?v=1762269400&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -7031,8 +7911,78 @@
      "compare": 68.0,
      "url": "https://www.outdoorvoices.com/products/w-superform-rib-longsleeve-black",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W301662-SFR-BLK_SuperFormRibLongsleeve_Black_000.jpg?v=1757814721&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Tops"
+    },
+    {
+     "title": "SolarCool 6\" Beach Boardshort",
+     "pct": 70,
+     "price": 25.97,
+     "compare": 88.0,
+     "url": "https://www.outdoorvoices.com/products/m-solarcool-6-boardshort-apricot-floral",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/052523_OV_Summer23_Shot_17_003177-MM_9bb6ef32-a341-43c0-b785-e6657c1d5937.jpg?v=1759271974&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "SolarCool 6\" Beach Boardshort",
+     "pct": 70,
+     "price": 25.97,
+     "compare": 88.0,
+     "url": "https://www.outdoorvoices.com/products/m-solarcool-6-boardshort-navy-clover",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/M702270-UPF-NCL_SolarCool_6in_Boardshort_Navy_Clover_006_EXP240420_4892b317-6715-4ed5-a8db-2f58d3ce0b84.jpg?v=1762269452&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "RecTrek Zip-Off Pant",
+     "pct": 70,
+     "price": 41.97,
+     "compare": 138.0,
+     "url": "https://www.outdoorvoices.com/products/m-rectrek-zip-off-pant-olive-branch-khaki-enoki",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/M701610-DCW-OKE_RecTrek_Zip-Off_Pant_Olive_Branch-Khaki-Enoki_034_EXP240907_SZiBwVi_84186971-fe13-48e6-9418-0fcb91645e3d.jpg?v=1762269407&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "RecFleece Relaxed Full Zip",
+     "pct": 70,
+     "price": 37.97,
+     "compare": 128.0,
+     "url": "https://www.outdoorvoices.com/products/recfleece-relaxed-full-zip-balsam",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/recfleece-relaxed-full-zip-outdoor-voices-green-rectrek_3.jpg?v=1776619408&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "RecTrek Pant",
+     "pct": 69,
+     "price": 29.95,
+     "compare": 98.0,
+     "url": "https://www.outdoorvoices.com/products/m-rectrek-pant-space",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/M701345-DCW-SCE_RecTrek_Pant_Space_RESHOOT_004_EXP241109_6ecaef53-e8b9-4de1-b2e3-62500da0dc1c.jpg?v=1759272317&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Windbreaker Jacket",
+     "pct": 69,
+     "price": 29.95,
+     "compare": 98.0,
+     "url": "https://www.outdoorvoices.com/products/m-windbreaker-jacket-3-tea-tree-elmwood-seaside",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/M502266-RSN-TWS_Windbreaker_Jacket_Tea_Tree-Elmwood-Seaside_015_EXP240907_284565a8-8a50-4fd4-8479-bd4e08d5ed0c.jpg?v=1759271849&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "SolarCool Camp Collar",
+     "pct": 69,
+     "price": 23.97,
+     "compare": 78.0,
+     "url": "https://www.outdoorvoices.com/products/m-solarcool-camp-collar-rainstorm-blur",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/ODV00338.jpg?v=1762269508&width=400",
+     "g": "M",
+     "c": "Bottoms"
     },
     {
      "title": "CloudKnit Wide Leg Pant",
@@ -7041,7 +7991,7 @@
      "compare": 78.0,
      "url": "https://www.outdoorvoices.com/products/w-cloudknit-wide-pant-mocha",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W702062-HLM-MOC_CloudKnit_Wide_Pant_Mocha_0352_47428107-5ece-4d30-8aea-415c6dd85cfb.jpg?v=1759272261&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -7051,7 +8001,7 @@
      "compare": 88.0,
      "url": "https://www.outdoorvoices.com/products/w-nimbus-relaxed-sweatpant-faded-sky",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W702344-TDF-FDS_Nimbus_Relaxed_Pant-Faded_Sky_Shot_12_OV_CH_0864_EXP250119_0e03292b-7b62-489d-879b-53b3c98bfa4c.jpg?v=1762269333&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -7081,7 +8031,7 @@
      "compare": 58.0,
      "url": "https://www.outdoorvoices.com/products/w-orbit-bra-guava",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/Orbit_Bra_Guava_000.jpg?v=1757813061&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Tops"
     },
     {
@@ -7091,7 +8041,7 @@
      "compare": 58.0,
      "url": "https://www.outdoorvoices.com/products/w-orbit-bra-sand",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/Orbit_Bra_Sand_000.jpg?v=1757813063&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Tops"
     },
     {
@@ -7151,7 +8101,7 @@
      "compare": 48.0,
      "url": "https://www.outdoorvoices.com/products/m-thinkfast-vent-tank-navy",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/240815_OV_0037.jpg?v=1757813754&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -7161,7 +8111,7 @@
      "compare": 48.0,
      "url": "https://www.outdoorvoices.com/products/m-thinkfast-vent-tank-black",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/240815_OV_0041_45267485-90f9-470b-ac11-843b45bd0946.jpg?v=1757813762&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -7211,7 +8161,7 @@
      "compare": 148.0,
      "url": "https://www.outdoorvoices.com/products/w-joggy-dress-canopy",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W400920-LSW-CPN_JoggyDress_Canopy_000.jpg?v=1778278248&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Dresses"
     },
     {
@@ -7221,7 +8171,7 @@
      "compare": 148.0,
      "url": "https://www.outdoorvoices.com/products/w-joggy-dress-floral-aura",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W400920-LSW-FAU_JoggyDress_FloraAura_000.jpg?v=1778277804&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Dresses"
     },
     {
@@ -7231,7 +8181,7 @@
      "compare": 68.0,
      "url": "https://www.outdoorvoices.com/products/w-lightspeed-3-short-laurel-wreath",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/LightSpeed_3_Short_Laurel_Wreath_021.jpg?v=1757814639&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -7285,6 +8235,56 @@
      "c": "Tops"
     },
     {
+     "title": "CloudKnit Longsleeve",
+     "pct": 41,
+     "price": 39.99,
+     "compare": 68.0,
+     "url": "https://www.outdoorvoices.com/products/m-cloudknit-longsleeve-charcoal",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/cloudknit-longsleeve-outdoor-voices-black-soft-performance-fabric.jpg?v=1776647698&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "GridTek Breezy Shortsleeve",
+     "pct": 40,
+     "price": 28.97,
+     "compare": 48.0,
+     "url": "https://www.outdoorvoices.com/products/m-gridtek-breezy-shortsleeve-reservoir",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/Look_03_0781_d0a27ca6-b9c6-48ae-b359-1ee41b216ae0.jpg?v=1762269538&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "RecTrek Zip-Off Pant",
+     "pct": 40,
+     "price": 82.99,
+     "compare": 138.0,
+     "url": "https://www.outdoorvoices.com/products/m-rectrek-zip-off-pant-black",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/M701610-DCW-BLK_RecTrek_Zip-Off_Pant_Black_018_EXP240907_b96edf7a-20a1-4cf7-907f-abce814bfb16.jpg?v=1762269404&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "RecTrek 5\" Short",
+     "pct": 40,
+     "price": 34.97,
+     "compare": 58.0,
+     "url": "https://www.outdoorvoices.com/products/m-rectrek-5-short-bone",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/M702553-DCW-BNE_RecTrek5inShort_Bone_005.jpg?v=1759435025&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "RecTrek 5\" Short",
+     "pct": 40,
+     "price": 34.97,
+     "compare": 58.0,
+     "url": "https://www.outdoorvoices.com/products/m-rectrek-5-short-black",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/M702553-DCW-BLK_RecTrek5inShort_Black_000.jpg?v=1759258607&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
      "title": "Echo 3.5\" Short",
      "pct": 29,
      "price": 33.99,
@@ -7321,7 +8321,7 @@
      "compare": 48.0,
      "url": "https://www.outdoorvoices.com/products/m-cloudknit-tank-herbaceous",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/ODV03106-Cropped_160ac734-62cb-4462-9169-e34d58eb77cc.jpg?v=1762269548&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -7331,7 +8331,7 @@
      "compare": 78.0,
      "url": "https://www.outdoorvoices.com/products/w-cloudknit-high-rise-wide-leg-pant-charcoal",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/cloudknit-wide-leg-pant-outdoor-voices-black-performance-fabric.jpg?v=1776645949&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -7341,7 +8341,7 @@
      "compare": 48.0,
      "url": "https://www.outdoorvoices.com/products/w-thinkfast-mesh-cropped-muscle-tank-snapdragon",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/NEW_ThinkFast_Mesh_Cropped_Muscle_Tank_Snapdragon_0775_e9kNBfk_9ae1ede2-9fdd-48a0-b6fa-ed0e4fe84730.jpg?v=1757813949&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Tops"
     },
     {
@@ -7351,7 +8351,7 @@
      "compare": 48.0,
      "url": "https://www.outdoorvoices.com/products/w-lightspeed-minimal-3-skort-lava",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/NEW_LightSpeed_Minimal_3__Skort_Lava_1101_ecbf6c6d-6ef4-4985-9d50-7d6cf00aba4a.jpg?v=1762269503&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -7361,7 +8361,7 @@
      "compare": 48.0,
      "url": "https://www.outdoorvoices.com/products/w-lightspeed-minimal-3-skort-dark-olive",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/LIGHTSPEED-MINIMAL-3IN-SKORT-DARK-OLIVEF2_2_16f0d473-60e5-488a-bce3-23595ebcfbed.jpg?v=1762269501&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -7371,7 +8371,7 @@
      "compare": 48.0,
      "url": "https://www.outdoorvoices.com/products/w-zephyr-3-short-lava",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/NEW_Zephyr_3__Short_Lava_0587_f0e933b7-ee2a-4a67-b9cd-3fc59fe75079.jpg?v=1762269321&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -7381,7 +8381,7 @@
      "compare": 48.0,
      "url": "https://www.outdoorvoices.com/products/w-cloudknit-35-lounge-short-lemon-water",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/3_f73331d6-2482-4c64-a0f5-27dd5ef7b54e.jpg?v=1757814138&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -7391,7 +8391,7 @@
      "compare": 38.0,
      "url": "https://www.outdoorvoices.com/products/w-thinkfast-jersey-baby-tee-black",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/ThinkFast_Jersey_Baby_Tee_Black_000.jpg?v=1757814897&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -7401,7 +8401,7 @@
      "compare": 38.0,
      "url": "https://www.outdoorvoices.com/products/w-thinkfast-jersey-baby-tee-brilliant-white",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/ThinkFast_Jersey_Baby_Tee_BrilliantWhite_017.jpg?v=1757814933&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -7411,7 +8411,7 @@
      "compare": 48.0,
      "url": "https://www.outdoorvoices.com/products/w-solar-bra-yucca",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/Solar_Bra_Yucca_000.jpg?v=1757813025&width=400",
-     "g": "U",
+     "g": "W",
      "c": "Tops"
     },
     {
@@ -7533,6 +8533,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/bra-outdoor-voices-brown-plunging-neck-intersecting-straps-bubble-wrap.jpg?v=1776642599&width=400",
      "g": "W",
      "c": "Tops"
+    },
+    {
+     "title": "High Stride 5\" Short with Pockets",
+     "pct": 29,
+     "price": 54.99,
+     "compare": 78.0,
+     "url": "https://www.outdoorvoices.com/products/m-high-stride-5in-short-2-milk-stone",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/high-stride-shorts-outdoor-voices-lightweight-pockets-cloudknit.jpg?v=1776648115&width=400",
+     "g": "M",
+     "c": "Bottoms"
     }
    ]
   },
@@ -7845,7 +8855,7 @@
      "compare": 250.0,
      "url": "https://wearebraindead.com/products/coach-x-brain-dead-striped-camp-shirt-blue-stripe",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_Coach_Striped_Camp_Shirt_Blue_Stripe_Front_optimized.jpg?v=1779207717&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -7865,7 +8875,7 @@
      "compare": 245.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-cannibal-corpse-work-shirt-black",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_Cannibal_Corpse_LS_Halfzip_Black_Back_optimized.jpg?v=1767728818&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -7875,7 +8885,7 @@
      "compare": 350.0,
      "url": "https://wearebraindead.com/products/brooks-brothers-california-pleated-trouser-brown",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brooks_Brothers_California_Pleated-Trouser_-_Brown_Multi_01-optimized.jpg?v=1772059425&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -7885,7 +8895,7 @@
      "compare": 275.0,
      "url": "https://wearebraindead.com/products/logohead-alpaca-crewneck-sweater-charcoal",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/BDP26O12004979BK03_1.jpg?v=1773266706&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -7895,7 +8905,7 @@
      "compare": 95.0,
      "url": "https://wearebraindead.com/products/boxy-thermal-mock-neck-t-shirt-blue",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Boxy_Thermal_Neck_Tshirt_Blue_Front_optimized.jpg?v=1772037210&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -7905,7 +8915,7 @@
      "compare": 95.0,
      "url": "https://wearebraindead.com/products/folk-technology-mesh-t-shirt-cement",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/BrainDead_Folk_Technology_Mesh_Tshirt_Cement_Front-optimized.jpg?v=1759168337&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -7915,7 +8925,7 @@
      "compare": 180.0,
      "url": "https://wearebraindead.com/products/brain-dead-equipment-tempo-zip-pullover-slate-blue",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/BrainDead_Nylon_Equpment_Jacket_Slate_Blue_Front-optimized.jpg?v=1760396356&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -7925,7 +8935,7 @@
      "compare": 125.0,
      "url": "https://wearebraindead.com/products/nylon-ripstop-equipment-short-green",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/BrainDead_Nylon_Ripstop_Equipment_Short_Green_Front-optimized.jpg?v=1759168387&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -7935,7 +8945,7 @@
      "compare": 110.0,
      "url": "https://wearebraindead.com/products/brain-dead-equipment-dyed-hemp-t-shirt-natural",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Equipment_Dyed_Hemp_Tshirt_Natural_Front_optimized.jpg?v=1760724007&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -7945,7 +8955,7 @@
      "compare": 125.0,
      "url": "https://wearebraindead.com/products/nylon-equipment-hitting-shirt-slate-blue",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/BrainDead_Nylon_Equpment_Shirt_Slate_Blue_Front-optimized.jpg?v=1760716119&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -7955,7 +8965,7 @@
      "compare": 190.0,
      "url": "https://wearebraindead.com/products/waffle-button-front-shirt-washed-brown",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/BD_Waffle_Button_Up_Washed_Clay_Front_optimized.jpg?v=1767807871&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -7965,7 +8975,7 @@
      "compare": 110.0,
      "url": "https://wearebraindead.com/products/football-t-shirt-wine",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Football_Tshirt_Wine_Front_optimized.jpg?v=1767808124&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -7975,7 +8985,7 @@
      "compare": 160.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-adidas-barricade-13-magenta",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/BrainDead_Addidas_Barricades_Magenta_Side_optimized.jpg?v=1759168432&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -7985,7 +8995,7 @@
      "compare": 160.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-adidas-barricade-13-silver",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/BrainDead_Addidas_Barricades_Silver_Side_optimized.jpg?v=1759168443&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -7995,7 +9005,7 @@
      "compare": 165.0,
      "url": "https://wearebraindead.com/products/oakley-factory-team-x-brain-dead-suede-flesh-sandal-whey-multi",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Oakley_Factory_Team_Brain_Dead_Suede_Flesh_Sandal_Whey_Multi_Side_optimized.jpg?v=1712613497&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -8005,7 +9015,7 @@
      "compare": 375.0,
      "url": "https://wearebraindead.com/products/brooks-brothers-california-patchwork-oxford-button-up-shirt-green",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/BROOKS_BROTHERS_CALIFORNIA_PATCHWORK_OXFORD_BUTTON_UP_SHIRT_GREEN_FRONT_optimized.jpg?v=1741303070&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8015,7 +9025,7 @@
      "compare": 175.0,
      "url": "https://wearebraindead.com/products/oakley-factory-team-hairy-suede-flesh-ganache-burgundy",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Oakley_Flesh_Ganache_Burgundy_Side_optimized.jpg?v=1747089917&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -8025,7 +9035,7 @@
      "compare": 165.0,
      "url": "https://wearebraindead.com/products/oakley-factory-team-flesh-sandal-stone-olive",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Oakley_Sandal_Stone_Olive_Side_optimized.jpg?v=1745602422&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -8035,7 +9045,7 @@
      "compare": 180.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-adidas-climacool-2-black",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Braindead_Adidas_Climacool_2_Silver_Green_Side_optimized.jpg?v=1765230657&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -8045,7 +9055,7 @@
      "compare": 315.0,
      "url": "https://wearebraindead.com/products/cropped-chore-jacket-green",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Cropped_Chore_Jacket_Green_Front_optimized.jpg?v=1756939261&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -8055,7 +9065,7 @@
      "compare": 314.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-oakley-plantaris-sunglass-sepia",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_Oakley_Plantaris_Sunglass_-_Sepia_01-optimized.jpg?v=1762474570&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8065,7 +9075,7 @@
      "compare": 425.0,
      "url": "https://wearebraindead.com/products/brooks-brothers-california-chino-blazer-black",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brooks_Brothers_California_Chino_Blazer_Black_Front_optimized.jpg?v=1741301907&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -8075,7 +9085,7 @@
      "compare": 195.0,
      "url": "https://wearebraindead.com/products/oakley-factory-team-hairy-suede-edge-boot-stone-slate",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Oakley_Edge_Boot_Stone_Slate_Side_optimized.jpg?v=1745602450&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -8085,7 +9095,97 @@
      "compare": 275.0,
      "url": "https://wearebraindead.com/products/brooks-brothers-california-puckered-short-sleeve-pullover-shirt-light-blue",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/IMG-3644.jpg?v=1756515668&width=400",
-     "g": "U",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Brain Dead x Coach Pointelle Mockneck Top - Brown",
+     "pct": 50,
+     "price": 47.5,
+     "compare": 95.0,
+     "url": "https://wearebraindead.com/products/coach-x-brain-dead-pointelle-mockneck-top-brown",
+     "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_Coach_Pointelle_Mockneck_Top_Brown_Front_optimized.jpg?v=1779985387&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Brain Dead x Coach Crying Darby Dino Short Sleeve Button Up Shirt - Light Blue",
+     "pct": 50,
+     "price": 97.5,
+     "compare": 195.0,
+     "url": "https://wearebraindead.com/products/coach-x-brain-dead-crying-dinosaur-short-sleeve-button-up-shirt-light-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_Coach_Crying_Dinosaur_Short_Sleeve_Button_Up_Shirt_Light_Blue_Front_optimized.jpg?v=1779209300&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Ribbed Henley - Natural",
+     "pct": 50,
+     "price": 47.5,
+     "compare": 95.0,
+     "url": "https://wearebraindead.com/products/ribbed-henley-natural",
+     "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Ribbed_Henley_Natural_Front_optimized.jpg?v=1773339334&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Brain Dead x Coach Embroidered Slip Skirt - Light Pink",
+     "pct": 50,
+     "price": 125.0,
+     "compare": 250.0,
+     "url": "https://wearebraindead.com/products/coach-x-brain-dead-embroidered-slip-skirt-light-pink",
+     "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_Coach_Embroidered_Slip_Skirt_Light_Pink_Front_optimized.jpg?v=1779921152&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Brain Dead x Coach Mini Plaid Pleated Skirt - Dark Brown",
+     "pct": 50,
+     "price": 87.5,
+     "compare": 175.0,
+     "url": "https://wearebraindead.com/products/coach-x-brain-dead-mini-plaid-pleated-skirt-dark-brown",
+     "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_Coach_Mini_Plaid_Pleated_Skirt_Dark_Brown_Front_optimized.jpg?v=1779985167&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Brain Dead x Coach Intarsia Kachi Mouse Knit Cardigan - Pink",
+     "pct": 50,
+     "price": 147.5,
+     "compare": 295.0,
+     "url": "https://wearebraindead.com/products/coach-x-brain-dead-intarsia-character-knit-cardigan-pink",
+     "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_Coach_Intarsia_Kachi_Mouse_Knit_Cardigan_Pink_Front_optimized.jpg?v=1779209255&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Brain Dead x Coach Cropped Star Windbreaker - Light Green",
+     "pct": 50,
+     "price": 125.0,
+     "compare": 250.0,
+     "url": "https://wearebraindead.com/products/coach-x-brain-dead-cropped-star-windbreaker-light-green",
+     "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_Coach_Cropped_Star_Windbreaker_Light_Green_Front_optimized.jpg?v=1779209220&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Brain Dead x Coach Pointelle Graphic Tank Top - Pink",
+     "pct": 50,
+     "price": 42.5,
+     "compare": 85.0,
+     "url": "https://wearebraindead.com/products/coach-x-brain-dead-pointelle-graphic-tank-top-pink",
+     "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_Coach_Pointelle_Graphic_Tank_Top_Pink_Front_optimized.jpg?v=1779985320&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Brain Dead x Coach Long Sleeve Graphic Pointelle Top - Cream",
+     "pct": 50,
+     "price": 62.5,
+     "compare": 125.0,
+     "url": "https://wearebraindead.com/products/coach-x-brain-dead-long-sleeve-graphic-pointelle-top-cream",
+     "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_Coach_Long_Sleeve_Graphic_Pointelle_Top_Cream_Front_optimized.jpg?v=1779996518&width=400",
+     "g": "W",
      "c": "Tops"
     },
     {
@@ -8095,7 +9195,7 @@
      "compare": 54.0,
      "url": "https://wearebraindead.com/products/andersson-bell-x-brain-dead-mosquito-t-shirt-amber",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Andersson_Bell_x_Brain_Dead_Mosquito_Tshirt_Amber_Front_optimized.jpg?v=1774285227&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8105,7 +9205,7 @@
      "compare": 600.0,
      "url": "https://wearebraindead.com/products/andersson-bell-x-brain-dead-tie-dyed-jacket-multi",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Andersson_Bell_x_Brain_Dead_Tie_Dyed_Hooded_Jumper_Brown_Front_optimized.jpg?v=1774285162&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -8115,7 +9215,7 @@
      "compare": 54.0,
      "url": "https://wearebraindead.com/products/andersson-bell-x-brain-dead-cow-t-shirt-black",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Andersson_Bell_x_Brain_Dead_Cow_Tshirt_Front_optimized.jpg?v=1774285220&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8135,7 +9235,7 @@
      "compare": 225.0,
      "url": "https://wearebraindead.com/products/andersson-bell-x-brain-dead-fringe-pants-multi",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Andersson_Bell_x_Brain_Dead_Fringe_Pants_Brown_Front_optimized.jpg?v=1774285152&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -8145,7 +9245,7 @@
      "compare": 300.0,
      "url": "https://wearebraindead.com/products/andersson-bell-x-brain-dead-tie-dyed-shirt-multi",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Andersson_Bell_x_Brain_Dead_Tie_Dyed_Shirt_Brown_Front_optimized.jpg?v=1774285157&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8155,7 +9255,7 @@
      "compare": 250.0,
      "url": "https://wearebraindead.com/products/andersson-bell-x-brain-dead-keychain-wallet-camel",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Andersson_Bell_x_Brain_Dead_Wallet_Brown_Front_optimized.jpg?v=1774284939&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8165,7 +9265,7 @@
      "compare": 350.0,
      "url": "https://wearebraindead.com/products/andersson-bell-x-brain-dead-denim-traingolo-vest-backpack-multi",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Andersson_Bell_x_Brain_Dead_Tie_Dyed_Vest_Brown_Front_optimized.jpg?v=1774285033&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -8175,7 +9275,7 @@
      "compare": 375.0,
      "url": "https://wearebraindead.com/products/andersson-bell-x-brain-dead-mary-jane-cow",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Andersson_Bell_x_Brain_Dead_Shoe_Cow_Brown_Side_optimized.jpg?v=1774284962&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -8185,7 +9285,7 @@
      "compare": 200.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-disney-x-adidas-predator-black-white",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Adidas_Brain_Dead_x_Disney_Predator_Black_White_Side_optimized.jpg?v=1781542132&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -8195,7 +9295,7 @@
      "compare": 200.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-disney-x-adidas-predator-triple-black",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Adidas_Brain_Dead_Predator_Black_Black_Side_optimized.jpg?v=1781542138&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -8205,7 +9305,7 @@
      "compare": 90.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-a-p-c-striped-cotton-beanie-navy",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_APC_Striped_Beanie_Navy_Front_optimized.jpg?v=1776898548&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8215,7 +9315,7 @@
      "compare": 75.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-a-p-c-denim-5-panel-hat-indigo",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_APC_Denim_5_Panel_Hat_Indigo_Front_optimized.jpg?v=1776898531&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8225,7 +9325,7 @@
      "compare": 75.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-a-p-c-denim-6-panel-hat-indigo",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_APC_Denim_6_Panel_Hat_Indigo_Front_optimized.jpg?v=1776898539&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8235,7 +9335,7 @@
      "compare": 65.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-a-p-c-bucket-brim-hat-navy",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_APC_Bucket_Brim_Hat_Navy_Front_optimized.jpg?v=1776898443&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8245,7 +9345,7 @@
      "compare": 35.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-a-p-c-striped-socks-navy",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_APC_Striped_Sock_Navy_Back_optimized.jpg?v=1776898468&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8255,7 +9355,7 @@
      "compare": 190.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-a-p-c-printed-selvedge-denim-tote-bag-indigo",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/APC_x_Brain_Dead_Tote_Indigo_Front_optimized.jpg?v=1776898461&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bags"
     },
     {
@@ -8265,7 +9365,7 @@
      "compare": 85.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-a-p-c-in-a-daze-t-shirt-navy",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_APC_In_A_Daze_Tshirt_Navy_Front_optimized.jpg?v=1776898657&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8275,7 +9375,7 @@
      "compare": 95.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-a-p-c-homesick-long-sleeve-t-shirt-indigo",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_APC_Homesick_LS_Tshirt_Indigo_Front_optimized.jpg?v=1776898649&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8285,7 +9385,7 @@
      "compare": 85.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-a-p-c-permanent-universe-t-shirt-swamp",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_APC_Permanent_Universe_Tshirt_Swamp_Front_optimized.jpg?v=1776898662&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8295,7 +9395,7 @@
      "compare": 200.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-a-p-c-stomp-hoodie-forest",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_APC_Stomp_Hoodie_Forest_Front_optimized.jpg?v=1776898454&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -8305,7 +9405,7 @@
      "compare": 200.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-a-p-c-technology-works-hoodie-deep-well",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_APC_Technology_Works_Hoodie_Deep_Well_Front_optimized.jpg?v=1776898565&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -8315,7 +9415,7 @@
      "compare": 220.0,
      "url": "https://wearebraindead.com/products/brain-dead-x-a-p-c-striped-pique-polo-navy",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brain_Dead_x_APC_Striped_Pique_Polo_Navy_Front_optimized.jpg?v=1776898559&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     }
    ]
@@ -8337,7 +9437,7 @@
      "compare": 70.0,
      "url": "https://pleasuresnow.com/products/sorrow-heavyweight-white",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/New-Sorrow-White-02.jpg?v=1739404262&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8347,7 +9447,7 @@
      "compare": 70.0,
      "url": "https://pleasuresnow.com/products/pleasures-misled-thermal-long-sleeve-black-sp26-zero26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Misled-Thermal-Longsleeve-01.jpg?v=1770881674&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8357,7 +9457,7 @@
      "compare": 46.0,
      "url": "https://pleasuresnow.com/products/pleasures-indoors-t-shirt-black-su26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/INDOORS-TSHIRT-BLACK-01.jpg?v=1781645535&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8367,7 +9467,7 @@
      "compare": 46.0,
      "url": "https://pleasuresnow.com/products/pleasures-rotation-t-shirt-black-su26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ROTATION-TSHIRT-BLACK-01.jpg?v=1778805377&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8377,7 +9477,7 @@
      "compare": 20.0,
      "url": "https://pleasuresnow.com/products/pleasures-zero-ceramic-tray-black-sp26-zero26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ZERO.TRAY.01.jpg?v=1771003383&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8387,7 +9487,7 @@
      "compare": 75.0,
      "url": "https://pleasuresnow.com/products/pleasures-oral-mesh-shirt-black-su26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ORAL-MESH-SHIRT-BLACK-01.jpg?v=1778795174&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8397,7 +9497,7 @@
      "compare": 90.0,
      "url": "https://pleasuresnow.com/products/pleasures-oftv-jersey-blue-summer26smu-of",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/OFTV.JERSEY.01.jpg?v=1785277727&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8407,7 +9507,7 @@
      "compare": 180.0,
      "url": "https://pleasuresnow.com/products/pleasures-kennedys-layered-hoodie-black-dk26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Kennedys-Layered-Hoodie-Black-01.jpg?v=1787287487&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -8417,7 +9517,7 @@
      "compare": 140.0,
      "url": "https://pleasuresnow.com/products/forever-track-jacket-black",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Forever-Track-Jacket-Black-01.jpg?v=1772586024&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -8427,7 +9527,7 @@
      "compare": 70.0,
      "url": "https://pleasuresnow.com/products/pleasures-crash-heavyweight-shirt-multi-su26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/CRASH-HEAVYWEIGHT-SHIRT-MULTI-01.jpg?v=1781048502&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8437,7 +9537,7 @@
      "compare": 70.0,
      "url": "https://pleasuresnow.com/products/pleasures-cup-heavyweight-shirt-ash-grey-wc26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/CUP-HEAVYWEIGHT-SHIRT-ASH-GREY-01.jpg?v=1781048632&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8447,7 +9547,7 @@
      "compare": 110.0,
      "url": "https://pleasuresnow.com/products/pleasures-anti-pop-button-up-multi-su26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ANTIPOPBUTTON.01.jpg?v=1781646534&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8457,7 +9557,7 @@
      "compare": 90.0,
      "url": "https://pleasuresnow.com/products/pleasures-jamie-hockey-jersey-black-sp26-zero26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Jamie-Hockey-Jersey-01.jpg?v=1770881659&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8467,7 +9567,7 @@
      "compare": 46.0,
      "url": "https://pleasuresnow.com/products/pleasures-degree-t-shirt-white-su26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/DEGREE-TSHIRT-WHITE-01.jpg?v=1781645873&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8477,7 +9577,7 @@
      "compare": 46.0,
      "url": "https://pleasuresnow.com/products/pleasures-lockup-hat-black-summer26smu-of",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/LOCKUP.HAT.01.jpg?v=1785277985&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8487,7 +9587,7 @@
      "compare": 58.0,
      "url": "https://pleasuresnow.com/products/pleasures-neural-mesh-sleeveless-black-su26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/NEURAL-MESH-SLEEVELESS-01_94b8b746-9106-4c18-b19e-537354483f8c.jpg?v=1778862947&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8497,7 +9597,7 @@
      "compare": 114.0,
      "url": "https://pleasuresnow.com/products/pleasures-spine-zip-hoodie-black-su26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/SPINE-ZIP-UP-02.jpg?v=1778807435&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -8507,7 +9607,7 @@
      "compare": 72.0,
      "url": "https://pleasuresnow.com/products/pleasures-creatures-heavyweight-shirt-black-th26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/CREATURES-HEAVYWEIGHT-SHIRT-BLACK-01_8c9177a7-0876-479e-bfc1-b282e4be611c.jpg?v=1780357503&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8517,7 +9617,7 @@
      "compare": 70.0,
      "url": "https://pleasuresnow.com/products/pleasures-sensation-camo-shirt-orange-sp26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Sensation-Camo-Shirt-01.jpg?v=1770882257&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8527,7 +9627,7 @@
      "compare": 70.0,
      "url": "https://pleasuresnow.com/products/pleasures-trophy-raglan-shirt-black-wc26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/TROPHY-RAGLAN-SHIRT-BLACK-01.jpg?v=1781048734&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8537,7 +9637,7 @@
      "compare": 135.0,
      "url": "https://pleasuresnow.com/products/pleasures-liam-mockneck-sage-u26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Icons-Mockneck-Sage-01_c4631c24-f6f9-465f-a4a5-0b59e598e8cc.jpg?v=1788470945&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8547,7 +9647,7 @@
      "compare": 80.0,
      "url": "https://pleasuresnow.com/products/pleasures-flags-jersey-multi-wc26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/FLAGS-JERSEY-01.jpg?v=1781048558&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8557,7 +9657,7 @@
      "compare": 160.0,
      "url": "https://pleasuresnow.com/products/pleasures-mona-single-breasted-coat-beige-sp26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Mona-Single-Breasted-Coat-01.jpg?v=1770882145&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -8567,7 +9667,7 @@
      "compare": 106.0,
      "url": "https://pleasuresnow.com/products/pleasures-indoors-hoodie-blue-su26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/INDOOR.FRONT.01.jpg?v=1782473810&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -8577,7 +9677,7 @@
      "compare": 80.0,
      "url": "https://pleasuresnow.com/products/pleasures-oj-jersey-multi-wc26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/OJ-JERSEY-MULTI-01.jpg?v=1781048599&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8587,7 +9687,7 @@
      "compare": 106.0,
      "url": "https://pleasuresnow.com/products/double-skull-hoodie-black-blackfriday-bf26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/DOUBLESKULL.HOODIE.BLACK.01.jpg?v=1794442591&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -8597,7 +9697,7 @@
      "compare": 46.0,
      "url": "https://pleasuresnow.com/products/onyx-t-shirt-black-black-blackfriday-bf26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ONYX.SHIRT.BLACK.01_87e96835-46ad-420c-a23a-1e8c75e44d80.jpg?v=1794509118&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8607,7 +9707,7 @@
      "compare": 46.0,
      "url": "https://pleasuresnow.com/products/girl-is-a-gun-t-shirt-black-black-blackfriday-bf26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/GIAG.BLACK.01.jpg?v=1794437503&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8617,7 +9717,7 @@
      "compare": 46.0,
      "url": "https://pleasuresnow.com/products/mental-laxative-t-shirt-white-blackfriday-bf26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/LAXATIVESHIRT.WHITE.01.jpg?v=1794436737&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8627,7 +9727,7 @@
      "compare": 120.0,
      "url": "https://pleasuresnow.com/products/pleasures-stars-hoodie-black-famous-cc26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/STARS.HOODIE.BLACK.01.jpg?v=1792538088&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -8637,7 +9737,7 @@
      "compare": 90.0,
      "url": "https://pleasuresnow.com/products/pleasures-freak-sweatpants-black-famous-cc26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/FREAK.SWEATPANTS.01.jpg?v=1792538106&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -8647,7 +9747,7 @@
      "compare": 70.0,
      "url": "https://pleasuresnow.com/products/pleasures-slip-heavyweight-pocket-shirt-white-f26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Slip-Heavyweight-Pocket-Tshirt-White-01.jpg?v=1786685022&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8657,7 +9757,7 @@
      "compare": 50.0,
      "url": "https://pleasuresnow.com/products/pleasures-death-t-shirt-black-oil-wash-famous-cc26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/DEATH.TEE.CHARCOAL.01.jpg?v=1792538059&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8667,7 +9767,7 @@
      "compare": 46.0,
      "url": "https://pleasuresnow.com/products/pleasures-freak-t-shirt-black-famous-cc26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/FREAK.TEE.BLACKGLITTER.01_911a8aed-7737-40d2-9a24-9c5f590ecf3d.jpg?v=1792538041&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8677,7 +9777,7 @@
      "compare": 46.0,
      "url": "https://pleasuresnow.com/products/pleasures-freak-t-shirt-camo-famous-cc26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/FREAK.TEE.CAMO.01.jpg?v=1792538025&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     }
    ]
@@ -8699,7 +9799,7 @@
      "compare": 300.0,
      "url": "https://hellstar.com/products/hssp1sw01-blk-black-marathon-sweatpants",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/Artboard6copy3.jpg?v=1796069183&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -8709,7 +9809,7 @@
      "compare": 250.0,
      "url": "https://hellstar.com/products/hs11sho4-gry-grey-h-star-wing-3-4-short",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/Artboard2copy5_1bba4b15-51c4-4abe-8b56-d6aa231cc76a.jpg?v=1796069425&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -8719,7 +9819,7 @@
      "compare": 250.0,
      "url": "https://hellstar.com/products/hs11sho4-wht-white-h-star-wing-3-4-short",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/Artboard5copy5.jpg?v=1796069458&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -8729,7 +9829,7 @@
      "compare": 300.0,
      "url": "https://hellstar.com/products/77a",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52616_99f3936d-148d-4f01-9878-6a0d89209e63.jpg?v=1796068904&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -8739,7 +9839,7 @@
      "compare": 275.0,
      "url": "https://hellstar.com/products/65a",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52641_c3bb77ab-d5de-44dd-a715-b1fd007d6f47.jpg?v=1796068857&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -8749,7 +9849,7 @@
      "compare": 250.0,
      "url": "https://hellstar.com/products/hsspswe01-blk-black-no-guts-no-glory-sweatpants",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2025.02.26.Hellstar76168.jpg?v=1796069005&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -8759,7 +9859,7 @@
      "compare": 250.0,
      "url": "https://hellstar.com/products/hssp1sw02-blk-black-hs-gothic-sweatpants",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/BLKSWEATSFRT.jpg?v=1796069129&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -8769,7 +9869,7 @@
      "compare": 250.0,
      "url": "https://hellstar.com/products/58a",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52723_02939eb8-b5cc-4fc4-b9bc-d4d6bcf0a935.jpg?v=1796069384&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -8779,7 +9879,7 @@
      "compare": 20.0,
      "url": "https://hellstar.com/products/led-logo-mouthguards",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-657_bed19ea5-47db-4358-9298-895515a8c0f5.png?v=1786573352&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8789,7 +9889,7 @@
      "compare": 20.0,
      "url": "https://hellstar.com/products/hs-mouthguards",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-654.png?v=1786560965&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8799,7 +9899,7 @@
      "compare": 20.0,
      "url": "https://hellstar.com/products/tribal-rev-mouthguards",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-651.png?v=1786560931&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8809,7 +9909,7 @@
      "compare": 100.0,
      "url": "https://hellstar.com/products/hs02bal001-gry-grey-balaclava",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/greyshiesty2.png?v=1770336189&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8819,7 +9919,7 @@
      "compare": 100.0,
      "url": "https://hellstar.com/products/hs02bal001-wht-white-balaclava",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2025.03.24.Hellstar-101.jpg?v=1770336131&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8829,7 +9929,7 @@
      "compare": 200.0,
      "url": "https://hellstar.com/products/71a",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52700_ef888a08-4999-49f3-a24c-d6c447c87590.jpg?v=1796069065&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -8839,7 +9939,7 @@
      "compare": 220.0,
      "url": "https://hellstar.com/products/hssp1ho1-blk-black-no-guts-no-glory-hoodie",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/Artboard1_363b32a3-b07b-470a-b97d-7350fc5eec0e.jpg?v=1756511434&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -8849,7 +9949,7 @@
      "compare": 65.0,
      "url": "https://hellstar.com/products/hsspco04-blk-black-mockneck-compression-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-551.png?v=1786050574&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8859,7 +9959,7 @@
      "compare": 65.0,
      "url": "https://hellstar.com/products/hsspcap01-gry-grey-hs-cursive-skull-cap-grey",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.02.10.Hellstar-147_copy.png?v=1774719744&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8869,7 +9969,7 @@
      "compare": 65.0,
      "url": "https://hellstar.com/products/hsspcap01-wht-white-hs-cursive-skull-cap-white",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.02.10.Hellstar-156_copy.png?v=1774719661&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8879,7 +9979,7 @@
      "compare": 20.0,
      "url": "https://hellstar.com/products/flame-girl-arm-sleeves",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-707.png?v=1785879339&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8889,7 +9989,7 @@
      "compare": 20.0,
      "url": "https://hellstar.com/products/hs-sports-arm-sleeves",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-695.png?v=1785873583&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -8899,7 +9999,7 @@
      "compare": 175.0,
      "url": "https://hellstar.com/products/47a",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/BLUESWEATS2_f834ebae-7738-4bbd-8eb5-b0ecbf0de4db.jpg?v=1796069309&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -8909,7 +10009,7 @@
      "compare": 175.0,
      "url": "https://hellstar.com/products/70a",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52681_ff639f59-7bf7-4168-a29d-538adbf83a72.jpg?v=1796069219&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -8919,7 +10019,7 @@
      "compare": 175.0,
      "url": "https://hellstar.com/products/67a",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52695_c0e184c8-5b67-4b43-bc86-e0f07b8d6fd9.jpg?v=1796068972&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -8929,7 +10029,7 @@
      "compare": 175.0,
      "url": "https://hellstar.com/products/76a",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52685_aeea8af9-3c45-4f31-9e7d-6e99dcb8040c.jpg?v=1796069035&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -8939,7 +10039,7 @@
      "compare": 175.0,
      "url": "https://hellstar.com/products/75a",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/BLUESWEATS1_06833787-c708-4eb4-9c34-efab570f3093.jpg?v=1796069252&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -8949,7 +10049,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/no-guts-no-glory-t-shirt-red",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_1f4d5269-4056-4e2f-a4bd-1c8148d3d684.png?v=1795655016&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8959,7 +10059,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/hellstar-sports-96-t-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_4bfc3aff-07b3-4df7-ac89-4a167569b94f.png?v=1795655033&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8969,7 +10069,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/hellstar-sports-pop-out-t-shirt-black-blue",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_093458b3-cfb2-437b-920c-f8c6ad568900.png?v=1795655034&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8979,7 +10079,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/flame-tribal-motion-t-shirt-blue",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_44fb33dc-13e0-4f7e-bb32-ded0f1a28245.png?v=1795655016&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8989,7 +10089,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/no-guts-no-glory-t-shirt-white",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_8432310d-1594-4904-b902-b34046d22a51.png?v=1795655016&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -8999,7 +10099,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/flame-tribal-motion-t-shirt-black-yellow",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_7ecb8c4d-2294-4f23-b8d5-fe1327c3495c.png?v=1795655033&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9009,7 +10109,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/flame-tribal-motion-t-shirt-black-green",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_2ebffb32-0682-4c4a-8145-5b7ed1bc7701.png?v=1795655034&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9019,7 +10119,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/hellstar-sports-pop-out-t-shirt-black-white",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_2212877e-756e-4632-bda3-d42656146cd5.png?v=1795655034&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9029,7 +10129,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/hellstar-sports-pop-out-t-shirt-black-red",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_d9ce4f30-e029-40b5-930b-be39acdc6c56.png?v=1795655016&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9039,7 +10139,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/hsspte19-blk-black-hellstar-sports-logo-t-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-530.png?v=1784070995&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9049,7 +10149,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/hsspte17-wht-white-hellstar-sports-logo-t-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-527.png?v=1784071029&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9059,7 +10159,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/hsspte20-wht-white-beat-us-t-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/WhiteHellStarBeatUsTee1copy.png?v=1785886015&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9069,7 +10169,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/hsspte17-blk-black-ny-tribal-sports-t-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.05.14.Hellstar-600.png?v=1780599506&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9079,7 +10179,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/hsspte19-wht-white-la-tribal-sports-t-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.05.14.Hellstar-603.png?v=1780599573&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9089,7 +10189,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/hsspte16-wht-white-hellstar-sports-logo-t-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.05.14.Hellstar-615.png?v=1780599398&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9099,7 +10199,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/hsspte10-blk-black-hs-xxl-athletics-t-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.19.Hellstar-127.png?v=1774721657&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9109,7 +10209,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/hsspte1-blk-black-flame-tribal-and-stripes-t-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6210.png?v=1774653691&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9119,7 +10219,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/hsspte4-blk-black-wings-runners-t-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6000.png?v=1774653371&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9129,7 +10229,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/hsspte5-wht-white-flame-tribal-and-stripes-t-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6330.png?v=1774653814&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9139,7 +10239,7 @@
      "compare": 85.0,
      "url": "https://hellstar.com/products/hsspte12-wht-white-hs-marathon-t-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6300.png?v=1774653775&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9149,7 +10249,7 @@
      "compare": 140.0,
      "url": "https://hellstar.com/products/hstar-hoodie",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_2fce0a80-deaf-491b-b8ec-40ddb544ae52.png?v=1795655049&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -9159,7 +10259,7 @@
      "compare": 140.0,
      "url": "https://hellstar.com/products/marathon-hoodie-black-white",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_de428dd0-c322-4079-9222-c7775f0affec.png?v=1795655049&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -9169,7 +10269,7 @@
      "compare": 140.0,
      "url": "https://hellstar.com/products/marathon-hoodie-black-red",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_7880cd49-b9a7-4906-bd91-13f3e1c76b4a.png?v=1795655049&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -9179,7 +10279,7 @@
      "compare": 140.0,
      "url": "https://hellstar.com/products/hsspho2-blk-black-hs-tech-hoodie",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-654.png?v=1774713845&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -9189,7 +10289,7 @@
      "compare": 140.0,
      "url": "https://hellstar.com/products/hssp01ho2-wht-white-hs-marathon-hoodie",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6510.png?v=1774653994&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -9199,7 +10299,7 @@
      "compare": 140.0,
      "url": "https://hellstar.com/products/hssp01ho1-wht-white-p2p-hype-flight-hoodie",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-657.png?v=1774713765&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -9209,7 +10309,7 @@
      "compare": 8.0,
      "url": "https://hellstar.com/products/hs-sport-logo-sweatband-single-width-2-pack",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_8b05f455-7451-42cd-8475-3ff969da6b58.png?v=1795717908&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Other"
     },
     {
@@ -9219,7 +10319,7 @@
      "compare": 120.0,
      "url": "https://hellstar.com/products/hshw26te1-wht-white-halloween-zipper-t-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/1.png?v=1792186571&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9229,7 +10329,7 @@
      "compare": 120.0,
      "url": "https://hellstar.com/products/hshw26te1-blk-black-halloween-26-t-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/4.png?v=1792186504&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9239,7 +10339,7 @@
      "compare": 120.0,
      "url": "https://hellstar.com/products/hssp01sw1-gry-grey-no-guts-no-glory-sweatpant",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-512.png?v=1774652631&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -9249,7 +10349,7 @@
      "compare": 40.0,
      "url": "https://hellstar.com/products/hsspco01-gry-grey-mockneck-compression-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.02.10.Hellstar-109copy.png?v=1774721883&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9259,7 +10359,7 @@
      "compare": 40.0,
      "url": "https://hellstar.com/products/hsspco01-wht-white-mockneck-compression-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.02.10.Hellstar-106copy.png?v=1774721851&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9269,7 +10369,7 @@
      "compare": 40.0,
      "url": "https://hellstar.com/products/hsspco01-blk-black-mockneck-compression-shirt",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.02.10.Hellstar-118copy.png?v=1774721822&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9279,7 +10379,7 @@
      "compare": 120.0,
      "url": "https://hellstar.com/products/hssp01sw2-gry-grey-tribal-splash-sweatpants",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/S3f.png?v=1774656151&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -9289,7 +10389,7 @@
      "compare": 10.0,
      "url": "https://hellstar.com/products/hs-sport-logo-sweatband-double-width-2-pack",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_cf79ab7b-1f59-47ac-b37b-6a96f1c3a58a.png?v=1795717869&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Other"
     },
     {
@@ -9299,7 +10399,7 @@
      "compare": 100.0,
      "url": "https://hellstar.com/products/hsspsh04-blk-black-3-4-shorts-arrow",
      "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.05.14.Hellstar-527.png?v=1780598415&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     }
    ]
@@ -9743,7 +10843,7 @@
      "compare": 398.0,
      "url": "https://noahny.com/products/double-layer-campus-jacket",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/OW087SS25_DOUBLE_LAYER_CAMPUS_JACKET_0147.jpg?v=1739043294&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -9753,7 +10853,7 @@
      "compare": 198.0,
      "url": "https://noahny.com/products/runner-hoodie-2",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SS173FW24_RUNNER_HOODIE_013_7e6673aa-1dd2-427e-acdb-c9d39c91302c.jpg?v=1771971784&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -9763,7 +10863,7 @@
      "compare": 128.0,
      "url": "https://noahny.com/products/hallelujah-stripe-top",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/products/KN11SS19_ash_front.jpg?v=1737297753&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9773,7 +10873,7 @@
      "compare": 168.0,
      "url": "https://noahny.com/products/cotton-tartan-volley-short",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SH067SS25_TARTAN_VOLLEY_SHORT_0515.jpg?v=1741197146&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -9783,7 +10883,7 @@
      "compare": 198.0,
      "url": "https://noahny.com/products/twisted-yarn-sweater-vest",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SW091SS25_TWISTED_YARN_SWEATER_VEST_0685.jpg?v=1752248795&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -9793,7 +10893,7 @@
      "compare": 158.0,
      "url": "https://noahny.com/products/classic-crewneck-8",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SS114FW23_CLASSIC_CREWNECK_0425.jpg?v=1739212878&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -9803,7 +10903,7 @@
      "compare": 398.0,
      "url": "https://noahny.com/products/field-jacket-1",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/OW092SS25_FIELD_JACKET_0178_fddf49b3-1ab6-4c1e-9aa6-e76f8877e4e7.jpg?v=1758721954&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -9813,7 +10913,7 @@
      "compare": 398.0,
      "url": "https://noahny.com/products/single-breasted-cotton-jacket",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/J093SS25_SINGLE_BREASTED_COTTON_JACKET_0315.jpg?v=1744738047&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -9823,7 +10923,7 @@
      "compare": 228.0,
      "url": "https://noahny.com/products/beach-pant-2",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/P131SS25_BEACH_PANT_0390.jpg?v=1745948422&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -9833,7 +10933,7 @@
      "compare": 148.0,
      "url": "https://noahny.com/products/contrast-collar-pique-polo",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/KN184SS24_PIQUE_POLO_0128.jpg?v=1707524353&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -9843,7 +10943,7 @@
      "compare": 698.0,
      "url": "https://noahny.com/products/ricky-jacket-2",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/OW094SS25_RICKY_JACKET_0254.jpg?v=1758560972&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -9853,7 +10953,7 @@
      "compare": 448.0,
      "url": "https://noahny.com/products/ski-anorak",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/OW096FW25_SKI_ANORAK_NAVY_0206.jpg?v=1753714765&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -9863,7 +10963,7 @@
      "compare": 88.0,
      "url": "https://noahny.com/products/mesh-bell-crusher",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/H175SS25_MESH_BELL_CRUSHER_0570.jpg?v=1744667455&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -9873,7 +10973,7 @@
      "compare": 68.0,
      "url": "https://noahny.com/products/striped-tassel-earband",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/BN085FW25_TASSEL_EARBAND_NAVY_RED_WHITE_1538.jpg?v=1756415303&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -9883,7 +10983,7 @@
      "compare": 68.0,
      "url": "https://noahny.com/products/chainstitch-trucker",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/H165FW24_CHAINSTITCH_TRUCKER_0511.jpg?v=1747325889&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -9893,7 +10993,7 @@
      "compare": 188.0,
      "url": "https://noahny.com/products/eyelet-belt",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/A290FW24_EYELET_BELT_0230.jpg?v=1723257324&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -9903,7 +11003,7 @@
      "compare": 698.0,
      "url": "https://noahny.com/products/double-pleat-split-pant",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/P130SS25_DOUBLE_PLEAT_SPLIT_PANT_0594.jpg?v=1758667069&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -9913,7 +11013,7 @@
      "compare": 14.0,
      "url": "https://noahny.com/products/lighthouse-pin",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/products/FW22-FLATS0036-4.jpg?v=1659546120&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -9923,7 +11023,7 @@
      "compare": 48.0,
      "url": "https://noahny.com/products/daniel-in-the-lions-den-tee",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/T241FW24_DANIEL_IN_THE_LIONS_DEN_TEE_0388.jpg?v=1722265913&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -9933,7 +11033,7 @@
      "compare": 168.0,
      "url": "https://noahny.com/products/classic-hoodie-4",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SS154SS24_CLASSIC_HOODIE_0468.jpg?v=1758665028&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -9943,7 +11043,7 @@
      "compare": 148.0,
      "url": "https://noahny.com/products/western-boardshort",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SH043SS24_WESTERN_BOARD_SHORTS_0166.jpg?v=1715704388&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -9953,7 +11053,7 @@
      "compare": 198.0,
      "url": "https://noahny.com/products/arch-applique-zip-up",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SS194SS25_ARCH_LOGO_ZIP_UP_0283.jpg?v=1747674228&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -9963,7 +11063,7 @@
      "compare": 298.0,
      "url": "https://noahny.com/products/cotton-sweater-cardigan-1",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/NOAH_SW115SS26_CARDIGAN_SWEATER-385.jpg?v=1772554063&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -9973,7 +11073,7 @@
      "compare": 298.0,
      "url": "https://noahny.com/products/double-pleat-herringbone-denim-pant",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/P139FW25_DOUBLE_PLEATED_HERRINGBONE_DENIM_PANT_0469.jpg?v=1757083021&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -9983,7 +11083,7 @@
      "compare": 248.0,
      "url": "https://noahny.com/products/wool-slippers",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/FW067FW25_WOOL_SLIPPER_SHOE_0260.jpg?v=1767885178&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -9993,7 +11093,7 @@
      "compare": 198.0,
      "url": "https://noahny.com/products/salt-wash-hoodie",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SS171FW24_SALTWASH_HOODIE_0177.jpg?v=1747684244&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -10003,7 +11103,7 @@
      "compare": 598.0,
      "url": "https://noahny.com/products/tulips-wetsuit",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/products/WETSUIT3.jpg?v=1652380744&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bags"
     },
     {
@@ -10013,7 +11113,7 @@
      "compare": 288.0,
      "url": "https://noahny.com/products/wide-wale-corduroy-jeans",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/P088SS24_WIDE_WALE_CORDUROY_PANTS_0662.jpg?v=1722179727&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -10023,7 +11123,7 @@
      "compare": 288.0,
      "url": "https://noahny.com/products/shetland-cardigan-3",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SW107FW25_SHETLAND_CARDIGAN_NAVY_1220.jpg?v=1761587922&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -10033,7 +11133,7 @@
      "compare": 158.0,
      "url": "https://noahny.com/products/classic-crewneck-9",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SS148SS24_CLASSIC_CREWNECK_0486.jpg?v=1758664958&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -10043,7 +11143,7 @@
      "compare": 188.0,
      "url": "https://noahny.com/products/rugby-henley",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/KN221FW25_RUGBY_HENLEY_0030.jpg?v=1756413467&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -10053,7 +11153,7 @@
      "compare": 298.0,
      "url": "https://noahny.com/products/pleated-fatigue-pant",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/P115FW24_PLEATED_FATIGUE_PANTS_0584.jpg?v=1770926218&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -10063,7 +11163,7 @@
      "compare": 58.0,
      "url": "https://noahny.com/products/st-patrick-tee",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/T324SS26_ST-PATRICK-TEE-1662.jpg?v=1772544855&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10073,7 +11173,7 @@
      "compare": 68.0,
      "url": "https://noahny.com/products/cotton-poplin-5-panel",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/H201SS26_Cotton-Poplin-5-Panel-1735.jpg?v=1775573074&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -10083,7 +11183,7 @@
      "compare": 148.0,
      "url": "https://noahny.com/products/b-52s-hoodie",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/products/SS22SS20_front.jpg?v=1596562814&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -10093,7 +11193,7 @@
      "compare": 188.0,
      "url": "https://noahny.com/products/check-dress-shirt",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/S112FW24_CHECK_DRESS_SHIRT_0105.jpg?v=1728490411&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10103,7 +11203,7 @@
      "compare": 228.0,
      "url": "https://noahny.com/products/v-neck-shaker-stitch-sweater",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SW070FW24_V_NECK_SHAKER_SWEATER_0335.jpg?v=1747934861&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -10113,7 +11213,7 @@
      "compare": 158.0,
      "url": "https://noahny.com/products/tassel-belt",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/A249SS24_TASSEL_BELT_0791.jpg?v=1705881484&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -10123,7 +11223,7 @@
      "compare": 198.0,
      "url": "https://noahny.com/products/oversized-shirt",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/S162SS26_Oversized-Shirt-1707.jpg?v=1772731063&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10133,7 +11233,7 @@
      "compare": 198.0,
      "url": "https://noahny.com/products/classic-rugby-2",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/KN250SS26_Classic-Rugby-1589.jpg?v=1776797253&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -10143,7 +11243,7 @@
      "compare": 528.0,
      "url": "https://noahny.com/products/shore-coat",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/NOAH_OW108SS26_SHORE_COAT-1425_aebf5f59-f8a1-4936-bdb9-f63841ab1b86.jpg?v=1771425887&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -10153,7 +11253,7 @@
      "compare": 598.0,
      "url": "https://noahny.com/products/donegal-wool-buffalo-check-shirt",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/S141FW25_DONEGAL_BLACK_WATCH_SHIRT_032_92f4403e-9124-4e80-b5bd-03e39946c234.jpg?v=1763484320&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10163,7 +11263,7 @@
      "compare": 198.0,
      "url": "https://noahny.com/products/relaxed-fit-rugby",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/KN198FW24_BOXY_FIT_STRIPED_RUGBY_0090.jpg?v=1754945140&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -10173,7 +11273,7 @@
      "compare": 328.0,
      "url": "https://noahny.com/products/moc-boot",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/FW046FW24_MOC_BOOT_0271.jpg?v=1761228489&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Shoes"
     },
     {
@@ -10183,7 +11283,7 @@
      "compare": 298.0,
      "url": "https://noahny.com/products/argyle-shetland-cardigan",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SW098FW25_SHETLAND_ARGYLE_CARDIGAN_1245.jpg?v=1756405200&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -10193,7 +11293,7 @@
      "compare": 298.0,
      "url": "https://noahny.com/products/shetland-fisherman-sweater",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SW100FW25_FISHERMAN_CARDIGAN_NAVY_1563.jpg?v=1761005832&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -10203,7 +11303,7 @@
      "compare": 48.0,
      "url": "https://noahny.com/products/terrycloth-6-panel",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/products/H16SS19_kelly_front.jpg?v=1595006652&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -10213,7 +11313,7 @@
      "compare": 188.0,
      "url": "https://noahny.com/products/drawstring-sweatpant-1",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SS216FW25_DRAWSTRING_SWEATPANT_OATMEAL_1102_daa6b552-d359-428a-a909-47d940ba2029.jpg?v=1757627962&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -10223,7 +11323,7 @@
      "compare": 188.0,
      "url": "https://noahny.com/products/double-v-notch-crewneck",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SS206FW25_DOUBLE_V_NOTCH_CREW_HEATHER_GREY_0449.jpg?v=1753798408&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -10233,7 +11333,7 @@
      "compare": 298.0,
      "url": "https://noahny.com/products/cotton-varsity-jacket",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/OW086SS25_COTTON_VARSITY_COAT_0249.jpg?v=1741133954&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -10243,7 +11343,7 @@
      "compare": 98.0,
      "url": "https://noahny.com/products/wool-6-panel-2",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/NOAHNY_FW26_FLATLAY13691.jpg?v=1789052895&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -10253,7 +11353,7 @@
      "compare": 198.0,
      "url": "https://noahny.com/products/epaulette-oxford-shirt",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SW116SS26_MERINO_V-NECK_SWEATER_NAVY_146_0807bc1a-24b4-4a8f-844a-49215c9af5bb.jpg?v=1773250527&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10263,7 +11363,7 @@
      "compare": 248.0,
      "url": "https://noahny.com/products/double-pleat-seersucker-short",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SH076SS26_Double-pleat-Seersucker-Shorts-1631.jpg?v=1772546433&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -10273,7 +11373,7 @@
      "compare": 248.0,
      "url": "https://noahny.com/products/rugby-football-jersey",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/KN220FW25_RUGBY_FOOTBALL_TOP_0160.jpg?v=1757083267&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -10283,7 +11383,7 @@
      "compare": 1248.0,
      "url": "https://noahny.com/products/double-breasted-blazer",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/J096FW25_DOUBLE_BRESTED_BLAZER_BROWN_PLAID_0810.jpg?v=1756414767&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -10293,7 +11393,7 @@
      "compare": 198.0,
      "url": "https://noahny.com/products/ripstop-cargo-short-1",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SH071SS25_RIP_STOP_CARGO_SHORT_0170.jpg?v=1744901046&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -10303,7 +11403,7 @@
      "compare": 498.0,
      "url": "https://noahny.com/products/seersucker-belted-double-pleat-trousers",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/P124SS25_SEERSUCKER_BELTED_SINGLE_PLEAT_TROUSER_0634.jpg?v=1741196445&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     }
    ]
@@ -10325,7 +11425,7 @@
      "compare": 85.0,
      "url": "https://kingspider.co/products/white-gas-baby-tee-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/SPIDERFLATS0730240124_v1copy.jpg?v=1724008675&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10335,7 +11435,7 @@
      "compare": 60.0,
      "url": "https://kingspider.co/products/orange-balaclava-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/ORANGE_STAR_BALACLAVA_059_B.jpg?v=1700728400&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -10345,7 +11445,7 @@
      "compare": 60.0,
      "url": "https://kingspider.co/products/black-fuzzy-logo-mohair-beanie",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/bn05fw24.jpg?v=1730860899&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -10355,7 +11455,7 @@
      "compare": 200.0,
      "url": "https://kingspider.co/products/grey-aop-web-hoodie-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/F1C2EABF-6DDE-4047-8ED1-7EB6B4D74FEF.jpg?v=1696301284&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10365,7 +11465,7 @@
      "compare": 200.0,
      "url": "https://kingspider.co/products/brown-g550-jacket-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/BROWN_TRACK_JACKET_037_B.jpg?v=1700728109&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -10375,7 +11475,7 @@
      "compare": 200.0,
      "url": "https://kingspider.co/products/black-g550-jacket-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/BLACK_TRACK_JACKET_039_B.jpg?v=1700728007&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -10385,7 +11485,7 @@
      "compare": 200.0,
      "url": "https://kingspider.co/products/yellow-5star-print-hoodie",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/SP5_TEST_MARCH_72.jpg?v=1711638590&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10395,7 +11495,7 @@
      "compare": 200.0,
      "url": "https://kingspider.co/products/black-sex-aop-hoodie-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/sp5der_flats_08202400051_edit.jpg?v=1726186895&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10405,7 +11505,7 @@
      "compare": 175.0,
      "url": "https://kingspider.co/products/grey-aop-web-sweatpants-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/7E67CFB8-080D-4539-99EA-9F372BE96F4E.jpg?v=1696301394&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -10415,7 +11515,7 @@
      "compare": 175.0,
      "url": "https://kingspider.co/products/brown-g550-pant-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/BROWN_TRACK_PANT_080_B.jpg?v=1700728131&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -10425,7 +11525,7 @@
      "compare": 175.0,
      "url": "https://kingspider.co/products/black-g550-pant-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/BLACK_TRACK_PANT_082_B.jpg?v=1700728030&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -10435,7 +11535,7 @@
      "compare": 175.0,
      "url": "https://kingspider.co/products/5star-print-sweatpants-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/SP5_TEST_MARCH_716.jpg?v=1711638981&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -10445,7 +11545,7 @@
      "compare": 215.0,
      "url": "https://kingspider.co/products/black-5ex-aop-denim-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/P01FW24BLK.jpg?v=1728260366&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -10455,7 +11555,7 @@
      "compare": 175.0,
      "url": "https://kingspider.co/products/black-sex-aop-sweatpant-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/sp5der_flats_0820240046_V2_1.jpg?v=1726183239&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -10465,7 +11565,7 @@
      "compare": 275.0,
      "url": "https://kingspider.co/products/black-5ex-aop-denim-trucker-jacket-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/sp5der_flats_09252466131.jpg?v=1730998681&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -10475,7 +11575,7 @@
      "compare": 175.0,
      "url": "https://kingspider.co/products/black-wait-hoodie-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/ss20fw24blk.jpg?v=1731362740&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10485,7 +11585,7 @@
      "compare": 175.0,
      "url": "https://kingspider.co/products/dark-grey-5ex-hoodie-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/SS02FW24DGY_1.jpg?v=1734576174&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10495,7 +11595,7 @@
      "compare": 290.0,
      "url": "https://kingspider.co/products/sp5der-x-flatlist-eyewear-beetle-sunglasses-shav-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/STILL_LIFE_2_21_2315184.jpg?v=1683857606&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -10505,7 +11605,7 @@
      "compare": 290.0,
      "url": "https://kingspider.co/products/sp5der-x-flatlist-eyewear-beetle-sunglasses-bhav-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/STILL_LIFE_2_21_2315187.jpg?v=1683857639&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -10515,7 +11615,7 @@
      "compare": 250.0,
      "url": "https://kingspider.co/products/real-tree-trucker-jacket-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/REAL_TREE_TRUCKER_JACKET_019_B.jpg?v=1700728778&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -10525,7 +11625,7 @@
      "compare": 250.0,
      "url": "https://kingspider.co/products/real-tree-puffer-vest-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/REAL_TREE_PUFFER_VEST_027_B.jpg?v=1700728686&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -10535,7 +11635,7 @@
      "compare": 555.0,
      "url": "https://kingspider.co/products/orange-leather-varsity-jacket-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/ORANGE_LEATHER_VARSITY_JACKET_033_B.jpg?v=1700728443&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -10545,7 +11645,7 @@
      "compare": 555.0,
      "url": "https://kingspider.co/products/black-leather-web-jacket-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/BLACK_LEATHER_WEB_JACKET_035_B.jpg?v=1700728283&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -10555,7 +11655,7 @@
      "compare": 555.0,
      "url": "https://kingspider.co/products/yellow-leather-bomber-jacket-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/YELLOW_LEATHER_BOMBER_JACKET_031_B.jpg?v=1700729041&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -10565,7 +11665,7 @@
      "compare": 50.0,
      "url": "https://kingspider.co/products/blue-logo-cap-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/REAL_TREE_BLUE_LOGO_CAP_114.jpg?v=1700728633&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -10575,7 +11675,7 @@
      "compare": 444.0,
      "url": "https://kingspider.co/products/cream-sherpa-hunter-moto-jacket-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/SHERPA_HUNTER_MOTO_JACKET_029_B.jpg?v=1700728863&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -10585,7 +11685,7 @@
      "compare": 225.0,
      "url": "https://kingspider.co/products/camo-double-knee-work-pant-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/REAL_TREE_WORK_PANT_092_B.jpg?v=1700728657&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -10595,7 +11695,7 @@
      "compare": 444.0,
      "url": "https://kingspider.co/products/black-sherpa-hunter-moto-jacket-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/SP5_FL____31.jpg?v=1703546436&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Outerwear"
     },
     {
@@ -10605,7 +11705,7 @@
      "compare": 225.0,
      "url": "https://kingspider.co/products/black-aop-web-v2-zip-up-hoodie-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/ST004SS25BLK1.jpg?v=1744512699&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10615,7 +11715,7 @@
      "compare": 85.0,
      "url": "https://kingspider.co/products/sp5-orange-logo-belt-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/SP5_ORANGE_LOGO_BELT_120.jpg?v=1700728926&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -10625,7 +11725,7 @@
      "compare": 85.0,
      "url": "https://kingspider.co/products/sp5-pink-logo-belt-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/SP5_PINK_LOGO_BELT_118.jpg?v=1700728951&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -10635,7 +11735,7 @@
      "compare": 65.0,
      "url": "https://kingspider.co/products/black-t-f-6-panel-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/SP5DER_2024_FLATS4_62.jpg?v=1735664076&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -10645,7 +11745,7 @@
      "compare": 65.0,
      "url": "https://kingspider.co/products/brown-t-f-6-panel-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/SP5DER_2024_FLATS4_63.jpg?v=1735664112&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -10655,7 +11755,7 @@
      "compare": 60.0,
      "url": "https://kingspider.co/products/red-denim-og-web-v2-trucker-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/H10FW24RED_updated.jpg?v=1735888439&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Accessories"
     },
     {
@@ -10665,7 +11765,7 @@
      "compare": 175.0,
      "url": "https://kingspider.co/products/sp5-mint-sweatpants-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/SWEATS_00017.jpg?v=1684204021&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -10675,7 +11775,7 @@
      "compare": 175.0,
      "url": "https://kingspider.co/products/navy-beluga-sweatpants-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/NAVY_BELUGA_SWEAT_1.jpg?v=1708966219&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -10685,7 +11785,7 @@
      "compare": 175.0,
      "url": "https://kingspider.co/products/yellow-og-web-v2-sweatpant-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/SP5_04PRDFL_Y2.jpg?v=1714803100&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -10695,7 +11795,7 @@
      "compare": 175.0,
      "url": "https://kingspider.co/products/red-og-web-v2-sweatpant-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/P21FW24RED1.jpg?v=1744512812&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -10705,7 +11805,7 @@
      "compare": 200.0,
      "url": "https://kingspider.co/products/sp5-mint-hoodie-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/HOODIES_MASTER_0007_Layer5.jpg?v=1684203946&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10715,7 +11815,7 @@
      "compare": 200.0,
      "url": "https://kingspider.co/products/navy-beluga-hoodie-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/NAVY_BELUGA_HOODIE_1.jpg?v=1708966078&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10725,7 +11825,7 @@
      "compare": 200.0,
      "url": "https://kingspider.co/products/yellow-og-web-v2-hoodie-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/SP5_04PRDFL32.jpg?v=1714802964&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10735,7 +11835,7 @@
      "compare": 200.0,
      "url": "https://kingspider.co/products/red-og-web-v2-hoodie-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/SS15FW24RED1.jpg?v=1744512848&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10745,7 +11845,7 @@
      "compare": 200.0,
      "url": "https://kingspider.co/products/olive-heavy-web-hoodie-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/2025_SP5DER_FLATS_29_3781c6c3-b0ad-41f9-bb25-c4503661f664.jpg?v=1747152901&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10755,7 +11855,7 @@
      "compare": 200.0,
      "url": "https://kingspider.co/products/cyan-heavy-web-hoodie-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/2025_SP5DER_FLATS_25_426956ac-6a8c-45a3-aae7-2456bcacc5fd.jpg?v=1747152683&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -10765,7 +11865,7 @@
      "compare": 100.0,
      "url": "https://kingspider.co/products/brown-beluga-ls-tee-archive",
      "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/T03FW24BRN.jpg?v=1730307270&width=400",
-     "g": "U",
+     "g": "M",
      "c": "Tops"
     }
    ]
@@ -11281,7 +12381,7 @@
      "compare": 195.0,
      "url": "https://madhappy.com/products/yankees-flannel-boxer-pant-navy",
      "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Yankees-All-Over-Embr-Cargo-Pant-Flat-Navy-01.jpg?v=1757357605&width=400",
-     "g": "W",
+     "g": "U",
      "c": "Bottoms"
     }
    ]
