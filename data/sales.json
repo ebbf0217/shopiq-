@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T02:57:25+00:00",
+ "fetched_at": "2026-12-03T03:15:12+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -4680,7 +4680,7 @@
    "cat": "active",
    "currency": "USD",
    "checked": 1241,
-   "on_sale": 545,
+   "on_sale": 540,
    "max_pct": 42,
    "median_pct": 30,
    "top": [
@@ -5095,16 +5095,6 @@
      "c": "Accessories"
     },
     {
-     "title": "Notable Beanie - Bright Red",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0499u-notable-beanie-bright-red-mens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0499U_06662_b1_s1_a3.jpg?v=1763657683&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
      "title": "Airlift Headband - Bright Red",
      "pct": 21,
      "price": 30.0,
@@ -5112,16 +5102,6 @@
      "url": "https://www.aloyoga.com/products/a0054u-airlift-headband-bright-red",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0054U_06662_b1_s1_a3.jpg?v=1763743612&width=400",
      "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Notable Beanie - Bright Red",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0499u-notable-beanie-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0499U_06662_b1_s1_a1.jpg?v=1764709575&width=400",
-     "g": "U",
      "c": "Accessories"
     },
     {
@@ -5281,6 +5261,26 @@
      "compare": 78.0,
      "url": "https://www.aloyoga.com/products/w6334r-match-point-short-green-olive",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_06464_b2_s1_a1_m176.jpg?v=1755864341&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Match Point Short - Lunar Grey",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6334r-match-point-short-lunar-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_06461_b1_s1_a1_m125_daf870e2-7cb6-4526-9ba2-8dce4a95faaf.jpg?v=1755203893&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Match Point Tennis Skirt - Pink Wild Rose",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6240r-match-point-tennis-skirt-pink-wild-rose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6240R_06463_b2_s1_a1_m240.jpg?v=1753432336&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -8864,7 +8864,7 @@
      "price": 23139.0,
      "compare": 106228.0,
      "url": "https://www.abercrombie.com/shop/wd/p/budweiser-denim-button-up-shirt-61761363",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_125-5264-00311-200_prod1?policy=product-medium",
      "g": "M",
      "c": "Bottoms"
     },
@@ -8874,7 +8874,7 @@
      "price": 27224.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/high-rise-loose-short-62932881",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_149-6216-00405-276_model1?policy=product-medium",
      "g": "W",
      "c": "Bottoms"
     },
@@ -8884,7 +8884,7 @@
      "price": 31310.0,
      "compare": 108951.0,
      "url": "https://www.abercrombie.com/shop/wd/p/guinness-graphic-crew-sweatshirt-58837827",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_122-5648-01189-100_prod1?policy=product-medium",
      "g": "M",
      "c": "Knitwear"
     },
@@ -8904,7 +8904,7 @@
      "price": 31310.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/essential-sunday-wide-leg-sweatpant-59215319",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_147-6055-00189-178_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms"
     },
@@ -8914,7 +8914,7 @@
      "price": 17691.0,
      "compare": 54476.0,
      "url": "https://www.abercrombie.com/shop/wd/p/smocked-waist-sleep-short-63373326",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_146-6062-00098-220_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms"
     },
@@ -8924,7 +8924,7 @@
      "price": 34034.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/curve-love-high-rise-loose-short-62932880",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_149-6218-00406-276_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms"
     },
@@ -8934,7 +8934,7 @@
      "price": 27224.0,
      "compare": 74904.0,
      "url": "https://www.abercrombie.com/shop/wd/p/team-usa-graphic-short-63583821",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6094-00343-204_prod1?policy=product-medium",
      "g": "M",
      "c": "Bottoms"
     },
@@ -8944,7 +8944,7 @@
      "price": 36757.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/100-cotton-knit-button-through-polo-63583862",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_120-6070-00714-250_prod1?policy=product-medium",
      "g": "M",
      "c": "Knitwear"
     },
@@ -8954,7 +8954,7 @@
      "price": 108938.0,
      "compare": 299616.0,
      "url": "https://www.abercrombie.com/shop/wd/p/new-york-jets-varsity-bomber-jacket-62523319",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_132-4081-00110-908_prod1?policy=product-medium",
      "g": "M",
      "c": "Outerwear"
     },
@@ -8964,7 +8964,7 @@
      "price": 20415.0,
      "compare": 54476.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-sculptlux-sweetheart-sports-bra-63567820",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_115-6029-00335-425_prod1?policy=product-medium",
      "g": "W",
      "c": "Tops"
     },
@@ -8974,7 +8974,7 @@
      "price": 44929.0,
      "compare": 122570.0,
      "url": "https://www.abercrombie.com/shop/wd/p/curve-love-mid-rise-90s-straight-jean-58773360",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_155-5191-00915-275_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms"
     },
@@ -8984,7 +8984,7 @@
      "price": 34034.0,
      "compare": 88523.0,
      "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-go-to-short-63724326",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6028-00226-203_prod1?policy=product-medium",
      "g": "M",
      "c": "Bottoms"
     },
@@ -8994,7 +8994,7 @@
      "price": 34034.0,
      "compare": 88523.0,
      "url": "https://www.abercrombie.com/shop/wd/p/100-cotton-plainfront-short-63583852",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6204-00318-100_prod1?policy=product-medium",
      "g": "M",
      "c": "Bottoms"
     },
@@ -9024,7 +9024,7 @@
      "price": 34034.0,
      "compare": 88523.0,
      "url": "https://www.abercrombie.com/shop/wd/p/v-neck-sweater-vest-63921819",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_150-6034-00715-300_prod1?policy=product-medium",
      "g": "W",
      "c": "Outerwear"
     },
@@ -9044,7 +9044,7 @@
      "price": 47653.0,
      "compare": 122570.0,
      "url": "https://www.abercrombie.com/shop/wd/p/the-a-and-f-mara-squareneck-vest-mini-dress-58728346",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_159-4697-00309-900_prod1?policy=product-medium",
      "g": "W",
      "c": "Dresses"
     },
@@ -9054,7 +9054,7 @@
      "price": 47653.0,
      "compare": 122570.0,
      "url": "https://www.abercrombie.com/shop/wd/p/high-rise-wide-leg-jean-62502334",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_155-6781-01891-276_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms"
     },
@@ -9064,7 +9064,7 @@
      "price": 47653.0,
      "compare": 122570.0,
      "url": "https://www.abercrombie.com/shop/wd/p/curve-love-high-rise-wide-leg-jean-62502333",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_155-6782-01892-276_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms"
     },
@@ -9074,7 +9074,7 @@
      "price": 108938.0,
      "compare": 272378.0,
      "url": "https://www.abercrombie.com/shop/wd/p/varsity-bomber-jacket-64287459",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_132-6354-00384-200_prod1?policy=product-medium",
      "g": "M",
      "c": "Outerwear"
     },
@@ -9084,7 +9084,7 @@
      "price": 54462.0,
      "compare": 136189.0,
      "url": "https://www.abercrombie.com/shop/wd/p/seattle-seahawks-graphic-popover-hoodie-60433321",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_122-4388-00452-406_prod1?policy=product-medium",
      "g": "M",
      "c": "Knitwear"
     },
@@ -9094,7 +9094,7 @@
      "price": 27224.0,
      "compare": 68095.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-sprinttek-lined-flyaway-short-61283851",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_119-5079-00117-442_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms"
     },
@@ -9104,7 +9104,7 @@
      "price": 44929.0,
      "compare": 88523.0,
      "url": "https://www.abercrombie.com/shop/wd/p/point-collar-button-up-shirt-63826865",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_125-6539-00460-178_prod1?policy=product-medium",
      "g": "M",
      "c": "Tops"
     },
@@ -9114,7 +9114,7 @@
      "price": 31310.0,
      "compare": 61285.0,
      "url": "https://www.abercrombie.com/shop/wd/p/usa-hockey-graphic-tee-62821323",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_123-26010-00815-100_prod1?policy=product-medium",
      "g": "M",
      "c": "Tops"
     },
@@ -9124,7 +9124,7 @@
      "price": 31310.0,
      "compare": 61285.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-sculptlux-strappy-back-tank-62515887",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_115-6055-00300-440_prod1?policy=product-medium",
      "g": "W",
      "c": "Tops"
     },
@@ -9134,7 +9134,7 @@
      "price": 31310.0,
      "compare": 61285.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-studioflex-curve-love-double-layered-sports-bra-63708846",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_115-6290-00465-900_prod1?policy=product-medium",
      "g": "W",
      "c": "Tops"
     },
@@ -9144,7 +9144,7 @@
      "price": 44929.0,
      "compare": 88523.0,
      "url": "https://www.abercrombie.com/shop/wd/p/bra-free-linen-blend-denim-tie-back-cami-63151842",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_140-6132-00496-202_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms"
     },
@@ -9154,7 +9154,7 @@
      "price": 31310.0,
      "compare": 61285.0,
      "url": "https://www.abercrombie.com/shop/wd/p/high-rise-lounge-short-63310323",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_149-6338-00092-665_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms"
     },
@@ -9164,7 +9164,7 @@
      "price": 44929.0,
      "compare": 88523.0,
      "url": "https://www.abercrombie.com/shop/wd/p/long-length-button-through-vest-63567330",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_140-6097-00513-900_prod1?policy=product-medium",
      "g": "W",
      "c": "Outerwear"
     },
@@ -9174,7 +9174,7 @@
      "price": 68081.0,
      "compare": 129380.0,
      "url": "https://www.abercrombie.com/shop/wd/p/relaxed-pleated-chino-63504013",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_130-26007-00458-200_prod1?policy=product-medium",
      "g": "M",
      "c": "Other"
     },
@@ -9184,7 +9184,7 @@
      "price": 61272.0,
      "compare": 115761.0,
      "url": "https://www.abercrombie.com/shop/wd/p/seersucker-baggy-breezy-pull-on-pant-62600359",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_130-6094-00359-405_prod1?policy=product-medium",
      "g": "M",
      "c": "Bottoms"
     },
@@ -9194,7 +9194,7 @@
      "price": 68081.0,
      "compare": 129380.0,
      "url": "https://www.abercrombie.com/shop/wd/p/linen-blend-baggy-trouser-61822825",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_130-6050-00301-900_prod1?policy=product-medium",
      "g": "M",
      "c": "Bottoms"
     },
@@ -9204,7 +9204,7 @@
      "price": 61272.0,
      "compare": 115761.0,
      "url": "https://www.abercrombie.com/shop/wd/p/menswear-relaxed-straight-trouser-62829456",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_130-6321-00154-420_prod1?policy=product-medium",
      "g": "M",
      "c": "Bottoms"
     },
@@ -9214,7 +9214,7 @@
      "price": 54462.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-on-the-go-mockneck-62516383",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_115-6216-00330-220_prod1?policy=product-medium",
      "g": "W",
      "c": "Other"
     },
@@ -9234,7 +9234,7 @@
      "price": 36757.0,
      "compare": 68095.0,
      "url": "https://www.abercrombie.com/shop/wd/p/bra-free-soft-matte-seamless-bodysuit-62932832",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_139-6634-00571-500_prod1?policy=product-medium",
      "g": "W",
      "c": "Tops"
     },
@@ -9244,7 +9244,7 @@
      "price": 40843.0,
      "compare": 74904.0,
      "url": "https://www.abercrombie.com/shop/wd/p/essential-short-59408845",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6227-00131-410_prod1?policy=product-medium",
      "g": "M",
      "c": "Bottoms"
     },
@@ -9254,7 +9254,7 @@
      "price": 44929.0,
      "compare": 81714.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-motiontek-athletic-fit-unlined-training-short-63349836",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_116-6027-00173-900_prod1?policy=product-medium",
      "g": "M",
      "c": "Bottoms"
     },
@@ -9264,7 +9264,7 @@
      "price": 81700.0,
      "compare": 149808.0,
      "url": "https://www.abercrombie.com/shop/wd/p/the-a-and-f-collins-slim-linen-blend-suit-pant-62612843",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_130-6175-00010-400_prod1?policy=product-medium",
      "g": "M",
      "c": "Bottoms"
     },
@@ -9274,7 +9274,7 @@
      "price": 81700.0,
      "compare": 149808.0,
      "url": "https://www.abercrombie.com/shop/wd/p/limited-release-high-rise-90s-relaxed-bandana-jean-60488334",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_155-6290-01371-278_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms"
     },
@@ -9284,7 +9284,7 @@
      "price": 81700.0,
      "compare": 149808.0,
      "url": "https://www.abercrombie.com/shop/wd/p/limited-release-curve-love-high-rise-90s-relaxed-bandana-jean-60488335",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_155-6291-01372-278_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms"
     },
@@ -9294,7 +9294,7 @@
      "price": 61272.0,
      "compare": 108951.0,
      "url": "https://www.abercrombie.com/shop/wd/p/essential-popover-hoodie-61980823",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_122-4458-00631-408_prod1?policy=product-medium",
      "g": "M",
      "c": "Knitwear"
     },
@@ -9304,7 +9304,7 @@
      "price": 68081.0,
      "compare": 122570.0,
      "url": "https://www.abercrombie.com/shop/wd/p/athletic-baggy-jean-58414449",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_131-4248-00290-280_prod1?policy=product-medium",
      "g": "M",
      "c": "Bottoms"
     },
@@ -9314,7 +9314,7 @@
      "price": 68081.0,
      "compare": 122570.0,
      "url": "https://www.abercrombie.com/shop/wd/p/baggy-workwear-jean-57184906",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_131-4185-00174-900_prod1?policy=product-medium",
      "g": "M",
      "c": "Bottoms"
     },
@@ -9324,7 +9324,7 @@
      "price": 68081.0,
      "compare": 122570.0,
      "url": "https://www.abercrombie.com/shop/wd/p/baggy-jean-62043326",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_131-6094-00539-300_prod1?policy=product-medium",
      "g": "M",
      "c": "Bottoms"
     },
@@ -9334,7 +9334,7 @@
      "price": 68081.0,
      "compare": 122570.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ultra-baggy-jean-57768819",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_131-4228-00221-278_prod1?policy=product-medium",
      "g": "M",
      "c": "Bottoms"
     },
@@ -9344,7 +9344,7 @@
      "price": 61272.0,
      "compare": 108951.0,
      "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-go-to-athletic-fit-pant-58414364",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_130-4103-00009-200_prod1?policy=product-medium",
      "g": "M",
      "c": "Bottoms"
     },
@@ -9364,7 +9364,7 @@
      "price": 81700.0,
      "compare": 115761.0,
      "url": "https://www.abercrombie.com/shop/wd/p/heritage-heavyweight-popover-hoodie-64134879",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_122-6752-01697-220_prod1?policy=product-medium",
      "g": "M",
      "c": "Knitwear"
     },
@@ -9374,7 +9374,7 @@
      "price": 81700.0,
      "compare": 115761.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-neoknit-max-pintuck-relaxed-straight-leg-bottom-64287412",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_116-6138-00130-440_prod1?policy=product-medium",
      "g": "M",
      "c": "Bottoms"
     },
@@ -9384,7 +9384,7 @@
      "price": 81700.0,
      "compare": 115761.0,
      "url": "https://www.abercrombie.com/shop/wd/p/relaxed-straight-trouser-63059819",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_130-6285-00149-400_prod1?policy=product-medium",
      "g": "M",
      "c": "Bottoms"
     },
@@ -9394,7 +9394,7 @@
      "price": 68081.0,
      "compare": 95332.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-studioflex-78-length-legging-63568832",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_119-6156-00406-440_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms"
     },
@@ -9404,7 +9404,7 @@
      "price": 136176.0,
      "compare": 190665.0,
      "url": "https://www.abercrombie.com/shop/wd/p/nipped-waist-suiting-blazer-62723943",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_144-6140-00526-370_prod1?policy=product-medium",
      "g": "W",
      "c": "Outerwear"
     },
@@ -9414,7 +9414,7 @@
      "price": 108938.0,
      "compare": 149808.0,
      "url": "https://www.abercrombie.com/shop/wd/p/100-merino-wool-crew-cardigan-64260320",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_120-26014-00116-100_prod1?policy=product-medium",
      "g": "M",
      "c": "Knitwear"
     },
@@ -9424,7 +9424,7 @@
      "price": 54462.0,
      "compare": 74904.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-performance-cotton-blend-pump-cover-tee-62524336",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_118-6255-00226-105_prod1?policy=product-medium",
      "g": "M",
      "c": "Tops"
     },
@@ -9434,7 +9434,7 @@
      "price": 74890.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/essential-popover-20-hoodie-64134870",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_122-6390-01510-410_prod1?policy=product-medium",
      "g": "M",
      "c": "Knitwear"
     },
@@ -9444,7 +9444,7 @@
      "price": 44902.0,
      "compare": 61285.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-sweatwik-tee-62948851",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_118-6119-00134-900_prod1?policy=product-medium",
      "g": "M",
      "c": "Tops"
     },
@@ -9454,7 +9454,7 @@
      "price": 74890.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/heritage-heavyweight-v-neck-sweatshirt-64166819",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_122-26039-01822-220_prod1?policy=product-medium",
      "g": "M",
      "c": "Knitwear"
     },
@@ -9464,7 +9464,7 @@
      "price": 74890.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/100-cotton-crochet-style-button-up-shirt-64134819",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_120-6168-00732-520_prod1?policy=product-medium",
      "g": "M",
      "c": "Tops"
     },
@@ -9484,7 +9484,7 @@
      "price": 74890.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/100-cotton-long-sleeve-lace-trim-collared-blouse-64287355",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_140-6206-00120-100_prod1?policy=product-medium",
      "g": "W",
      "c": "Tops"
     },
@@ -9494,7 +9494,7 @@
      "price": 95319.0,
      "compare": 129380.0,
      "url": "https://www.abercrombie.com/shop/wd/p/van-gogh-scenic-cardigan-64134321",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_120-6045-00084-205_prod1?policy=product-medium",
      "g": "M",
      "c": "Knitwear"
     },
@@ -9504,7 +9504,7 @@
      "price": 95319.0,
      "compare": 129380.0,
      "url": "https://www.abercrombie.com/shop/wd/p/patchwork-cable-cardigan-64285819",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_120-6023-00082-210_prod1?policy=product-medium",
      "g": "M",
      "c": "Knitwear"
     },
@@ -9514,7 +9514,7 @@
      "price": 95319.0,
      "compare": 129380.0,
      "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-forme-kick-flare-pant-63799837",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_156-26098-01426-900_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms"
     },
@@ -9524,7 +9524,7 @@
      "price": 95319.0,
      "compare": 129380.0,
      "url": "https://www.abercrombie.com/shop/wd/p/curve-love-a-and-f-forme-kick-flare-pant-63799840",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_156-26099-01427-900_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms"
     },
@@ -9534,7 +9534,7 @@
      "price": 95319.0,
      "compare": 129380.0,
      "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-timeless-adjustable-wide-leg-trouser-63799826",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_156-26096-01428-900_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms"
     },
@@ -9544,7 +9544,7 @@
      "price": 95319.0,
      "compare": 129380.0,
      "url": "https://www.abercrombie.com/shop/wd/p/high-rise-crepe-tailored-palazzo-pant-62771836",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_156-6268-01193-178_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms"
     },
@@ -9554,7 +9554,7 @@
      "price": 61272.0,
      "compare": 81714.0,
      "url": "https://www.abercrombie.com/shop/wd/p/long-sleeve-premium-heavyweight-20-logo-tee-63492677",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_123-6228-00714-300_prod1?policy=product-medium",
      "g": "M",
      "c": "Tops"
     },
@@ -9564,7 +9564,7 @@
      "price": 61272.0,
      "compare": 81714.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-performance-piqu-johnny-collar-golf-polo-64260851",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_118-26944-00250-225_prod1?policy=product-medium",
      "g": "M",
      "c": "Tops"
     },
@@ -9574,7 +9574,7 @@
      "price": 61272.0,
      "compare": 81714.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-performance-piqu-golf-polo-64260819",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_118-26946-00252-378_prod1?policy=product-medium",
      "g": "M",
      "c": "Tops"
     },
@@ -9584,7 +9584,7 @@
      "price": 122557.0,
      "compare": 163427.0,
      "url": "https://www.abercrombie.com/shop/wd/p/merino-wool-blend-layered-collared-sweater-mini-dress-64123959",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_159-7293-00999-290_prod1?policy=product-medium",
      "g": "W",
      "c": "Dresses"
     },
@@ -9594,7 +9594,7 @@
      "price": 81700.0,
      "compare": 108951.0,
      "url": "https://www.abercrombie.com/shop/wd/p/satin-button-through-shirt-64123885",
-     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_140-26032-00240-900_prod1?policy=product-medium",
      "g": "W",
      "c": "Tops"
     }
