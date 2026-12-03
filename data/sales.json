@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T03:15:12+00:00",
+ "fetched_at": "2026-12-03T03:37:07+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -4679,8 +4679,8 @@
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 1241,
-   "on_sale": 540,
+   "checked": 1235,
+   "on_sale": 537,
    "max_pct": 42,
    "median_pct": 30,
    "top": [
@@ -4815,16 +4815,6 @@
      "c": "Swim"
     },
     {
-     "title": "Alosoft Head Start Dress - Botanical Green",
-     "pct": 41,
-     "price": 64.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/w8261r-alosoft-head-start-dress-botanical-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8261R_05444_b1_s1_a1_1_m18_11084987-70f8-49f8-a99e-538f5ddd41f9.jpg?v=1717437785&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
      "title": "Alosoft Head Start Dress - Red Hot Summer",
      "pct": 41,
      "price": 64.0,
@@ -4931,6 +4921,16 @@
      "compare": 68.0,
      "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-chestnut",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_03500_b1_s1_a1_1_m191.jpg?v=1718820951&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "All Day Tank - Pink Summer Crush",
+     "pct": 41,
+     "price": 34.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/w2730r-all-day-tank-pink-summer-crush",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2730R_05443_b1_s1_a3_1_m192.jpg?v=1714164973&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -8850,753 +8850,753 @@
    "top": [
     {
      "title": "The Ohio State University Graphic Crew Sweater",
-     "pct": 85,
      "price": 20415.0,
      "compare": 136189.0,
      "url": "https://www.abercrombie.com/shop/wd/p/the-ohio-state-university-graphic-crew-sweater-62374827",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_120-5183-00522-500_prod1?policy=product-medium",
      "g": "M",
-     "c": "Knitwear"
+     "c": "Knitwear",
+     "pct": 85
     },
     {
      "title": "Western Denim Button-Up Shirt",
-     "pct": 78,
      "price": 23139.0,
      "compare": 106228.0,
      "url": "https://www.abercrombie.com/shop/wd/p/budweiser-denim-button-up-shirt-61761363",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_125-5264-00311-200_prod1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 78
     },
     {
      "title": "High Rise Loose Short",
-     "pct": 73,
      "price": 27224.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/high-rise-loose-short-62932881",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_149-6216-00405-276_model1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 73
     },
     {
      "title": "Budweiser Graphic Crew Sweatshirt",
-     "pct": 71,
      "price": 31310.0,
      "compare": 108951.0,
      "url": "https://www.abercrombie.com/shop/wd/p/guinness-graphic-crew-sweatshirt-58837827",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_122-5648-01189-100_prod1?policy=product-medium",
      "g": "M",
-     "c": "Knitwear"
+     "c": "Knitwear",
+     "pct": 71
     },
     {
      "title": "Seersucker Pull-On Short",
-     "pct": 69,
      "price": 27224.0,
      "compare": 88523.0,
      "url": "https://www.abercrombie.com/shop/wd/p/seersucker-pull-on-short-63168351",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6078-00298-302_model1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 69
     },
     {
      "title": "High Rise Sunday Wide Leg Sweatpant",
-     "pct": 69,
      "price": 31310.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/essential-sunday-wide-leg-sweatpant-59215319",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_147-6055-00189-178_prod1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 69
     },
     {
      "title": "Smocked Waist Sleep Short",
-     "pct": 68,
      "price": 17691.0,
      "compare": 54476.0,
      "url": "https://www.abercrombie.com/shop/wd/p/smocked-waist-sleep-short-63373326",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_146-6062-00098-220_prod1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 68
     },
     {
      "title": "Curve Love High Rise Loose Short",
-     "pct": 67,
      "price": 34034.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/curve-love-high-rise-loose-short-62932880",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_149-6218-00406-276_prod1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 67
     },
     {
      "title": "Team USA Graphic Short",
-     "pct": 64,
      "price": 27224.0,
      "compare": 74904.0,
      "url": "https://www.abercrombie.com/shop/wd/p/team-usa-graphic-short-63583821",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6094-00343-204_prod1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 64
     },
     {
      "title": "100% Cotton Knit Button-Through Polo",
-     "pct": 64,
      "price": 36757.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/100-cotton-knit-button-through-polo-63583862",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_120-6070-00714-250_prod1?policy=product-medium",
      "g": "M",
-     "c": "Knitwear"
+     "c": "Knitwear",
+     "pct": 64
     },
     {
      "title": "Cincinnati Bengals Varsity Bomber Jacket",
-     "pct": 64,
      "price": 108938.0,
      "compare": 299616.0,
      "url": "https://www.abercrombie.com/shop/wd/p/new-york-jets-varsity-bomber-jacket-62523319",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_132-4081-00110-908_prod1?policy=product-medium",
      "g": "M",
-     "c": "Outerwear"
+     "c": "Outerwear",
+     "pct": 64
     },
     {
      "title": "YPB sculptLUX Sweetheart Sports Bra",
-     "pct": 63,
      "price": 20415.0,
      "compare": 54476.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-sculptlux-sweetheart-sports-bra-63567820",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_115-6029-00335-425_prod1?policy=product-medium",
      "g": "W",
-     "c": "Tops"
+     "c": "Tops",
+     "pct": 63
     },
     {
      "title": "Curve Love Mid Rise 90s Straight Jean",
-     "pct": 63,
      "price": 44929.0,
      "compare": 122570.0,
      "url": "https://www.abercrombie.com/shop/wd/p/curve-love-mid-rise-90s-straight-jean-58773360",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_155-5191-00915-275_prod1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 63
     },
     {
      "title": "A&F Go-To Short",
-     "pct": 62,
      "price": 34034.0,
      "compare": 88523.0,
      "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-go-to-short-63724326",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6028-00226-203_prod1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 62
     },
     {
      "title": "100% Cotton Plainfront Short",
-     "pct": 62,
      "price": 34034.0,
      "compare": 88523.0,
      "url": "https://www.abercrombie.com/shop/wd/p/100-cotton-plainfront-short-63583852",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6204-00318-100_prod1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 62
     },
     {
      "title": "Sea Fade Pull-On Short",
-     "pct": 62,
      "price": 34034.0,
      "compare": 88523.0,
      "url": "https://www.abercrombie.com/shop/wd/p/sea-fade-pull-on-short-62788821",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6092-00280-208_model1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 62
     },
     {
      "title": "Sea Fade Plainfront Short",
-     "pct": 62,
      "price": 34034.0,
      "compare": 88523.0,
      "url": "https://www.abercrombie.com/shop/wd/p/sea-fade-plainfront-short-63725336",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6194-00304-900_model1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 62
     },
     {
      "title": "V-Neck Sweater Vest",
-     "pct": 62,
      "price": 34034.0,
      "compare": 88523.0,
      "url": "https://www.abercrombie.com/shop/wd/p/v-neck-sweater-vest-63921819",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_150-6034-00715-300_prod1?policy=product-medium",
      "g": "W",
-     "c": "Outerwear"
+     "c": "Outerwear",
+     "pct": 62
     },
     {
      "title": "YPB studioFLEX Scrunch Sports Bra",
-     "pct": 62,
      "price": 23139.0,
      "compare": 61285.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-studioflex-scrunch-sports-bra-64259819",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_115-6101-00341-613_model1?policy=product-medium",
      "g": "W",
-     "c": "Tops"
+     "c": "Tops",
+     "pct": 62
     },
     {
      "title": "The A&F Mara Squareneck Vest Mini Dress",
-     "pct": 61,
      "price": 47653.0,
      "compare": 122570.0,
      "url": "https://www.abercrombie.com/shop/wd/p/the-a-and-f-mara-squareneck-vest-mini-dress-58728346",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_159-4697-00309-900_prod1?policy=product-medium",
      "g": "W",
-     "c": "Dresses"
+     "c": "Dresses",
+     "pct": 61
     },
     {
      "title": "Linen-Blend High Rise Wide Leg Jean",
-     "pct": 61,
      "price": 47653.0,
      "compare": 122570.0,
      "url": "https://www.abercrombie.com/shop/wd/p/high-rise-wide-leg-jean-62502334",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_155-6781-01891-276_prod1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 61
     },
     {
      "title": "Linen-Blend Curve Love High Rise Wide Leg Jean",
-     "pct": 61,
      "price": 47653.0,
      "compare": 122570.0,
      "url": "https://www.abercrombie.com/shop/wd/p/curve-love-high-rise-wide-leg-jean-62502333",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_155-6782-01892-276_prod1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 61
     },
     {
      "title": "Varsity Bomber Jacket",
-     "pct": 60,
      "price": 108938.0,
      "compare": 272378.0,
      "url": "https://www.abercrombie.com/shop/wd/p/varsity-bomber-jacket-64287459",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_132-6354-00384-200_prod1?policy=product-medium",
      "g": "M",
-     "c": "Outerwear"
+     "c": "Outerwear",
+     "pct": 60
     },
     {
      "title": "Cleveland Browns Graphic Popover Hoodie",
-     "pct": 60,
      "price": 54462.0,
      "compare": 136189.0,
      "url": "https://www.abercrombie.com/shop/wd/p/seattle-seahawks-graphic-popover-hoodie-60433321",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_122-4388-00452-406_prod1?policy=product-medium",
      "g": "M",
-     "c": "Knitwear"
+     "c": "Knitwear",
+     "pct": 60
     },
     {
      "title": "YPB sprintTEK Lined Flyaway Short",
-     "pct": 60,
      "price": 27224.0,
      "compare": 68095.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-sprinttek-lined-flyaway-short-61283851",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_119-5079-00117-442_prod1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 60
     },
     {
      "title": "Point Collar Button-Up Shirt",
-     "pct": 49,
      "price": 44929.0,
      "compare": 88523.0,
      "url": "https://www.abercrombie.com/shop/wd/p/point-collar-button-up-shirt-63826865",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_125-6539-00460-178_prod1?policy=product-medium",
      "g": "M",
-     "c": "Tops"
+     "c": "Tops",
+     "pct": 49
     },
     {
      "title": "USA Hockey Graphic Tee",
-     "pct": 49,
      "price": 31310.0,
      "compare": 61285.0,
      "url": "https://www.abercrombie.com/shop/wd/p/usa-hockey-graphic-tee-62821323",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_123-26010-00815-100_prod1?policy=product-medium",
      "g": "M",
-     "c": "Tops"
+     "c": "Tops",
+     "pct": 49
     },
     {
      "title": "YPB sculptLUX Strappy-Back Tank",
-     "pct": 49,
      "price": 31310.0,
      "compare": 61285.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-sculptlux-strappy-back-tank-62515887",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_115-6055-00300-440_prod1?policy=product-medium",
      "g": "W",
-     "c": "Tops"
+     "c": "Tops",
+     "pct": 49
     },
     {
      "title": "YPB studioFLEX Curve Love Double-Layered Sports Bra",
-     "pct": 49,
      "price": 31310.0,
      "compare": 61285.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-studioflex-curve-love-double-layered-sports-bra-63708846",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_115-6290-00465-900_prod1?policy=product-medium",
      "g": "W",
-     "c": "Tops"
+     "c": "Tops",
+     "pct": 49
     },
     {
      "title": "Bra-Free Linen-Blend Denim Tie-Back Cami",
-     "pct": 49,
      "price": 44929.0,
      "compare": 88523.0,
      "url": "https://www.abercrombie.com/shop/wd/p/bra-free-linen-blend-denim-tie-back-cami-63151842",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_140-6132-00496-202_prod1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 49
     },
     {
      "title": "High Rise Lounge Short",
-     "pct": 49,
      "price": 31310.0,
      "compare": 61285.0,
      "url": "https://www.abercrombie.com/shop/wd/p/high-rise-lounge-short-63310323",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_149-6338-00092-665_prod1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 49
     },
     {
      "title": "Long-Length Button-Through Vest",
-     "pct": 49,
      "price": 44929.0,
      "compare": 88523.0,
      "url": "https://www.abercrombie.com/shop/wd/p/long-length-button-through-vest-63567330",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_140-6097-00513-900_prod1?policy=product-medium",
      "g": "W",
-     "c": "Outerwear"
+     "c": "Outerwear",
+     "pct": 49
     },
     {
      "title": "Relaxed Pleated Chino",
-     "pct": 47,
      "price": 68081.0,
      "compare": 129380.0,
      "url": "https://www.abercrombie.com/shop/wd/p/relaxed-pleated-chino-63504013",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_130-26007-00458-200_prod1?policy=product-medium",
      "g": "M",
-     "c": "Other"
+     "c": "Other",
+     "pct": 47
     },
     {
      "title": "The A&F Getaway Pant",
-     "pct": 47,
      "price": 61272.0,
      "compare": 115761.0,
      "url": "https://www.abercrombie.com/shop/wd/p/seersucker-baggy-breezy-pull-on-pant-62600359",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_130-6094-00359-405_prod1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 47
     },
     {
      "title": "Linen-Blend Baggy Trouser",
-     "pct": 47,
      "price": 68081.0,
      "compare": 129380.0,
      "url": "https://www.abercrombie.com/shop/wd/p/linen-blend-baggy-trouser-61822825",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_130-6050-00301-900_prod1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 47
     },
     {
      "title": "Menswear Relaxed Straight Trouser",
-     "pct": 47,
      "price": 61272.0,
      "compare": 115761.0,
      "url": "https://www.abercrombie.com/shop/wd/p/menswear-relaxed-straight-trouser-62829456",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_130-6321-00154-420_prod1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 47
     },
     {
      "title": "YPB On The Go Mockneck",
-     "pct": 47,
      "price": 54462.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-on-the-go-mockneck-62516383",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_115-6216-00330-220_prod1?policy=product-medium",
      "g": "W",
-     "c": "Other"
+     "c": "Other",
+     "pct": 47
     },
     {
      "title": "High Rise Satin Short",
-     "pct": 46,
      "price": 47653.0,
      "compare": 88523.0,
      "url": "https://www.abercrombie.com/shop/wd/p/high-rise-satin-short-63820857",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_149-6428-00183-900_model1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 46
     },
     {
      "title": "Bra-Free Soft Matte Seamless Fabric Bodysuit",
-     "pct": 46,
      "price": 36757.0,
      "compare": 68095.0,
      "url": "https://www.abercrombie.com/shop/wd/p/bra-free-soft-matte-seamless-bodysuit-62932832",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_139-6634-00571-500_prod1?policy=product-medium",
      "g": "W",
-     "c": "Tops"
+     "c": "Tops",
+     "pct": 46
     },
     {
      "title": "Essential Short",
-     "pct": 45,
      "price": 40843.0,
      "compare": 74904.0,
      "url": "https://www.abercrombie.com/shop/wd/p/essential-short-59408845",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6227-00131-410_prod1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 45
     },
     {
      "title": "YPB motionTEK Athletic Fit Unlined Training Short",
-     "pct": 45,
      "price": 44929.0,
      "compare": 81714.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-motiontek-athletic-fit-unlined-training-short-63349836",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_116-6027-00173-900_prod1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 45
     },
     {
      "title": "The A&F Collins Slim Linen-Blend Suit Pant",
-     "pct": 45,
      "price": 81700.0,
      "compare": 149808.0,
      "url": "https://www.abercrombie.com/shop/wd/p/the-a-and-f-collins-slim-linen-blend-suit-pant-62612843",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_130-6175-00010-400_prod1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 45
     },
     {
      "title": "High Rise 90s Relaxed Bandana Print  Jean",
-     "pct": 45,
      "price": 81700.0,
      "compare": 149808.0,
      "url": "https://www.abercrombie.com/shop/wd/p/limited-release-high-rise-90s-relaxed-bandana-jean-60488334",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_155-6290-01371-278_prod1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 45
     },
     {
      "title": "Curve Love High Rise 90s Relaxed Bandana Print  Jean",
-     "pct": 45,
      "price": 81700.0,
      "compare": 149808.0,
      "url": "https://www.abercrombie.com/shop/wd/p/limited-release-curve-love-high-rise-90s-relaxed-bandana-jean-60488335",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_155-6291-01372-278_prod1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 45
     },
     {
      "title": "Essential Popover Pattern Hoodie",
-     "pct": 44,
      "price": 61272.0,
      "compare": 108951.0,
      "url": "https://www.abercrombie.com/shop/wd/p/essential-popover-hoodie-61980823",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_122-4458-00631-408_prod1?policy=product-medium",
      "g": "M",
-     "c": "Knitwear"
+     "c": "Knitwear",
+     "pct": 44
     },
     {
      "title": "Athletic Baggy Jean",
-     "pct": 44,
      "price": 68081.0,
      "compare": 122570.0,
      "url": "https://www.abercrombie.com/shop/wd/p/athletic-baggy-jean-58414449",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_131-4248-00290-280_prod1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 44
     },
     {
      "title": "Baggy Workwear Jean",
-     "pct": 44,
      "price": 68081.0,
      "compare": 122570.0,
      "url": "https://www.abercrombie.com/shop/wd/p/baggy-workwear-jean-57184906",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_131-4185-00174-900_prod1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 44
     },
     {
      "title": "Baggy Jean",
-     "pct": 44,
      "price": 68081.0,
      "compare": 122570.0,
      "url": "https://www.abercrombie.com/shop/wd/p/baggy-jean-62043326",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_131-6094-00539-300_prod1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 44
     },
     {
      "title": "Ultra Baggy Jean",
-     "pct": 44,
      "price": 68081.0,
      "compare": 122570.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ultra-baggy-jean-57768819",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_131-4228-00221-278_prod1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 44
     },
     {
      "title": "A&F Go-To Athletic Fit Pant",
-     "pct": 44,
      "price": 61272.0,
      "compare": 108951.0,
      "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-go-to-athletic-fit-pant-58414364",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_130-4103-00009-200_prod1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 44
     },
     {
      "title": "Twill Button-Up Shirt",
-     "pct": 29,
      "price": 81700.0,
      "compare": 115761.0,
      "url": "https://www.abercrombie.com/shop/wd/p/twill-button-up-shirt-64134868",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_125-6544-00515-208_prod1?policy=product-medium",
      "g": "M",
-     "c": "Tops"
+     "c": "Tops",
+     "pct": 29
     },
     {
      "title": "Heritage Heavyweight Popover Hoodie",
-     "pct": 29,
      "price": 81700.0,
      "compare": 115761.0,
      "url": "https://www.abercrombie.com/shop/wd/p/heritage-heavyweight-popover-hoodie-64134879",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_122-6752-01697-220_prod1?policy=product-medium",
      "g": "M",
-     "c": "Knitwear"
+     "c": "Knitwear",
+     "pct": 29
     },
     {
      "title": "YPB neoKNIT MAX Pintuck Relaxed Straight Leg Bottom",
-     "pct": 29,
      "price": 81700.0,
      "compare": 115761.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-neoknit-max-pintuck-relaxed-straight-leg-bottom-64287412",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_116-6138-00130-440_prod1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 29
     },
     {
      "title": "Tailored Linen-Blend Relaxed Straight Trouser",
-     "pct": 29,
      "price": 81700.0,
      "compare": 115761.0,
      "url": "https://www.abercrombie.com/shop/wd/p/relaxed-straight-trouser-63059819",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_130-6285-00149-400_prod1?policy=product-medium",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 29
     },
     {
      "title": "YPB studioFLEX 7/8-Length Legging",
-     "pct": 29,
      "price": 68081.0,
      "compare": 95332.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-studioflex-78-length-legging-63568832",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_119-6156-00406-440_prod1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 29
     },
     {
      "title": "Nipped-Waist Suiting Blazer",
-     "pct": 29,
      "price": 136176.0,
      "compare": 190665.0,
      "url": "https://www.abercrombie.com/shop/wd/p/nipped-waist-suiting-blazer-62723943",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_144-6140-00526-370_prod1?policy=product-medium",
      "g": "W",
-     "c": "Outerwear"
+     "c": "Outerwear",
+     "pct": 29
     },
     {
      "title": "100% Merino Wool Crew Cardigan",
-     "pct": 27,
      "price": 108938.0,
      "compare": 149808.0,
      "url": "https://www.abercrombie.com/shop/wd/p/100-merino-wool-crew-cardigan-64260320",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_120-26014-00116-100_prod1?policy=product-medium",
      "g": "M",
-     "c": "Knitwear"
+     "c": "Knitwear",
+     "pct": 27
     },
     {
      "title": "YPB ACDC Performance Cotton-Blend Gym Tee",
-     "pct": 27,
      "price": 54462.0,
      "compare": 74904.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-performance-cotton-blend-pump-cover-tee-62524336",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_118-6255-00226-105_prod1?policy=product-medium",
      "g": "M",
-     "c": "Tops"
+     "c": "Tops",
+     "pct": 27
     },
     {
      "title": "Essential Popover 2.0 Hoodie",
-     "pct": 27,
      "price": 74890.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/essential-popover-20-hoodie-64134870",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_122-6390-01510-410_prod1?policy=product-medium",
      "g": "M",
-     "c": "Knitwear"
+     "c": "Knitwear",
+     "pct": 27
     },
     {
      "title": "YPB sweatWIK Tee",
-     "pct": 27,
      "price": 44902.0,
      "compare": 61285.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-sweatwik-tee-62948851",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_118-6119-00134-900_prod1?policy=product-medium",
      "g": "M",
-     "c": "Tops"
+     "c": "Tops",
+     "pct": 27
     },
     {
      "title": "Heritage Heavyweight V-Neck Sweatshirt",
-     "pct": 27,
      "price": 74890.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/heritage-heavyweight-v-neck-sweatshirt-64166819",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_122-26039-01822-220_prod1?policy=product-medium",
      "g": "M",
-     "c": "Knitwear"
+     "c": "Knitwear",
+     "pct": 27
     },
     {
      "title": "100% Cotton Crochet-Style Button-Up Shirt",
-     "pct": 27,
      "price": 74890.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/100-cotton-crochet-style-button-up-shirt-64134819",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_120-6168-00732-520_prod1?policy=product-medium",
      "g": "M",
-     "c": "Tops"
+     "c": "Tops",
+     "pct": 27
     },
     {
      "title": "Ultra High Rise Satin Mini Skort",
-     "pct": 27,
      "price": 74890.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ultra-high-rise-satin-mini-skort-64123842",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_143-6520-00415-900_model1?policy=product-medium",
      "g": "W",
-     "c": "Other"
+     "c": "Other",
+     "pct": 27
     },
     {
      "title": "100% Cotton Long-Sleeve Lace-Trim Collared  Blouse",
-     "pct": 27,
      "price": 74890.0,
      "compare": 102142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/100-cotton-long-sleeve-lace-trim-collared-blouse-64287355",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_140-6206-00120-100_prod1?policy=product-medium",
      "g": "W",
-     "c": "Tops"
+     "c": "Tops",
+     "pct": 27
     },
     {
      "title": "Van Gogh Scenic Cardigan",
-     "pct": 26,
      "price": 95319.0,
      "compare": 129380.0,
      "url": "https://www.abercrombie.com/shop/wd/p/van-gogh-scenic-cardigan-64134321",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_120-6045-00084-205_prod1?policy=product-medium",
      "g": "M",
-     "c": "Knitwear"
+     "c": "Knitwear",
+     "pct": 26
     },
     {
      "title": "Patchwork Cable Cardigan",
-     "pct": 26,
      "price": 95319.0,
      "compare": 129380.0,
      "url": "https://www.abercrombie.com/shop/wd/p/patchwork-cable-cardigan-64285819",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_120-6023-00082-210_prod1?policy=product-medium",
      "g": "M",
-     "c": "Knitwear"
+     "c": "Knitwear",
+     "pct": 26
     },
     {
      "title": "A&F Forme Kick Flare Pant",
-     "pct": 26,
      "price": 95319.0,
      "compare": 129380.0,
      "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-forme-kick-flare-pant-63799837",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_156-26098-01426-900_prod1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 26
     },
     {
      "title": "Curve Love A&F Forme Kick Flare Pant",
-     "pct": 26,
      "price": 95319.0,
      "compare": 129380.0,
      "url": "https://www.abercrombie.com/shop/wd/p/curve-love-a-and-f-forme-kick-flare-pant-63799840",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_156-26099-01427-900_prod1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 26
     },
     {
      "title": "A&F Timeless Wide Leg Trouser",
-     "pct": 26,
      "price": 95319.0,
      "compare": 129380.0,
      "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-timeless-adjustable-wide-leg-trouser-63799826",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_156-26096-01428-900_prod1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 26
     },
     {
      "title": "High Rise Crepe Tailored Palazzo Pant",
-     "pct": 26,
      "price": 95319.0,
      "compare": 129380.0,
      "url": "https://www.abercrombie.com/shop/wd/p/high-rise-crepe-tailored-palazzo-pant-62771836",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_156-6268-01193-178_prod1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Bottoms",
+     "pct": 26
     },
     {
      "title": "Long-Sleeve Premium Heavyweight 2.0 Logo Tee",
-     "pct": 25,
      "price": 61272.0,
      "compare": 81714.0,
      "url": "https://www.abercrombie.com/shop/wd/p/long-sleeve-premium-heavyweight-20-logo-tee-63492677",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_123-6228-00714-300_prod1?policy=product-medium",
      "g": "M",
-     "c": "Tops"
+     "c": "Tops",
+     "pct": 25
     },
     {
      "title": "YPB Performance Piqué Johnny Collar Golf Polo",
-     "pct": 25,
      "price": 61272.0,
      "compare": 81714.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-performance-piqu-johnny-collar-golf-polo-64260851",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_118-26944-00250-225_prod1?policy=product-medium",
      "g": "M",
-     "c": "Tops"
+     "c": "Tops",
+     "pct": 25
     },
     {
      "title": "YPB Performance Piqué Golf Polo",
-     "pct": 25,
      "price": 61272.0,
      "compare": 81714.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-performance-piqu-golf-polo-64260819",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_118-26946-00252-378_prod1?policy=product-medium",
      "g": "M",
-     "c": "Tops"
+     "c": "Tops",
+     "pct": 25
     },
     {
      "title": "Merino Wool-Blend Layered Collared Sweater Mini Dress",
-     "pct": 25,
      "price": 122557.0,
      "compare": 163427.0,
      "url": "https://www.abercrombie.com/shop/wd/p/merino-wool-blend-layered-collared-sweater-mini-dress-64123959",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_159-7293-00999-290_prod1?policy=product-medium",
      "g": "W",
-     "c": "Dresses"
+     "c": "Dresses",
+     "pct": 25
     },
     {
      "title": "Satin Button-Through Shirt",
-     "pct": 25,
      "price": 81700.0,
      "compare": 108951.0,
      "url": "https://www.abercrombie.com/shop/wd/p/satin-button-through-shirt-64123885",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_140-26032-00240-900_prod1?policy=product-medium",
      "g": "W",
-     "c": "Tops"
+     "c": "Tops",
+     "pct": 25
     }
    ]
   },

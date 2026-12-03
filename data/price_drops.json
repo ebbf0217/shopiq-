@@ -1,11 +1,24 @@
 {
- "fetched_at": "2026-12-03T03:15:12+00:00",
+ "fetched_at": "2026-12-03T03:37:07+00:00",
  "tracking_since": "2026-11-24T07:03:45+00:00",
- "runs_compared": 40,
- "products_tracked": 40327,
- "new_this_run": 0,
- "total": 400,
+ "runs_compared": 41,
+ "products_tracked": 40321,
+ "new_this_run": 1,
+ "total": 401,
  "items": [
+  {
+   "title": "California Cashmere Polo",
+   "brand": "Buck Mason",
+   "g": "M",
+   "c": "Tops",
+   "currency": "USD",
+   "url": "https://www.buckmason.com/products/california-cashmere-polo",
+   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/CACashmere_Sandlewood.jpg?v=1791845890&width=400",
+   "old": 298.0,
+   "new": 268.0,
+   "pct": 10,
+   "detected_at": "2026-12-03T03:37:07+00:00"
+  },
   {
    "title": "Gemini High Rise Short",
    "brand": "Outdoor Voices",
