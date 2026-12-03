@@ -15,6 +15,14 @@ async page => {
     try {
       await page.goto(BASE + path, { waitUntil: 'domcontentloaded', timeout: 60000 });
       await page.waitForSelector('li[data-aui="product-card"]', { timeout: 45000 });
+      // pictures load only as their cards come into view: walk down the page first
+      await page.evaluate(async () => {
+        for (let y = 0; y < document.body.scrollHeight; y += 700) {
+          window.scrollTo(0, y);
+          await new Promise(r => setTimeout(r, 120));
+        }
+      });
+      await page.waitForTimeout(1000);
       const cards = await page.evaluate(() => [...document.querySelectorAll('li[data-aui="product-card"]')].map(c => {
         const a = c.querySelector('a[href*="/p/"]');
         const img = c.querySelector('img[data-aui="product-card-image"]');
@@ -23,7 +31,7 @@ async page => {
         const was = txt('.product-price-text[data-variant="original"]');
         const now = txt('.product-price-text[data-variant="discount"]') || txt('.product-price-text') || txt('[data-testid="product-price"]');
         return { title: name ? name.textContent.trim() : '', href: a ? a.getAttribute('href') : '',
-                 img: img ? img.getAttribute('src') : '', was, now };
+                 img: img ? img.getAttribute('src') : '', kic: c.getAttribute('data-intlkic') || '', was, now };
       }));
       for (const c of cards) out[key].push({ ...c, g });
     } catch (e) {

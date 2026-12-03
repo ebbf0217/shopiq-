@@ -64,10 +64,13 @@ def main():
             if not slug or not c.get("title") or not now or slug in seen:
                 continue
             seen.add(slug)
+            img = c.get("img") or ""
+            if not img.startswith("http"):   # a card whose picture had not loaded yet holds a blank placeholder
+                img = f"https://img.abercrombie.com/is/image/anf/{c['kic']}_prod1?policy=product-medium" if c.get("kic") else ""
             currency = currency or cur
             out[key].append({"handle": slug, "title": c["title"], "price": now,
                              "compare": was if was and was > now else None,
-                             "url": f"{SITE}/shop/wd/p/{slug}", "img": c.get("img") or "", "g": c.get("g") or "U"})
+                             "url": f"{SITE}/shop/wd/p/{slug}", "img": img, "g": c.get("g") or "U"})
     if len(out["new"]) + len(out["sale"]) < 20:
         print("too few products read; keeping the previous file", file=sys.stderr)
         sys.exit(1)
