@@ -77,6 +77,9 @@ MEN_NEW = {
     "www.citizensofhumanity.com": "mens-new-arrivals",
     "www.allbirds.com": "mens-new-arrivals",
     "www.apc.fr": "new-arrivals-men",
+    "www.everlane.com": "mens-new-this-week",
+    "www.agolde.com": "agolde-mens-new-arrivals",
+    "www.aloyoga.com": "mens-new-arrivals",
 }
 # who a store sells to when a product says nothing: W women, M men, U everyone
 STORE_GENDER = {
@@ -84,7 +87,17 @@ STORE_GENDER = {
     "www.ullajohnson.com": "W", "www.khaite.com": "W", "www.loefflerrandall.com": "W",
     "www.rouje.com": "W", "www.byfar.com": "W", "www.stinegoya.com": "W", "www.toteme.com": "W",
     "www.cuyana.com": "W", "www.hommegirls.com": "W", "www.aimeleondore.com": "M",
+    # menswear-led stores that put no gender on their products
+    "www.kith.com": "M", "www.stussy.com": "M", "fearofgod.com": "M", "denimtears.com": "M", "hellstar.com": "M",
+    "kingspider.co": "M", "gallerydept.com": "M", "ericemanuel.com": "M", "noahny.com": "M",
+    "wearebraindead.com": "M", "bbcicecream.com": "M", "pleasuresnow.com": "M", "awakenyclothing.com": "M",
 }
+# stores that mark gender in the product handle rather than in tags: (pattern, {captured letter: gender})
+HANDLE_GENDER = {
+    "www.apc.fr": (re.compile(r"-([fhm])\d{5}(?:-\d+)?$"), {"f": "W", "h": "M", "m": "U"}),   # femme, homme, mixte
+    "www.outdoorvoices.com": (re.compile(r"^([wm])-"), {"w": "W", "m": "M"}),
+}
+MIN_PER_GENDER = 10    # sale items of each of women's and men's kept per band, when the store has them
 
 # display names for stores whose own name is all caps, lower case or abbreviated
 BRAND_NAME = {
@@ -194,9 +207,11 @@ def best_markdown(vps):
 
 # ---------- gender and category
 
-G_W = re.compile(r"\b(women'?s?|woman|womenswear|female|ladies|femme)\b", re.I)
-G_M = re.compile(r"\b(men'?s?|man|menswear|male|homme)\b", re.I)
-G_U = re.compile(r"\bunisex\b", re.I)
+# letters on either side decide the boundary, so Gender_Men, mens_tops and 0516mens count;
+# "mens" and "womens" may also run straight into the next word (mensaccessories, womenswear)
+G_W = re.compile(r"(?<![a-z])(?:all)?(?:womens[a-z]*|(?:women(?:'s)?|woman|female|ladies|femme)(?![a-z]))", re.I)
+G_M = re.compile(r"(?<![a-z])(?:all)?(?:mens[a-z]*|(?:men(?:'s)?|man|male|homme)(?![a-z]))", re.I)
+G_U = re.compile(r"(?<![a-z])(?:unisex|mixte)(?![a-z])", re.I)
 CATS = [  # first match wins, so the order matters (swim before tops, jeans before boots, sweatpants before sweaters)
     ("Swim", r"swim|bikini|maillot|one[- ]piece|rash ?guard|bathing suit|boardshort"),
     ("Dresses", r"dress|gown|jumpsuit|romper|robe\b|robes"),
@@ -220,9 +235,18 @@ def is_fashion(p):
 
 
 def keep_by_band(sale):
-    """The deepest TOP_PER_BAND items of each discount band, so every band has products to show."""
+    """The deepest TOP_PER_BAND items of each discount band, so every band has products to show,
+    plus enough further items that women's and men's each have MIN_PER_GENDER in the band."""
     bands = ([i for i in sale if i["pct"] >= 50], [i for i in sale if 30 <= i["pct"] < 50], [i for i in sale if i["pct"] < 30])
-    return sorted([i for b in bands for i in b[:TOP_PER_BAND]], key=lambda x: -x["pct"])
+    out = []
+    for b in bands:
+        kept = b[:TOP_PER_BAND]
+        for g in ("W", "M"):
+            short = MIN_PER_GENDER - sum(1 for i in kept if i["g"] == g)
+            if short > 0:
+                kept = kept + [i for i in b[TOP_PER_BAND:] if i["g"] == g][:short]
+        out.extend(kept)
+    return sorted(out, key=lambda x: -x["pct"])
 
 
 def classify(p, domain, force_g=None):
@@ -236,7 +260,12 @@ def classify(p, domain, force_g=None):
     g = force_g
     if not g:
         w, m = bool(G_W.search(text)), bool(G_M.search(text))
-        g = "U" if G_U.search(text) or (w and m) else "W" if w else "M" if m else STORE_GENDER.get(domain, "U")
+        g = "U" if G_U.search(text) or (w and m) else "W" if w else "M" if m else None
+        if not g and domain in HANDLE_GENDER:
+            rx, letters = HANDLE_GENDER[domain]
+            hit = rx.search(p.get("handle") or "")
+            g = letters[hit.group(1)] if hit else None
+        g = g or STORE_GENDER.get(domain, "U")
     c = "Other"
     for field in (ptype, p.get("title") or "", " ".join(tags)):
         hit = next((name for name, rx in CATS if rx.search(field)), None)
@@ -303,7 +332,7 @@ def scan(domain, cat, new_handle):
     colls = [(new_handle, gender_of(new_handle), first)]
     if domain in MEN_NEW:
         colls.append((MEN_NEW[domain], "M", None))
-    arrivals = []
+    arrivals, seen = [], set()
     for handle_, force_g, coll in colls:
         if coll is None:
             try:
@@ -313,8 +342,9 @@ def scan(domain, cat, new_handle):
                 continue
         for p in coll.get("products", []):
             vps = variant_prices(p)
-            if not vps or not is_fashion(p):
+            if not vps or not is_fashion(p) or p.get("handle") in seen:
                 continue
+            seen.add(p.get("handle"))
             md = best_markdown(vps)
             g, c = classify(p, domain, force_g)
             arrivals.append({"title": p.get("title", ""), "price": min(v[0] for v in vps),
