@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T02:45:24+00:00",
+ "fetched_at": "2026-12-03T02:57:25+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -7959,7 +7959,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-boxy-crew",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11142.637_HEATHERGROVE_PIMABOXYCREW_72811_5.jpg?v=1792608718&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BuckMason_FW25_Lookbook_Shot07_2099-1-1.jpg?v=1767914883&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -10581,6 +10581,495 @@
      "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-fallwinter2026-61-2.png?v=1793031564&width=400",
      "g": "M",
      "c": "Tops"
+    }
+   ]
+  },
+  {
+   "brand": "Abercrombie & Fitch",
+   "domain": "www.abercrombie.com",
+   "cat": "american",
+   "currency": "KRW",
+   "collection": "https://www.abercrombie.com/shop/wd/mens-new-arrivals",
+   "items": [
+    {
+     "title": "Wool-Blend Long Mac Coat",
+     "price": 326854.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/wool-blend-long-mac-coat-63885826",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_132-6310-00393-400_life1?policy=product-medium",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Baggy Jean",
+     "price": 136189.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/baggy-jean-63334181",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_131-6054-00596-180_life1?policy=product-medium",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Wool-Blend Sport Coat",
+     "price": 258759.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/wool-blend-sport-coat-63885827",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_132-6213-00418-120_life1?policy=product-medium",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Relaxed Jean",
+     "price": 122570.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/relaxed-jean-63819319",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_131-6176-00639-100_life1?policy=product-medium",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Hooded Full-Zip Jacket",
+     "price": 231522.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/100-cotton-hooded-full-zip-jacket-64165830",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_132-6390-00421-409_life1?policy=product-medium",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "100% Cotton Herringbone Baggy Trouser",
+     "price": 129380.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/100-cotton-baggy-trouser-64166348",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_130-26006-00180-450_life1?policy=product-medium",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Corduroy-Trim Shirt Jacket",
+     "price": 129380.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/corduroy-trim-shirt-jacket-64165827",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_125-6549-00544-108_life1?policy=product-medium",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Roll Neck Sweater",
+     "price": 129380.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/100-cotton-roll-neck-sweater-64165824",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_120-26010-00850-400_life1?policy=product-medium",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Heritage Heavyweight Crew Sweatshirt",
+     "price": 102142.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/heritage-heavyweight-crew-sweatshirt-63199320",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_122-6740-01762-123_model1?policy=product-medium",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Faux Leather Zip Jacket",
+     "price": 211093.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/leather-mock-neck-zip-jacket-63490593",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_132-6259-00336-900_life1?policy=product-medium",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Essential Polo Sweatshirt",
+     "price": 102142.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/essential-fleece-polo-63199333",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Guinness Half-Zip Sweatshirt",
+     "price": 115761.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/samuel-adams-polo-sweatshirt-63899407",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Menswear Relaxed Straight Trouser",
+     "price": 115761.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/menswear-relaxed-straight-trouser-62232319",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Classic Essential Tee",
+     "price": 25876.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/classic-essential-tee-61737319",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "French Rib Half-Zip",
+     "price": 74904.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/french-rib-half-zip-64162347",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "M",
+     "c": "Other"
+    },
+    {
+     "title": "100% Cotton Waffle Roll Neck Crew Sweater",
+     "price": 115761.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/100-cotton-textural-rollneck-crew-sweater-63392331",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Essential Slim Ribbed Henley",
+     "price": 61285.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/essential-slim-rib-henley-63404820",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Baggy Jean",
+     "price": 122570.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/baggy-jean-61958834",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Menswear Baggy Trouser",
+     "price": 129380.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/pleated-baggy-trouser-63340372",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "The A&F Collins Blazer",
+     "price": 231522.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/the-a-and-f-collins-tailored-classic-linen-blend-blazer-58944850",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "A&F Collins Slim Suit Pant",
+     "price": 149808.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-collins-slim-suit-pant-63617075",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Menswear Baggy Trouser",
+     "price": 122570.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/baggy-trouser-60567917",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Henley Sweatshirt",
+     "price": 115761.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/henley-sweatshirt-63418820",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Calf Socks",
+     "price": 19066.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/calf-socks-63842822",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Collarless Faux Fur Jacket",
+     "price": 245141.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/collarless-faux-fur-jacket-63931858",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_144-26006-00233-178_life1?policy=product-medium",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "High Neck Fringe Mini Dress",
+     "price": 122570.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/high-neck-fringe-mini-dress-64004820",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_159-26072-01107-100_life1?policy=product-medium",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Airspun Cotton-Blend Shell and Scarf Set",
+     "price": 95332.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/airspun-cotton-blend-shell-and-scarf-set-64004821",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_150-26036-01023-116_model1?policy=product-medium",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Vegan Suede Midi Pencil Skirt",
+     "price": 122570.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/vegan-suede-midi-pencil-skirt-63765893",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_143-6527-00093-425_model1?policy=product-medium",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Fringe Satin Jacquard Mini Dress",
+     "price": 190665.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/fringe-satin-jacquard-mini-dress-64004823",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_159-26022-01086-100_life1?policy=product-medium",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Short Belted Satin Trench Coat",
+     "price": 217903.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/short-belted-satin-trench-coat-64004824",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_144-26009-00234-178_life1?policy=product-medium",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airspun Cotton-Blend Slash Sweater",
+     "price": 108951.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/airspun-cotton-blend-slash-sweater-64004819",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_150-26037-01024-178_model1?policy=product-medium",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Fringe Cami",
+     "price": 88523.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/fringe-cami-64004822",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_140-26014-00586-167_life1?policy=product-medium",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Satin Fringe Cami",
+     "price": 88523.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/satin-fringe-cami-64004825",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_140-26050-00632-178_life1?policy=product-medium",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Fringe Satin Side-Zip Wide Leg Pant",
+     "price": 136189.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/fringe-satin-side-zip-wide-leg-pant-64162974",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_156-26094-01465-178_life1?policy=product-medium",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Curve Love Satin Fringe Side-Zip Wide Leg Pant",
+     "price": 136189.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/curve-love-satin-fringe-side-zip-wide-leg-pant-64162967",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Faux Suede Clean Waist Low Rise Wide Leg Pant",
+     "price": 163427.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/faux-suede-clean-waist-low-rise-wide-leg-pant-64005319",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Curve Love Faux Suede Clean Waist Low Rise Wide Leg Pant",
+     "price": 163427.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/curve-love-faux-suede-clean-waist-low-rise-wide-leg-pant-64005320",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "A&F Carrie Wool-Blend Trench Coat",
+     "price": 340473.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-carrie-wool-blend-trench-coat-63616417",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Wool-Blend Tailored Topcoat",
+     "price": 313235.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/wool-blend-tailored-topcoat-63675321",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "High Rise 90s Relaxed Jean",
+     "price": 122570.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/high-rise-90s-relaxed-jean-61808905",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Hooded Belted Long Puffer Coat",
+     "price": 299616.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/hooded-belted-long-puffer-coat-63892820",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "High Rise 90s Relaxed Faux Leather Pant",
+     "price": 163427.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/curve-love-high-rise-90s-relaxed-vegan-leather-pant-63900100",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Curve Love High Rise 90s Relaxed Faux Leather Pant",
+     "price": 163427.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/curve-love-high-rise-90s-relaxed-vegan-leather-pant-63900097",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "High Rise 90s Straight Jean",
+     "price": 122570.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/high-rise-90s-straight-jean-64138897",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Curve Love High Rise 90s Straight Jean",
+     "price": 122570.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/curve-love-high-rise-90s-straight-jean-64138899",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Fine Wool-Blend Boat Neck Top",
+     "price": 68095.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/fine-wool-blend-mock-neck-top-63892959",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "A&F Scarlett Suiting Mini Skort",
+     "price": 88523.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-scarlett-suiting-mini-skort-63863830",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "W",
+     "c": "Other"
+    },
+    {
+     "title": "Curve Love Ultra High Rise Mini Skort",
+     "price": 88523.0,
+     "compare": null,
+     "type": "",
+     "url": "https://www.abercrombie.com/shop/wd/p/curve-love-ultra-high-rise-mini-skort-63863827",
+     "img": "data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw",
+     "g": "W",
+     "c": "Other"
     }
    ]
   }
