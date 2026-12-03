@@ -70,7 +70,7 @@ def main():
             currency = currency or cur
             out[key].append({"handle": slug, "title": c["title"], "price": now,
                              "compare": was if was and was > now else None,
-                             "url": f"{SITE}/shop/wd/p/{slug}", "img": img, "g": c.get("g") or "U"})
+                             "url": f"{SITE}/shop/wd/p/{slug}", "img": img, "g": c["g"]})
     if len(out["new"]) + len(out["sale"]) < 20:
         print("too few products read; keeping the previous file", file=sys.stderr)
         sys.exit(1)

@@ -73,7 +73,7 @@ STORES = [
     ("www.abercrombie.com", "american", "mens-new-arrivals"),   # read from data/abercrombie.json (local task)
 ]
 
-# second New Arrivals collection for stores whose main one is women's only
+# a men's New Arrivals collection read as well, for stores whose main one is women's or mostly women's
 MEN_NEW = {
     "www.citizensofhumanity.com": "mens-new-arrivals",
     "www.allbirds.com": "mens-new-arrivals",
@@ -252,6 +252,20 @@ def keep_by_band(sale):
     return sorted(out, key=lambda x: -x["pct"])
 
 
+def store_blocks(brand, domain, cat, currency, prices, sale, arrivals, collection):
+    """(summary, new_block): what a scanner returns for the sale file and the new-in file."""
+    sale.sort(key=lambda x: -x["pct"])
+    pcts = [i["pct"] for i in sale]   # deepest first
+    summary = {"brand": brand, "domain": domain, "cat": cat, "currency": currency,
+               "checked": len(prices), "on_sale": len(sale),
+               "max_pct": pcts[0] if pcts else 0,
+               "median_pct": pcts[(len(pcts) - 1) // 2] if pcts else 0,
+               "top": keep_by_band(sale)}
+    new_block = {"brand": brand, "domain": domain, "cat": cat, "currency": currency,
+                 "collection": collection, "items": arrivals}
+    return summary, new_block
+
+
 def classify(p, domain, force_g=None):
     """(gender, category) for a Shopify product. Gender W/M/U, category one of CATS or Other."""
     tags = p.get("tags") or []
@@ -312,8 +326,6 @@ def scan(domain, cat, new_handle):
             g, c = classify(p, domain)
             sale.append({"title": p.get("title", ""), "pct": md[0], "price": md[1], "compare": md[2],
                          "url": f"https://{domain}/products/{handle}", "img": image(p), "g": g, "c": c})
-    sale.sort(key=lambda x: -x["pct"])
-    pcts = sorted(i["pct"] for i in sale)
 
     # the brand's own new-arrivals collection, kept in the brand's order
     candidates = new_handle if isinstance(new_handle, tuple) else (new_handle,)
@@ -355,16 +367,8 @@ def scan(domain, cat, new_handle):
                              "url": f"https://{domain}/products/{p.get('handle', '')}", "img": image(p),
                              "g": g, "c": c})
 
-    summary = {
-        "brand": brand, "domain": domain, "cat": cat, "currency": currency,
-        "checked": len(prices), "on_sale": len(sale),
-        "max_pct": pcts[-1] if pcts else 0,
-        "median_pct": pcts[len(pcts) // 2] if pcts else 0,
-        "top": keep_by_band(sale),
-    }
-    new_block = {"brand": brand, "domain": domain, "cat": cat, "currency": currency,
-                 "collection": f"https://{domain}/collections/{new_handle}", "items": arrivals}
-    return summary, new_block, prices, info
+    return (*store_blocks(brand, domain, cat, currency, prices, sale, arrivals,
+                          f"https://{domain}/collections/{new_handle}"), prices, info)
 
 
 # ---------- Buck Mason (headless store, Markdown product pages)
@@ -438,8 +442,6 @@ def scan_buckmason(domain, cat, new_handle):
                 sale.append({"title": it["title"], "pct": pct, "price": it["price"], "compare": it["compare"],
                              "url": f"https://{BM}/products/{it['handle']}", "img": image(p),
                              "g": it["g"], "c": it["c"]})
-    sale.sort(key=lambda x: -x["pct"])
-    pcts = sorted(i["pct"] for i in sale)
 
     by_handle = {it["handle"]: it for it in items}
     arrivals = []
@@ -454,13 +456,8 @@ def scan_buckmason(domain, cat, new_handle):
             arrivals.append({"title": it["title"], "price": it["price"], "compare": None, "type": it["product_type"],
                              "url": f"https://{BM}/products/{h}", "img": image(info[h]), "g": it["g"], "c": it["c"]})
 
-    summary = {"brand": "Buck Mason", "domain": BM, "cat": cat, "currency": "USD",
-               "checked": len(prices), "on_sale": len(sale),
-               "max_pct": pcts[-1] if pcts else 0, "median_pct": pcts[len(pcts) // 2] if pcts else 0,
-               "top": keep_by_band(sale)}
-    new_block = {"brand": "Buck Mason", "domain": BM, "cat": cat, "currency": "USD",
-                 "collection": f"https://{BM}/collections/mens-new-arrivals", "items": arrivals}
-    return summary, new_block, prices, info
+    return (*store_blocks("Buck Mason", BM, cat, "USD", prices, sale, arrivals,
+                          f"https://{BM}/collections/{new_handle}"), prices, info)
 
 
 # ---------- Abercrombie & Fitch (not Shopify; a task on the owner's PC saves its listing pages)
@@ -476,39 +473,23 @@ def scan_abercrombie(domain, cat, new_handle):
         raise RuntimeError("abercrombie.json missing or older than %d days" % ANF_MAX_AGE_DAYS)
     currency = saved.get("currency", "USD")
 
-    sale, prices, info, arrivals = [], {}, {}, []
-    for key in ("sale", "new"):
+    sale, new, prices, info = [], [], {}, {}
+    for key, rows in (("sale", sale), ("new", new)):
         for it in saved.get(key, []):
             # shaped like a Shopify product so classify() and the drop check work unchanged
-            p = {"title": it["title"], "handle": it["handle"], "product_type": "", "tags": [],
-                 "img": it.get("img", ""), "gender": it["g"], "url": it["url"]}
+            p = {**it, "product_type": "", "tags": [], "gender": it["g"]}
             if not is_fashion(p):
                 continue
-            c = classify(p, domain, it["g"])[1]
             info[it["handle"]] = p
             prices[it["handle"]] = it["price"]
-            compare = it.get("compare") or 0
-            if key == "sale" and compare > it["price"]:
-                pct = round((1 - it["price"] / compare) * 100)
-                if pct >= MIN_PCT:
-                    sale.append({"title": it["title"], "pct": pct, "price": it["price"], "compare": compare,
-                                 "url": it["url"], "img": p["img"], "g": it["g"], "c": c})
-            elif key == "new":
-                arrivals.append({"title": it["title"], "price": it["price"], "compare": it.get("compare"),
-                                 "type": "", "url": it["url"], "img": p["img"], "g": it["g"], "c": c})
-    sale.sort(key=lambda x: -x["pct"])
-    pcts = sorted(i["pct"] for i in sale)
+            rows.append({"title": it["title"], "price": it["price"], "compare": it.get("compare"),
+                         "url": it["url"], "img": image(p), "g": it["g"], "c": classify(p, domain, it["g"])[1]})
+    sale = [{**i, "pct": md[0]} for i in sale
+            for md in [best_markdown([(i["price"], i["compare"] or 0)])] if md and md[0] >= MIN_PCT]
     # the brand's own order, NEW_PER_BRAND for each of men's and women's
-    arrivals = [i for g in ("M", "W") for i in [a for a in arrivals if a["g"] == g][:NEW_PER_BRAND]]
-
-    name = "Abercrombie & Fitch"
-    summary = {"brand": name, "domain": domain, "cat": cat, "currency": currency,
-               "checked": len(prices), "on_sale": len(sale),
-               "max_pct": pcts[-1] if pcts else 0, "median_pct": pcts[len(pcts) // 2] if pcts else 0,
-               "top": keep_by_band(sale)}
-    new_block = {"brand": name, "domain": domain, "cat": cat, "currency": currency,
-                 "collection": f"https://{domain}/shop/wd/mens-new-arrivals", "items": arrivals}
-    return summary, new_block, prices, info
+    arrivals = [{**i, "type": ""} for g in ("M", "W") for i in [a for a in new if a["g"] == g][:NEW_PER_BRAND]]
+    return (*store_blocks("Abercrombie & Fitch", domain, cat, currency, prices, sale, arrivals,
+                          f"https://{domain}/shop/wd/{new_handle}"), prices, info)
 
 
 SCANNERS = {BM: scan_buckmason, ANF: scan_abercrombie}

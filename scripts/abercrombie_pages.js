@@ -11,7 +11,8 @@ async page => {
     ['sale', 'W', 'womens-clearance?start=90'],
   ];
   const out = { new: [], sale: [], errors: [] };
-  for (const [key, g, path] of PAGES) {
+  for (const [n, [key, g, path]] of PAGES.entries()) {
+    if (n) await page.waitForTimeout(4000);   // an unhurried reader, not a crawler
     try {
       await page.goto(BASE + path, { waitUntil: 'domcontentloaded', timeout: 60000 });
       await page.waitForSelector('li[data-aui="product-card"]', { timeout: 45000 });
@@ -37,7 +38,6 @@ async page => {
     } catch (e) {
       out.errors.push(path + ': ' + String(e).slice(0, 200));
     }
-    await page.waitForTimeout(4000);   // an unhurried reader, not a crawler
   }
   return JSON.stringify(out);
 }
