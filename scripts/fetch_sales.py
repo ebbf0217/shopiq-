@@ -70,6 +70,7 @@ STORES = [
     ("bbcicecream.com", "street", ("new-arrivals", "new")),
     ("pleasuresnow.com", "street", ("new-arrivals", "new")),
     ("awakenyclothing.com", "street", ("new-arrivals", "new")),
+    ("www.abercrombie.com", "american", "mens-new-arrivals"),   # read from data/abercrombie.json (local task)
 ]
 
 # second New Arrivals collection for stores whose main one is women's only
@@ -171,6 +172,8 @@ def parse_ts(s):
 
 
 def image(p):
+    if p.get("img"):   # stores read outside Shopify carry a ready image address
+        return p["img"]
     src = (p.get("images") or [{}])[0].get("src", "")
     return src + ("&" if "?" in src else "?") + "width=400" if src else ""
 
@@ -460,7 +463,55 @@ def scan_buckmason(domain, cat, new_handle):
     return summary, new_block, prices, info
 
 
-SCANNERS = {BM: scan_buckmason}
+# ---------- Abercrombie & Fitch (not Shopify; a task on the owner's PC saves its listing pages)
+
+ANF = "www.abercrombie.com"
+ANF_MAX_AGE_DAYS = 4   # an older file means the local task stopped: drop the store rather than show stale prices
+
+
+def scan_abercrombie(domain, cat, new_handle):
+    saved = load("abercrombie.json", {})
+    at = parse_ts(saved.get("fetched_at"))
+    if not at or (datetime.now(timezone.utc) - at).days >= ANF_MAX_AGE_DAYS:
+        raise RuntimeError("abercrombie.json missing or older than %d days" % ANF_MAX_AGE_DAYS)
+    currency = saved.get("currency", "USD")
+
+    sale, prices, info, arrivals = [], {}, {}, []
+    for key in ("sale", "new"):
+        for it in saved.get(key, []):
+            # shaped like a Shopify product so classify() and the drop check work unchanged
+            p = {"title": it["title"], "handle": it["handle"], "product_type": "", "tags": [],
+                 "img": it.get("img", ""), "gender": it["g"], "url": it["url"]}
+            if not is_fashion(p):
+                continue
+            c = classify(p, domain, it["g"])[1]
+            info[it["handle"]] = p
+            prices[it["handle"]] = it["price"]
+            compare = it.get("compare") or 0
+            if key == "sale" and compare > it["price"]:
+                pct = round((1 - it["price"] / compare) * 100)
+                if pct >= MIN_PCT:
+                    sale.append({"title": it["title"], "pct": pct, "price": it["price"], "compare": compare,
+                                 "url": it["url"], "img": p["img"], "g": it["g"], "c": c})
+            elif key == "new":
+                arrivals.append({"title": it["title"], "price": it["price"], "compare": it.get("compare"),
+                                 "type": "", "url": it["url"], "img": p["img"], "g": it["g"], "c": c})
+    sale.sort(key=lambda x: -x["pct"])
+    pcts = sorted(i["pct"] for i in sale)
+    # the brand's own order, NEW_PER_BRAND for each of men's and women's
+    arrivals = [i for g in ("M", "W") for i in [a for a in arrivals if a["g"] == g][:NEW_PER_BRAND]]
+
+    name = "Abercrombie & Fitch"
+    summary = {"brand": name, "domain": domain, "cat": cat, "currency": currency,
+               "checked": len(prices), "on_sale": len(sale),
+               "max_pct": pcts[-1] if pcts else 0, "median_pct": pcts[len(pcts) // 2] if pcts else 0,
+               "top": keep_by_band(sale)}
+    new_block = {"brand": name, "domain": domain, "cat": cat, "currency": currency,
+                 "collection": f"https://{domain}/shop/wd/mens-new-arrivals", "items": arrivals}
+    return summary, new_block, prices, info
+
+
+SCANNERS = {BM: scan_buckmason, ANF: scan_abercrombie}
 
 
 # ---------- main
@@ -509,7 +560,8 @@ def main():
                 p = info[handle]
                 g, c = classify(p, domain, p.get("gender"))
                 drops.append({"title": p.get("title", ""), "brand": summary["brand"], "g": g, "c": c,
-                              "currency": summary["currency"], "url": f"https://{domain}/products/{handle}",
+                              "currency": summary["currency"],
+                              "url": p.get("url") or f"https://{domain}/products/{handle}",
                               "img": image(p), "old": old, "new": new,
                               "pct": round((1 - new / old) * 100), "detected_at": now})
         time.sleep(2)
