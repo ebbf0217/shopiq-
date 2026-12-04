@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T04:24:13+00:00",
+ "fetched_at": "2026-12-04T14:56:05+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -9,6 +9,16 @@
    "currency": "USD",
    "collection": "https://www.aloyoga.com/collections/new-arrivals",
    "items": [
+    {
+     "title": "Courchevel Cashmere Gloves - Ivory",
+     "price": 298.0,
+     "compare": null,
+     "type": "Accessories:Cold Weather:Gloves",
+     "url": "https://www.aloyoga.com/products/a0800up-courchevel-cashmere-gloves-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0800UP_03299_b1_s1_a2.jpg?v=1765827893&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
     {
      "title": "Cashmere Fair Isle Alpine Babe Sweater - Oat Heather Multi",
      "price": 388.0,
@@ -220,16 +230,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "ALO Softsculpt Foldover Flare Legging (Regular) - Espresso",
-     "price": 144.0,
-     "compare": null,
-     "type": "Women:Bottoms:Leggings",
-     "url": "https://www.aloyoga.com/products/w54304r-alo-softsculpt-foldover-flare-legging-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54304R_04064_b2_s1_a1_dFA26_m191_641e7d8b-e7f2-40a2-b51a-50c001bb2e7b.jpg?v=1790189852&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "Faux Suede Downtime Short Sleeve - Bone",
      "price": 88.0,
      "compare": null,
@@ -430,6 +430,16 @@
      "c": "Shoes"
     },
     {
+     "title": "Washed Off-Duty Cap - Bamboo Green Wash",
+     "price": 78.0,
+     "compare": null,
+     "type": "Accessories:Hats:Caps",
+     "url": "https://www.aloyoga.com/products/a0497u-washed-off-duty-cap-bamboo-green-wash",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0497U_06734_b1_s1_a10_dFA26.jpg?v=1790796162&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
      "title": "Unisex Half-Crew Scrunch Sock - Bamboo Green",
      "price": 32.0,
      "compare": null,
@@ -440,32 +450,22 @@
      "c": "Accessories"
     },
     {
+     "title": "Accolade Crew Neck Pullover - Bamboo Green",
+     "price": 138.0,
+     "compare": null,
+     "type": "Men:Outerwear:Coverups:Pullovers",
+     "url": "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-bamboo-green-mens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3031RG_08195_b1_s1_a10_dFA26_m243.jpg?v=1790741224&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
      "title": "Accolade Straight Leg Sweatpant - Bamboo Green",
      "price": 138.0,
      "compare": null,
      "type": "Men:Bottoms:Sweatpants",
      "url": "https://www.aloyoga.com/products/u5012rg-accolade-straight-leg-sweatpant-bamboo-green-mens",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U5012RG_08195_b1_s1_a30_dFA26_m243.jpg?v=1790741044&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Accolade Sweatpant - Rich Bordeaux",
-     "price": 138.0,
-     "compare": null,
-     "type": "Men:Bottoms:Sweatpants",
-     "url": "https://www.aloyoga.com/products/u5013rg-accolade-sweatpant-rich-bordeaux-mens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U5013RG_06547_b1_s1_a2_dFA26_m214_1.jpg?v=1791267938&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Street Essential Tee - Anthracite",
-     "price": 68.0,
-     "compare": null,
-     "type": "Men:Tops:Short Sleeves",
-     "url": "https://www.aloyoga.com/products/m1258r-street-essential-tee-anthracite",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1258R_02125_b2_s1_a1_dFA26_m243.jpg?v=1791360637&width=400",
      "g": "M",
      "c": "Bottoms"
     }
@@ -4905,8 +4905,8 @@
     },
     {
      "title": "Fitted Muscle Top in Cotton-Silk Organza | Bone",
-     "price": 118.0,
-     "compare": null,
+     "price": 71.0,
+     "compare": 118.0,
      "type": "Woven Tops",
      "url": "https://www.everlane.com/products/f-btdn-ogz-fit-sl-bne",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/Reshoot_2026-11-22_F-BTDN-OGZ-FIT-SL-BNE_01.jpg?v=1795198857&width=400",
@@ -4915,8 +4915,8 @@
     },
     {
      "title": "Way-Short Shirt in Cotton-Silk Organza | Bone",
-     "price": 138.0,
-     "compare": null,
+     "price": 83.0,
+     "compare": 138.0,
      "type": "Woven Tops",
      "url": "https://www.everlane.com/products/f-btdn-ogz-short-ls-bne",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_F-BTDN-OGZ-SHORT-LS-BNE_01.jpg?v=1795198996&width=400",
@@ -4925,8 +4925,8 @@
     },
     {
      "title": "Fitted Muscle Top in Cotton-Silk Organza | Black",
-     "price": 118.0,
-     "compare": null,
+     "price": 71.0,
+     "compare": 118.0,
      "type": "Woven Tops",
      "url": "https://www.everlane.com/products/f-btdn-ogz-fit-sl-blk",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/Reshoot_2026-11-22_F-BTDN-OGZ-FIT-SL-BLK_01.jpg?v=1795198824&width=400",
@@ -4935,8 +4935,8 @@
     },
     {
      "title": "Way-Short Shirt in Cotton-Silk Organza | Deep Plum",
-     "price": 138.0,
-     "compare": null,
+     "price": 83.0,
+     "compare": 138.0,
      "type": "Woven Tops",
      "url": "https://www.everlane.com/products/f-btdn-ogz-short-ls-wine",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_F-BTDN-OGZ-SHORT-LS-WINE_01.jpg?v=1795199178&width=400",
@@ -4945,8 +4945,8 @@
     },
     {
      "title": "Fitted Muscle Top in Cotton-Silk Organza | Deep Plum",
-     "price": 118.0,
-     "compare": null,
+     "price": 71.0,
+     "compare": 118.0,
      "type": "Woven Tops",
      "url": "https://www.everlane.com/products/f-btdn-ogz-fit-sl-wine",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/Reshoot_2026-11-22_F-BTDN-OGZ-FIT-SL-WINE_01.jpg?v=1795198905&width=400",
@@ -4955,8 +4955,8 @@
     },
     {
      "title": "Way-Short Shirt in Cotton-Silk Organza | Black",
-     "price": 138.0,
-     "compare": null,
+     "price": 83.0,
+     "compare": 138.0,
      "type": "Woven Tops",
      "url": "https://www.everlane.com/products/f-btdn-ogz-short-ls-blk",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_F-BTDN-OGZ-SHORT-LS-BLK_01.jpg?v=1795023796&width=400",
@@ -4975,8 +4975,8 @@
     },
     {
      "title": "Alpaca Pullover Sweater | Heather Stone Grey",
-     "price": 198.0,
-     "compare": null,
+     "price": 119.0,
+     "compare": 198.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/m-swtr-apc-pull-ls-gry",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-SWTR-APC-PULL-LS-GRY_M1.jpg?v=1795207859&width=400",
@@ -4985,8 +4985,8 @@
     },
     {
      "title": "Alpaca Pullover Sweater | Soft Blue",
-     "price": 198.0,
-     "compare": null,
+     "price": 119.0,
+     "compare": 198.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/m-swtr-apc-pull-ls-blu",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-SWTR-APC-PULL-LS-BLU_M1.jpg?v=1795207771&width=400",
@@ -4995,8 +4995,8 @@
     },
     {
      "title": "Classic Straight-Fit Jean | Light Indigo",
-     "price": 98.0,
-     "compare": null,
+     "price": 59.0,
+     "compare": 98.0,
      "type": "Denim",
      "url": "https://www.everlane.com/products/m-btm-dnm-auth-strt-lgt-men-s-core-size-range",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-15_M-BTM-DNM-AUTH-STRT-LGT_M1.jpg?v=1795596599&width=400",
@@ -5005,8 +5005,8 @@
     },
     {
      "title": "Tropical Wool Trouser | Black",
-     "price": 198.0,
-     "compare": null,
+     "price": 119.0,
+     "compare": 198.0,
      "type": "Bottoms",
      "url": "https://www.everlane.com/products/m-btm-tws-trsr-strt-blk-men-s-core-size-range",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-12-20_M-BTM-TWS-TRSR-STRT-BLK_M1.jpg?v=1795484764&width=400",
@@ -5035,8 +5035,8 @@
     },
     {
      "title": "Everyday Cotton Fisherman Sweater | Sodalite Blue & Navy Twist",
-     "price": 128.0,
-     "compare": null,
+     "price": 77.0,
+     "compare": 128.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/m-swtr-cty-fish-ls-navy",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-01_M-SWTR-CTY-FISH-LS-NAVY_M1.jpg?v=1795111004&width=400",
@@ -5045,8 +5045,8 @@
     },
     {
      "title": "Everyday Cotton V-Neck Pullover | Peyote",
-     "price": 98.0,
-     "compare": null,
+     "price": 59.0,
+     "compare": 98.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/m-swtr-cty-vpull-ls-pyte",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-01_M-SWTR-CTY-VPULL-LS-PYTE_M1.jpg?v=1794372077&width=400",
@@ -5085,8 +5085,8 @@
     },
     {
      "title": "Archive Standard-Fit Cotton Crew | Taupe Grey",
-     "price": 38.0,
-     "compare": null,
+     "price": 23.0,
+     "compare": 38.0,
      "type": "Knit Tops",
      "url": "https://www.everlane.com/products/m-t-fvj-crew-tee-gry",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-T-FVJ-CREW-TEE-GRY_M1.jpg?v=1795028175&width=400",
@@ -5095,8 +5095,8 @@
     },
     {
      "title": "Archive Long-Sleeve Crew | Taupe Grey",
-     "price": 48.0,
-     "compare": null,
+     "price": 29.0,
+     "compare": 48.0,
      "type": "Knit Tops",
      "url": "https://www.everlane.com/products/m-t-fvj-prm-ls-gry",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-T-FVJ-PRM-LS-GRY_M1.jpg?v=1795028285&width=400",
@@ -5105,8 +5105,8 @@
     },
     {
      "title": "Archive Standard-Fit Cotton Crew | Deep Navy",
-     "price": 38.0,
-     "compare": null,
+     "price": 23.0,
+     "compare": 38.0,
      "type": "Knit Tops",
      "url": "https://www.everlane.com/products/m-t-fvj-crew-tee-blu",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-T-FVJ-CREW-TEE-BLU_M1.jpg?v=1795208379&width=400",
@@ -5115,8 +5115,8 @@
     },
     {
      "title": "Archive Standard-Fit Cotton Crew | Birch/Ecru",
-     "price": 38.0,
-     "compare": null,
+     "price": 23.0,
+     "compare": 38.0,
      "type": "Knit Tops",
      "url": "https://www.everlane.com/products/m-t-fvj-crew-tee-hudstpe",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-T-FVJ-CREW-TEE-HUDSTPE_M1.jpg?v=1795028203&width=400",
@@ -5125,8 +5125,8 @@
     },
     {
      "title": "Archive Standard-Fit Cotton Crew | Midnight Sail",
-     "price": 38.0,
-     "compare": null,
+     "price": 23.0,
+     "compare": 38.0,
      "type": "Knit Tops",
      "url": "https://www.everlane.com/products/m-t-fvj-crew-tee-ocnstpe",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-T-FVJ-CREW-TEE-OCNSTPE_M1.jpg?v=1795028228&width=400",
@@ -5135,8 +5135,8 @@
     },
     {
      "title": "Archive Long-Sleeve Crew | Deep Navy",
-     "price": 48.0,
-     "compare": null,
+     "price": 29.0,
+     "compare": 48.0,
      "type": "Knit Tops",
      "url": "https://www.everlane.com/products/m-t-fvj-prm-ls-blu",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-T-FVJ-PRM-LS-BLU_M1.jpg?v=1795208442&width=400",
@@ -5145,8 +5145,8 @@
     },
     {
      "title": "Archive Long-Sleeve Crew | Birch/Ecru",
-     "price": 48.0,
-     "compare": null,
+     "price": 29.0,
+     "compare": 48.0,
      "type": "Knit Tops",
      "url": "https://www.everlane.com/products/m-t-fvj-prm-ls-hudstpe",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-T-FVJ-PRM-LS-HUDSTPE_M1.jpg?v=1795208498&width=400",
@@ -5155,8 +5155,8 @@
     },
     {
      "title": "Tropical Wool Full-Zip Jacket | Mid Heather Grey",
-     "price": 248.0,
-     "compare": null,
+     "price": 149.0,
+     "compare": 248.0,
      "type": "Outerwear",
      "url": "https://www.everlane.com/products/m-otwr-tws-fzip-jkt-hgry",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-OTWR-TWS-FZIP-JKT-HGRY_M1.jpg?v=1795207572&width=400",
@@ -5165,8 +5165,8 @@
     },
     {
      "title": "Tropical Wool Full-Zip Jacket | Heather Cocoa",
-     "price": 248.0,
-     "compare": null,
+     "price": 149.0,
+     "compare": 248.0,
      "type": "Outerwear",
      "url": "https://www.everlane.com/products/m-otwr-tws-fzip-jkt-coco",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-OTWR-TWS-FZIP-JKT-COCO_M1.jpg?v=1794371860&width=400",
@@ -5175,8 +5175,8 @@
     },
     {
      "title": "Tropical Wool Full-Zip Jacket |  Black",
-     "price": 248.0,
-     "compare": null,
+     "price": 149.0,
+     "compare": 248.0,
      "type": "Outerwear",
      "url": "https://www.everlane.com/products/m-otwr-tws-fzip-jkt-blk",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-OTWR-TWS-FZIP-JKT-BLK_M1.jpg?v=1794371822&width=400",
@@ -5195,8 +5195,8 @@
     },
     {
      "title": "Luxe Fleece Seamed Barrel Pant | Vintage Heather Grey",
-     "price": 88.0,
-     "compare": null,
+     "price": 53.0,
+     "compare": 88.0,
      "type": "Bottoms",
      "url": "https://www.everlane.com/products/m-btm-frc-pnt-barr-gry",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-BTM-FRC-PNT-BARR-GRY_M1.jpg?v=1795110723&width=400",
@@ -5205,8 +5205,8 @@
     },
     {
      "title": "Luxe Fleece Seamed Barrel Pant | Navy",
-     "price": 88.0,
-     "compare": null,
+     "price": 53.0,
+     "compare": 88.0,
      "type": "Bottoms",
      "url": "https://www.everlane.com/products/m-btm-frc-pnt-barr-nvy",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-BTM-FRC-PNT-BARR-NVY_M1.jpg?v=1794371782&width=400",
@@ -6777,146 +6777,6 @@
    "collection": "https://www.faithfullthebrand.com/collections/new-arrivals",
    "items": [
     {
-     "title": "Leandra T-Shirt Port",
-     "price": 180.0,
-     "compare": null,
-     "type": "Tops",
-     "url": "https://www.faithfullthebrand.com/products/leandra-t-shirt-port",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S177-FFK507-PRT-26065-FaithfullTheBrand-D2-0636.jpg?v=1787733429&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Paulina Pant Port",
-     "price": 250.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.faithfullthebrand.com/products/paulina-pant-port",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S177-FFK507-PRT-26065-FaithfullTheBrand-D2-0636_c3f4352e-2465-4e62-932a-b8a8b618765d.jpg?v=1788508287&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Esme Midi Dress Martinha Polka Dot",
-     "price": 420.0,
-     "compare": null,
-     "type": "Midi Dress",
-     "url": "https://www.faithfullthebrand.com/products/esme-midi-dress-martinha-polka-dot",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S30-FF4959-MPD-26065-FaithfullTheBrand-D2-0370.jpg?v=1787640826&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Ilride Mini Dress Martinha Polka Dot",
-     "price": 290.0,
-     "compare": null,
-     "type": "Mini Dress",
-     "url": "https://www.faithfullthebrand.com/products/ilride-mini-dress-martinha-polka-dot",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S92-FF5419-MPD-26065-FaithfullTheBrand-D3-1387.jpg?v=1787641035&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Citara Drawstring Midi Skirt Red Ochre",
-     "price": 240.0,
-     "compare": null,
-     "type": "Skirts",
-     "url": "https://www.faithfullthebrand.com/products/citara-drawstring-midi-skirt-red-ochre",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S181-FFK345-ROC-26065-FaithfullTheBrand-D2-1569.jpg?v=1786935811&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Valmir Maxi Dress Valdemar Stripe Red Ochre",
-     "price": 360.0,
-     "compare": null,
-     "type": "Maxi Dress",
-     "url": "https://www.faithfullthebrand.com/products/valmir-maxi-dress-valdemar-stripe-red-ochre",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S179-FFK512-VDR-26065-FaithfullTheBrand-D2-0838_cf744705-32ed-4b43-b589-72ff1ef1d64e.jpg?v=1788508538&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Leandra T-Shirt Red Ochre",
-     "price": 180.0,
-     "compare": null,
-     "type": "Tops",
-     "url": "https://www.faithfullthebrand.com/products/leandra-t-shirt-red-ochre",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S181-FFK345-ROC-26065-FaithfullTheBrand-D2-1569.jpg?v=1786935811&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Jovita Midi Dress Red",
-     "price": 370.0,
-     "compare": null,
-     "type": "Midi Dress",
-     "url": "https://www.faithfullthebrand.com/products/jovita-midi-dress-red",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S123-FF5453-RED-26065-FaithfullTheBrand-D3-1419.jpg?v=1787709645&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Playa Mini Short Valdemar Stripe Red Ochre",
-     "price": 180.0,
-     "compare": null,
-     "type": "Shorts",
-     "url": "https://www.faithfullthebrand.com/products/playa-mini-short-valdemar-stripe-red-ochre",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S182-FFK514-VDR-26065-FaithfullTheBrand-D1-1419_fd249fc0-d92a-4169-8b81-be3bd3ee465c.jpg?v=1788480204&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cloe Top Valdemar Stripe Red Ochre",
-     "price": 230.0,
-     "compare": null,
-     "type": "Tops",
-     "url": "https://www.faithfullthebrand.com/products/cloe-top-valdemar-stripe-red-ochre",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S182-FFK514-VDR-26065-FaithfullTheBrand-D1-1411.jpg?v=1786936635&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Carina Maxi Dress Cantinho Gingham Black",
-     "price": 280.0,
-     "compare": null,
-     "type": "Maxi Dress",
-     "url": "https://www.faithfullthebrand.com/products/carina-maxi-dress-cantinho-gingham-black",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S49-FF5407-CGB-26065-FaithfullTheBrand-D3-1067.jpg?v=1786934474&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Marisol Top Black",
-     "price": 190.0,
-     "compare": null,
-     "type": "Tops",
-     "url": "https://www.faithfullthebrand.com/products/marisol-top-black",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S112-FF5379-BLK-26065-FaithfullTheBrand-D2-0706_f6ab08f5-f2b2-40af-ab02-6cb1e5328d27.jpg?v=1788493839&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Cloe Maxi Dress Valdemar Stripe Red Ochre",
-     "price": 380.0,
-     "compare": null,
-     "type": "Maxi Dress",
-     "url": "https://www.faithfullthebrand.com/products/cloe-maxi-dress-valdemar-stripe-red-ochre",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S184-FFK515-VDR-26065-FaithfullTheBrand-D1-1093_9cd6e8dd-4d50-4013-88b1-d6f13a529bd2.jpg?v=1788508631&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Emiliana Pant Black",
-     "price": 220.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.faithfullthebrand.com/products/emiliana-pant-black",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S112-FF5379-BLK-26065-FaithfullTheBrand-D2-0706.jpg?v=1786936842&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "Daria Mini Dress Blanca Stripe",
      "price": 290.0,
      "compare": null,
@@ -7013,6 +6873,146 @@
      "type": "Pants",
      "url": "https://www.faithfullthebrand.com/products/jensen-pant-lagunera-paisley",
      "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S1-FF5645-LGP-26330-FaithfullTheBrand-D1-0654_f834eddd-f007-4ce7-ad1c-228a210f9fe8.jpg?v=1792982446&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Palmiera Midi Dress Carob",
+     "price": 280.0,
+     "compare": null,
+     "type": "Midi Dress",
+     "url": "https://www.faithfullthebrand.com/products/palmiera-midi-dress-carob",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S26-FF5640-CAR-26330-FaithfullTheBrand-D1-2578_293bfb9a-3acb-4dcf-bcb6-0fa8869ac391.jpg?v=1792982444&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Baila Pant Carob",
+     "price": 190.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.faithfullthebrand.com/products/baila-pant-carob",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S146-FFK524-STE-26330-FaithfullTheBrand-D2-1418_595a98fd-bc8e-4beb-ab2c-2412125d23c3.jpg?v=1792982438&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Camile Maxi Dress La Palma Stripe Carob",
+     "price": 360.0,
+     "compare": null,
+     "type": "Maxi Dress",
+     "url": "https://www.faithfullthebrand.com/products/camile-maxi-dress-la-palma-stripe-carob",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S109-FFK556-LSC-26330-FaithfullTheBrand-D1-1657_e36b742d-21f6-47e7-b3c9-d47ff27157ca.jpg?v=1792982442&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Ellise Top Faded Butter",
+     "price": 220.0,
+     "compare": null,
+     "type": "Tops",
+     "url": "https://www.faithfullthebrand.com/products/ellise-top-faded-butter",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S110-FFK536-FDB-26330-FaithfullTheBrand-D2-1903.jpg?v=1792982440&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Noela Midi Dress Sandara Broderie White",
+     "price": 320.0,
+     "compare": null,
+     "type": "Midi Dress",
+     "url": "https://www.faithfullthebrand.com/products/noela-midi-dress-sandara-broderie-white",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S19-FF5636-SBW-26330-FaithfullTheBrand-D1-0244_44b984a3-2b2d-427b-8d0b-93a0be4ea2af.jpg?v=1792982456&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Montez Tunic Top Lagunera Paisley",
+     "price": 280.0,
+     "compare": null,
+     "type": "Tops",
+     "url": "https://www.faithfullthebrand.com/products/montez-tunic-top-lagunera-paisley",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S1-FF5645-LGP-26330-FaithfullTheBrand-D1-0654_33f4e175-1a3f-4f67-959c-59e3d3eac2e8.jpg?v=1792982440&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Salia Mini Dress White",
+     "price": 270.0,
+     "compare": null,
+     "type": "Mini Dress",
+     "url": "https://www.faithfullthebrand.com/products/salia-mini-dress-white",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S7-FF5544-WHT-26330-FaithfullTheBrand-D1-0973_aa4d5906-92a7-46ee-b6d1-acab88f7dd7e.jpg?v=1792982449&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Ivana Polo Shirt La Palma Stripe Carob",
+     "price": 300.0,
+     "compare": null,
+     "type": "Tops",
+     "url": "https://www.faithfullthebrand.com/products/ivana-polo-shirt-la-palma-stripe-carob",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S107-FFK555-LSC-26330-FaithfullTheBrand-D1-1470_ca6c5613-e4a6-4b3a-b898-4b5e82d4014e.jpg?v=1792982448&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Aldina Pant Cream",
+     "price": 280.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.faithfullthebrand.com/products/aldina-pant-cream",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S24-FF5656-CRM-26330-FaithfullTheBrand-D1-2401_c538c7b5-0cfa-4e14-97e0-a3d36d188bd4.jpg?v=1792982443&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Ceres One Piece Carob",
+     "price": 180.0,
+     "compare": null,
+     "type": "One-piece",
+     "url": "https://www.faithfullthebrand.com/products/ceres-one-piece-carob",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S159-FFS664-CAR-26330-FaithfullTheBrand-D2-0127_e55f81f6-aa63-463e-a994-ed27ea7bba21.jpg?v=1792982451&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Arcadia Mini Dress Micro Check Pistachio",
+     "price": 200.0,
+     "compare": null,
+     "type": "Mini Dress",
+     "url": "https://www.faithfullthebrand.com/products/arcadia-mini-dress-micro-check-pistachio",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S15-FF5676-MCP-26330-FaithfullTheBrand-D2-0360_6914518a-afad-48f6-8f67-e0f6b253e304.jpg?v=1792982453&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Clemente Shirt Cantilo Check Carob",
+     "price": 200.0,
+     "compare": null,
+     "type": "Shirt",
+     "url": "https://www.faithfullthebrand.com/products/clemente-shirt-cantilo-check-carob",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S25-FF5675-CCC-26330-FaithfullTheBrand-D1-3030_dc191b17-026e-4617-bab8-6ee39dcc862f.jpg?v=1792982446&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Reina Skirt Pistachio",
+     "price": 230.0,
+     "compare": null,
+     "type": "Skirts",
+     "url": "https://www.faithfullthebrand.com/products/reina-skirt-pistachio",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S11-FF5704-PSC-26330-FaithfullTheBrand-D1-1679.jpg?v=1792982442&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Playa Mini Short La Palma Stripe Carob",
+     "price": 220.0,
+     "compare": null,
+     "type": "Shorts",
+     "url": "https://www.faithfullthebrand.com/products/playa-mini-short-la-palma-stripe-carob",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S107-FFK555-LSC-26330-FaithfullTheBrand-D1-1470_e58d20c8-a44b-4afb-abda-3665a3186d01.jpg?v=1792982438&width=400",
      "g": "W",
      "c": "Bottoms"
     }
@@ -7559,7 +7559,7 @@
      "compare": null,
      "type": "Jeans",
      "url": "https://www.buckmason.com/products/japanese-denim-ford-standard-jean",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12125.105_JAPANESEDENIMFORDSTANDARDJEAN_L063_83151_1_3164e229-6bb0-43e1-86ea-12ac8bc12bd1.jpg?v=1793903790&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12125.1010M049_JAPANESE-DENIM-FORD-STANDARD-JEAN_M049_197_2.jpg?v=1743726729&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -7569,7 +7569,7 @@
      "compare": null,
      "type": "Coats",
      "url": "https://www.buckmason.com/products/felted-chore-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16003.403_FELTEDCHORECOAT_MARLEDINK_80047_1.jpg?v=1790188258&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16003.487MDC_Felted_Wool_Chore_Coat_Marled_Deep_Charcoal_1754.jpg?v=1730497849&width=400",
      "g": "M",
      "c": "Outerwear"
     },
@@ -7599,7 +7599,7 @@
      "compare": null,
      "type": "Shirts",
      "url": "https://www.buckmason.com/products/pacific-twill-flannel-one-pocket-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM13366.1477_PACIFICTWILLFLANNELBDSHIRT_CHARCOALCHAINMAILCHECK_56994_1.jpg?v=1789407814&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM13366.1769_PACIFICTWILLFLANNELBDSHIRT_BRICKMINICHECK_84131_1.jpg?v=1793734636&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7629,7 +7629,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/field-spec-cotton-heavy-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11049.549CBW_Field-Spec_Cotton_Heavy_Tee_Carob_Brown_4720.jpg?v=1728503213&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/products/BM11049.582HOA_3449.jpg?v=1696015125&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7699,7 +7699,7 @@
      "compare": null,
      "type": "Sweaters",
      "url": "https://www.buckmason.com/products/seafarer-cotton-rib-crew",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/RC_BM16351.999INI_Seafarer_Cotton_Rib_Crew_India_Ink_4261_2.jpg?v=1766183416&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16351.999SDR_SEAFARER-COTTON-RIB-CREW_SAND-DOLLAR_4464.jpg?v=1769199783&width=400",
      "g": "M",
      "c": "Knitwear"
     },
@@ -7759,7 +7759,7 @@
      "compare": null,
      "type": "Polos",
      "url": "https://www.buckmason.com/products/seafarer-cotton-rugby-polo",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16354.999INI_Seafarer_Cotton_Rugby_Polo_India_Ink_3618.jpg?v=1733425236&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16354.999SDR_Seafarer_Cotton_Rugby_Polo_Sand_Dollar_3388.jpg?v=1733425358&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7769,7 +7769,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-boxy-crew",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/LOOK9_BW11142.456GPH_PIMABOXYCREW_GRAPHITE_743.jpg?v=1737665266&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11142.637HOA_PIMABOXYCREW_HEATHEROAT_5095.jpg?v=1776274765&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -7779,7 +7779,7 @@
      "compare": null,
      "type": "Sweats",
      "url": "https://www.buckmason.com/products/vintage-interloop-sweatpant",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW15049.1242VHG_VINTAGEINTERLOOPSWEATPANT_VINTAGEHEATHERGREY_18890.jpg?v=1777326487&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW15049.1176_VINTAGEINTERLOOPSWEATPANT_CLOVEVENICEWASH_60133.jpg?v=1790712539&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -7789,7 +7789,7 @@
      "compare": null,
      "type": "Coats",
      "url": "https://www.buckmason.com/products/felted-wool-chore-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16057.403_CLOVE_FELTEDWOOLCHORECOAT_68034_5_1.jpg?v=1790041558&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16057.403_MARLEDMAPLE_MARLEDMAPLE_34125copy.jpg?v=1788209456&width=400",
      "g": "W",
      "c": "Outerwear"
     },
@@ -7819,7 +7819,7 @@
      "compare": null,
      "type": "Shirts",
      "url": "https://www.buckmason.com/products/mainstay-cotton-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW13333.1637_MAINSTAYCOTTONSHIRT_HAMPTONSTRIPEBLUE_20288.jpg?v=1776723536&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW13333.1417_MAINSTAYCOTTONSHIRT_CAPPUCCINOTIDESTRIPE_60237_3-lcg_7d7abe2e-0729-46cf-98d0-6a1f6aa77022.jpg?v=1790301989&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -7849,7 +7849,7 @@
      "compare": null,
      "type": "Tanks",
      "url": "https://www.buckmason.com/products/surplus-rib-scoop-neck-tank",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11209.680_SURPLUSRIBSCOOPNECKTANK_MARLEDFIREWOOD_60295.jpg?v=1787953102&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/faceout-_0022_S04_AvD_BMASON_SS26_067_4331edc2-ffc9-406c-9344-30c797c08763.jpg?v=1774482363&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -7899,7 +7899,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/heirloom-rib-s-s-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11215.672_HEIRLOOMRIBSSTEE_BLACK_60798.jpg?v=1790816400&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/250722_BuckMason_Look07_503b40cf-4a4e-48bf-bc7c-7aeb466edca6.jpg?v=1757429949&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -7909,7 +7909,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/heirloom-rib-l-s-crew",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11281.1465_HEIRLOOMRIBLSCREW_NATURALBROWNSTRIPE_61170_2-lcg.jpg?v=1790212293&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11281.1465_HEIRLOOMRIBLSCREW_BLACKNATURALSTRIPE_63205_3.jpg?v=1790301742&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -7969,7 +7969,7 @@
      "compare": null,
      "type": "Coats",
      "url": "https://www.buckmason.com/products/felted-wool-wrap-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW17247.403_FELTEDWOOLWRAPCOAT_BLACK_63235.jpg?v=1792608435&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW17247.487_FELTEDWOOLWRAPCOAT_MARLEDCARDAMOM_32844.jpg?v=1787084464&width=400",
      "g": "W",
      "c": "Outerwear"
     },
@@ -7979,7 +7979,7 @@
      "compare": null,
      "type": "Shirts",
      "url": "https://www.buckmason.com/products/california-oxford-shrunken-prep-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW13455.1657_CALIFORNIAOXFORDPREPSHIRT_WHITEKHAKIBROOKSTRIPE_59781_912ec26c-2cd2-4900-bb43-974b5b76f9f5.jpg?v=1787349735&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW13455.1656_BUTTERYELLOW_CALIFORNIAOXFORDPREPSHIRTuntitledfolder_72786.jpg?v=1788894236&width=400",
      "g": "W",
      "c": "Tops"
     },
