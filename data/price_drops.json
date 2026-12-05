@@ -1,11 +1,24 @@
 {
- "fetched_at": "2026-12-05T07:53:35+00:00",
+ "fetched_at": "2026-12-05T18:03:54+00:00",
  "tracking_since": "2026-11-24T07:03:45+00:00",
- "runs_compared": 45,
- "products_tracked": 40202,
- "new_this_run": 6,
- "total": 1506,
+ "runs_compared": 46,
+ "products_tracked": 39968,
+ "new_this_run": 1,
+ "total": 1501,
  "items": [
+  {
+   "title": "Herdsman Shawl Cardigan",
+   "brand": "Buck Mason",
+   "g": "W",
+   "c": "Knitwear",
+   "currency": "USD",
+   "url": "https://www.buckmason.com/products/herdsman-shawl-cardigan",
+   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16556.411_ASHBROWN_HERDSMANSHAWLCARDIGAN_71762_2-lcg.jpg?v=1791429081&width=400",
+   "old": 298.0,
+   "new": 268.0,
+   "pct": 10,
+   "detected_at": "2026-12-05T18:03:54+00:00"
+  },
   {
    "title": "Fuzzy Animal Print Cardigan",
    "brand": "Abercrombie & Fitch",
@@ -19490,19 +19503,6 @@
    "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SS220SS26_Coastal-Crewneck-1651_34c53c50-e4bd-4c1b-9a47-b1d7fe3ab0c8.jpg?v=1772812449&width=400",
    "old": 178.0,
    "new": 148.0,
-   "pct": 17,
-   "detected_at": "2026-12-04T04:24:13+00:00"
-  },
-  {
-   "title": "Core Logo 6-Panel",
-   "brand": "Noah",
-   "g": "M",
-   "c": "Accessories",
-   "currency": "USD",
-   "url": "https://noahny.com/products/core-logo-6-panel-7",
-   "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/H195SS26_Washed-Cotton-6-panel-_404.jpg?v=1770902027&width=400",
-   "old": 58.0,
-   "new": 48.0,
    "pct": 17,
    "detected_at": "2026-12-04T04:24:13+00:00"
   }
