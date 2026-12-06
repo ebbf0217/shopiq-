@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T00:09:56+00:00",
+ "fetched_at": "2026-12-06T07:40:12+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -7479,7 +7479,7 @@
      "compare": null,
      "type": "Jeans",
      "url": "https://www.buckmason.com/products/japanese-denim-ford-standard-jean",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12125.105_JAPANESEDENIMFORDSTANDARDJEAN_D061_83431_1.jpg?v=1794423767&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12125.1010L034_2.jpg?v=1760120875&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -7499,7 +7499,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-classic-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.101_PIMA-CLASSIC-TEE_DUSTY-OLIVE_53518.jpg?v=1793123949&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.101_PIMA-CLASSIC-TEE_GOLDEN-WHEAT_52059_1.jpg?v=1790403931&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7549,7 +7549,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/field-spec-cotton-heavy-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11049.549WHT_WHITE-FIELD-SPEC-COTTON-HEAVY-TEE_2452.jpg?v=1738618385&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11049.549CBW_Field-Spec_Cotton_Heavy_Tee_Carob_Brown_4720.jpg?v=1728503213&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7819,7 +7819,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/heirloom-rib-s-s-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/250722_BuckMason_Look07_503b40cf-4a4e-48bf-bc7c-7aeb466edca6.jpg?v=1757429949&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11215.672_HEIRLOOMRIBSSTEE_BLACK_60798.jpg?v=1790816400&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -7869,7 +7869,7 @@
      "compare": null,
      "type": "Sweaters",
      "url": "https://www.buckmason.com/products/california-cashmere-classic-crew",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16480.1322_HEATHEROAT_HEATHEROAT_33839.jpg?v=1789577312&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16480.1322_CALIFORNIACASHMERECLASSICCREW_Black_61346_9.jpg?v=1796088740&width=400",
      "g": "W",
      "c": "Knitwear"
     },
@@ -8868,36 +8868,6 @@
    "collection": "https://ericemanuel.com/collections/new",
    "items": [
     {
-     "title": "EE® Basquiat Short",
-     "price": 108.0,
-     "compare": null,
-     "type": "",
-     "url": "https://ericemanuel.com/products/ee-r-basquiat-short-20261204-1",
-     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Basquiat_Short_White-1.jpg?v=1796401259&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "EE® Basquiat Short",
-     "price": 108.0,
-     "compare": null,
-     "type": "",
-     "url": "https://ericemanuel.com/products/ee-r-basquiat-short-20261204-2",
-     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Basquiat_Short_Black-1.jpg?v=1796401231&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "EE® Basquiat Short",
-     "price": 108.0,
-     "compare": null,
-     "type": "",
-     "url": "https://ericemanuel.com/products/ee-r-basquiat-short-20261204-3",
-     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Basquiat_Short_Red-1.jpg?v=1796401216&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
      "title": "EE® Basquiat T-Shirt",
      "price": 78.0,
      "compare": null,
@@ -8926,6 +8896,36 @@
      "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Basquiat_Tee_Yellow-1.jpg?v=1796401297&width=400",
      "g": "M",
      "c": "Tops"
+    },
+    {
+     "title": "EE® Basquiat Short",
+     "price": 108.0,
+     "compare": null,
+     "type": "",
+     "url": "https://ericemanuel.com/products/ee-r-basquiat-short-20261204-1",
+     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Basquiat_Short_White-1.jpg?v=1796401259&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "EE® Basquiat Short",
+     "price": 108.0,
+     "compare": null,
+     "type": "",
+     "url": "https://ericemanuel.com/products/ee-r-basquiat-short-20261204-2",
+     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Basquiat_Short_Black-1.jpg?v=1796401231&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "EE® Basquiat Short",
+     "price": 108.0,
+     "compare": null,
+     "type": "",
+     "url": "https://ericemanuel.com/products/ee-r-basquiat-short-20261204-3",
+     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Basquiat_Short_Red-1.jpg?v=1796401216&width=400",
+     "g": "M",
+     "c": "Bottoms"
     },
     {
      "title": "EE® Basquiat Hoodie",

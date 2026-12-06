@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T00:09:56+00:00",
+ "fetched_at": "2026-12-06T07:40:12+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -6316,10 +6316,20 @@
    "cat": "active",
    "currency": "USD",
    "checked": 990,
-   "on_sale": 341,
-   "max_pct": 42,
+   "on_sale": 343,
+   "max_pct": 62,
    "median_pct": 30,
    "top": [
+    {
+     "title": "High-Waist Ripped Warrior Legging - Gravel",
+     "pct": 62,
+     "price": 55.0,
+     "compare": 144.0,
+     "url": "https://www.aloyoga.com/products/w5555r-high-waist-ripped-warrior-legging-gravel",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W5555R_01347_b1_s1_a1_m19.jpg?v=1645638155&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
     {
      "title": "Women's Strappy Siren Grip Sock - Soft Mulberry",
      "pct": 42,
@@ -6329,6 +6339,26 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0411W_05276_b1_s1_a1.jpg?v=1705688067&width=400",
      "g": "W",
      "c": "Accessories"
+    },
+    {
+     "title": "Splendor Bra - Golden Olive Branch/White",
+     "pct": 41,
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9351rg-splendor-bra-golden-olive-branch-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9351RG_05004_b1_s1_a1_1_m18_6c8ea9f3-b459-4861-aab4-60043a7abcbd.jpg?v=1692660198&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Idol Performance Tee - ALO Blue",
+     "pct": 41,
+     "price": 52.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/m1179r-idol-performance-tee-alo-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/M1179R_03848_b1_s3_a1_m28.jpg?v=1622754644&width=400",
+     "g": "M",
+     "c": "Bottoms"
     },
     {
      "title": "Micro Corduroy Winter Break Mini Skirt - Black",
@@ -6411,16 +6441,6 @@
      "c": "Tops"
     },
     {
-     "title": "Alosoft High-Waist Head Start Legging - Gravel",
-     "pct": 41,
-     "price": 70.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/w51384r-alosoft-high-waist-head-start-legging-gravel",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51384R_05438_b1_s1_a2_1_m191.jpg?v=1724271205&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "Prime Trench - Toasted Almond",
      "pct": 40,
      "price": 148.0,
@@ -6437,16 +6457,6 @@
      "compare": 38.0,
      "url": "https://www.aloyoga.com/products/a0742u-micro-plisse-oversize-scrunchie-pink-quartz",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0742U_06027_b1_s1_a1.jpg?v=1744010946&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Love Knots Tie Scrunchie - Smoky Quartz",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0225u-love-knots-tie-scrunchie-smoky-quartz",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0225U_02512_b1_s1_a1_m76.jpg?v=1741688381&width=400",
      "g": "W",
      "c": "Accessories"
     },
@@ -6531,22 +6541,42 @@
      "c": "Accessories"
     },
     {
-     "title": "Micro Plisse Oversize Scrunchie - Burgundy Truffle",
-     "pct": 32,
-     "price": 26.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0742u-micro-plisse-oversize-scrunchie-burgundy-truffle",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0742U_05815_b1_s1_a2.jpg?v=1731555566&width=400",
+     "title": "7/8 High-Waist Airlift Legging - Smoky Quartz",
+     "pct": 31,
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-smoky-quartz",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_02512_b1_s1_a4_m233_31e50b89-f325-4bc9-92da-f13e93e84fab.jpg?v=1743131505&width=400",
      "g": "W",
-     "c": "Accessories"
+     "c": "Bottoms"
     },
     {
-     "title": "Ribbed Delicate Lounge Tank - Taupe",
+     "title": "4\" Alosoft High-Waist Heart Throb Short - Seashell Blue Heather/White",
      "pct": 31,
-     "price": 40.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/w2791r-ribbed-delicate-lounge-tank-taupe",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2791R_04481_b2_s1_a2_m191.jpg?v=1750702878&width=400",
+     "price": 58.0,
+     "compare": 84.0,
+     "url": "https://www.aloyoga.com/products/w6518r-alosoft-heart-throb-short-seashell-blue-heather-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6518R_06355_b1_s1_a6_m218.jpg?v=1749466690&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airlift Charger Bra - Crystal Clear Blue/White",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9844r-airlift-charger-bra-crystal-clear-blue-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9844R_06047_b1_s1_a1_m189.jpg?v=1743076565&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airbrush Real Bra Tank - Spruce Green",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9587r-real-bra-tank-spruce-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9587R_06023_b1_s1_a1_1_m54.jpg?v=1739815773&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -6559,16 +6589,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_03040_b1_s3_a3_1_m93.jpg?v=1710200936&width=400",
      "g": "M",
      "c": "Bottoms"
-    },
-    {
-     "title": "Unisex Scrunch Sock - Seashell Blue",
-     "pct": 31,
-     "price": 22.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0690u-unisex-scrunch-sock-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0690U_05442_b1_s1_a4.jpg?v=1749763831&width=400",
-     "g": "U",
-     "c": "Accessories"
     },
     {
      "title": "Cargo Ripstop Trouser - Espresso",
@@ -6647,16 +6667,6 @@
      "compare": 98.0,
      "url": "https://www.aloyoga.com/products/m6114r-5-revival-2-in-1-short-espresso-black",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6114R_04101_b1_s3_a1_m180.jpg?v=1732040629&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cargo Ripstop Trouser - Black",
-     "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_01_b1_s1_a1_1_m214.jpg?v=1747865224&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -6951,16 +6961,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "7\" Repetition Short - Eclipse Blue",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-eclipse-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6154R_05600_b1_s1_a5_1_m203_a52b0638-bec0-47ee-9787-6078a04cea94.jpg?v=1734054419&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
      "title": "Conquer Reform Crewneck Short Sleeve - Bluestone",
      "pct": 21,
      "price": 62.0,
@@ -7009,6 +7009,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5151R_04352_b1_s3_a1_1_m93.jpg?v=1705599869&width=400",
      "g": "M",
      "c": "Bottoms"
+    },
+    {
+     "title": "Chill Crew Neck Pullover - Clover Green",
+     "pct": 20,
+     "price": 86.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/m3207r-chill-crew-pullover-clover-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3207R_06663_b2_s1_a1_m214.jpg?v=1763968489&width=400",
+     "g": "M",
+     "c": "Outerwear"
     }
    ]
   },
