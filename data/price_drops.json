@@ -1,11 +1,37 @@
 {
- "fetched_at": "2026-12-05T18:03:54+00:00",
+ "fetched_at": "2026-12-06T00:09:56+00:00",
  "tracking_since": "2026-11-24T07:03:45+00:00",
- "runs_compared": 46,
- "products_tracked": 39968,
- "new_this_run": 1,
+ "runs_compared": 47,
+ "products_tracked": 39994,
+ "new_this_run": 2,
  "total": 1501,
  "items": [
+  {
+   "title": "Slim T-Shirt - Checks",
+   "brand": "Stine Goya",
+   "g": "W",
+   "c": "Tops",
+   "currency": "DKK",
+   "url": "https://www.stinegoya.com/products/slim-t-shirt-top-checks",
+   "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Slim_T-Shirt-Top-SG-EX26-T301-2585-Checks.jpg?v=1786604356&width=400",
+   "old": 1199.0,
+   "new": 599.5,
+   "pct": 50,
+   "detected_at": "2026-12-06T00:09:56+00:00"
+  },
+  {
+   "title": "Italian Doeskin Station Jacket",
+   "brand": "Buck Mason",
+   "g": "W",
+   "c": "Outerwear",
+   "currency": "USD",
+   "url": "https://www.buckmason.com/products/italian-doeskin-station-jacket",
+   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/fw26-lookbook-pdp_0021_S04_AvD_BM_FLB26_117.jpg?v=1790873913&width=400",
+   "old": 298.0,
+   "new": 278.0,
+   "pct": 7,
+   "detected_at": "2026-12-06T00:09:56+00:00"
+  },
   {
    "title": "Herdsman Shawl Cardigan",
    "brand": "Buck Mason",
@@ -2123,19 +2149,6 @@
    "old": 125.0,
    "new": 111.5,
    "pct": 11,
-   "detected_at": "2026-12-04T22:32:20+00:00"
-  },
-  {
-   "title": "Italian Doeskin Station Jacket",
-   "brand": "Buck Mason",
-   "g": "W",
-   "c": "Outerwear",
-   "currency": "USD",
-   "url": "https://www.buckmason.com/products/italian-doeskin-station-jacket",
-   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/fw26-lookbook-pdp_0021_S04_AvD_BM_FLB26_117.jpg?v=1790873913&width=400",
-   "old": 298.0,
-   "new": 278.0,
-   "pct": 7,
    "detected_at": "2026-12-04T22:32:20+00:00"
   },
   {
@@ -19490,19 +19503,6 @@
    "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_ClioKnitMidiSkirt_PF260749_CONCH_01_MAIN.jpg?v=1777902533&width=400",
    "old": 354.0,
    "new": 295.0,
-   "pct": 17,
-   "detected_at": "2026-12-04T04:24:13+00:00"
-  },
-  {
-   "title": "Coastal Crewneck",
-   "brand": "Noah",
-   "g": "M",
-   "c": "Knitwear",
-   "currency": "USD",
-   "url": "https://noahny.com/products/coastal-crew-neck",
-   "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SS220SS26_Coastal-Crewneck-1651_34c53c50-e4bd-4c1b-9a47-b1d7fe3ab0c8.jpg?v=1772812449&width=400",
-   "old": 178.0,
-   "new": 148.0,
    "pct": 17,
    "detected_at": "2026-12-04T04:24:13+00:00"
   }

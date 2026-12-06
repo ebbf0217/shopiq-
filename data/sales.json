@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T18:03:54+00:00",
+ "fetched_at": "2026-12-06T00:09:56+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8,7 +8,7 @@
    "cat": "american",
    "currency": "USD",
    "checked": 4998,
-   "on_sale": 4260,
+   "on_sale": 4258,
    "max_pct": 85,
    "median_pct": 55,
    "top": [
@@ -1621,7 +1621,7 @@
    "domain": "www.loveshackfancy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1686,
+   "checked": 1685,
    "on_sale": 665,
    "max_pct": 86,
    "median_pct": 30,
@@ -2403,7 +2403,7 @@
    "domain": "www.faithfullthebrand.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 833,
+   "checked": 866,
    "on_sale": 641,
    "max_pct": 81,
    "median_pct": 50,
@@ -6315,31 +6315,11 @@
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 995,
-   "on_sale": 360,
-   "max_pct": 62,
+   "checked": 990,
+   "on_sale": 341,
+   "max_pct": 42,
    "median_pct": 30,
    "top": [
-    {
-     "title": "High-Waist Ripped Warrior Legging - Gravel",
-     "pct": 62,
-     "price": 55.0,
-     "compare": 144.0,
-     "url": "https://www.aloyoga.com/products/w5555r-high-waist-ripped-warrior-legging-gravel",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W5555R_01347_b1_s1_a1_m19.jpg?v=1645638155&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "High-Waist Airlift 4 Pocket Utility Legging - Dark Cactus",
-     "pct": 60,
-     "price": 55.0,
-     "compare": 138.0,
-     "url": "https://www.aloyoga.com/products/w51022r-high-waist-4-pocket-utility-legging-dark-cactus",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W51022R_04059_b1_s1_a1_1_m18.jpg?v=1640736500&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
     {
      "title": "Women's Strappy Siren Grip Sock - Soft Mulberry",
      "pct": 42,
@@ -6351,14 +6331,24 @@
      "c": "Accessories"
     },
     {
-     "title": "Alolux Cropped Me Time Cardigan - Black",
+     "title": "Micro Corduroy Winter Break Mini Skirt - Black",
      "pct": 41,
      "price": 52.0,
      "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/w3775r-alolux-cropped-me-time-cardigan-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3775R_01_b1_s1_a4_dSP26_m191.jpg?v=1771612733&width=400",
+     "url": "https://www.aloyoga.com/products/w6391r-micro-corduroy-winter-break-mini-skirt-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6391R_01_b1_s1_a4_1_m91.jpg?v=1731182904&width=400",
      "g": "W",
-     "c": "Tops"
+     "c": "Bottoms"
+    },
+    {
+     "title": "Goddess Ribbed Short Sleeve Dress - Black",
+     "pct": 41,
+     "price": 64.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/w8201r-goddess-ribbed-short-sleeve-dress-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8201R_01_b1_s1_a1_1_m91.jpg?v=1761939954&width=400",
+     "g": "W",
+     "c": "Swim"
     },
     {
      "title": "Airlift Double Trouble Tennis Dress - Black",
@@ -6389,16 +6379,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8155R_01_b1_s1_a1_1_m91.jpg?v=1731181534&width=400",
      "g": "W",
      "c": "Swim"
-    },
-    {
-     "title": "Idol Performance Tee - ALO Blue",
-     "pct": 41,
-     "price": 52.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/m1179r-idol-performance-tee-alo-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/M1179R_03848_b1_s3_a1_m28.jpg?v=1622754644&width=400",
-     "g": "M",
-     "c": "Bottoms"
     },
     {
      "title": "Alosoft Ribbed Revelation Tank - Steel Grey",
@@ -6441,36 +6421,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Velour Baller Pant - Espresso",
-     "pct": 40,
-     "price": 100.0,
-     "compare": 168.0,
-     "url": "https://www.aloyoga.com/products/u5011r-velour-baller-pant-espresso-mens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U5011R_04064_b1_s1_a2_m221.jpg?v=1760119614&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Velour Baller Pant - Espresso",
-     "pct": 40,
-     "price": 100.0,
-     "compare": 168.0,
-     "url": "https://www.aloyoga.com/products/u5011r-velour-baller-pant-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/U5011R_04064_b1_s1_a1_1_m54.jpg?v=1666830954&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Snuggle Up Sweater High-Waist Wide Leg Pant - Toasted Almond",
-     "pct": 40,
-     "price": 118.0,
-     "compare": 198.0,
-     "url": "https://www.aloyoga.com/products/w51431r-snuggle-up-sweater-high-waist-wide-leg-pant-toasted-almond",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51431R_05131_b1_s1_a1_1_m205.jpg?v=1734374199&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "Prime Trench - Toasted Almond",
      "pct": 40,
      "price": 148.0,
@@ -6481,12 +6431,12 @@
      "c": "Outerwear"
     },
     {
-     "title": "Alosoft Headband - Mushroom",
+     "title": "Micro Plisse Oversize Scrunchie - Pink Quartz",
      "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0370u-alosoft-headband-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0370U_06149_b1_s1_a1_1.jpg?v=1739220349&width=400",
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0742u-micro-plisse-oversize-scrunchie-pink-quartz",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0742U_06027_b1_s1_a1.jpg?v=1744010946&width=400",
      "g": "W",
      "c": "Accessories"
     },
@@ -6591,6 +6541,16 @@
      "c": "Accessories"
     },
     {
+     "title": "Ribbed Delicate Lounge Tank - Taupe",
+     "pct": 31,
+     "price": 40.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/w2791r-ribbed-delicate-lounge-tank-taupe",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2791R_04481_b2_s1_a2_m191.jpg?v=1750702878&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
      "title": "Cargo Ripstop Trouser - Bone",
      "pct": 31,
      "price": 82.0,
@@ -6599,6 +6559,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_03040_b1_s3_a3_1_m93.jpg?v=1710200936&width=400",
      "g": "M",
      "c": "Bottoms"
+    },
+    {
+     "title": "Unisex Scrunch Sock - Seashell Blue",
+     "pct": 31,
+     "price": 22.0,
+     "compare": 32.0,
+     "url": "https://www.aloyoga.com/products/a0690u-unisex-scrunch-sock-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0690U_05442_b1_s1_a4.jpg?v=1749763831&width=400",
+     "g": "U",
+     "c": "Accessories"
     },
     {
      "title": "Cargo Ripstop Trouser - Espresso",
@@ -6677,6 +6647,16 @@
      "compare": 98.0,
      "url": "https://www.aloyoga.com/products/m6114r-5-revival-2-in-1-short-espresso-black",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6114R_04101_b1_s3_a1_m180.jpg?v=1732040629&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Cargo Ripstop Trouser - Black",
+     "pct": 31,
+     "price": 82.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_01_b1_s1_a1_1_m214.jpg?v=1747865224&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -13552,10 +13532,20 @@
    "cat": "scandi",
    "currency": "DKK",
    "checked": 285,
-   "on_sale": 2,
+   "on_sale": 3,
    "max_pct": 50,
    "median_pct": 50,
    "top": [
+    {
+     "title": "Slim T-Shirt - Checks",
+     "pct": 50,
+     "price": 599.5,
+     "compare": 1199.0,
+     "url": "https://www.stinegoya.com/products/slim-t-shirt-top-checks",
+     "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Slim_T-Shirt-Top-SG-EX26-T301-2585-Checks.jpg?v=1786604356&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
     {
      "title": "Voluminous Midi Skirt - Black Dots",
      "pct": 50,
@@ -13748,7 +13738,7 @@
    "domain": "ericemanuel.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 854,
+   "checked": 853,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
