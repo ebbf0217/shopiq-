@@ -1,6 +1,612 @@
 {
- "fetched_at": "2026-12-07T00:23:47+00:00",
+ "fetched_at": "2026-12-07T13:41:54+00:00",
  "articles": [
+  {
+   "title": "Simkhai Pre-Fall 2027",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/jonathan-simkhai",
+   "date": "2026-12-07T13:40:55+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://assets.vogue.com/photos/6b1319a2a2ec357fdc542feb/master/w_480,c_limit/00001-simkhai-pre-fall-2027-credit-brand.jpg"
+  },
+  {
+   "title": "Fendi Pre-Fall 2027",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/fendi",
+   "date": "2026-12-07T13:40:55+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://assets.vogue.com/photos/6b118493447818f7941ac56a/master/w_480,c_limit/00001-fendi-pre-fall-2027-credit-brand.jpg"
+  },
+  {
+   "title": "What’s In Store for Fashion Supply Chains This Winter?",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/whats-in-store-for-fashion-supply-chains-this-winter",
+   "date": "2026-12-07T13:30:00+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://assets.vogue.com/photos/6b1307a62f167cbd7cf8b455/master/w_480,c_limit/12-07-26-EXTREME-COLD-vogue-business-story.jpg"
+  },
+  {
+   "title": "Swarovski Ups Luxury Ambitions With Lab-Grown Diamonds, Immersive Champs-Élysées Store",
+   "source": "WWD",
+   "url": "https://wwd.com/business-news/retail/swarovski-champs-elysees-flagship-lab-grown-diamonds-1239483151/",
+   "date": "2026-12-07T13:16:02+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Galeries Lafayette Group Names Natacha Raab to Head Louis Pion and Royal Quartz",
+   "source": "WWD",
+   "url": "https://wwd.com/business-news/human-resources/galeries-lafayette-natacha-raab-ceo-watch-jewelry-brands-1239483174/",
+   "date": "2026-12-07T13:10:27+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "How Popflex Is Applying Its Activewear Expertise to Denim",
+   "source": "WWD",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/popflex-activewear-superstretch-denim-cassey-ho-1239482811/",
+   "date": "2026-12-07T13:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Mexico Was Spared From New Section 301 Tariffs—For Now. Does That Give it a Leg Up on the Competition?",
+   "source": "WWD",
+   "url": "https://wwd.com/sourcing-journal/trade/mexico-section-301-tariffs-excess-capacity-ustr-trade-1239482406/",
+   "date": "2026-12-07T13:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Everything Dropping at Palace This Week",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-3-drop-release-info",
+   "date": "2026-12-07T12:30:16+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fpalace-skateboards-holiday-2026-week-3-drop-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "Palace Skateboards and Carhartt WIP Reunite for Heavyweight Holiday '26 Capsule",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/palace-skateboards-carhartt-wip-reunite-holiday-26-capsule-release-info",
+   "date": "2026-12-07T12:15:22+00:00",
+   "brands": [
+    "Carhartt"
+   ],
+   "topics": [
+    "collab"
+   ],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fpalace-skateboards-carhartt-wip-reunite-holiday-26-capsule-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "Is It Time For a Frosted Tips Revival?",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/frosted-tips-hair-revival-how-to-get-the-look",
+   "date": "2026-12-07T12:00:00+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://assets.vogue.com/photos/6b11c8e961aa0d5b7079eed5/master/w_480,c_limit/GettyImages-2307557291-1.jpg"
+  },
+  {
+   "title": "20 Wedding Suits for the Bride That Go Beyond the Big, White Gown",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/best-wedding-suits-and-sets",
+   "date": "2026-12-07T12:00:00+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://assets.vogue.com/photos/6b1528607f9d44568d0ad266/master/w_480,c_limit/Maickel_Marieke_56.jpg"
+  },
+  {
+   "title": "These Are Fashion’s It Items of 2026, From Sidewalk-Hugging Sandals to a Must-Have Silk Robe Coat",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/these-are-fashions-it-items-of-2026-from-sidewalk-hugging-sandals-to-a-must-have-silk-robe-coat",
+   "date": "2026-12-07T11:00:00+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://assets.vogue.com/photos/6afc8503f8a40d258b4e896a/master/w_480,c_limit/Loop_1.gif"
+  },
+  {
+   "title": "The Best Sneakers for Women Will Never Go Out of Style",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/slideshow/best-sneakers-for-women",
+   "date": "2026-12-07T11:00:00+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://assets.vogue.com/photos/6b12d98f8457968e1bc8c4c1/master/w_480,c_limit/120426_holding_bestsneakers.jpg"
+  },
+  {
+   "title": "TBH글로벌, 英 타임아웃 첫 리테일 파트너…4개국 동시 출시",
+   "source": "피플게이트",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3ZyTWQzR0xlbkR3R2p6NXd3UWQ3ZERmLWNiSmRKcGpZOVI0OV82LXJmb1dUMGZXU1FiSWZEdFpOWG1WYk9jQ1BfNmNNU0lZTWZXUnZmczAyakhFU3luQ3loUEVBSERWZW9NRFVQVFZuYUNkR3FUckRzZWxnT3Q5S2tUa2ZEdFlLSzA1VHlvb2g4VEpreDNkb2J6NA?oc=5",
+   "date": "2026-12-07T10:51:00+00:00",
+   "brands": [],
+   "topics": [
+    "collab",
+    "korea"
+   ]
+  },
+  {
+   "title": "A. Lange & Söhne Reveals a Fifth Odysseus Model, This Time in Platinum",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/a-lange-sohne-odysseus-platinum-limited-edition-ref-363-025f-release-info",
+   "date": "2026-12-07T10:00:14+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fa-lange-sohne-odysseus-platinum-limited-edition-ref-363-025f-release-info-0.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "The permitting maze behind EV charging rollouts: What retailers need to know before breaking ground",
+   "source": "Retail Dive",
+   "url": "https://www.retaildive.com/spons/the-permitting-maze-behind-ev-charging-rollouts-what-retailers-need-to-kno/874159/",
+   "date": "2026-12-07T10:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Memflation, AI and the slow death of BYOD: 5 mobility trends for 2027",
+   "source": "Retail Dive",
+   "url": "https://www.retaildive.com/spons/memflation-ai-and-the-slow-death-of-byod-5-mobility-trends-for-2027/875810/",
+   "date": "2026-12-07T10:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Why retail is positioned to win the flexible credential opportunity",
+   "source": "Retail Dive",
+   "url": "https://www.retaildive.com/spons/why-retail-is-positioned-to-win-the-flexible-credential-opportunity-2/876465/",
+   "date": "2026-12-07T10:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Joe Freshgoods Turns a Denim Uniform Into Jean-ius New Balance Dad Shoes",
+   "source": "Highsnobiety",
+   "url": "https://www.highsnobiety.com/p/joe-freshgoods-new-balance-990v3-denim/",
+   "date": "2026-12-07T09:42:26+00:00",
+   "brands": [
+    "New Balance"
+   ],
+   "topics": []
+  },
+  {
+   "title": "Nettspend Deconstructs a Deconstructed Vans Icon",
+   "source": "Highsnobiety",
+   "url": "https://www.highsnobiety.com/p/otw-vans-nettspend-half-cab-33-decon/",
+   "date": "2026-12-07T09:37:54+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "adidas’ Luxe Military Sneaker Even Looks Good as a \"Vintage\" Runner",
+   "source": "Highsnobiety",
+   "url": "https://www.highsnobiety.com/p/adidas-bw-army-trainer/",
+   "date": "2026-12-07T09:34:38+00:00",
+   "brands": [
+    "Adidas"
+   ],
+   "topics": []
+  },
+  {
+   "title": "Nike Made a Brogue Banger Out of Its Comfiest Air Max",
+   "source": "Highsnobiety",
+   "url": "https://www.highsnobiety.com/p/nike-air-max-90-fringe-black-white/",
+   "date": "2026-12-07T09:16:59+00:00",
+   "brands": [
+    "Nike"
+   ],
+   "topics": []
+  },
+  {
+   "title": "Nike's Gorpy Winterized Air Jordans Thrive in Bad Weather",
+   "source": "Highsnobiety",
+   "url": "https://www.highsnobiety.com/p/jordan-1-element-low-gore-tex-dark-obsidian/",
+   "date": "2026-12-07T09:13:55+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "TOMYTEC Turns 1/64 Die-Cast Cars Into Endless Highway Cruisers",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/tomica-limited-vintage-desktop-cruise-01-release-info",
+   "date": "2026-12-07T09:13:51+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Ftomica-limited-vintage-desktop-cruise-01-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "Free The Youth Lands the Boldest Air Jordan Shoe of the Year",
+   "source": "Highsnobiety",
+   "url": "https://www.highsnobiety.com/p/free-the-youth-nike-air-jordan-3-desert-pink/",
+   "date": "2026-12-07T09:11:39+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Marvel Armors Up the adidas Adizero Electric II \"Dr. Doom\"",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/marvel-adidas-adizero-electric-ii-dr-doom-kh5536-release-info",
+   "date": "2026-12-07T08:47:22+00:00",
+   "brands": [
+    "Adidas"
+   ],
+   "topics": [],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2FMarvel-adidas-Adizero-Electric-II-Dr-Doom-KH5536-Release-Info.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "Dior Celebrates Irish Savoir-Faire and Heritage for Fall 2027",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/dior-jonathan-anderson-dublin-ireland-fall-2027-runway-show",
+   "date": "2026-12-07T08:43:12+00:00",
+   "brands": [
+    "Dior"
+   ],
+   "topics": [
+    "luxury"
+   ],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fdior-jonathan-anderson-dublin-ireland-fall-2027-runway-show-000.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "XPeng's CEO Says the IRON Humanoid Robot Will Cost Over $45,000 USD",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/xpeng-unveils-iron-humanoid-robot-pricing-and-details",
+   "date": "2026-12-07T08:19:18+00:00",
+   "brands": [],
+   "topics": [
+    "business"
+   ],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fxpeng-unveils-iron-humanoid-robot-pricing-and-details-1.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "Steve McQueen's Le Mans Porsche 917K Heads to Auction and Could Become the Most Valuable Porsche Ever Sold",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/steve-mcqueens-1969-porsche-917k-heads-to-auction",
+   "date": "2026-12-07T08:19:16+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fsteve-mcqueens-1969-porsche-917k-heads-to-auction-1.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "Cardi B Confirms Third Studio Album and 2027 Tour While Stepping Away From Acting",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/cardi-b-confirms-third-studio-album-2027-tour-while-stepping-away-from-acting",
+   "date": "2026-12-07T08:14:04+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F06%2Fcardi-b-confirms-third-studio-album-2027-tour-while-stepping-away-from-acting-000.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "LF몰 개인정보 유출 사고…아이디·휴대전화번호 포함 7개 항목 노출",
+   "source": "청년일보",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42enVoWXZLRVZxOHlMQ200TjJ1VHBCakM0bVYyMFBuRjEwTUNUTjdDSHJLUjR2M3ByZ0xwbktjYWtyMFhSTDBFRjdNQWZldGpidVRicEVVUks2MzM0WklJZDBsdzRiV00?oc=5",
+   "date": "2026-12-07T08:10:08+00:00",
+   "brands": [],
+   "topics": [
+    "korea"
+   ]
+  },
+  {
+   "title": "Dodge Returns to the NASCAR With the 2027 Charger SRT Cup Car",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/2027-dodge-nascar-cup-car-reveal-info",
+   "date": "2026-12-07T08:08:07+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2F2027-dodge-nascar-cup-car-reveal-info-000.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "Phillips Shatters the US Watch Auction Record for the Third Time This Year",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/phillips-shatters-us-watch-auction-records-with-historic-sale-total-110-million-usd-highlights-info",
+   "date": "2026-12-07T08:07:13+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fphillips-shatters-us-watch-auction-records-with-historic-sale-total-110-million-usd-highlights-info-00.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "Here's What's Inside the ‘Demon Slayer: Infinity Castle I’ Deluxe Edition Box Set",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/demon-slayer-kimetsu-no-yaiba-infinity-castle-i-deluxe-edition-blu-ray-box-set-north-america-release-info",
+   "date": "2026-12-07T07:58:31+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fftdemon-slayer-kimetsu-no-yaiba-infinity-castle-i-deluxe-edition-blu-ray-box-set-north-america-release-info.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "Don Toliver Floors It on New Album ‘NITROUS’",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/don-toliver-nitrous-album-stream",
+   "date": "2026-12-07T07:56:49+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2FftDon-Toliver-NITROUS-Album-Stream.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "PowerA Drops a Ditto-Themed Advantage Wireless Controller for Nintendo Switch 2",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/powera-debuts-ditto-switch-2-advantage-controller",
+   "date": "2026-12-07T07:56:42+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fftpowera-debuts-ditto-switch-2-advantage-controller.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "Justin Bieber Previewed Unreleased Music at His SKYLRK Audio Launch Party",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/justin-bieber-previews-new-music-skylrk-audio-launch-party",
+   "date": "2026-12-07T07:54:24+00:00",
+   "brands": [],
+   "topics": [
+    "collab"
+   ],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2FJustin-Bieber-Previews-New-Music-SKYLRK-Audio-Launch-Party-0.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "P.A.M. Dresses the ASICS GEL-Stratus MC in Frayed Denim",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/p-a-m-asics-gel-stratus-mc-collaboration-release-info",
+   "date": "2026-12-07T07:42:31+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fpam-x-asics-gel-stratus-mc-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "Zack Snyder Returns to Ancient Greece to Direct the Pilot of Netflix's '300' Prequel Series",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/zack-snyder-to-direct-netflix-300-prequel-sparta",
+   "date": "2026-12-07T07:38:17+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fzack-snyder-to-direct-netflix-300-prequel-sparta-0.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "Take-Two's GitHub Takedown of Leaked 'GTA VI' PC Ports Confirms a PC Version Is Coming",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/take-two-confirms-grand-theft-auto-6-pc-release",
+   "date": "2026-12-07T07:36:06+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Ftake-two-confirms-grand-theft-auto-6-pc-release-0.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "서울패션허브·무신사 협업 ‘라이징 K-패션’ 30개사 육성",
+   "source": "어패럴뉴스",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14cHFvX2g1bWUtNkVPUjc3RDFabjRnM0NMV3NxMzNmSUs2SmNPSnU4NkxNYXQwaGtOWW1xT2dKOVFpWTdPd1Y5VWlWdk52VFpHR1EwMDRuVzk0eExMWXVmTVJLdnQ4WkJ4djFRUkpvV01qWU9MTUE?oc=5",
+   "date": "2026-12-07T07:35:50+00:00",
+   "brands": [],
+   "topics": [
+    "collab",
+    "korea"
+   ]
+  },
+  {
+   "title": "‘GTA VI: The Album’ Logs a Second Week at No. 1 on the Billboard 200",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/gta-vi-the-album-logs-a-second-week-at-no-1-on-the-billboard-200",
+   "date": "2026-12-07T07:29:43+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2FGTA-VI-The-Album-second-Week-No-1-billboard-200-0.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "Pokémon and Yoshida & Co.’s PORTER Tease 30th Anniversary Collaboration",
+   "source": "Hypebeast",
+   "url": "https://hypebeast.com/2026/12/pokemon-yoshida-co-porter-tease-30th-anniversary-collaboration-announcement",
+   "date": "2026-12-07T07:25:49+00:00",
+   "brands": [
+    "COS"
+   ],
+   "topics": [
+    "collab"
+   ],
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F06%2Fpokemon-yoshida-co-porter-tease-30th-anniversary-collaboration-announcement-000.jpg?w=800&cbr=1&q=90&fit=max"
+  },
+  {
+   "title": "맵(MAAP)과 업 데어(UP THERE), 멜버른 사이클링 문화를 기념하는 두 번째 협업 캡슐 컬렉션 공개",
+   "source": "Hypebeast.KR",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSkZLdmJSN3hfRFQ5b1prS184cHhVNzJUME0xVldZTXlRTzh4NEswOVQwM2hJcDRlY2FxV041SmJVbTJzTWlXU2ttN1FvWWUweFRudk9rUlFWOXVOX0Y2R05TXzFtMGFVdGFPek96dkVvUGd3TWRWNDZjTUc4THhWMkw3clhTNmtIeFAyS3FTX29lUHVtT2IzTGY1THpsQ0ZJUW1TVWJOZzRhbXRWUllNbVE0MFNaSFZ3Qmh1cQ?oc=5",
+   "date": "2026-12-07T06:35:55+00:00",
+   "brands": [],
+   "topics": [
+    "collab",
+    "korea"
+   ]
+  },
+  {
+   "title": "How New Balance Scouts the Next Generation of Talent",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/how-new-balance-scouts-the-next-generation-of-talent",
+   "date": "2026-12-07T05:30:00+00:00",
+   "brands": [
+    "New Balance"
+   ],
+   "topics": [],
+   "img": "https://assets.vogue.com/photos/6b12e599737ba4f106446a50/master/w_480,c_limit/VGGSNYC-new-balance-vogue-business-story.jpg"
+  },
+  {
+   "title": "Gen Z’s Latest Jewelry Obsession? Loose Gems",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/gen-zs-latest-jewelry-obsession-loose-gems",
+   "date": "2026-12-07T05:30:00+00:00",
+   "brands": [],
+   "topics": [],
+   "img": "https://assets.vogue.com/photos/6b130ad974484212a48617e4/master/w_480,c_limit/12-07-26-GEN-Z-DIAMONDS-vogue-business-story%20(1).jpg"
+  },
+  {
+   "title": "Kering Takes Minority Stake in Willy Chavarria",
+   "source": "Vogue",
+   "url": "https://www.vogue.com/article/kering-takes-minority-stake-in-willy-chavarria",
+   "date": "2026-12-07T05:30:00+00:00",
+   "brands": [],
+   "topics": [
+    "business"
+   ],
+   "img": "https://assets.vogue.com/photos/6b131b98696d37787f0ab1f5/master/w_480,c_limit/WILLY-CHAVARRIA-STORY.jpg"
+  },
+  {
+   "title": "NCT 떠난 마크리, 음악을 부츠에 담았다…팀버랜드와 100족 한정판",
+   "source": "스타패션",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfbkJlZEhKMms3c0lzYlRFMFh3OGR0YnJrUjE5c3ltYzBndXJOOGRfOUFFYVhkb3Jyc1hrNElBejBudE5XNWhxaVh4ZnNKUDBMdUhqRWRQSUpCUlJ4SXhB?oc=5",
+   "date": "2026-12-07T05:20:00+00:00",
+   "brands": [],
+   "topics": [
+    "korea"
+   ]
+  },
+  {
+   "title": "Seager Staffs Up in Quest to Further Its Expansion",
+   "source": "WWD",
+   "url": "https://wwd.com/menswear-news/mens-sportswear/seager-investment-western-surf-1239479024/",
+   "date": "2026-12-07T05:01:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Culture Corner: A Deep Dive Into Nike’s Design for the Upcoming Army-Navy Matchup",
+   "source": "WWD",
+   "url": "https://wwd.com/menswear-news/mens-sportswear/nike-army-navy-football-jason-cochran-uniforms-under-armour-1239478716/",
+   "date": "2026-12-07T05:01:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "EXCLUSIVE: Alo Takes Its Luxury Ambitions to the Slopes With Men’s Atelier Debut",
+   "source": "WWD",
+   "url": "https://wwd.com/fashion-news/activewear/alo-takes-luxury-ambitions-slopes-mens-atelier-debut-1239480047/",
+   "date": "2026-12-07T05:01:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Skims, The North Face Return With Snowboard-Inspired Collection",
+   "source": "WWD",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/skims-the-north-face-snowboard-collection-kim-kardashian-1239481050/",
+   "date": "2026-12-07T05:01:00+00:00",
+   "brands": [
+    "SKIMS"
+   ],
+   "topics": []
+  },
+  {
+   "title": "EXCLUSIVE: Lamborghini Teams With Sprayground on New Bag Collection",
+   "source": "WWD",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/lamborghini-sprayground-bag-collection-launch-1239482152/",
+   "date": "2026-12-07T05:01:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Jane Iredale to Launch at Target Beauty Studio",
+   "source": "WWD",
+   "url": "https://wwd.com/beauty-industry-news/color-cosmetics/jane-iredale-launch-target-beauty-studio-1239481438/",
+   "date": "2026-12-07T05:01:00+00:00",
+   "brands": [],
+   "topics": [
+    "collab"
+   ]
+  },
+  {
+   "title": "Glossy+ Research: A-Frame Brands, Ritual and other brands prioritize new customer acquisition this holiday season",
+   "source": "Glossy",
+   "url": "https://www.glossy.co/research/glossy-research-a-frame-brands-ritual-and-other-brands-prioritize-new-customer-acquisition-this-holiday-season/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-07T05:00:00+00:00",
+   "brands": [],
+   "topics": [
+    "business"
+   ]
+  },
+  {
+   "title": "‘The new lipstick is a fragrance’: Interparfums’ Jean Madar on the state of the fragrance market",
+   "source": "Glossy",
+   "url": "https://www.glossy.co/beauty/the-new-lipstick-is-a-fragrance-interparfums-jean-madar-on-the-state-of-the-fragrance-market/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-07T05:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "Introducing Glossy Concierge, your personalized connection to Glossy’s newsroom and editorial expertise",
+   "source": "Glossy",
+   "url": "https://www.glossy.co/announcement/introducing-glossy-concierge-your-personalized-connection-to-glossys-newsroom-and-editorial-expertise/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-07T05:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "New Home Depot CEO Richard McPhail bets big on the $700 billion pro market",
+   "source": "Modern Retail",
+   "url": "https://www.modernretail.co/operations/home-depot/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-07T05:00:00+00:00",
+   "brands": [],
+   "topics": [
+    "business"
+   ]
+  },
+  {
+   "title": "What 2026’s holiday campaigns reveal about the future of creator marketing",
+   "source": "Modern Retail",
+   "url": "https://www.modernretail.co/marketing/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+   "date": "2026-12-07T05:00:00+00:00",
+   "brands": [],
+   "topics": []
+  },
+  {
+   "title": "아모레몰, 22일까지 ‘아세페’…헌터 협업 상품·단독 기획 84종",
+   "source": "뉴스락",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16YU1pSlJLQWJ2eFJqaUNGelFNaWZMRk5sYWg3WjFrRTBCNnhqV3BUbjk5RTVfYlU4VzhOSXlXZzJQdllJaVc2UEtWQkZ6eHpBVGJOdnJtVFhxcHhUcTRmeWRQRm9zbmQ1NTZNTw?oc=5",
+   "date": "2026-12-07T04:54:46+00:00",
+   "brands": [],
+   "topics": [
+    "collab",
+    "korea"
+   ]
+  },
+  {
+   "title": "패션과 색소폰의 아름다운 만남! 신안산대학교 실용음악과, 제2회 IMFF ‘아임 더 패션스테이지’ 특별 콜라보 공연 성료",
+   "source": "대한투데이",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vTEpmS2k0NzFXX1cxaS1UZ1RsS2VMQkhOVm91bUdZR1AwRjI0eW1sMjctVEhGOWJ2R0d0YnJkZ2RJZmt0eUVWNG9PVm1pZWV0Q2wwTTVqS2pGZDB2dnVJb3FqVV9zSjdyRkE?oc=5",
+   "date": "2026-12-07T02:46:22+00:00",
+   "brands": [],
+   "topics": [
+    "collab",
+    "korea"
+   ]
+  },
+  {
+   "title": "무신사, K팝 아티스트 협업 확대…日·中서도 겨울 화보 공개",
+   "source": "주간한국",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PeWdPaFhmbks3T1RudzZJdE4zV2k0cHpCVWFraEMyRmdBZTAxbktVV1BKWm9fa2V0QURPX1FsdFJKNWhiZVhYNFJGZnkwN1dOa29kclY0RnN5MC1wUnNNYXN1OVdYRjBiQ2gzRkNTSTnSAXRBVV95cUxQRU1SNlJhMHJIeHpLYkF5STNLaFMyOWJYWGgtZUM1SmJMQUhIVWxJaVJJWG8xYW9DXzd5aWNPcllQXzcyRm1FSzJvc1RzanJ6ZW4yMlJsWmR1MTdKMlVidV9YY29veVRwdGprY0ZDeUVFTEhqUw?oc=5",
+   "date": "2026-12-07T01:09:49+00:00",
+   "brands": [],
+   "topics": [
+    "collab",
+    "korea"
+   ]
+  },
+  {
+   "title": "아모레몰, 22일까지 겨울 할인…영국 '헌터' 협업 상품 출시",
+   "source": "매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEMFlrNVdMWktqVnM0X1VPMGd1Zno4M1BKZXNQS2laNFpCWFBRZGJHNV9SNkowOEF1ZnliUXpodkxvZnlOdnFoenN0ZW9PV2p6S3c?oc=5",
+   "date": "2026-12-07T00:37:45+00:00",
+   "brands": [],
+   "topics": [
+    "sale",
+    "collab",
+    "korea"
+   ]
+  },
+  {
+   "title": "잉크, 코리아패션대상 우수협력신인상 수상",
+   "source": "한국섬유신문",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqSWlFLUlSVWQxMXVhU21TMmtEcVc0cjd2QVprTmtfa2hzT2QtbWd6R3BLMExWbTdVWHNaSW90TGJ2NzlSZ2lOa2xma1FOM2tHX0NuUFU5cXluVWxzMXpsZWtqX0g0OFE?oc=5",
+   "date": "2026-12-07T00:29:04+00:00",
+   "brands": [],
+   "topics": [
+    "korea"
+   ]
+  },
   {
    "title": "Vogue’s Guide to the Chicest Christmas Nail Designs",
    "source": "Vogue",
@@ -21,42 +627,6 @@
    "topics": []
   },
   {
-   "title": "adidas’ Luxe Military Sneaker Even Looks Good as a \"Vintage\" Runner",
-   "source": "Highsnobiety",
-   "url": "https://www.highsnobiety.com/p/adidas-bw-army-trainer/",
-   "date": "2026-12-06T21:32:38+00:00",
-   "brands": [
-    "Adidas"
-   ],
-   "topics": []
-  },
-  {
-   "title": "Joe Freshgoods Turns a Denim Uniform Into Jean-ius New Balance Dad Shoes",
-   "source": "Highsnobiety",
-   "url": "https://www.highsnobiety.com/p/joe-freshgoods-new-balance-990v3-denim/",
-   "date": "2026-12-06T21:31:04+00:00",
-   "brands": [
-    "New Balance"
-   ],
-   "topics": []
-  },
-  {
-   "title": "Nike's Gorpy Winterized Air Jordans Thrive in Bad Weather",
-   "source": "Highsnobiety",
-   "url": "https://www.highsnobiety.com/p/jordan-1-element-low-gore-tex-dark-obsidian/",
-   "date": "2026-12-06T21:22:39+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Colman Domingo Is King of the Red Carpet",
-   "source": "WWD",
-   "url": "https://wwd.com/fashion-news/fashion-features/colman-domingo-king-of-the-red-carpet-1239424876/",
-   "date": "2026-12-06T20:00:00+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
    "title": "Molten Brunette Is This Winter’s Most Luxurious Hair Color Trend",
    "source": "Vogue",
    "url": "https://www.vogue.com/article/molten-brunette-hair-2026",
@@ -64,16 +634,6 @@
    "brands": [],
    "topics": [],
    "img": "https://assets.vogue.com/photos/68f523658a56b2d6370289ae/master/w_480,c_limit/2043164375"
-  },
-  {
-   "title": "Nike Made a Brogue Banger Out of Its Comfiest Air Max",
-   "source": "Highsnobiety",
-   "url": "https://www.highsnobiety.com/p/nike-air-max-90-fringe-black-white/",
-   "date": "2026-12-06T19:01:53+00:00",
-   "brands": [
-    "Nike"
-   ],
-   "topics": []
   },
   {
    "title": "Kim Kardashian Cheers on Lewis Hamilton at F1 in Abu Dhabi",
@@ -86,21 +646,13 @@
   },
   {
    "title": "Nike’s Original Air Max Sneaker Is Getting New Limited-Edition ‘Tekken’ Collaborations",
-   "source": "WWD",
+   "source": "Footwear News",
    "url": "https://wwd.com/footwear-news/sneaker-news/tekken-nike-air-max-1-low-poly-king-pe-release-date-iw1290-001-iw1296-900-1239482883/",
    "date": "2026-12-06T18:17:11+00:00",
    "brands": [],
    "topics": [
     "collab"
    ]
-  },
-  {
-   "title": "Dolce & Gabbana Reimagine Opera Coats",
-   "source": "WWD",
-   "url": "https://wwd.com/fashion-news/fashion-scoops/dolce-gabbana-reimagine-opera-coats-la-scala-milan-1239480655/",
-   "date": "2026-12-06T17:42:00+00:00",
-   "brands": [],
-   "topics": []
   },
   {
    "title": "Monaco’s Royal Family Brings the Festive Sparkle in Its 2026 Christmas Card",
@@ -122,7 +674,7 @@
   },
   {
    "title": "New Balance’s Newest Collaboration With Joe Freshgoods Is Already Building up Buzz Ahead of Its Release",
-   "source": "WWD",
+   "source": "Footwear News",
    "url": "https://wwd.com/footwear-news/sneaker-news/joe-freshgoods-new-balance-990v3-uniform-clothes-release-date-1239482824/",
    "date": "2026-12-06T16:28:58+00:00",
    "brands": [],
@@ -142,12 +694,14 @@
    "img": "https://assets.vogue.com/photos/6b15849d525eef48a87a1053/master/w_480,c_limit/GettyImages-2307889667.jpg"
   },
   {
-   "title": "Marc Jacobs’ Nail Artist Yulenny Garcia Creates a Custom Set Just in Time for the Holidays",
-   "source": "WWD",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/holiday-nails-marc-jacobs-artist-yulenny-garcia-1239419459/",
-   "date": "2026-12-06T16:00:00+00:00",
+   "title": "[라이선스 특집] '못생겼지만 친근하고 무해해'…라이선스 시장 비주류 IP의 약진",
+   "source": "어패럴뉴스",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LVVh1S3dfVmxaa2g4UGVjVjV3bHJ6VTFzTlFINmgwOTA3VkNxN0laemVra3pDbUtnM1FxcjNlMTZUcHNpUV8xdnlRUHJWV3J2X3VrcENVdXIzX2FZRUZWRUp4UVA3VUpHUUV2RzlQWGtYRXB3U01yVQ?oc=5",
+   "date": "2026-12-06T15:17:23+00:00",
    "brands": [],
-   "topics": []
+   "topics": [
+    "korea"
+   ]
   },
   {
    "title": "[월요기획] “올 한 해 어떤 일들이?” 패션마켓 핫 이슈 10",
@@ -160,29 +714,14 @@
    ]
   },
   {
-   "title": "UNIMATIC's Modello Cinque SuperSlim Arrives in “Fango” and “Baby Pink”",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/unimatic-modello-cinque-superslim-u5ss-sab-u5ss-sa-release-info",
-   "date": "2026-12-06T15:00:53+00:00",
+   "title": "더캐리, 캐릭터 IP 앞세운 '캐리랜드' 백화점 흥행",
+   "source": "어패럴뉴스",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iLWY1YWU5ak9fQUhyUVZvNnNJTVIwOVR6QzFNVjhiQzFqdjc4bFRNSEtYeFFZN0RDZXFPUXZ0NXlwRWNFaU1rNTc3TkFmMVZUUk0zdzlMcU56UHZyVjBLSkF6WVpKY0tSbjJqNWRBRFhmakJXQ29zbA?oc=5",
+   "date": "2026-12-06T14:46:41+00:00",
    "brands": [],
-   "topics": [],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F03%2Funimatic-modello-cinque-superslim-u5ss-sab-u5ss-sa-release-info-0.jpg?w=800&cbr=1&q=90&fit=max"
-  },
-  {
-   "title": "Free The Youth Lands the Boldest Air Jordan Shoe of the Year",
-   "source": "Highsnobiety",
-   "url": "https://www.highsnobiety.com/p/free-the-youth-nike-air-jordan-3-desert-pink/",
-   "date": "2026-12-06T14:00:00+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Pack Your Getaway Suitcase With These Beachy, Resort-Minded Fashions",
-   "source": "WWD",
-   "url": "https://wwd.com/fashion-news/fashion-trends/beach-resort-fashion-swimwear-accessories-1239410645/",
-   "date": "2026-12-06T13:00:00+00:00",
-   "brands": [],
-   "topics": []
+   "topics": [
+    "korea"
+   ]
   },
   {
    "title": "The 15 Best ’90s Books to Read For a Little Escape From Modern Life",
@@ -203,16 +742,6 @@
    "img": "https://assets.vogue.com/photos/6b1552bb5792cfe37eff3c27/master/w_480,c_limit/pommidoro_dal_1890_1796543199_4046018820438418725_22157620922.jpg"
   },
   {
-   "title": "adidas' Marvel Play Is Set to Be a Collector's Dream",
-   "source": "Highsnobiety",
-   "url": "https://www.highsnobiety.com/p/marvel-adidas-intimidation-dr-doom/",
-   "date": "2026-12-06T11:12:02+00:00",
-   "brands": [
-    "Adidas"
-   ],
-   "topics": []
-  },
-  {
    "title": "16 Best Colognes for Men, From a Vogue Editor Who Knows His Scents",
    "source": "Vogue",
    "url": "https://www.vogue.com/article/best-colognes-for-men",
@@ -229,25 +758,6 @@
    "brands": [],
    "topics": [],
    "img": "https://assets.vogue.com/clips/6b11ac77faa78e40d0c17faf/master/pass/VOGUESHOPPING_ASKEARL_HOLDING_1920x1080.mp4"
-  },
-  {
-   "title": "UNHEARDOF Adds to the Three Stripes Dog Pack",
-   "source": "Highsnobiety",
-   "url": "https://www.highsnobiety.com/p/unheardof-adidas-control-5-glow-blue/",
-   "date": "2026-12-06T10:56:27+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "EVISU and SP5DER Link up for Their First-Ever Collaboration",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/evisu-sp5der-collaboration-collection-release-info",
-   "date": "2026-12-06T10:00:12+00:00",
-   "brands": [],
-   "topics": [
-    "collab"
-   ],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F06%2Fevisu-sp5der-collaboration-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
   },
   {
    "title": "EVISU와 SP5DER, 브랜드 최초의 협업 컬렉션 공개",
@@ -279,15 +789,6 @@
    "img": "https://assets.vogue.com/photos/6b149459f173e848b49de1c4/master/w_480,c_limit/2307860468"
   },
   {
-   "title": "‘The Apothecary Diaries’ Film’s Final Trailer Plunges Maomao Into Her Biggest Crisis Yet",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/the-apothecary-diaries-film-final-trailer-release-info",
-   "date": "2026-12-06T08:00:02+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F06%2Fthe-apothecary-diaries-film-final-trailer-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
-  },
-  {
    "title": "Hailey Bieber Gives Her Signature Slickback a Festive Upgrade",
    "source": "Vogue",
    "url": "https://www.vogue.com/article/hailey-bieber-gives-her-signature-slickback-a-festive-upgrade-2026-12-06",
@@ -295,14 +796,6 @@
    "brands": [],
    "topics": [],
    "img": "https://assets.vogue.com/photos/6b1492a0ac25c421477598ce/master/w_480,c_limit/shelbysmithmakeup_1796497538_4045636399138195554_4852186.jpg"
-  },
-  {
-   "title": "Meet the London Jeweler Lighting Up the Red Carpet With Vintage Gems and Ancient Treasures",
-   "source": "WWD",
-   "url": "https://wwd.com/accessories-news/jewelry/london-jeweler-charlie-barron-red-carpet-vintage-ancient-treasures-1239426982/",
-   "date": "2026-12-06T07:01:00+00:00",
-   "brands": [],
-   "topics": []
   },
   {
    "title": "JMJ Group Holding and FENDI Casa collaborate to elevate luxury living in Qatar",
@@ -319,34 +812,6 @@
    "img": "https://www.bing.com/th?id=ONUT.c5miB9ws3cd5Nxl1-gckkg&pid=News&w=480&h=320&c=7"
   },
   {
-   "title": "SOULGOODS Reimagines Salomon’s Archival XA Pro 3D in Shaggy Suede",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/soulgoods-salomon-xa-pro-3d-l45471300-walnut-dark-earth-lichen-collaboration-release-info",
-   "date": "2026-12-06T06:00:54+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Fsoulgoods-salomon-xa-pro-3d-l45471300-walnut-dark-earth-lichen-collaboration-release-info-0.jpg?w=800&cbr=1&q=90&fit=max"
-  },
-  {
-   "title": "Celebrity Go-To Ugg Boots & Clothing Are on Sale, Just In Time for Cozy Season",
-   "source": "WWD",
-   "url": "https://wwd.com/shop/shop-fashion/best-ugg-boots-clothing-cozy-season-pieces-shop-online-1238264769/",
-   "date": "2026-12-06T05:09:41+00:00",
-   "brands": [],
-   "topics": [
-    "sale"
-   ]
-  },
-  {
-   "title": "ERYON's Debut Fragrance Wardrobe Maps the Swiss Alps From Dawn to Dark",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/eryon-swiss-house-of-scent-debut-collection-release-info",
-   "date": "2026-12-06T04:00:14+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Feryon-swiss-house-of-scent-debut-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
-  },
-  {
    "title": "'무신사 무진장 버거' 2주 50만개…스팸·새우깡도 협업",
    "source": "자본시장뉴스",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oMWhUWDB4M2V2bG5NaDFlbU83UG5ZSDVpWTZQWXRmbVY0NGh1b3hrVzN1M3hWZFZ6eE03MGpOZUNrUE9wQl93WWJBRDdQTU5WSFRWTGxuLV9scTJBWk9YYWFIZEdFRjg?oc=5",
@@ -358,49 +823,25 @@
    ]
   },
   {
-   "title": "norda Honors Ultrarunner Rachel Entrekin With Limited-Edition Desert-Hued 055",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/norda-055-rachel-entrekin-limited-edition-release-info",
+   "title": "“일상과 특별함의 경계를 허물다”... 올 겨울 패션 키워드는 ‘취향’ [최기자의 패션 털기]",
+   "source": "시장경제신문",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBabkRsazBaUTZEVUtlclFfczkyUENaLVE4YzBGUEtNaExkQzNaMlBpMWdKc3UzQi01Zk5qbWQtR0RTSE5ZdGgyN3M3VTI4ZlVsSy0yajlpcW5wZ2V2NXg4SEM5VE1VdDZrb2R5LVhYbmc?oc=5",
+   "date": "2026-12-06T03:11:10+00:00",
+   "brands": [],
+   "topics": [
+    "korea"
+   ]
+  },
+  {
+   "title": "norda, 울트라러너 Rachel Entrekin을 기리는 사막빛 한정판 055 출시",
+   "source": "Hypebeast.KR",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTjlMS1pfa1FVS0VveVloLVBZQ0Z4UGZiTWcwRnFWM2piWEpXUVBEa053S1dxTWZXb05xTTQ2VS1iV0ZIT21zc2xEUUtyMnl1UEIzWnVFVFMtMVZxVGJTQVNZU0plTDBHdHlXWFZPTktWbHpKNElNSmpFWldSZjdCakR6VzFvVVltdGVN?oc=5",
    "date": "2026-12-06T02:00:53+00:00",
    "brands": [],
-   "topics": [],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Fnorda-055-rachel-entrekin-limited-edition-release-info-0.jpg?w=800&cbr=1&q=90&fit=max"
-  },
-  {
-   "title": "An adidas Army Battle: The OG Military Sneaker Versus the Skate Spin-off",
-   "source": "Highsnobiety",
-   "url": "https://www.highsnobiety.com/p/adidas-bw-army-adv-skateboarding-comparison/",
-   "date": "2026-12-05T23:13:57+00:00",
-   "brands": [
-    "Adidas"
-   ],
-   "topics": []
-  },
-  {
-   "title": "adidas’ Leading Loafer Means \"Big\" Business Now",
-   "source": "Highsnobiety",
-   "url": "https://www.highsnobiety.com/p/adidas-handball-spezial-loafer-bold/",
-   "date": "2026-12-05T23:07:59+00:00",
-   "brands": [
-    "Adidas"
-   ],
-   "topics": []
-  },
-  {
-   "title": "Hilary Duff and Husband Matthew Koma Coordinate in Timelessly Chic Styles at Variety’s Hitmaker Brunch",
-   "source": "WWD",
-   "url": "https://wwd.com/pop-culture/celebrity-news/hilary-duff-matthew-koma-timeless-styles-hitmaker-brunch-1239482663/",
-   "date": "2026-12-05T22:09:49+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "KATSEYE’s Lara Raj and Megan Skiendiel Wear Ornate Rahul Mishra Gowns to Variety’s Hitmaker Brunch",
-   "source": "WWD",
-   "url": "https://wwd.com/pop-culture/celebrity-news/katseye-raj-skiendiel-rahul-mishra-hitmaker-brunch-1239482656/",
-   "date": "2026-12-05T21:57:55+00:00",
-   "brands": [],
-   "topics": []
+   "topics": [
+    "collab",
+    "korea"
+   ]
   },
   {
    "title": "Zendaya’s Latest ‘Dune’ Look Imagines Cher Lost in the Desert",
@@ -482,42 +923,6 @@
    "img": "https://assets.vogue.com/photos/6a6d1b8192de17bcd74e168d/master/w_480,c_limit/Emma&Cody063.jpg"
   },
   {
-   "title": "According to Numerology, 2027 Could Be Life-Changing. Here’s What You Need to Know",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/numerology-2027-life-changing",
-   "date": "2026-12-05T15:47:25+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://assets.vogue.com/photos/6b1431da502ed2eeb9dfb849/master/w_480,c_limit/HW_US_VOGUE_P7.jpg"
-  },
-  {
-   "title": "Jennifer Lopez Has Found Her Perfect Bombshell Bangs",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/jennifer-lopez-has-found-her-perfect-bombshell-bangs-2026-12-05",
-   "date": "2026-12-05T15:13:58+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://assets.vogue.com/photos/6b1425cc87d86d63d1bd4373/master/w_480,c_limit/2305388906"
-  },
-  {
-   "title": "Kim Kardashian’s ‘Cashmere Brown’ Hair Is the Ultimate Winter Brunette",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/kim-kardashian-cashmere-brown-hair-2026-12-05",
-   "date": "2026-12-05T14:51:57+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://assets.vogue.com/photos/6b1421572f6431c244d33a40/master/w_480,c_limit/2306301686"
-  },
-  {
-   "title": "Seeing Singapore Through Photography: A Conversation with Gwen Lee",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/seeing-singapore-through-photography-a-conversation-with-gwen-lee",
-   "date": "2026-12-05T14:00:00+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://assets.vogue.com/photos/6b1191e5a27b0b4634529ef5/master/w_480,c_limit/Tan%20Pin%20Pin,%20Singapore%20Index%20(School%20Funfair),%201992.%20Courtesy%20of%20the%20artist%20and%20DECK%20Photography%20Art%20Centre_.jpg"
-  },
-  {
    "title": "ICYMI: Pantone's 2027 Color of the Year, Alexander McQueen's New Creative Director & Fashionista's November Editors' Picks",
    "source": "Fashionista",
    "url": "https://fashionista.com/2026/12/fashion-news-you-need-to-know-december-5",
@@ -525,63 +930,6 @@
    "brands": [],
    "topics": [],
    "img": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA5MDg5/pantone-aqua-splash-color-of-the-year-2027-4.jpg?profile=rss"
-  },
-  {
-   "title": "The Street Style Set’s Favorite Winter Jackets",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/the-street-style-sets-favorite-winter-jackets",
-   "date": "2026-12-05T11:00:00+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://assets.vogue.com/photos/6ac68f058c0d85d71b8f5e9b/master/w_480,c_limit/ParisFashionWeek_SS27_streetstyle_day9_philoh_15.jpg"
-  },
-  {
-   "title": "The Best Quiet Luxury Handbags Are Minimalist and Chic",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/article/minimalist-bags",
-   "date": "2026-12-05T11:00:00+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://assets.vogue.com/photos/697d04394b9a55270917ce96/master/w_480,c_limit/VOGUE_MINIMALISTBAG_HOLDING_1080x1350_1B_FINAL.gif"
-  },
-  {
-   "title": "Free the Youth Reimagines the Air Jordan 3 Retro in Glossy Patent Leather and Iridescent Panels",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/free-the-youth-air-jordan-3-retro-iu0737-001-collaboration-release-info",
-   "date": "2026-12-05T10:00:13+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F05%2Ffree-the-youth-x-air-jordan-3-retro-iu0737-001-collab-release-info-0000.jpg?w=800&cbr=1&q=90&fit=max"
-  },
-  {
-   "title": "프리 더 유스(Free the Youth), 유광 에나멜 가죽과 이리데슨트 패널로 에어 조던 3 레트로 재해석",
-   "source": "Hypebeast.KR",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUWRIRTVPbW9WUHNVZ0QweXM3eXVROWxSZ0NWaDRPc2NVdkhveGM1Ylh4TXExQWxfajRVSG1pSkNOc1QxcDVnbzVJOUx6SzZ3bFc5UkRmMlFiMUFERm5yRGJiSkFOYXZnaFRQSVlULWFTc25GM0hvQjl1cmFwMm8wNTBNaGJ2RllDWThNZVBIRzg5eUdwbVlBR2wxQW1zOUtGSWc?oc=5",
-   "date": "2026-12-05T10:00:13+00:00",
-   "brands": [],
-   "topics": [
-    "korea"
-   ]
-  },
-  {
-   "title": "Beauty Marks: The Best Beauty Looks of the Week",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-5",
-   "date": "2026-12-05T09:00:00+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://assets.vogue.com/photos/6b10a261916a2d4c6a860af5/master/w_480,c_limit/jimmy_stam_1796142492_4042656879304047709_38353343.jpg"
-  },
-  {
-   "title": "Srixon and MANORS Unveil \"The Lost Swing\" Equipment and Apparel Collaboration",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/srixon-manors-golf-the-lost-swing-equipment-apparel-collaboration-release-info",
-   "date": "2026-12-05T08:00:27+00:00",
-   "brands": [],
-   "topics": [
-    "collab"
-   ],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F05%2Fsrixon-manors-golf-the-lost-swing-equipment-apparel-collaboration-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
   },
   {
    "title": "[코조 외식 뉴스 #2] 오키나와, 프랑스, 긴자. 겨울의 논알코올 6종｜佐藤こうぞう",
@@ -592,17 +940,6 @@
    "topics": [
     "korea"
    ]
-  },
-  {
-   "title": "Nike Lights Up the Hypervenom Phantom RGN in \"Volt Glow\"",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/nike-hypervenom-phantom-rgn-volt-glow-ix0123-700-official-images",
-   "date": "2026-12-05T06:00:24+00:00",
-   "brands": [
-    "Nike"
-   ],
-   "topics": [],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2FNike-Hypervenom-Phantom-RGN-Volt-Glow-IX0123-700-Official-Images.jpg?w=800&cbr=1&q=90&fit=max"
   },
   {
    "title": "Brooks Nader on Christie Brinkley Discovering Her, Her Sisters’ Fashion Influence and the Importance of Shoes: ‘I Feel So Carrie Bradshaw’",
@@ -627,64 +964,6 @@
    "img": "https://www.bing.com/th?id=ONUT.SmICyTxhz3Lwuh1iIqZOvg&pid=News&w=480&h=320&c=7"
   },
   {
-   "title": "WIND AND SEA’s Second ‘The Mandalorian and Grogu’ Collab Is Cut for the Outer Rim",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/star-wars-the-mandalorian-and-grogu-wind-and-sea-second-collaboration-collection-release-info",
-   "date": "2026-12-05T04:00:46+00:00",
-   "brands": [],
-   "topics": [
-    "collab"
-   ],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Fftstar-wars-The-Mandalorian-and-grogu-WIND-AND-SEA-second-collaboration-collection-Release-Info.jpg?w=800&cbr=1&q=90&fit=max"
-  },
-  {
-   "title": "Paul Altieri Opens His Vault in New Book, ‘NOT FOR SALE’",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/paul-altieri-bobs-watches-ot-for-sale-a-private-collection-of-vintage-rolex-watches-book-release-info",
-   "date": "2026-12-05T02:00:31+00:00",
-   "brands": [],
-   "topics": [
-    "sale"
-   ],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F02%2Fpaul-altieri-bobs-watches-ot-for-sale-a-private-collection-of-vintage-rolex-watches-book-release-info-0.jpg?w=800&cbr=1&q=90&fit=max"
-  },
-  {
-   "title": "Touchdown! All of Taylor Swift’s Game Day Looks",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/slideshow/taylor-swift-game-day-outfits",
-   "date": "2026-12-04T23:50:09+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://assets.vogue.com/photos/6b134e5182cfd4024114c443/master/w_480,c_limit/GettyImages-2300862776.jpg"
-  },
-  {
-   "title": "F1 Academy and Sephora Celebrated the Women Changing the Face of Racing",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/slideshow/f1-academy-sephora-victory-lap-2026",
-   "date": "2026-12-04T23:40:51+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://assets.vogue.com/photos/6b134bf5428e2d9291daffb9/master/w_480,c_limit/Esmee%20Kosterman,%20Lisa%20Billard,%20Ava%20Dobson,%20Nina%20Gademan,%20Alisha%20Palmowski,%20Alba%20Larsen,%20Luna%20Fluxa%20Cross,%20Mathilda%20Paatz,%20Rafaela%20Ferreira,%20Megan%20Bruce,%20Rachel%20Robertson,%20Angelina%20Simons.JPG"
-  },
-  {
-   "title": "30+ New Year’s Eve Dresses to Ring in 2027",
-   "source": "Vogue",
-   "url": "https://www.vogue.com/slideshow/best-new-years-eve-dresses",
-   "date": "2026-12-04T23:24:41+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://assets.vogue.com/photos/6b12e1f942a258090a8ed5f3/master/w_480,c_limit/110926_VOGUE_SHOPPING_WINTER_DRESS_SHOP_LOOK_1_639.jpg"
-  },
-  {
-   "title": "Michaël Brun: The Mastermind Behind BAYO & Kodak Black's GTA VI Mixtape",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/michael-brun-interview-gta-kodak-black-bayo-10th-anniversary",
-   "date": "2026-12-04T22:30:00+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Fbrun-yak-haitian-flag-3.jpg?w=800&cbr=1&q=90&fit=max"
-  },
-  {
    "title": "The 15 Most Notable Shoes Revealed at The Running Event 2026",
    "source": "Footwear News",
    "url": "https://wwd.com/footwear-news/sneaker-news/the-running-event-2026-shoe-reveals-1239481044/",
@@ -701,17 +980,6 @@
     "Chanel"
    ],
    "topics": []
-  },
-  {
-   "title": "McQueen Reveals New Creative Director & Prada Group Rebrands to 1913 Group in This Week's Top Fashion News",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/mcqueen-chanel-saint-lauren-levis-prada-ishowspeed-virgil-ablog-surpreme",
-   "date": "2026-12-04T21:46:36+00:00",
-   "brands": [
-    "Prada"
-   ],
-   "topics": [],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Fmcqueen-chanel-saint-lauren-levis-prada-ishowspeed-virgil-ablog-surpreme-0-2.jpg?w=800&cbr=1&q=90&fit=max"
   },
   {
    "title": "Birkenstock Releases Shearling Boston and Amsterdam Clogs With Kith",
@@ -732,17 +1000,6 @@
    "topics": []
   },
   {
-   "title": "BEAMS PLUS and Suntory Whisky Toki® Partner on a Bowling Shirt Collection Built Around the Finer Details",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/beams-plus-suntory-whisky-toki-bowling-shirt-collection",
-   "date": "2026-12-04T20:00:45+00:00",
-   "brands": [],
-   "topics": [
-    "collab"
-   ],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F03%2Fbeams-plus-and-suntory-whisky-toki-partner-on-a-bowling-shirt-collection-built-around-the-finer-details-000.jpg?w=800&cbr=1&q=90&fit=max"
-  },
-  {
    "title": "At 65, Cindy Gelber Launched a Luxury Shoe Brand With Her Family, Betting Big on the Wedge Sneaker",
    "source": "Footwear News",
    "url": "https://wwd.com/footwear-news/shoe-features/cindy-gelber-cynthia-richard-footwear-brand-interview-1239468740/",
@@ -751,15 +1008,6 @@
    "topics": [
     "collab"
    ]
-  },
-  {
-   "title": "How Instagram's \"Saved Collections\" Became the Ultimate Map to Miami Art Week",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/how-instagrams-saved-collections-became-the-ultimate-map-to-miami-art-week",
-   "date": "2026-12-04T19:11:12+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Finstasaved.jpg?w=800&cbr=1&q=90&fit=max"
   },
   {
    "title": "Taylor / Burke Communications Is Hiring An Account Executive / Account Coordinator In New York, NY",
@@ -791,19 +1039,6 @@
    "img": "https://imgproxy.divecdn.com/CI-bFjMiyAdsoI6aYc94KFf_YHFaGJAOhh87v_xG1kI/g:nowe:69:283/c:1090:616/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3JyaWRfc3RvcmUuanBlZw==.webp"
   },
   {
-   "title": "Madhappy x Parachute's “Madhappy Sleep” Collection Makes Rest a Form of Self-Care",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/madhappy-parachute-capsule-collabortion-collection-release-info",
-   "date": "2026-12-04T17:00:31+00:00",
-   "brands": [
-    "Madhappy"
-   ],
-   "topics": [
-    "collab"
-   ],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Fmadhappy-parachute-capsule-collabortion-collection-release-info-0.jpg?w=800&cbr=1&q=90&fit=max"
-  },
-  {
    "title": "Must Read: Luxury Brands Turn To Film To Win Over Gen Z, Diffusion Lines Stage a Comeback",
    "source": "Fashionista",
    "url": "https://fashionista.com/2026/12/luxury-brands-turn-to-film-to-win-gen-z",
@@ -824,15 +1059,6 @@
    "img": "https://imgproxy.divecdn.com/MU02K6szxB4wZHyAkNYkZveA5aXAH1y_NquaTApcRXM/g:nowe:0:86/c:630:356/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9iZW5kX3JldGFpbF8tXzkuanBlZw==.webp"
   },
   {
-   "title": "Es Devlin Turns Soho House's 40 Greek Street Into an Immersive Dining Room",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/es-devlin-soho-house-greek-street-london",
-   "date": "2026-12-04T16:45:08+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Fes-devlin-soho-house-greek-street-london-0.jpg?w=800&cbr=1&q=90&fit=max"
-  },
-  {
    "title": "Amazon retail division sees job cuts, again",
    "source": "Retail Dive",
    "url": "https://www.retaildive.com/news/amazon-hundreds-job-cuts-retail-hr/876352/",
@@ -840,15 +1066,6 @@
    "brands": [],
    "topics": [],
    "img": "https://imgproxy.divecdn.com/XoOTFOqh-obaDkFt81Hp0E-3u-PSCpJH_O39C__bhDc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNTIzNzIxMDY1LmpwZw==.webp"
-  },
-  {
-   "title": "Reebok and Pierre Gasly Explored All Things Sport at Dubai Event",
-   "source": "Hypebeast",
-   "url": "https://hypebeast.com/2026/12/reebok-pierre-gasly-dubai-event-recap",
-   "date": "2026-12-04T15:12:58+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F03%2Freebok-pierre-gasly-dubai-event-recap-0.jpg?w=800&cbr=1&q=90&fit=max"
   },
   {
    "title": "Glossy Pop Newsletter: Grand Theft Auto VI’s in-game fashion is sparking real-life influence. Plus, Glamzilla’s 2027 beauty picks",
@@ -883,13 +1100,12 @@
    "img": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA5Mzk1/amanda-doerr.jpg?profile=rss&x=46&y=18"
   },
   {
-   "title": "딤플 앤 디봇, 바르셀로나 나이프 메이커 플로렌틴과 협업한 한정판 골프 디봇 툴 출시",
-   "source": "Hypebeast.KR",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdWk5V0tmX3pzLTZ1TXJpNVRjNWtwbnZtZ2ZUTXg0bmhpbm0xVGZrX3BIMVVEX1RwTmdCLWN3ZUg4V3JDQ29UYzJpVXRZSDA1cVBaSGJtNDFwblNuQTRLT1RzTlpxeFF5VXlYNlFnS3FYYTlxNlRZUVRYNi1aMEZFMmdDVThhZ3g3UFJjQUdiTUVxNm9vT1Myd0RsLVZOdlhkODcxMmoyUmpPT3dseFNvQnRIM3U?oc=5",
-   "date": "2026-12-04T08:30:45+00:00",
+   "title": "\"패션, 그 이상의 연결\"...'패션코드 2027 S/S' 10월 14일 개최",
+   "source": "https://www.trend-korea.co.kr/",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wYTBZQUloSUw3UWdJcUhYWVdmVkUwQ1YxNGZTbjNEZV81bi14dk5ONFBzUFhjV3ZGcUJMNlBMYlVsRk1RXzZUVHhLbVY4c1RzWXdfTXgtc2RnSmxoRDkzaU1kVGxyRnlpRUlGQWRSYw?oc=5",
+   "date": "2026-12-04T08:00:00+00:00",
    "brands": [],
    "topics": [
-    "collab",
     "korea"
    ]
   },
@@ -979,84 +1195,14 @@
    ]
   },
   {
-   "title": "Alta Moda Is Hiring An Executive Assistant In Beverly Hills, CA",
-   "source": "Fashionista",
-   "url": "https://fashionista.com/2026/12/alta-moda-is-hiring-an-executive-assistant-in-beverly-hills-ca",
-   "date": "2026-12-03T23:03:09+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://fashionista.com/.image/MTg1NDUyNjk1NjY5MTg3ODc1/pexels-polina-zimmerman-3747457-1.jpg?profile=rss"
-  },
-  {
-   "title": "Ulta Beauty signs on as the NFL’s first exclusive beauty retail partner",
-   "source": "Glossy",
-   "url": "https://www.glossy.co/beauty/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-03T22:04:19+00:00",
+   "title": "스팸·새우깡 티셔츠, IP 적극 활용하는 식품업계 [뉴스Q]",
+   "source": "스포츠Q",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rbXVmVXlzUVlDWXJtY2tRanMtWXZvaFY3dDJjSEtwNUp3MU1GV1pwMW5hYzNfSWNoMlpQR0p0cTd4ZkhuNklZVy15OTJOelBYemEyTkUyV2toYzh1RmhJNnZGRi1seXFDQUE?oc=5",
+   "date": "2026-12-04T00:24:30+00:00",
    "brands": [],
    "topics": [
-    "collab"
+    "korea"
    ]
-  },
-  {
-   "title": "Destination XL joins Meta’s Muse as shoppers shift to AI",
-   "source": "Retail Dive",
-   "url": "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/",
-   "date": "2026-12-03T18:23:00+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://imgproxy.divecdn.com/Z_IeZKeG9wxClClYUceqce3ZwdE4iCkr5jeXN9vBCHI/g:nowe:0:81/c:1280:723/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9mcnB0Xy1fOS5qcGVn.webp"
-  },
-  {
-   "title": "Big-Box Briefing: Walmart’s Shop to Light may hinder discovery, but it has its wins",
-   "source": "Modern Retail",
-   "url": "https://www.modernretail.co/operations/walmarts-shop-to-light-may-hinder-discovery-but-it-has-its-wins/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-03T17:55:46+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Destination XL is confident in its strategy. It just needs shoppers to come through its doors",
-   "source": "Retail Dive",
-   "url": "https://www.retaildive.com/news/destination-xl-fit-for-growth-strategy-fullbeauty/876263/",
-   "date": "2026-12-03T17:48:00+00:00",
-   "brands": [],
-   "topics": []
-  },
-  {
-   "title": "Victoria’s Secret renews focus on international growth",
-   "source": "Retail Dive",
-   "url": "https://www.retaildive.com/news/victorias-secret-international-growth-q3-earnings/876279/",
-   "date": "2026-12-03T17:40:00+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://imgproxy.divecdn.com/1fGCGTcECilAe4bzSc8S8X37MhDWGGg2BdIUNJvNyJE/g:nowe:0:1412/c:7360:4158/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMl9hcHJpbF9yZXRhaWwtMjQuanBn.webp"
-  },
-  {
-   "title": "Could more store associates solve Dollar General’s FTC woes?",
-   "source": "Retail Dive",
-   "url": "https://www.retaildive.com/news/dollar-general-store-associates-solve-ftc-pricing-lawsuit-q3-earnings/876285/",
-   "date": "2026-12-03T17:01:00+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://imgproxy.divecdn.com/omDUoQqftnNa4NDoi-zn9ga94wPUWiJA2XEgVlcMlxw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yUkY1RUhKLmpwZw==.webp"
-  },
-  {
-   "title": "Must Read: Zendaya Covers Vogue, How Fashion Is Tapping Into Doomsday Prep",
-   "source": "Fashionista",
-   "url": "https://fashionista.com/2026/12/zendaya-vogue-winter-2027-cover",
-   "date": "2026-12-03T17:00:00+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA5Mzg4/17th-governors-awards-arrivals.jpg?profile=rss"
-  },
-  {
-   "title": "Victoria’s Secret & Co. will shut down Adore Me next year",
-   "source": "Retail Dive",
-   "url": "https://www.retaildive.com/news/victorias-secret-shuts-down-adore-me/876246/",
-   "date": "2026-12-03T16:45:00+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://imgproxy.divecdn.com/n8jMxhAkje_q8v5nSKTVGu9UMB_YIXvL6YzZxEke36U/g:nowe:0:534/c:3200:1807/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMDg5NC5qcGc=.webp"
   },
   {
    "title": "뷰캐넌스와 키즈 오브 이미그랜츠, 한정판 홀리데이 캡슐로 새로운 가족에게 축배를 들다",
@@ -1068,35 +1214,6 @@
     "collab",
     "korea"
    ]
-  },
-  {
-   "title": "Allbirds owner acquires Toms in joint venture with Iconix",
-   "source": "Retail Dive",
-   "url": "https://www.retaildive.com/news/toms-footwear-brand-acquired-iconix-allbirds-owner-american-exchange-group/876268/",
-   "date": "2026-12-03T15:56:00+00:00",
-   "brands": [],
-   "topics": [
-    "business"
-   ],
-   "img": "https://imgproxy.divecdn.com/tIeBzEDHy3_0JgZu4MPoH-GdxbYz9GjAwU6N1zue3gk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy00NzgwMjc5ODUuanBn.webp"
-  },
-  {
-   "title": "What Fashion People Are Gifting This Year",
-   "source": "Fashionista",
-   "url": "https://fashionista.com/2026/12/shop-fashion-expers-gift-guide-2026",
-   "date": "2026-12-03T13:30:00+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA5Mjk3/visuals.png?profile=rss"
-  },
-  {
-   "title": "L.A. Hot Spot Two of a Kind Is Taking a More Natural Approach to Brow Services",
-   "source": "Fashionista",
-   "url": "https://fashionista.com/2026/12/jordan-feise-two-of-a-kind-brows-interview",
-   "date": "2026-12-03T13:00:00+00:00",
-   "brands": [],
-   "topics": [],
-   "img": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA5MTYw/untitled.jpg?profile=rss&x=50&y=8"
   },
   {
    "title": "[식탁의 패션화]CJ제일제당·무신사 스탠다드, 스팸 티셔츠로 MZ세대 공략",
@@ -1113,17 +1230,6 @@
    "source": "Hypebeast.KR",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdU1tam1fNzA1QnBVYzZTd2ZYcG16U3NFTHhTcnphTmhqTEdmY3RXN3FCMFlTd28yRm1RVTA3ZzRzUE1fbFRRSEt0VzVZUHU5anROUnpRTEJKLVo5aGYxcHl6ck1wMFZXT1N5b2xnUEI2QW40eEFuWklQaGtmSFpQMHJ6VFVieUlremFNbkxEb1VRWXNWSlR5bjdoMEM?oc=5",
    "date": "2026-12-03T08:16:54+00:00",
-   "brands": [],
-   "topics": [
-    "collab",
-    "korea"
-   ]
-  },
-  {
-   "title": "롯데리아, 무신사 협업 버거 2주 만에 50만개 판매…물량 추가",
-   "source": "인더뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwZHIzZDRTRFlvNUF0TmFnc1pOOERIMlhnTWUybXRzOFVUb05qUkl0b1dqMFpOQUpzUjVhYUVreGpTTTctUVg2WHRHcl9TZXNJUVlLd2ZXdWpMUlRGZUI3YmZQekc?oc=5",
-   "date": "2026-12-03T07:57:05+00:00",
    "brands": [],
    "topics": [
     "collab",
@@ -1153,74 +1259,10 @@
    ]
   },
   {
-   "title": "'올드한 유통·패션' 꼬리표 떼는 이랜드…성수동 팝업으로 MZ 팬덤 정조준",
-   "source": "리버티코리아포스트",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BdVVKUzY0S2cyX1dBUWdfamlCQjlXalY4SFpjSFNtcHVZamwwcWNTRWdYdGtkSWpiX0h1OEdEVU5hazNSeU11bjI2M01RZVJsZWNkRHlFMGFfY1JoNEJRTEV3TdIBZ0FVX3lxTE8wUkZHRDdCekY4T3AtZ0ZCLXhRc3dXMGpCa3pXWmo5M1BtSldhc0M5b19fTWg5d1JnclNNS2FPeHJKcE90TkRjSDV1OGsyWDBBX01YdGtMR3dZUjVWQWRaTnprbHZ6TlU?oc=5",
-   "date": "2026-12-03T07:12:17+00:00",
-   "brands": [],
-   "topics": [
-    "korea"
-   ]
-  },
-  {
-   "title": "웨스트사이드 건, 이국적인 가죽과 그리젤다 디테일이 돋보이는 협업 써코니 그리드 재즈 9 공개",
-   "source": "Hypebeast.KR",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcm1TYzQ3OGRsbFJyYjlPRjN5MG94anQ4ZjJtWm5EakFlb3J6ZHlJaHlhX25KcUxRNzVsNWZRQnp1S1NKb05zR1FmNnY3OFp0NUp2Ym9UekxkY29qWE5FME8wcUpSQXFZZE9MZC0zWkZsRUxYazljZTdYWUpBZFd2czdSakF2Qno4ZmhISGNLanZBcHBLNWEySnhoYmw3eGwxMl90T1Rob0k5R25wTDZXendiSE45VTgyd2ZBb2VqNUJLaVUwMzV4Rg?oc=5",
-   "date": "2026-12-03T06:41:44+00:00",
-   "brands": [],
-   "topics": [
-    "collab",
-    "korea"
-   ]
-  },
-  {
-   "title": "[유통家 단신] CJ제일제당·스타벅스·농심·CJ ENM 등",
-   "source": "이지경제",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uaGRGNWQtdUU5cnh2OW80YlVOa3hNWDdKcU02VTNlVUR1X0lXcEU2X01LdjJHQTZsNkplOEE0Yl9HNzR6TmJrU0FPSlBfU0k4OEJZV1NiaWNzdGdfLTNDQTJKWkIzUVQ1V3FCMThn?oc=5",
-   "date": "2026-12-03T06:33:45+00:00",
-   "brands": [],
-   "topics": [
-    "korea"
-   ]
-  },
-  {
    "title": "CJ제일제당, 무신사와 스팸 패션 협업 나서…젊은 소비자 공략",
    "source": "핀포인트뉴스",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1USTVENVFlRzFyeFJqMy1JbDJPNmJZWHVPeEVTQzZWMDBnNHFwNFVzaWN6c1BoUVhVNGJOUXk3MmpRemVvUHdrU3FiS3JkVzVzaHJDQm1Id1VhWmlnYm4zaHA5UDVaRHJFTmVTSWdKMk1scFVTUlJr0gF3QVVfeXFMTVRJNUQ1UWVHMXJ4UmozLUlsMk82YllYdU94RVNDNlYwMGc0cXA0VXNpY3pzUGhRWFU0Yk5ReTcyalF6ZW9Qd2tTcWJLcmRXNXNockNCbUh3VWFaaWdibjNocDlQNVpEckVOZVNJZ0oyTWxwVVNSUms?oc=5",
-   "date": "2026-12-03T06:28:42+00:00",
-   "brands": [],
-   "topics": [
-    "collab",
-    "korea"
-   ]
-  },
-  {
-   "title": "CJ제일제당, 무신사 스탠다드와 협업…스팸 디자인 티셔츠 선보인다",
-   "source": "주간현대",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1tdGJ2U1pJWUpCbE5yNFVSOFZPc2RGWDhhM3UtQ09RZzIzZUhLcEMzYklGR2stUWpRbXlQVndtUHVMZWc?oc=5",
-   "date": "2026-12-03T06:17:00+00:00",
-   "brands": [],
-   "topics": [
-    "collab",
-    "korea"
-   ]
-  },
-  {
-   "title": "롯데리아X무신사 이색 협업 통했다",
-   "source": "비즈니스플러스",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zT1dZLUg0bVFlSldZbUxpX01oeHlZVzBENVBGT0VRZTliSFA1ZlV4MnFYMlJuM3dDOTRkS3ktSURqb0ZISjNqaG5MYzNVTHRZWWJJOHZINWg0d3lMWmVMSmo5UTVUOG5wYmNNZTgwVQ?oc=5",
-   "date": "2026-12-03T05:54:59+00:00",
-   "brands": [],
-   "topics": [
-    "collab",
-    "korea"
-   ]
-  },
-  {
-   "title": "무신사, 공간·글로벌·AI·이종 협업까지 전방위 확장… ‘라이프스타일 테크’ 가속",
-   "source": "내외경제TV",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tTThIdmtJMXpWSk93VWxfaVRIaHEyV0tfVUhkQlRTTGtaUFUzQUFQYXRPQkJyemJ1SVhrcTZPM3ViTjR1ZHk3OU1lOEpwbG1Pa0ZwTGVfQTBSNlAyQ2dRT3d5d1l0czdQQl9z?oc=5",
-   "date": "2026-12-03T05:27:18+00:00",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CdjdSb2lCZnkwZ2lYbGFZM2RyTkdsQUlUc0E1RjdTOWdSSDF4UW9jN002aTJjMEhKczgwd2VPWEJiUEw0NWtXa2gzZ3lhVG9qMkFwOFVXS3ZRUG1UMXJlY2RrVTJDcE1KbkZQQ1BWWFdXNjDSAXdBVV95cUxNVEk1RDVRZUcxcnhSajMtSWwyTzZiWVh1T3hFU0M2VjAwZzRxcDRVc2ljenNQaFFYVTRiTlF5NzJqUXplb1B3a1NxYktyZFc1c2hyQ0JtSHdVYVppZ2JuM2hwOVA1WkRyRU5lU0lnSjJNbHBVU1JSaw?oc=5",
+   "date": "2026-12-03T06:25:41+00:00",
    "brands": [],
    "topics": [
     "collab",
@@ -1250,6 +1292,16 @@
    ]
   },
   {
+   "title": "CJ제일제당 무신사스탠다드와 '스팸' 티셔츠 선보여, 비비고·햇반으로 확대",
+   "source": "비즈니스포스트",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfcjE5RnYwQ1R3bkxhZVJDNGl1RTJGUFFrU0I4cHJYT3Rfek1aMk1fX3J4alBubktVQnpfZ2tLbEpsVTQzVWpGNC0yblpWUTJpbExCVlBJOWM4TjZ0dVhtSFRibk9qZk1DdkM3VzBRNDhEbDg?oc=5",
+   "date": "2026-12-03T02:12:12+00:00",
+   "brands": [],
+   "topics": [
+    "korea"
+   ]
+  },
+  {
    "title": "나이키 ACG 협업 두 번째 제품…헬리녹스, 산악 카모 패턴 입힌 체어원 (re) 선봬",
    "source": "위키트리",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HTl80cFF2TzN0TFFzSlVtUnRiMEdPc1pnMEZnRUlXLXFpMkU1UU9XbmJjZTRlMHIxU0h1UlBnX0VQV1VfY0gxSWhueENrdDRNUkoyRk9B?oc=5",
@@ -1261,16 +1313,6 @@
    ]
   },
   {
-   "title": "[패션브리핑] 무신사, 오픈AI '닷츠' 국내 협력사로 참여 외",
-   "source": "서울파이낸스",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rZ1VIY2lRbkR1RlNjaVA3c0R0S0MxMzAtVEdPTjZ3aVUwc3BaajdxT3dqYURmYWZRNUU1S3hjYWhMT2ZFOEZVRWFOZ1lDUzZMZU42ZEhfOGl3b3kxWkJ4SVZxclNfQm5SQWc?oc=5",
-   "date": "2026-12-03T02:00:00+00:00",
-   "brands": [],
-   "topics": [
-    "korea"
-   ]
-  },
-  {
    "title": "CJ제일제당, 스팸으로 패션업계 공략…무신사와 브랜드 IP 협업",
    "source": "서울경제TV",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MQjdhcGhpeURiTzJENWxiLVBydnNlbDZQczJtQ0NEWUhzY0JpZkg5b2tYNndDb2gxcTZKTU5RZExNbXFfb25ZVUtPSkNNblhYbnJrWDNqdURLUXhDTlAyc2o5Y2w?oc=5",
@@ -1278,16 +1320,6 @@
    "brands": [],
    "topics": [
     "collab",
-    "korea"
-   ]
-  },
-  {
-   "title": "5000원 패딩 조끼까지…다이소·편의점 초저가 패션 경쟁",
-   "source": "데일리팝",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sYnZUZkE1akVaSGFLUEVkeEk5X0huVGhxaGFKWC1abmRHMzlUcG9sT1RvQUh5b1E1cW1QLVBWb1R2ZEtUdjFIMmF3MGRReUM4NndmcmNucm5wOUhNbmJkVDBITkt2Nmds?oc=5",
-   "date": "2026-12-03T01:35:00+00:00",
-   "brands": [],
-   "topics": [
     "korea"
    ]
   },
@@ -1304,8 +1336,8 @@
   },
   {
    "title": "CJ제일제당, 무신사와 협업…'스팸' 티셔츠 선보인다",
-   "source": "매일경제 마켓",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12NDB0dnA2aUVMYnFNSURxaERlOFhtUDJ2Sngwdy1IdzZheFdSYlU5Mk42NlFWMUppb1l4VGhiVnc1M0xrdE9ub2x0cjBUWGxkZEE?oc=5",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92SS1pMUNZSnF5djRzTTQ3Y3kzNDRibTh5bGNYV2x0cVJhZWI5SmlTai1xR0ItaDlNaV81S1RXUFRYVGVjbGhIdnpycjEzQzdFd1FqTnBNbTdZOW_SAWBBVV95cUxPWWpDWHFnWUl1WU1Iazk3ZVlaTXQ4VHJqVElyamgtaFdfdFpkRmRUeThmZ1FCekxmWE5oVnJpUTdaTDRLd0paV3ZYcDMyTVZSeklEOEhfdG1qR21FYl9KekU?oc=5",
    "date": "2026-12-03T00:51:34+00:00",
    "brands": [],
    "topics": [
@@ -1314,52 +1346,10 @@
    ]
   },
   {
-   "title": "포켓몬 이어 무신사까지 … CJ제일제당 '스팸' 옷 갈아입는다",
-   "source": "뉴데일리 경제",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1bXdDNXFLQnpKcUZ2b3ZRTmdBYUdpQmQzNXZ4TEhzSVI1d0JHN2lTa2FRYU1tREpaZmI5djRkeE8wdDhBMXdnOFJ3R0E5dUUwRjFhVS01bmhoenlVcXU5N1ZKb3FDZEFGWmxlaVFrVG80cjBnc01CQUlzUdIBgAFBVV95cUxOSXhGckluUnRXMHpGS29jTENfbHhHMFlhQ28tSFJDYmZHeTQ3OFNVQkd2bnRNa0JPaHFEQWV3UlZBSE1ySmJMOFVESWhxdTlBWHNrOEMwWnpCQ0FXSjFRbUhWbUtzWDB5b2lNM2RpckVVVGdXN29RVUFXVldOdkNKRw?oc=5",
-   "date": "2026-12-03T00:38:00+00:00",
-   "brands": [],
-   "topics": [
-    "korea"
-   ]
-  },
-  {
-   "title": "CJ제일제당, 무신사와 스팸 IP 협업…비비고·햇반으로 확대",
-   "source": "더트래커",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tWnFMTy1ZSm5HOFVSWVNyWkVkWjBZWXl1ck9SZnN4amd6NmFiSWVzZHp5TE9Sanp5MEJUNU4xZHl6SktBX182OU9SWlgyLWNYamc3MzBwNzk?oc=5",
-   "date": "2026-12-03T00:34:45+00:00",
-   "brands": [],
-   "topics": [
-    "collab",
-    "korea"
-   ]
-  },
-  {
-   "title": "식품 넘어 패션으로...CJ제일제당, 스팸 IP 활용해 MZ세대 공략",
-   "source": "팝콘뉴스",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLOGtTeHJNRW1Jd2lsazJmYjdEY2RCUmNlc3l1dW5KRkZqUjJSQmpQSURJa3VrdGNyVEZiYmxxX1BZN21CeVBIVHRKZGlyZ2VORGVEX1l3SzkyOGU0MktWOWl2aWEyVEZ1YUJ3X1J30gFyQVVfeXFMTVlNaFlJeXdXbm9ENG8yalR6SEdXaGI0Y05uZTVtX0lHcTJ6U1hiTzdFUDJxaGFqNUdvaVNHdFd2RnFySUhHVFcxWXkwWXpBc0U2bFNEVzVIS05kX0s1YW9hVFBaREdJSWRnY0N3UzdvSllR?oc=5",
-   "date": "2026-12-03T00:32:53+00:00",
-   "brands": [],
-   "topics": [
-    "korea"
-   ]
-  },
-  {
-   "title": "CJ제일제당, 무신사와 브랜드 IP 릴레이 협업…첫 주자 ‘스팸’",
-   "source": "식품음료신문",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RaDFNSXc1Y3dfZHU5N0gzMWxqdVJVSm9qZUdEVlRJVEQ2ekhHNEtqVVlDRlVZcFpTSTVmaUdGRWVJQ0RodkwwMS1ndnptSFY4WTlGb09HQldBY1M0ai1lb3BESFZ4UDRvaTl4dC1nTQ?oc=5",
-   "date": "2026-12-03T00:29:55+00:00",
-   "brands": [],
-   "topics": [
-    "collab",
-    "korea"
-   ]
-  },
-  {
-   "title": "패션과 버거의 만남 통했다…롯데리아, 2주 만에 50만개 '불티'",
-   "source": "서울경제TV",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tZ0ZMb01hUmVnTVVlQjNoaTlrS0VWaTVnS09PQnZkeDd6ZU5WMFk1eWVsajFBMUEwOFNCM1Z5aUFxVGtYeWxkblBfYm9qTWhpZnY2N2EtbG1SSWxmQk1ua1FMdnY?oc=5",
-   "date": "2026-12-03T00:20:24+00:00",
+   "title": "140년 테디베어 장인정신과 모던 위트의 만남…지포어, 슈타이프와 연말 컬렉션 선봬",
+   "source": "더페어",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JelNWZVFlbE9KQk9oTG1mZ3lfYU1FTU5iN3NsQXpFY2dDd2ZvWnI5YkJxM1hIY2otc2NNM3JXZ0x3WTQ4Vlp1X0lUdDQ3S3dFOGdpVXlTVi1raHVBMUlrbUQ2bHEzZHhfYlhNMmVvQznSAXRBVV95cUxOU2xscmpRTWkzVHc0Z3lRYmdqaHotMGFjaFgyaEltVDJJOUlGSGdTWFhlUnFOanpYRDZLb0QxOFUtQU1sMzJWaHNzUXNWdktBWWJBckJuQ01XYWJfZ05IM0tuRXNRVnBUWFNUc1Bmdnk4eXNCXw?oc=5",
+   "date": "2026-12-03T00:20:45+00:00",
    "brands": [],
    "topics": [
     "korea"
@@ -1381,27 +1371,6 @@
    "source": "소셜밸류",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TVG1MVkl5aGFYWkJDRWhoWU1IcTM4RTFLTlNfNzBXclFZNDk5VllJc1F2NjNDajk1Q2tPWTNaUVViZnJFSmxoa21mSkZSa1I0d2dET1FKNG44R2tfV0JtRVJPUdIBbEFVX3lxTE8yaXlkaEp3amR3N19aaWVOWkU1aDhqNk9VbGFnZnlHc0g2OU03MEhqVzBDQklWU0xqT0YwcTJ5dndlSU16ZTU1aVVKVEJJdHpFSWVxX1hzWmxLQjZReWs1ejBJNWFWc19tNXpyWA?oc=5",
    "date": "2026-12-03T00:14:28+00:00",
-   "brands": [],
-   "topics": [
-    "collab",
-    "korea"
-   ]
-  },
-  {
-   "title": "롯데리아·무신사 버거 50만개 돌파…농심·배스킨라빈스도 패션에 빠졌다",
-   "source": "세계일보",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iT1I0cEFEbkFxNm12ZDRYajJTUGgzUE8tSVkwQ1RKeDVfVkpDWlljRGcwR2RaWlA5MEpCanVMSDJ6cTUzU0ozRlFzMGxrZERRbnBXdlkteTLSAVRBVV95cUxObmVaZUxEMmFzb293U3M2S2xyRExXczJZWkU1aDRLalpNektuNjZBcmVOekdnQ214cU9DZVJqam9PRk5aSm4xRGtNQ2ZSNzNLQk0xekg?oc=5",
-   "date": "2026-12-03T00:04:23+00:00",
-   "brands": [],
-   "topics": [
-    "korea"
-   ]
-  },
-  {
-   "title": "식탁위 브랜드가 패션 아이콘으로…CJ제일제당·무신사 스탠다드, 식품 IP 협업",
-   "source": "더페어",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oUGdEbFZmZ3JETnZNdEhiRk9VR01EbkJMV3VYNHRQQWg1WHdtWGZmRUNyVWs2dncwbExDNG5CMmIyc2NwTnFvaURYLUNVN2R5Tnd3MEFtOVEyLVc3cUF1MC05dkRfQ2I4endIc0UzdzU?oc=5",
-   "date": "2026-12-02T23:52:37+00:00",
    "brands": [],
    "topics": [
     "collab",
@@ -1503,6 +1472,17 @@
    ]
   },
   {
+   "title": "헤지스, 글로벌 협업으로 홀리데이 공략…제품 넘어 콘텐츠·공간으로 브랜드 경험 확장",
+   "source": "메가경제",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QNG5SUEUxV1RJUTE0MUNhRkJ6TW5UZjFfRFVFTHBuRXV2M051OGUwSnV6VmI0aUpzb3cxQmUzd2pzQllQa2ZXZHpTSFNXVndhd0QxdVhHc2tBWW5lN1NJNk1RbFZzTUY3YmZLeEtLdTNId9IBckFVX3lxTE9QNG5SUEUxV1RJUTE0MUNhRkJ6TW5UZjFfRFVFTHBuRXV2M051OGUwSnV6VmI0aUpzb3cxQmUzd2pzQllQa2ZXZHpTSFNXVndhd0QxdVhHc2tBWW5lN1NJNk1RbFZzTUY3YmZLeEtLdTNIdw?oc=5",
+   "date": "2026-12-01T12:54:35+00:00",
+   "brands": [],
+   "topics": [
+    "collab",
+    "korea"
+   ]
+  },
+  {
    "title": "한국 최초 개봉 ‘듄: 파트 3’, 한국 브랜드 ‘WE11DONE(웰던)’과 유일하게 패션 협업",
    "source": "조선일보",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHhxZnBVLTBPdlFKWVp4RkU1X1JhaW1sNl92aGt6M2VKSVV6VG9zWEN0ZnNhbkQ1R0dtbHc0c2g3OGx0bURUcTROX05iUVlGcDE2Qjl0ZUQ4b3gtcEtrR2RYd0t0QkNmT2JadURJS3VTSUZQTmZfSXVTYVNndmxkbFR6X2FseVNFSl81dG1faC1ZY1U?oc=5",
@@ -1525,21 +1505,10 @@
    ]
   },
   {
-   "title": "유니폼도 특별하게, 자라 X 컬러 협업 컬렉션 출시",
-   "source": "에스콰이어 코리아",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zQWVXYXduT2h2N3FpSU9QLWZCeWtnTzlraTNLOHFfNWlFWnJkM1RSSmhUMU9xS29laUx3cmx3ZEhfRl9QeWhqSEZuME90a0JZcGZ1Wi04UkR3Zw?oc=5",
-   "date": "2026-11-30T10:30:37+00:00",
-   "brands": [],
-   "topics": [
-    "collab",
-    "korea"
-   ]
-  },
-  {
-   "title": "백화점 VIP 대신 2030 고객…럭셔리 뷰티가 무신사 찾는 까닭",
-   "source": "한경매거진",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wU0FnZ01TRmszdFdYRi1xSVNtT1BKbi14QTl4c1JvX09oQ1o2SXoyZ2xBM0FOX3ktN0tPTWx6ZGJvaDhKOGFwYjNCdXRhVWp4SktMS2t4N2tMTTVZdWJfNU95R0Q0QnlxMkZPbw?oc=5",
-   "date": "2026-11-30T09:32:00+00:00",
+   "title": "성수동고릴라, 12월 팝업 한눈에…태연부터 해리포터까지",
+   "source": "한국섬유신문",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4aTRfNHg4TElCZzdyS3NGQURycVRfUTdFQXlVck5YeWhld1dwdllySzlvOEhUTTJBbk1ETlRPQ2ZkeTlXU0V6dXRaUDZyMHB1ZnQwQXRBUFduTEdWRDF1ajJPTVZPN0J1?oc=5",
+   "date": "2026-12-01T01:50:37+00:00",
    "brands": [],
    "topics": [
     "korea"
@@ -1560,48 +1529,6 @@
    "img": "https://www.bing.com/th?id=ONUT.ibGCQBtT8f7PKxN0xKnXUQ&pid=News&w=480&h=320&c=7"
   },
   {
-   "title": "자라, 日 컬러와 ‘월드 유니폼’ 협업",
-   "source": "한국섬유신문",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Wck1qOGZiN2VDSlh0bDhfZTMwOWw4V2s2dHA4eGtyazRmaW5sSE9zMm9vV0tObDFVQ194NldEajNfU0k5ejVuNlJfNG5wZGFMd3ZEUy0zYmNJc0lzRjEtS0VZb1VrbXda?oc=5",
-   "date": "2026-11-30T02:07:39+00:00",
-   "brands": [],
-   "topics": [
-    "collab",
-    "korea"
-   ]
-  },
-  {
-   "title": "쿠키뉴스",
-   "source": "쿠키뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzdVRWeWF1ZUoxcmVpM21PakFTN1hMVC1jQldXWUJKUWQ2QXZrbVRMbU45Q0RqU0JPTHJ5dlZ6M2dDZmNGUmxZUDVEczhEZHlmN3VVM3NwREJqQ0ltTUloclB5NDI?oc=5",
-   "date": "2026-11-30T01:38:48+00:00",
-   "brands": [],
-   "topics": [
-    "korea"
-   ]
-  },
-  {
-   "title": "명품 뷰티, 2030 잡으러 무신사로…거래액 2배 '껑충'",
-   "source": "머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83T3R5Qm9PU0JrQWw5WUxERDZYWG9IbE16bGozVkhEbFZMRXBZdThhbjQ5bENmRnpsVlJYNV9PVm96bjNXQ2hnUldqVV81Zy1TVDBiakFsdWpQY21LbTNYLVJRNkRYMFpwa0HSAW9BVV95cUxNdEtrNzFmMHQ5aTh2d2dFUzF4eXpYYjAxWHN2T2FpekNtaG53SThuRFRWajVjbExMWkF2cHZqN0wxX1ZjLTZBRGkxd0JhUFdKcVdDb0E1ZmMzbGFCV2E4aHotcGtUei1VQ1hRVU1xdVU?oc=5",
-   "date": "2026-11-30T01:16:07+00:00",
-   "brands": [],
-   "topics": [
-    "korea"
-   ]
-  },
-  {
-   "title": "크래프톤, PUBG 첫 오리지널 굿즈 출시",
-   "source": "뉴스핌",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wcUpERkFjY2drd3FOeEowbHd3cERvN2RTbklKZVpkTjlhOUUwVFJacEsxNWZSSUQxXzNwNGJub21JcnEtMEFKRXBIQW9maVhUN3FPYk9VNmp4eEtC?oc=5",
-   "date": "2026-11-30T00:29:00+00:00",
-   "brands": [],
-   "topics": [
-    "collab",
-    "korea"
-   ]
-  },
-  {
    "title": "Moncler and Rick Owens merge outdoor heritage with subculture in new collaboration",
    "source": "FashionUnited India",
    "url": "https://fashionunited.in/news/fashion/moncler-and-rick-owens-merge-outdoor-heritage-with-subculture-in-new-collaboration/2026112557085",
@@ -1615,22 +1542,10 @@
     "luxury"
    ],
    "img": "https://www.bing.com/th?id=ONUT.43RlWb-b0j5HlK-JPwHlhg&pid=News&w=480&h=320&c=7"
-  },
-  {
-   "title": "Balenciaga Celebrates 25 Years of Le City",
-   "source": "V Magazine",
-   "url": "https://vmagazine.com/article/balenciaga-celebrates-25-years-of-le-city/",
-   "date": "2026-11-24T12:12:00+00:00",
-   "brands": [
-    "Balenciaga"
-   ],
-   "topics": [
-    "luxury"
-   ],
-   "img": "https://www.bing.com/th?id=ONUT.mL3dK5m3xAt1au3ftFYlFQ&pid=News&w=480&h=320&c=7"
   }
  ],
  "failed": [
-  "Business of Fashion"
+  "Business of Fashion",
+  "LUX: Balenciaga collaboration"
  ]
 }
