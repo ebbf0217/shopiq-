@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T17:55:40+00:00",
+ "fetched_at": "2026-12-07T00:18:29+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -430,16 +430,6 @@
      "c": "Shoes"
     },
     {
-     "title": "Washed Off-Duty Cap - Bamboo Green Wash",
-     "price": 78.0,
-     "compare": null,
-     "type": "Accessories:Hats:Caps",
-     "url": "https://www.aloyoga.com/products/a0497u-washed-off-duty-cap-bamboo-green-wash",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0497U_06734_b1_s1_a10_dFA26.jpg?v=1790796162&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
      "title": "Unisex Half-Crew Scrunch Sock - Bamboo Green",
      "price": 32.0,
      "compare": null,
@@ -466,6 +456,16 @@
      "type": "Men:Bottoms:Sweatpants",
      "url": "https://www.aloyoga.com/products/u5012rg-accolade-straight-leg-sweatpant-bamboo-green-mens",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U5012RG_08195_b1_s1_a30_dFA26_m243.jpg?v=1790741044&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Accolade Sweatpant - Rich Bordeaux",
+     "price": 138.0,
+     "compare": null,
+     "type": "Men:Bottoms:Sweatpants",
+     "url": "https://www.aloyoga.com/products/u5013rg-accolade-sweatpant-rich-bordeaux-mens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U5013RG_06547_b1_s1_a2_dFA26_m214_1.jpg?v=1791267938&width=400",
      "g": "M",
      "c": "Bottoms"
     }
@@ -7205,36 +7205,6 @@
      "c": "Accessories"
     },
     {
-     "title": "CDG SURFMAN TEE",
-     "price": 55.0,
-     "compare": null,
-     "type": "TOPS",
-     "url": "https://www.stussy.com/products/3904070-cdg-surfman-tee-white",
-     "img": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/3904070_WHIT_1.jpg?v=1793913258&width=400",
-     "g": "U",
-     "c": "Tops"
-    },
-    {
-     "title": "CDG STRIPES TEE",
-     "price": 55.0,
-     "compare": null,
-     "type": "TOPS",
-     "url": "https://www.stussy.com/products/3904072-cdg-stripes-tee-white",
-     "img": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/3904072_WHIT_1.jpg?v=1793913287&width=400",
-     "g": "U",
-     "c": "Tops"
-    },
-    {
-     "title": "CDG WORLD TOUR TEE",
-     "price": 55.0,
-     "compare": null,
-     "type": "TOPS",
-     "url": "https://www.stussy.com/products/3904071-cdg-world-tour-tee-white",
-     "img": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/3904071_WHIT_1.jpg?v=1793913272&width=400",
-     "g": "U",
-     "c": "Tops"
-    },
-    {
      "title": "CDG COACHES JACKET",
      "price": 210.0,
      "compare": null,
@@ -7255,12 +7225,32 @@
      "c": "Tops"
     },
     {
+     "title": "CDG SURFMAN TEE",
+     "price": 55.0,
+     "compare": null,
+     "type": "TOPS",
+     "url": "https://www.stussy.com/products/3904070-cdg-surfman-tee-white",
+     "img": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/3904070_WHIT_1.jpg?v=1793913258&width=400",
+     "g": "U",
+     "c": "Tops"
+    },
+    {
      "title": "CDG SWEATER",
      "price": 200.0,
      "compare": null,
      "type": "TOPS",
      "url": "https://www.stussy.com/products/srn001051-cdg-sweater-black",
      "img": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/SRN001051_BLAC_1.jpg?v=1793913438&width=400",
+     "g": "U",
+     "c": "Tops"
+    },
+    {
+     "title": "CDG STRIPES TEE",
+     "price": 55.0,
+     "compare": null,
+     "type": "TOPS",
+     "url": "https://www.stussy.com/products/3904072-cdg-stripes-tee-white",
+     "img": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/3904072_WHIT_1.jpg?v=1793913287&width=400",
      "g": "U",
      "c": "Tops"
     },
@@ -7293,6 +7283,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/SRK601051_BLAC_1.jpg?v=1793913406&width=400",
      "g": "U",
      "c": "Accessories"
+    },
+    {
+     "title": "CDG WORLD TOUR TEE",
+     "price": 55.0,
+     "compare": null,
+     "type": "TOPS",
+     "url": "https://www.stussy.com/products/3904071-cdg-world-tour-tee-white",
+     "img": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/3904071_WHIT_1.jpg?v=1793913272&width=400",
+     "g": "U",
+     "c": "Tops"
     },
     {
      "title": "CDG SCARF",
@@ -7449,7 +7449,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-curved-hem-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11007.101_PIMA_CURVED_HEM_TEE_DUSTY_OLIVE_54727_1.jpg?v=1790403913&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11007.101DNY_SS_CURVED_HEM_PIMA_DRESS_NAVY_3495.jpg?v=1714080748&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7469,7 +7469,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/vintage-thermal-surplus-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11025.283_VINTAGE-THERMAL-SURPLUS-TEE_DARK-MARINE_85051.jpg?v=1789579303&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11025.1741_VINTAGETHERMALSURPLUSTEE_HEATHEROAT_78590_1.jpg?v=1789671313&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7479,7 +7479,7 @@
      "compare": null,
      "type": "Jeans",
      "url": "https://www.buckmason.com/products/japanese-denim-ford-standard-jean",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12125.105_JAPANESEDENIMFORDSTANDARDJEAN_D061_83431_1.jpg?v=1794423767&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12125.1010D035_Ford_Standard_Jean_D035_5446.jpg?v=1729105569&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -7489,7 +7489,7 @@
      "compare": null,
      "type": "Coats",
      "url": "https://www.buckmason.com/products/felted-chore-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16003.403_FELTEDCHORECOAT_MARLEDINK_80047_1.jpg?v=1790188258&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/MarledMapleFeltedChoreCoat.jpg?v=1790206533&width=400",
      "g": "M",
      "c": "Outerwear"
     },
@@ -7499,7 +7499,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-classic-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.101_PIMA-CLASSIC-TEE_DUSTY-OLIVE_53518.jpg?v=1793123949&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.101_PIMA-CLASSIC-TEE_WHITE_1098.jpg?v=1763422316&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7509,7 +7509,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/slub-classic-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.102BLK_BLACK-SLUB-CLASSIC-TEE_2022.jpg?v=1740692721&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.102_SLUB-CLASSIC-TEE_AMBERWOOD_56628_1.jpg?v=1786034075&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7549,7 +7549,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/field-spec-cotton-heavy-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/products/BM11049.582HOA_3449.jpg?v=1696015125&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11049.549_FIELD-SPEC-COTTON-HEAVY-TEE_COASTAL-GRAVEL_56720_1.jpg?v=1788197152&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7559,7 +7559,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/field-spec-rugby-crew",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11125.583_FIELD-SPEC-RUGBY-CREW_HEATHER-GREY_57685_1.jpg?v=1788197307&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11125.582_FIELD-SPEC-RUGBY-CREW_HEATHER-CHARCOAL_51655_1.jpg?v=1788284414&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7585,12 +7585,12 @@
     },
     {
      "title": "Herdsman Shawl Cardigan",
-     "price": 298.0,
+     "price": 268.0,
      "compare": null,
      "type": "Sweaters",
      "url": "https://www.buckmason.com/products/herdsman-shawl-cardigan",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16050.411_HERDSMANSHAWLCARDIGAN_DARKNAVY_79221_1.jpg?v=1790702317&width=400",
-     "g": "M",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/fw26-lookbook-pdp_0018_S06_AvD_BM_FLB26_032.jpg?v=1790886663&width=400",
+     "g": "W",
      "c": "Knitwear"
     },
     {
@@ -7619,7 +7619,7 @@
      "compare": null,
      "type": "Sweaters",
      "url": "https://www.buckmason.com/products/seafarer-cotton-rib-crew",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16351.999_SEAFARER-COTTON-RIB-CREW_HUNTER-GREEN_54539_1.jpg?v=1788545586&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/RC_BM16351.999INI_Seafarer_Cotton_Rib_Crew_India_Ink_4261_2.jpg?v=1766183416&width=400",
      "g": "M",
      "c": "Knitwear"
     },
@@ -7635,12 +7635,12 @@
     },
     {
      "title": "Field-Spec Rugby Polo",
-     "price": 108.0,
+     "price": 118.0,
      "compare": null,
      "type": "Polos",
      "url": "https://www.buckmason.com/products/field-spec-rugby-polo",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11406.1492_VINTAGEGREEN-NAVYSTRIPE_FIELD-SPECRUGBYPOLO_67800_6.jpg?v=1791921600&width=400",
-     "g": "W",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11188.549_FIELD-SPEC-RUGBY-POLO_BLACK_57722_1.jpg?v=1784224906&width=400",
+     "g": "M",
      "c": "Tops"
     },
     {
@@ -7655,12 +7655,12 @@
     },
     {
      "title": "California Cashmere Polo",
-     "price": 268.0,
+     "price": 298.0,
      "compare": null,
      "type": "Polos",
      "url": "https://www.buckmason.com/products/california-cashmere-polo",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/CaliforniaCashmereLS_HeatherTeak_1.jpg?v=1791924914&width=400",
-     "g": "M",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16616.998_CALIFORNIACASHMEREPOLO_HEATHEROAT_58792.jpg?v=1787330902&width=400",
+     "g": "W",
      "c": "Tops"
     },
     {
@@ -7679,7 +7679,7 @@
      "compare": null,
      "type": "Polos",
      "url": "https://www.buckmason.com/products/seafarer-cotton-rugby-polo",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16354.999INI_Seafarer_Cotton_Rugby_Polo_India_Ink_3618.jpg?v=1733425236&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16354.999SDR_Seafarer_Cotton_Rugby_Polo_Sand_Dollar_3388.jpg?v=1733425358&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7689,7 +7689,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-boxy-crew",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BuckMason_FW25_Lookbook_Shot07_2099-1-1.jpg?v=1767914883&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11142.456DNV_PIMA_BOXY_CREW_DARK_NAVY_1378.jpg?v=1746593165&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -7709,7 +7709,7 @@
      "compare": null,
      "type": "Coats",
      "url": "https://www.buckmason.com/products/felted-wool-chore-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16057.403_MARLEDMAPLE_MARLEDMAPLE_34125copy.jpg?v=1788209456&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16057.487_FELTEDWOOLCHORECOAT_MARLEDDEEPCHARCOAL_60768.jpg?v=1789669338&width=400",
      "g": "W",
      "c": "Outerwear"
     },
@@ -7719,7 +7719,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-slim-crew",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11184.456_PIMASLIMCREW_LEAD_59693.jpg?v=1786558719&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11184.456BBLVW_PIMASLIMCREW_GRAPHITEBW14253.1335VNAT_OFFDUTYCUT-OFFSHORT_VINTAGENATURAL_04.jpg?v=1776361425&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -7739,7 +7739,7 @@
      "compare": null,
      "type": "Shirts",
      "url": "https://www.buckmason.com/products/mainstay-cotton-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW13333.1417_MAINSTAYCOTTONSHIRT_CAPPUCCINOTIDESTRIPE_60237_3-lcg_7d7abe2e-0729-46cf-98d0-6a1f6aa77022.jpg?v=1790301989&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW13333.1808_MAINSTAYCOTTONSHIRT_CHAMOMILESTRIPE_34858.jpg?v=1783009248&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -7759,7 +7759,7 @@
      "compare": null,
      "type": "Sweaters",
      "url": "https://www.buckmason.com/products/featherweight-silk-cashmere-v-neck-cardigan",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16617.629_PUTTY_FEATHERWEIGHTSILKCASHMEREV-NECKCARDIGAN_70065_3.jpg?v=1793819648&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16617.629_BLACK_FEATHERWEIGHTSILKCASHMEREV-NECKCARDIGAN_69618_1.jpg?v=1793385102&width=400",
      "g": "W",
      "c": "Knitwear"
     },
@@ -7779,7 +7779,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/surplus-rib-l-s-crew",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11231.581_SURPLUSRIBLSCREW_HEATHERLAUREL_63287.jpg?v=1787962023&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11231.680_SURPLUS_RIB_LS_CREW_HEATHER_FAWN_62850_3.jpg?v=1790807018&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -7789,7 +7789,7 @@
      "compare": null,
      "type": "Pants",
      "url": "https://www.buckmason.com/products/surplus-rib-weekender-pant",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11216.680_SURPLUSRIBWEEKENDERPANT_MARLEDFIREWOOD_60257.jpg?v=1787949180&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11216.680_SURPLUSRIBWEEKENDERPANT_HEATHERFAWN_62826.jpg?v=1791564427&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -7809,7 +7809,7 @@
      "compare": null,
      "type": "Jeans",
      "url": "https://www.buckmason.com/products/jet-set-jean",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW12116.jpg?v=1795638052&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW12116.1067_JETSETJEAN_D046_58503.jpg?v=1785829266&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -7829,7 +7829,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/heirloom-rib-l-s-crew",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11281.1465_HEIRLOOMRIBLSCREW_BLACKNATURALSTRIPE_63205_3.jpg?v=1790301742&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11281.1465_HEIRLOOMRIBLSCREW_NATURALBROWNSTRIPE_61170_2-lcg.jpg?v=1790212293&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -7839,7 +7839,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/field-spec-boyfriend-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11372.549_FIELD-SPECBOYFRIENDCROPTEE_GANACHE_61320.jpg?v=1790816598&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11372.549_FIELD-SPECBOYFRIENDCROPTEE_BREVE_62742_5copy.jpg?v=1790790888&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -7849,7 +7849,7 @@
      "compare": null,
      "type": "Sweaters",
      "url": "https://www.buckmason.com/products/seafarer-cotton-shrunken-crew",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16405.1044_SEAFARERCOTTONSHRUNKENCREW_HEATHERFATIGUE_59657_7.jpg?v=1790631180&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16405.1044_SEAFARERCOTTONSHRUNKENCREW_MARLEDCASHEW_59238_8.jpg?v=1790631111&width=400",
      "g": "W",
      "c": "Knitwear"
     },
@@ -7879,7 +7879,7 @@
      "compare": null,
      "type": "Jeans",
      "url": "https://www.buckmason.com/products/roper-jean",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/250722_BuckMason__0013_250722_BuckMason_Denim_Look12_6013_final.jpg?v=1759363348&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/pdp-rail-32.jpg?v=1792090254&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -7889,7 +7889,7 @@
      "compare": null,
      "type": "Coats",
      "url": "https://www.buckmason.com/products/felted-wool-wrap-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW17247.487_FELTEDWOOLWRAPCOAT_MARLEDOLIVE_60911-001_5.jpg?v=1789842456&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW17247.487_FELTEDWOOLWRAPCOAT_MARLEDCARDAMOM_32844.jpg?v=1787084464&width=400",
      "g": "W",
      "c": "Outerwear"
     },
@@ -7909,7 +7909,7 @@
      "compare": null,
      "type": "Sweaters",
      "url": "https://www.buckmason.com/products/seafarer-cotton-shrunken-cardigan",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16484.1044_MARLEDCOASTALCEDAR_SEAFARERCOTTONCROPPEDCARDIGAN_71032_3.jpg?v=1793674346&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16484.1044_SEAFARERCOTTONCROPPEDCARDIGAN_BONFIRE_60432_8.jpg?v=1790630690&width=400",
      "g": "W",
      "c": "Knitwear"
     },
@@ -7919,7 +7919,7 @@
      "compare": null,
      "type": "Sweats",
      "url": "https://www.buckmason.com/products/vintage-interloop-shrunken-hoodie",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW15217.1176_VINTAGEINTERLOOPSHRUNKENHOODIE_SOFTBLACKVENICEWASH_59876_8copy.jpg?v=1790791280&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW15217.1176_VINTAGE_INTERLOOP_SHRUNKEN_HOODIE_CLOVE_VENICE_WASH_60161.jpg?v=1790403996&width=400",
      "g": "W",
      "c": "Knitwear"
     }

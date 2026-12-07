@@ -1,11 +1,24 @@
 {
- "fetched_at": "2026-12-06T17:55:40+00:00",
+ "fetched_at": "2026-12-07T00:18:29+00:00",
  "tracking_since": "2026-11-24T07:03:45+00:00",
- "runs_compared": 49,
- "products_tracked": 39987,
- "new_this_run": 9,
- "total": 1509,
+ "runs_compared": 50,
+ "products_tracked": 39964,
+ "new_this_run": 1,
+ "total": 1500,
  "items": [
+  {
+   "title": "Herdsman Shawl Cardigan",
+   "brand": "Buck Mason",
+   "g": "W",
+   "c": "Knitwear",
+   "currency": "USD",
+   "url": "https://www.buckmason.com/products/herdsman-shawl-cardigan",
+   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/fw26-lookbook-pdp_0018_S06_AvD_BM_FLB26_032.jpg?v=1790886663&width=400",
+   "old": 298.0,
+   "new": 268.0,
+   "pct": 10,
+   "detected_at": "2026-12-07T00:18:29+00:00"
+  },
   {
    "title": "Western Denim Button-Up Shirt",
    "brand": "Abercrombie & Fitch",
@@ -148,19 +161,6 @@
    "new": 278.0,
    "pct": 7,
    "detected_at": "2026-12-06T00:09:56+00:00"
-  },
-  {
-   "title": "Herdsman Shawl Cardigan",
-   "brand": "Buck Mason",
-   "g": "W",
-   "c": "Knitwear",
-   "currency": "USD",
-   "url": "https://www.buckmason.com/products/herdsman-shawl-cardigan",
-   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16556.411_ASHBROWN_HERDSMANSHAWLCARDIGAN_71762_2-lcg.jpg?v=1791429081&width=400",
-   "old": 298.0,
-   "new": 268.0,
-   "pct": 10,
-   "detected_at": "2026-12-05T18:03:54+00:00"
   },
   {
    "title": "Fuzzy Animal Print Cardigan",

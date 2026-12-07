@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T17:55:40+00:00",
+ "fetched_at": "2026-12-07T00:18:29+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -7207,21 +7207,11 @@
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 990,
-   "on_sale": 317,
-   "max_pct": 62,
+   "checked": 968,
+   "on_sale": 326,
+   "max_pct": 42,
    "median_pct": 30,
    "top": [
-    {
-     "title": "High-Waist Ripped Warrior Legging - Gravel",
-     "pct": 62,
-     "price": 55.0,
-     "compare": 144.0,
-     "url": "https://www.aloyoga.com/products/w5555r-high-waist-ripped-warrior-legging-gravel",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W5555R_01347_b1_s1_a1_m19.jpg?v=1645638155&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
     {
      "title": "Women's Strappy Siren Grip Sock - Soft Mulberry",
      "pct": 42,
@@ -7233,24 +7223,24 @@
      "c": "Accessories"
     },
     {
-     "title": "Idol Performance Tee - ALO Blue",
+     "title": "Good Shade Puffer Bucket Hat - Burgundy Truffle",
+     "pct": 41,
+     "price": 46.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/a0656u-good-shade-puffer-bucket-hat-burgundy-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0656U_05815_b1_s1_a1.jpg?v=1731556764&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Alolux Cropped Me Time Cardigan - Black",
      "pct": 41,
      "price": 52.0,
      "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/m1179r-idol-performance-tee-alo-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/M1179R_03848_b1_s3_a1_m28.jpg?v=1622754644&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Goddess Ribbed Short Sleeve Dress - Black",
-     "pct": 41,
-     "price": 64.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/w8201r-goddess-ribbed-short-sleeve-dress-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8201R_01_b1_s1_a1_1_m91.jpg?v=1761939954&width=400",
+     "url": "https://www.aloyoga.com/products/w3775r-alolux-cropped-me-time-cardigan-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3775R_01_b1_s1_a4_dSP26_m191.jpg?v=1771612733&width=400",
      "g": "W",
-     "c": "Swim"
+     "c": "Tops"
     },
     {
      "title": "Airlift Double Trouble Tennis Dress - Black",
@@ -7303,6 +7293,16 @@
      "c": "Tops"
     },
     {
+     "title": "Alosoft Ribbed Revelation Tank - Botanical Green",
+     "pct": 41,
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-botanical-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05444_b1_s1_a4_1_m54.jpg?v=1724278313&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
      "title": "Prime Trench - Toasted Almond",
      "pct": 40,
      "price": 148.0,
@@ -7311,16 +7311,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4620R_05131_b1_s1_a1_1_m91_15ecb56b-34c5-437c-9f58-34b962c082eb.jpg?v=1742961403&width=400",
      "g": "W",
      "c": "Outerwear"
-    },
-    {
-     "title": "Micro Plisse Oversize Scrunchie - Pink Quartz",
-     "pct": 32,
-     "price": 26.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0742u-micro-plisse-oversize-scrunchie-pink-quartz",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0742U_06027_b1_s1_a1.jpg?v=1744010946&width=400",
-     "g": "W",
-     "c": "Accessories"
     },
     {
      "title": "Performance Conquer Headband - Steel Grey",
@@ -7393,6 +7383,16 @@
      "c": "Accessories"
     },
     {
+     "title": "Bead It Oversized Scrunchie - Neon Bubblegum",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-neon-bubblegum",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/a0494u_06279_b1_s1_a2.jpg?v=1751442448&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
      "title": "Cargo Ripstop Trouser - Bone",
      "pct": 31,
      "price": 82.0,
@@ -7413,16 +7413,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "High-Waist Airlift Legging - Taupe",
-     "pct": 31,
-     "price": 93.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-taupe",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5561R_04481_b1_s1_a1_m54.jpg?v=1750413305&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "Cargo Ripstop Trouser - Espresso",
      "pct": 31,
      "price": 82.0,
@@ -7430,16 +7420,6 @@
      "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-espresso",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_04064_b1_s1_a2_m180.jpg?v=1760118365&width=400",
      "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "High-Waist Airbrush Legging - Burgundy Truffle",
-     "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/w5473r-high-waist-airbrush-legging-burgundy-truffle",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5473R_05815_b1_s1_a1_m18.jpg?v=1730953168&width=400",
-     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -7471,6 +7451,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0684U_06030_b1_s1_a2.jpg?v=1743529917&width=400",
      "g": "U",
      "c": "Accessories"
+    },
+    {
+     "title": "Alosoft High-Waist 7/8 Relay Legging - Candy Red/White",
+     "pct": 31,
+     "price": 79.0,
+     "compare": 114.0,
+     "url": "https://www.aloyoga.com/products/w54177r-alosoft-high-waist-7-8-relay-legging-candy-red-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54177R_06335_b2_s1_a1_m18.jpg?v=1745900940&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
      "title": "Chill Short - Mushroom",
@@ -7539,6 +7529,16 @@
      "compare": 98.0,
      "url": "https://www.aloyoga.com/products/m6114r-5-revival-2-in-1-short-espresso-black",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6114R_04101_b1_s3_a1_m180.jpg?v=1732040629&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Cargo Ripstop Trouser - Black",
+     "pct": 31,
+     "price": 82.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_01_b1_s1_a1_1_m214.jpg?v=1747865224&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -7863,6 +7863,16 @@
      "c": "Bottoms"
     },
     {
+     "title": "7\" Repetition Short - Bluestone",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-bluestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6154R_04352_b1_s1_a2_m243.jpg?v=1760083926&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
      "title": "Double Take Short Sleeve - Bluestone",
      "pct": 20,
      "price": 70.0,
@@ -7881,16 +7891,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5151R_04352_b1_s3_a1_1_m93.jpg?v=1705599869&width=400",
      "g": "M",
      "c": "Bottoms"
-    },
-    {
-     "title": "Chill Crew Neck Pullover - Clover Green",
-     "pct": 20,
-     "price": 86.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/m3207r-chill-crew-pullover-clover-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3207R_06663_b2_s1_a1_m214.jpg?v=1763968489&width=400",
-     "g": "M",
-     "c": "Outerwear"
     }
    ]
   },
@@ -13728,7 +13728,7 @@
    "domain": "ericemanuel.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 853,
+   "checked": 852,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,

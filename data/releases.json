@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-03T03:37:04+00:00",
+ "fetched_at": "2026-12-07T00:23:33+00:00",
  "brands": [
   {
    "brand": "Supreme",
    "source": "SupremeCommunity",
    "source_url": "https://www.supremecommunity.com/droplists/",
    "shop": "https://shop.supreme.com",
-   "checked": "2026-12-03T03:37:04+00:00",
+   "checked": "2026-12-07T00:23:33+00:00",
    "weeks": [
     {
      "date": "2026-12-03",
@@ -15,10 +15,10 @@
      "url": "https://www.supremecommunity.com/season/fall-winter2026/droplist/2026-12-03/",
      "items": [
       {
-       "title": "Washed Box Logo Hooded Sweatshirt",
+       "title": "Box Logo Hooded Sweatshirt",
        "category": "sweatshirts",
        "price": 168.0,
-       "votes": 725,
+       "votes": 967,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/sweatshirts/supreme-washed-box-logo-hooded-sweatshirt_group-shots_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-washed-box-logo-hooded-sweatshirt/"
       },
@@ -26,7 +26,7 @@
        "title": "Medicine Sweater",
        "category": "tops-sweaters",
        "price": 248.0,
-       "votes": 302,
+       "votes": 342,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-medicine-sweater_group-shots_5_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-medicine-sweater/"
       },
@@ -34,7 +34,7 @@
        "title": "Leather Card Holder",
        "category": "accessories",
        "price": 158.0,
-       "votes": 284,
+       "votes": 295,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-leather-bifold-card-holder_group-shots_6_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-leather-bifold-card-holder/"
       },
@@ -42,15 +42,15 @@
        "title": "New Era® Box Logo Beanie",
        "category": "hats",
        "price": 44.0,
-       "votes": 222,
+       "votes": 250,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-new-era-box-logo-beanie_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-new-era-box-logo-beanie/"
       },
       {
        "title": "Supreme®/Lambretta X300",
        "category": "accessories",
-       "price": null,
-       "votes": 169,
+       "price": 9998.0,
+       "votes": 193,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-lambretta-x300_silver_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-lambretta-x300/"
       },
@@ -58,7 +58,7 @@
        "title": "Hockey L/S Top",
        "category": "tops-sweaters",
        "price": 118.0,
-       "votes": 152,
+       "votes": 172,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-hockey-l-s-top_multicolor_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-hockey-l-s-top/"
       },
@@ -66,7 +66,7 @@
        "title": "Facemask Cordura® Down Puffer Jacket",
        "category": "jackets",
        "price": 398.0,
-       "votes": 128,
+       "votes": 143,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/jackets/supreme-facemask-down-puffer-jacket_group-shots_9_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-facemask-down-puffer-jacket/"
       },
@@ -74,15 +74,15 @@
        "title": "Jacquard Polo",
        "category": "tops-sweaters",
        "price": 118.0,
-       "votes": 111,
+       "votes": 124,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-jacquard-polo_groupshots_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-jacquard-polo/"
       },
       {
-       "title": "Washed Box Logo Sweatpant",
+       "title": "Box Logo Sweatpant",
        "category": "pants",
        "price": 168.0,
-       "votes": 96,
+       "votes": 106,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/pants/supreme-washed-box-logo-sweatpant_group-shots_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-washed-box-logo-sweatpant/"
       },
@@ -90,7 +90,7 @@
        "title": "Overprint Fade Hooded Sweatshirt",
        "category": "sweatshirts",
        "price": 168.0,
-       "votes": 73,
+       "votes": 91,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/sweatshirts/supreme-overprint-fade-hooded-sweatshirt_groupshots_3_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-overprint-fade-hooded-sweatshirt/"
       },
@@ -98,7 +98,7 @@
        "title": "Overprint Jacquard Denim Camp Cap",
        "category": "hats",
        "price": 58.0,
-       "votes": 65,
+       "votes": 77,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-overprint-jacquard-denim-camp-cap_groupshots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-overprint-jacquard-denim-camp-cap/"
       },
@@ -106,31 +106,39 @@
        "title": "Overprint Jacquard Denim Trucker Jacket",
        "category": "jackets",
        "price": 368.0,
-       "votes": 61,
+       "votes": 72,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/jackets/supreme-overprint-jacquard-denim-trucker-jacket_group-shots_5_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-overprint-jacquard-denim-trucker-jacket/"
-      },
-      {
-       "title": "Glossy Shearling Trooper Hat",
-       "category": "hats",
-       "price": 168.0,
-       "votes": 50,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-glossy-shearling-trooper-hat_group-shots_1_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-glossy-shearling-trooper-hat/"
       },
       {
        "title": "Spartan Mesh Back 6-Panel",
        "category": "hats",
        "price": 48.0,
-       "votes": 46,
+       "votes": 61,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-spartan-mesh-back-6-panel_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-spartan-mesh-back-6-panel/"
+      },
+      {
+       "title": "Glossy Shearling Trooper Hat",
+       "category": "hats",
+       "price": 168.0,
+       "votes": 58,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-glossy-shearling-trooper-hat_group-shots_1_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-glossy-shearling-trooper-hat/"
+      },
+      {
+       "title": "Multi Crochet Beanie",
+       "category": "hats",
+       "price": 98.0,
+       "votes": 53,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-multi-crochet-beanie_group-shots_1_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-multi-crochet-beanie/"
       },
       {
        "title": "Contrast Zip Track Jacket",
        "category": "jackets",
        "price": 168.0,
-       "votes": 44,
+       "votes": 49,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/jackets/supreme-contrast-zip-track-jacket_group-shots_7_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-contrast-zip-track-jacket/"
       },
@@ -138,7 +146,7 @@
        "title": "Overprint Jacquard Double Knee Denim Painter Pant",
        "category": "pants",
        "price": 298.0,
-       "votes": 34,
+       "votes": 35,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/pants/supreme-overprint-jacquard-double-knee-denim-painter-pant_group-shots_3_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-overprint-jacquard-double-knee-denim-painter-pant/"
       },
@@ -146,23 +154,15 @@
        "title": "Studded Leather Belt",
        "category": "accessories",
        "price": 298.0,
-       "votes": 33,
+       "votes": 29,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-studded-leather-belt_group-shots_4_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-studded-leather-belt/"
-      },
-      {
-       "title": "Multi Crochet Beanie",
-       "category": "hats",
-       "price": 98.0,
-       "votes": 28,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-multi-crochet-beanie_group-shots_1_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-multi-crochet-beanie/"
       },
       {
        "title": "Studded Leather Key Loop",
        "category": "accessories",
        "price": 30.0,
-       "votes": 21,
+       "votes": 26,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-studded-leather-key-loop_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-studded-leather-key-loop/"
       },
@@ -170,7 +170,7 @@
        "title": "Contrast Zip Warm Up Pant",
        "category": "pants",
        "price": 148.0,
-       "votes": 16,
+       "votes": 18,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/pants/supreme-contrast-zip-warm-up-pant_group-shots_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-contrast-zip-warm-up-pant/"
       },
@@ -178,7 +178,7 @@
        "title": "Leather Chain Wallet",
        "category": "accessories",
        "price": 198.0,
-       "votes": 7,
+       "votes": 9,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-leather-chain-wallet_group-shots_5_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-leather-chain-wallet/"
       },
@@ -186,7 +186,7 @@
        "title": "Swarovski® Studded Balaclava",
        "category": "hats",
        "price": 118.0,
-       "votes": -6,
+       "votes": 1,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-swarovski-studded-balaclava_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-swarovski-studded-balaclava/"
       },
@@ -194,7 +194,7 @@
        "title": "Studded Leather Lighter Holder",
        "category": "accessories",
        "price": 88.0,
-       "votes": -19,
+       "votes": -18,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-studded-leather-lighter-holder_group-shots_4_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-studded-leather-lighter-holder/"
       }
@@ -210,7 +210,7 @@
        "title": "Supreme®/The North Face® Bones Hooded Fleece Jacket",
        "category": "jackets",
        "price": 268.0,
-       "votes": 758,
+       "votes": 763,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/supreme-the-north-face-bones-hooded-fleece-jacket_composite-1795431806_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-hooded-fleece-jacket/"
       },
@@ -218,7 +218,7 @@
        "title": "Supreme®/The North Face® Bones Mountain Jacket",
        "category": "jackets",
        "price": 498.0,
-       "votes": 419,
+       "votes": 420,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/supreme-the-north-face-bones-mountain-jacket_composite-1795431835_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-mountain-jacket/"
       },
@@ -226,7 +226,7 @@
        "title": "Christmas L/S Top",
        "category": "tops-sweaters",
        "price": 118.0,
-       "votes": 394,
+       "votes": 398,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-christmas-l-s-top_group-shots_3_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-christmas-l-s-top/"
       },
@@ -234,7 +234,7 @@
        "title": "Supreme®/The North Face® Bones Etip™ Gloves",
        "category": "accessories",
        "price": 78.0,
-       "votes": 281,
+       "votes": 282,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-supreme-the-north-face-bones-gloves-e00878a3_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-gloves/"
       },
@@ -242,7 +242,7 @@
        "title": "Supreme®/The North Face® Bones Nuptse Jacket",
        "category": "jackets",
        "price": 498.0,
-       "votes": 216,
+       "votes": 220,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/supreme-the-north-face-bones-nuptse-jacket_composite-1795431881_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-nuptse-jacket/"
       },
@@ -250,7 +250,7 @@
        "title": "Supreme®/The North Face® Bones S/S Top",
        "category": "tops-sweaters",
        "price": 60.0,
-       "votes": 181,
+       "votes": 184,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/supreme-the-north-face-bones-s-s-top_composite-1795431913_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-s-s-top/"
       },
@@ -258,7 +258,7 @@
        "title": "Supreme®/Spalding® 18-Ball Cart",
        "category": "accessories",
        "price": 1598.0,
-       "votes": 173,
+       "votes": 172,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-spalding-18-ball-cart_red_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-spalding-18-ball-cart/"
       },
@@ -266,7 +266,7 @@
        "title": "Supreme®/The North Face® Bones Lightweight Balaclava",
        "category": "hats",
        "price": 68.0,
-       "votes": 139,
+       "votes": 137,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/supreme-the-north-face-bones-balaclava_composite-1795431791_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-balaclava/"
       },
@@ -274,7 +274,7 @@
        "title": "Spellout Appliqué Zip Up Hooded Sweatshirt",
        "category": "sweatshirts",
        "price": 188.0,
-       "votes": 133,
+       "votes": 134,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/sweatshirts/supreme-cut-out-zip-up-hooded-sweatshirt_group-shots_3_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-cut-out-zip-up-hooded-sweatshirt/"
       },
@@ -287,6 +287,14 @@
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-billet-bmx-valve-stem-caps/"
       },
       {
+       "title": "Leather Appliqué Earflap 6-Panel",
+       "category": "hats",
+       "price": 78.0,
+       "votes": 96,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-leather-applique-earflap-6-panel_group-shots_2_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-leather-applique-earflap-6-panel/"
+      },
+      {
        "title": "New Era® Rhinestone Big Logo Beanie",
        "category": "hats",
        "price": 48.0,
@@ -295,18 +303,10 @@
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-new-era-rhinestone-big-logo-beanie/"
       },
       {
-       "title": "Leather Appliqué Earflap 6-Panel",
-       "category": "hats",
-       "price": 78.0,
-       "votes": 95,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-leather-applique-earflap-6-panel_group-shots_2_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-leather-applique-earflap-6-panel/"
-      },
-      {
        "title": "Supreme®/The North Face® Bones Backpack",
        "category": "bags",
        "price": 168.0,
-       "votes": 93,
+       "votes": 94,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/supreme-the-north-face-bones-backpack_composite-1795431773_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-backpack/"
       },
@@ -322,7 +322,7 @@
        "title": "Stickers Camp Cap",
        "category": "hats",
        "price": 58.0,
-       "votes": 48,
+       "votes": 49,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-stickers-camp-cap_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-stickers-camp-cap/"
       },
@@ -330,7 +330,7 @@
        "title": "Supreme®/b.b. Simon® New Era® Beanie",
        "category": "hats",
        "price": 98.0,
-       "votes": 48,
+       "votes": 49,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-supreme-b-b-simon-new-era-beanie_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-b-b-simon-new-era-beanie/"
       },
@@ -338,9 +338,17 @@
        "title": "Supreme®/The North Face® Bones Mountain Pant",
        "category": "pants",
        "price": 398.0,
-       "votes": 36,
+       "votes": 35,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/supreme-the-north-face-bones-mountain-pant_composite-1795431866_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-mountain-pant/"
+      },
+      {
+       "title": "Sequin Lined Hooded Zip Up Sweater",
+       "category": "tops-sweaters",
+       "price": 298.0,
+       "votes": 34,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-sequin-faux-fur-hooded-zip-up-sweater_group-shots_8_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-sequin-faux-fur-hooded-zip-up-sweater/"
       },
       {
        "title": "Plaid Wool Suit",
@@ -351,18 +359,10 @@
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-wool-suit/"
       },
       {
-       "title": "Sequin Lined Hooded Zip Up Sweater",
-       "category": "tops-sweaters",
-       "price": 298.0,
-       "votes": 32,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-sequin-faux-fur-hooded-zip-up-sweater_group-shots_8_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-sequin-faux-fur-hooded-zip-up-sweater/"
-      },
-      {
        "title": "Spellout Appliqué Sweatpant",
        "category": "pants",
        "price": 188.0,
-       "votes": 28,
+       "votes": 29,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/pants/supreme-cut-out-sweatpant_group-shots_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-cut-out-sweatpant/"
       },
@@ -370,7 +370,7 @@
        "title": "Paneled Adjustable New Era®",
        "category": "hats",
        "price": 54.0,
-       "votes": 10,
+       "votes": 11,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-paneled-adjustable-new-era_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-paneled-adjustable-new-era/"
       },
@@ -378,7 +378,7 @@
        "title": "Jesus Christ Hooded Sweatshirt",
        "category": "sweatshirts",
        "price": 168.0,
-       "votes": -11,
+       "votes": -12,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/sweatshirts/supreme-jesus-hooded-sweatshirt_group-shots_3_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-jesus-hooded-sweatshirt/"
       },
@@ -386,7 +386,7 @@
        "title": "Spellout Appliqué Camp Cap",
        "category": "hats",
        "price": 54.0,
-       "votes": -25,
+       "votes": -24,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-spellout-camp-cap_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-spellout-camp-cap/"
       },
@@ -394,7 +394,7 @@
        "title": "Cheer Beanie",
        "category": "hats",
        "price": 40.0,
-       "votes": -28,
+       "votes": -27,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-cheer-beanie_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-cheer-beanie/"
       },
@@ -415,7 +415,7 @@
    "source": "PalaceCommunity",
    "source_url": "https://www.palacecmty.com/droplists/",
    "shop": "https://shop-usa.palaceskateboards.com",
-   "checked": "2026-12-03T03:37:04+00:00",
+   "checked": "2026-12-07T00:23:33+00:00",
    "weeks": [
     {
      "date": "2026-11-27",
@@ -427,7 +427,7 @@
        "title": "BASICALLY A TECH DECK BLACK",
        "category": "skateboard hardware",
        "price": 12.0,
-       "votes": 14,
+       "votes": 17,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-basically-a-tech-deck-black-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-basically-a-tech-deck-black/"
       },
@@ -435,25 +435,33 @@
        "title": "REVERSIBLE FLAKEY FLEECE JACKET DARK GREEN",
        "category": "jackets",
        "price": 298.0,
-       "votes": 7,
+       "votes": 8,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-reversible-flakey-fleece-jacket-dark-green-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-reversible-flakey-fleece-jacket-dark-green/"
-      },
-      {
-       "title": "CRUSHER LONGSLEEVE BLACK",
-       "category": "custom tops",
-       "price": 58.0,
-       "votes": 5,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-crusher-longsleeve-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-crusher-longsleeve-black/"
       },
       {
        "title": "BIKO BIRO MESH JERSEY PURPLE",
        "category": "custom tops",
        "price": 148.0,
-       "votes": 5,
+       "votes": 8,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-biko-biro-mesh-jersey-purple-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-biko-biro-mesh-jersey-purple/"
+      },
+      {
+       "title": "CRUSHER LONGSLEEVE BLACK",
+       "category": "custom tops",
+       "price": 58.0,
+       "votes": 6,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-crusher-longsleeve-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-crusher-longsleeve-black/"
+      },
+      {
+       "title": "P 6-PANEL LEOPARD",
+       "category": "hats",
+       "price": 48.0,
+       "votes": 4,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-p-6-panel-leopard-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-p-6-panel-leopard/"
       },
       {
        "title": "POSH EARFLAP 5-PANEL FAUX LEATHER BLACK",
@@ -480,6 +488,22 @@
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-reversible-flakey-fleece-jacket-lunar-rock/"
       },
       {
+       "title": "POSH ZIP SHIRT BROWN HOUNDSTOOTH",
+       "category": "shirting",
+       "price": 208.0,
+       "votes": 3,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-posh-zip-shirt-brown-houndstooth-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-posh-zip-shirt-brown-houndstooth/"
+      },
+      {
+       "title": "POLARTEC 200 1/4 ZIP JACKET ULTIMATE GREY",
+       "category": "jackets",
+       "price": 198.0,
+       "votes": 3,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-1-4-zip-jacket-ultimate-grey-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-1-4-zip-jacket-ultimate-grey/"
+      },
+      {
        "title": "TRI DROPS T-SHIRT BLACK",
        "category": "t-shirts",
        "price": 48.0,
@@ -488,20 +512,20 @@
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-tri-drops-t-shirt-black/"
       },
       {
-       "title": "P 6-PANEL LEOPARD",
-       "category": "hats",
-       "price": 48.0,
-       "votes": 3,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-p-6-panel-leopard-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-p-6-panel-leopard/"
-      },
-      {
        "title": "FLAKEY CREW KNIT NAVY",
        "category": "sweatshirts",
        "price": 198.0,
        "votes": 3,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-flakey-crew-knit-navy-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-flakey-crew-knit-navy/"
+      },
+      {
+       "title": "POLARTEC 200 GLOVES BLACK",
+       "category": "accessories",
+       "price": 58.0,
+       "votes": 3,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-gloves-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-gloves-black/"
       },
       {
        "title": "X*X MUG WHITE",
@@ -523,41 +547,17 @@
        "title": "BIKO BIRO DENIM JACKET WHITE",
        "category": "jackets",
        "price": 268.0,
-       "votes": 3,
+       "votes": 2,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-biko-biro-denim-jacket-white-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-biko-biro-denim-jacket-white/"
       },
       {
-       "title": "POSH ZIP SHIRT BROWN HOUNDSTOOTH",
-       "category": "shirting",
-       "price": 208.0,
-       "votes": 2,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-posh-zip-shirt-brown-houndstooth-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-posh-zip-shirt-brown-houndstooth/"
-      },
-      {
-       "title": "POLARTEC 200 1/4 ZIP JACKET ULTIMATE GREY",
+       "title": "POLARTEC 200 1/4 ZIP JACKET DARK GREEN",
        "category": "jackets",
        "price": 198.0,
        "votes": 2,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-1-4-zip-jacket-ultimate-grey-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-1-4-zip-jacket-ultimate-grey/"
-      },
-      {
-       "title": "MURAL BELT BLACK",
-       "category": "accessories",
-       "price": 158.0,
-       "votes": 2,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-mural-belt-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-mural-belt-black/"
-      },
-      {
-       "title": "POLARTEC 200 GLOVES BLACK",
-       "category": "accessories",
-       "price": 58.0,
-       "votes": 2,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-gloves-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-gloves-black/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-1-4-zip-jacket-dark-green-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-1-4-zip-jacket-dark-green/"
       },
       {
        "title": "DOWN LEATHER PUFFA JACKET DARK BROWN",
@@ -566,6 +566,30 @@
        "votes": 2,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-down-leather-puffa-jacket-dark-brown-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-down-leather-puffa-jacket-dark-brown/"
+      },
+      {
+       "title": "TRI DROPS T-SHIRT WHITE",
+       "category": "t-shirts",
+       "price": 48.0,
+       "votes": 2,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-tri-drops-t-shirt-white-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-tri-drops-t-shirt-white/"
+      },
+      {
+       "title": "ARCH HOODED BOMBER JACKET BLACK",
+       "category": "jackets",
+       "price": 288.0,
+       "votes": 2,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-hooded-bomber-jacket-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-hooded-bomber-jacket-black/"
+      },
+      {
+       "title": "MURAL BELT BLACK",
+       "category": "accessories",
+       "price": 158.0,
+       "votes": 2,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-mural-belt-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-mural-belt-black/"
       },
       {
        "title": "BIKO BIRO MESH JERSEY BLACK",
@@ -584,6 +608,14 @@
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-biko-biro-p90-baggy-jean-white/"
       },
       {
+       "title": "POSH ZIP SHIRT BLACK HOUNDSTOOTH",
+       "category": "shirting",
+       "price": 208.0,
+       "votes": 2,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-posh-zip-shirt-black-houndstooth-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-posh-zip-shirt-black-houndstooth/"
+      },
+      {
        "title": "OVAL LONGSLEEVE NAVY",
        "category": "custom tops",
        "price": 78.0,
@@ -592,20 +624,20 @@
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-oval-longsleeve-navy/"
       },
       {
-       "title": "POLARTEC 200 1/4 ZIP JACKET DARK GREEN",
-       "category": "jackets",
-       "price": 198.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-1-4-zip-jacket-dark-green-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-1-4-zip-jacket-dark-green/"
-      },
-      {
        "title": "PALMATION T-SHIRT RACEY RED",
        "category": "t-shirts",
        "price": 48.0,
        "votes": 1,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palmation-t-shirt-racey-red-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palmation-t-shirt-racey-red/"
+      },
+      {
+       "title": "X*X T-SHIRT WHITE",
+       "category": "t-shirts",
+       "price": 48.0,
+       "votes": 1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-xxx-t-shirt-white-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-xxx-t-shirt-white/"
       },
       {
        "title": "BOTTLE OPENER NECKLACE SILVER",
@@ -632,14 +664,6 @@
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-jogger-grey-marl/"
       },
       {
-       "title": "TRI DROPS T-SHIRT WHITE",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-tri-drops-t-shirt-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-tri-drops-t-shirt-white/"
-      },
-      {
        "title": "OVAL LONGSLEEVE GREY MARL",
        "category": "custom tops",
        "price": 78.0,
@@ -664,12 +688,20 @@
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-hitta-crew-woodland-camo/"
       },
       {
-       "title": "POSH ZIP SHIRT BLACK HOUNDSTOOTH",
-       "category": "shirting",
-       "price": 208.0,
+       "title": "POSH EARFLAP 5-PANEL BROWN HOUNDSTOOTH",
+       "category": "hats",
+       "price": 68.0,
        "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-posh-zip-shirt-black-houndstooth-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-posh-zip-shirt-black-houndstooth/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-posh-earflap-5-panel-brown-houndstooth-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-posh-earflap-5-panel-brown-houndstooth/"
+      },
+      {
+       "title": "MURAL ASHTRAY SILVER",
+       "category": "accessories",
+       "price": 88.0,
+       "votes": 1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-mural-ashtray-silver-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-mural-ashtray-silver/"
       },
       {
        "title": "CRUSHER LONGSLEEVE POP ORANGE",
@@ -686,6 +718,14 @@
        "votes": 1,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-crusher-longsleeve-white-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-crusher-longsleeve-white/"
+      },
+      {
+       "title": "BASICALLY A WEBBING KEYRING BLACK",
+       "category": "accessories",
+       "price": 18.0,
+       "votes": 1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-basically-a-webbing-keyring-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-basically-a-webbing-keyring-black/"
       },
       {
        "title": "BOTTLE CAP NECKLACE GOLD",
@@ -736,6 +776,14 @@
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-earflap-tricool-runner-navy/"
       },
       {
+       "title": "X*X T-SHIRT BLACK",
+       "category": "t-shirts",
+       "price": 48.0,
+       "votes": 1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-xxx-t-shirt-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-xxx-t-shirt-black/"
+      },
+      {
        "title": "X*X T-SHIRT NAVY",
        "category": "t-shirts",
        "price": 48.0,
@@ -784,36 +832,12 @@
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-crusher-zip-hood-black/"
       },
       {
-       "title": "ARCH HOODED BOMBER JACKET BLACK",
-       "category": "jackets",
-       "price": 288.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-hooded-bomber-jacket-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-hooded-bomber-jacket-black/"
-      },
-      {
-       "title": "MURAL ASHTRAY SILVER",
-       "category": "accessories",
-       "price": 88.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-mural-ashtray-silver-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-mural-ashtray-silver/"
-      },
-      {
        "title": "X*X T-SHIRT POP ORANGE",
        "category": "t-shirts",
        "price": 48.0,
        "votes": 0,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-xxx-t-shirt-pop-orange-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-xxx-t-shirt-pop-orange/"
-      },
-      {
-       "title": "X*X T-SHIRT WHITE",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-xxx-t-shirt-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-xxx-t-shirt-white/"
       },
       {
        "title": "POLARTEC GAITER BEANIE DARK GREEN",
@@ -830,14 +854,6 @@
        "votes": 0,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-gloves-fuzzy-pink-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-gloves-fuzzy-pink/"
-      },
-      {
-       "title": "POSH EARFLAP 5-PANEL BROWN HOUNDSTOOTH",
-       "category": "hats",
-       "price": 68.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-posh-earflap-5-panel-brown-houndstooth-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-posh-earflap-5-panel-brown-houndstooth/"
       },
       {
        "title": "POLARTEC GAITER BEANIE FUZZY PINK",
@@ -958,14 +974,6 @@
        "votes": 0,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-p-6-panel-dark-royal-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-p-6-panel-dark-royal/"
-      },
-      {
-       "title": "BASICALLY A WEBBING KEYRING BLACK",
-       "category": "accessories",
-       "price": 18.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-basically-a-webbing-keyring-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-basically-a-webbing-keyring-black/"
       },
       {
        "title": "BULLDOG BAUBLE OSAKA",
@@ -1312,14 +1320,6 @@
        "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-p3-hood-dark-green/"
       },
       {
-       "title": "X*X T-SHIRT BLACK",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-xxx-t-shirt-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-xxx-t-shirt-black/"
-      },
-      {
        "title": "X*X T-SHIRT CHOCCO BROWN",
        "category": "t-shirts",
        "price": 48.0,
@@ -1411,7 +1411,7 @@
        "title": "PALACE BAPE MONOGRAM RELAXED FIT TEE WHITE",
        "category": "t-shirts",
        "price": 149.0,
-       "votes": 43,
+       "votes": 44,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-monogram-t-shirt-white-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-monogram-t-shirt-white/"
       },
@@ -1456,18 +1456,10 @@
        "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-baby-milo-t-shirt-pink/"
       },
       {
-       "title": "PALACE BAPE DOWN JACKET MULTI",
-       "category": "jackets",
-       "price": 809.0,
-       "votes": 28,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-down-jacket-multi-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-down-jacket-multi/"
-      },
-      {
        "title": "PALACE BAPE VARSITY JACKET NAVY",
        "category": "jackets",
        "price": 1189.0,
-       "votes": 27,
+       "votes": 28,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-varsity-jacket-navy-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-varsity-jacket-navy/"
       },
@@ -1475,9 +1467,17 @@
        "title": "PALACE BAPE DOWN JACKET GREEN",
        "category": "jackets",
        "price": 809.0,
-       "votes": 27,
+       "votes": 28,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-down-jacket-green-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-down-jacket-green/"
+      },
+      {
+       "title": "PALACE BAPE DOWN JACKET MULTI",
+       "category": "jackets",
+       "price": 809.0,
+       "votes": 28,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-down-jacket-multi-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-down-jacket-multi/"
       },
       {
        "title": "PALACE BAPE MONOGRAM LOGO MULTI LOGO RELAXED FIT JERSEY WHITE",
