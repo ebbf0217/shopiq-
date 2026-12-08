@@ -25,7 +25,7 @@ import time
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 # domain, filter category, handle of the brand's own new-arrivals collection
 # (a tuple lists handles to try in order, for stores whose handle could not be confirmed)
@@ -98,7 +98,11 @@ HANDLE_GENDER = {
     "www.apc.fr": (re.compile(r"-([fhm])\d{5}(?:-\d+)?$"), {"f": "W", "h": "M", "m": "U"}),   # femme, homme, mixte
     "www.outdoorvoices.com": (re.compile(r"^([wm])-"), {"w": "W", "m": "M"}),
 }
-MIN_PER_GENDER = 10    # sale items of each of women's and men's kept per band, when the store has them
+# stores whose new-arrivals collection lags their releases: products published in the last
+# FRESH_DAYS days that the collection leaves out are put ahead of it, newest first
+FRESH_FIRST = {"madhappy.com"}
+FRESH_DAYS = 14
+MIN_PER_GENDER = 10   # sale items of each of women's and men's kept per band, when the store has them
 
 # display names for stores whose own name is all caps, lower case or abbreviated
 BRAND_NAME = {
@@ -343,6 +347,13 @@ def scan(domain, cat, new_handle):
         # no new-arrivals collection answered: use the most recently published products instead
         newest = sorted(products, key=lambda p: p.get("published_at") or p.get("created_at") or "", reverse=True)
         first, new_handle = {"products": newest[:NEW_PER_BRAND]}, "all"
+    elif domain in FRESH_FIRST:
+        cutoff = datetime.now(timezone.utc) - timedelta(days=FRESH_DAYS)
+        listed = {p.get("handle") for p in first["products"]}
+        fresh = [p for p in products if p.get("handle") not in listed and is_fashion(p)
+                 and (parse_ts(p.get("published_at") or p.get("created_at")) or cutoff) > cutoff]
+        fresh.sort(key=lambda p: p.get("published_at") or p.get("created_at") or "", reverse=True)
+        first = {"products": (fresh + first["products"])[:NEW_PER_BRAND]}
     gender_of = lambda h: "W" if re.search(r"women|^w-", h) else "M" if re.search(r"(^|-)m(en)?(s)?-|-men$", h) else None
     colls = [(new_handle, gender_of(new_handle), first)]
     if domain in MEN_NEW:
