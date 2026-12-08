@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T08:48:47+00:00",
+ "fetched_at": "2026-12-08T18:35:56+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8,7 +8,7 @@
    "cat": "american",
    "currency": "USD",
    "checked": 4998,
-   "on_sale": 4195,
+   "on_sale": 4194,
    "max_pct": 85,
    "median_pct": 60,
    "top": [
@@ -21,6 +21,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/4d17bd53_76d8.jpg?v=1753411640&width=400",
      "g": "W",
      "c": "Dresses"
+    },
+    {
+     "title": "The Brushed Flannel Shirt | Heathered Thyme",
+     "pct": 80,
+     "price": 24.0,
+     "compare": 118.0,
+     "url": "https://www.everlane.com/products/mens-modern-flannel-shirt-heathered-thyme",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/e885a276_c410.jpg?v=1753411409&width=400",
+     "g": "M",
+     "c": "Tops"
     },
     {
      "title": "The ’90s Cheeky® Jean | Deep Atlantic | 26.5\" Inseam",
@@ -253,16 +263,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Transit Recycled Nylon Jogger | Dark Forest",
-     "pct": 80,
-     "price": 26.0,
-     "compare": 128.0,
-     "url": "https://www.everlane.com/products/mens-transit-recycled-nylon-jogger-dark-forest",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/3d64e545_e699.jpg?v=1754621061&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
      "title": "Cropped Luxe Fleece Hoodie | Cashmere Blue",
      "pct": 49,
      "price": 43.0,
@@ -443,26 +443,6 @@
      "c": "Knitwear"
     },
     {
-     "title": "The Premium Weight Short-Sleeve Polo | Black",
-     "pct": 49,
-     "price": 38.0,
-     "compare": 75.0,
-     "url": "https://www.everlane.com/products/mens-premium-weight-ss-polo-black",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/791f4a6c_b379.jpg?v=1753411677&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "The Premium Weight Short-Sleeve Polo | White",
-     "pct": 49,
-     "price": 38.0,
-     "compare": 75.0,
-     "url": "https://www.everlane.com/products/mens-premium-weight-ss-polo-white",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/6ef591dd_2c38.jpg?v=1753411679&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
      "title": "The Track Hoodie | Kambaba",
      "pct": 47,
      "price": 41.0,
@@ -513,6 +493,26 @@
      "c": "Other"
     },
     {
+     "title": "The Cotton High-Rise Bikini | Dark Sage",
+     "pct": 47,
+     "price": 8.0,
+     "compare": 15.0,
+     "url": "https://www.everlane.com/products/womens-high-rise-bikini-dark-sage",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/be0f5d99_9c95.jpg?v=1750093744&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "The Cotton Bikini | Dark Sage",
+     "pct": 47,
+     "price": 8.0,
+     "compare": 15.0,
+     "url": "https://www.everlane.com/products/womens-bikini-dark-sage",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/cd799ee2_754f.jpg?v=1750093743&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
      "title": "The Essential Organic Long-Sleeve Tee | Graphite",
      "pct": 46,
      "price": 26.0,
@@ -561,6 +561,26 @@
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/03e6e3dc_ef88.jpg?v=1750093712&width=400",
      "g": "M",
      "c": "Knitwear"
+    },
+    {
+     "title": "The Felted Merino Cable-Knit Crew | Heathered Oat",
+     "pct": 45,
+     "price": 98.0,
+     "compare": 178.0,
+     "url": "https://www.everlane.com/products/mens-felted-merino-cable-knit-crew-hthr-oat",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/111b1689_35ba.jpg?v=1750093753&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "The Performance Chino | Uniform | Chocolate Brown | Slim",
+     "pct": 45,
+     "price": 65.0,
+     "compare": 118.0,
+     "url": "https://www.everlane.com/products/mens-performance-slim-chino-chocolate-brown",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/99c9b6fb_4305.jpg?v=1753411553&width=400",
+     "g": "M",
+     "c": "Bottoms"
     },
     {
      "title": "The Off-Duty Long-Sleeve Tee | Black",
@@ -915,724 +935,12 @@
    ]
   },
   {
-   "brand": "Kith",
-   "domain": "www.kith.com",
-   "cat": "multi",
-   "currency": "USD",
-   "checked": 5000,
-   "on_sale": 2316,
-   "max_pct": 80,
-   "median_pct": 40,
-   "top": [
-    {
-     "title": "Birkenstock 1774 WMNS Sylt Padded Leather Azalea - Pink",
-     "pct": 80,
-     "price": 78.0,
-     "compare": 390.0,
-     "url": "https://www.kith.com/products/br1025961",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/BR1025961Birkenstock1774SyltPaddedLeatherAzaleaPinkWmns_2164.jpg?v=1794856275&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Nike Air Max 1 PRM - Summit White / White / Sail / Coconut Milk",
-     "pct": 70,
-     "price": 48.0,
-     "compare": 160.0,
-     "url": "https://www.kith.com/products/nkdz5317-121",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKDZ5317-121NikeAirMax1PRMSummitWhiteWhiteSailCoconutMilk_26034.jpg?v=1794856292&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Nike Cortez - Midnight Navy / Sail / Noise Aqua",
-     "pct": 69,
-     "price": 26.0,
-     "compare": 85.0,
-     "url": "https://www.kith.com/products/nkdm4044-400",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKDM4044-400-Front.jpg?v=1794590506&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Visvim FKT Runner - Light Brown",
-     "pct": 60,
-     "price": 527.0,
-     "compare": 1317.0,
-     "url": "https://www.kith.com/products/vs125201001004",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/P01098272.jpg?v=1764620823&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Rick Owens Boat Sneaks Scarpe - Denim Black / Milk / Milk",
-     "pct": 60,
-     "price": 294.0,
-     "compare": 735.0,
-     "url": "https://www.kith.com/products/rodu01e3804-scf-911",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/RODU01E3804-SCF-911RickOwensBoatSneaksScarpeInDenimBlackMilkMilk_4081_c468001f-15b2-478f-a2ec-bf6c9957a594.jpg?v=1794590469&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "VINNY's Yardee Mocassin Loafer - Polido Leather Black",
-     "pct": 60,
-     "price": 140.0,
-     "compare": 350.0,
-     "url": "https://www.kith.com/products/vy0125-01-24",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/VN0125-01-24VinnysYardeeMocassinLoaferPolidoLeatherBlack_6501.jpg?v=1794856268&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Nike Dunk High Retro BTTYS - Orange / Deep Royal Blue / White",
-     "pct": 60,
-     "price": 46.0,
-     "compare": 115.0,
-     "url": "https://www.kith.com/products/nkdd1399-800",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKDD1399-800NikeDunkHiRetroBTTYSOrangeOrangeDeepRoyalBlueWhite_11225.jpg?v=1794856289&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "VANS Premium Old Skool 36 - Black / Navy Blue",
-     "pct": 50,
-     "price": 65.0,
-     "compare": 130.0,
-     "url": "https://www.kith.com/products/vn000e8vya6-dr",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/VN000E8VYA6LXOldSkool36PearlizedBlackNav_1769_f87a6e6f-fb92-4e8e-a809-465bca78bb60.jpg?v=1796396417&width=400",
-     "g": "M",
-     "c": "Other"
-    },
-    {
-     "title": "adidas WMNS Cow Print Samba Long Tongue - Off White / Lucid Pink / Gum",
-     "pct": 50,
-     "price": 65.0,
-     "compare": 130.0,
-     "url": "https://www.kith.com/products/aajs3931",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/JS3931_1_FOOTWEAR_Photography_SideLateralCenterView_white_03d29baa-501e-47a8-9d5d-ee4c5ae79342.jpg?v=1794531357&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Julie Tubular Sandal Vanilla",
-     "pct": 50,
-     "price": 248.0,
-     "compare": 495.0,
-     "url": "https://www.kith.com/products/aw30321s033-273a",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/30321S033273AF.jpg?v=1794531355&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Delvy 105mm Sandal Black",
-     "pct": 50,
-     "price": 375.0,
-     "compare": 750.0,
-     "url": "https://www.kith.com/products/aw30425s013-008",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/192722645376_MAIN_tye1av95uw_600x_671890de-93af-4220-874b-4d1d8ea9d824.jpg?v=1794531355&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Nike x LEGO® Collection GS Dunk Low - White / Multi-Color / Brave Blue",
-     "pct": 50,
-     "price": 64.0,
-     "compare": 127.0,
-     "url": "https://www.kith.com/products/nkim1448-100",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/IM1448-100NikeLegoDunkBlue_15234.jpg?v=1794531353&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "VANS GS Loafer 53 - Incense / Marshmallow",
-     "pct": 50,
-     "price": 30.0,
-     "compare": 60.0,
-     "url": "https://www.kith.com/products/vn000z3pd7e1",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/VN000Z3PD7E1.jpg?v=1787763301&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Dr. Martens San Patchwork Mule - Butterscotch / Dark Brown",
-     "pct": 50,
-     "price": 80.0,
-     "compare": 160.0,
-     "url": "https://www.kith.com/products/drm43200960",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-17160923.jpg?v=1787763299&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Jimmy Choo Jelly Drop 50 - Amber",
-     "pct": 50,
-     "price": 298.0,
-     "compare": 595.0,
-     "url": "https://www.kith.com/products/jchj000183901",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-18141959.jpg?v=1787666071&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Jimmy Choo Jelly Drop 50 - Glitter Silver",
-     "pct": 50,
-     "price": 298.0,
-     "compare": 595.0,
-     "url": "https://www.kith.com/products/jchj000183903",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-18142315.jpg?v=1787666041&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Jimmy Choo Jelly Drop 50 - Light Lagoon",
-     "pct": 50,
-     "price": 298.0,
-     "compare": 595.0,
-     "url": "https://www.kith.com/products/jchj000183900",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-18141703.jpg?v=1787666040&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Jordan GS Air Jordan 1 Retro Low OG - Black / Palomino / Summit White / Multicolor",
-     "pct": 50,
-     "price": 60.0,
-     "compare": 120.0,
-     "url": "https://www.kith.com/products/jbiv7010-001",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AIR_JORDAN_1_RETRO_LOW_OG_GS.jpg?v=1787343515&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "New Balance TDS MT2 - Dry Lime / Black",
-     "pct": 50,
-     "price": 70.0,
-     "compare": 139.99,
-     "url": "https://www.kith.com/products/nbmt26i9",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-13at3.24.41PM.jpg?v=1786709126&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "New Balance TDS MT2 - Burnt Orange / Blacktop",
-     "pct": 50,
-     "price": 70.0,
-     "compare": 139.99,
-     "url": "https://www.kith.com/products/nbmt27xk",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-13at3.29.48PM.jpg?v=1786709186&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Common Projects Achilles - Premium Brown",
-     "pct": 50,
-     "price": 288.0,
-     "compare": 575.0,
-     "url": "https://www.kith.com/products/cp2572-3621",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/0400022804399_BROWN.jpg?v=1786634344&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Common Projects Tennis Low Top Sneaker - Army Green",
-     "pct": 50,
-     "price": 293.0,
-     "compare": 585.0,
-     "url": "https://www.kith.com/products/cp2542-5773",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/96b62384-7049-497a-ae8e-c732885e2c1e.jpg?v=1786634345&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Camper WMNS Anita Leather Ankle Boot - Black",
-     "pct": 50,
-     "price": 135.0,
-     "compare": 270.0,
-     "url": "https://www.kith.com/products/cmk400840-001",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/camper_c619068e-01cd-41ae-8527-aa76612cf1ba.jpg?v=1786634344&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Converse Chuck 70 Canvas - Bog Down / Egret / Black",
-     "pct": 50,
-     "price": 45.0,
-     "compare": 90.0,
-     "url": "https://www.kith.com/products/cna18162f",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/A18162C_A_107X1_1f0ac3cb-853e-4f65-93be-8eab14394131.jpg?v=1786634342&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Birkenstock WMNS Arizona Rivets - Pepper",
-     "pct": 50,
-     "price": 80.0,
-     "compare": 158.95,
-     "url": "https://www.kith.com/products/bir1032876",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-10at5.15.35PM.jpg?v=1786467741&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Femme LA Ale Sandal - Nude",
-     "pct": 50,
-     "price": 100.0,
-     "compare": 199.0,
-     "url": "https://www.kith.com/products/fealesandal-nde",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Ale-Sandal-Nude-1.jpg?v=1769698745&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Femme LA Saint Slipper - Chocolate",
-     "pct": 50,
-     "price": 100.0,
-     "compare": 199.0,
-     "url": "https://www.kith.com/products/fesaint-brn",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/SaintSlipper-NappaChocolate1.jpg?v=1769698722&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Femma LA Vienna Boot - Chocolate",
-     "pct": 50,
-     "price": 125.0,
-     "compare": 249.0,
-     "url": "https://www.kith.com/products/fevienna-brn",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/FEVIENNA-BRNViennaBootChocolate_1565.jpg?v=1773141011&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Rick Owens WMNS Beatle Bogun Chelsea Boots - Dark Dust",
-     "pct": 50,
-     "price": 880.0,
-     "compare": 1760.0,
-     "url": "https://www.kith.com/products/rp01f6832-loo-78",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/RP01F6832_LOO_78_01.jpg?v=1769625704&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Femme LA Akira Slipper - Dulce Crema",
-     "pct": 50,
-     "price": 100.0,
-     "compare": 199.0,
-     "url": "https://www.kith.com/products/feakira-crm",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AkiraSlipper-Cream1.jpg?v=1769011518&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Rick Owens Concordians Calf Pull On Bogun Boots - Black",
-     "pct": 50,
-     "price": 1198.0,
-     "compare": 2395.0,
-     "url": "https://www.kith.com/products/rp02e4834-lge-09",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/RP02E4834-LGE-09StivaliInPelleCalfPullOnBogunBlack_12559.jpg?v=1766422554&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Femme LA Xanden Mule - Black",
-     "pct": 50,
-     "price": 100.0,
-     "compare": 199.0,
-     "url": "https://www.kith.com/products/fexanden-blk",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/xaden-mule-black-femme-la-9835304.jpg?v=1765903186&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Rick Owens WMNS DRKSHDW Mega Bumper Knee High Lunar Boots - Black / Milk",
-     "pct": 50,
-     "price": 660.0,
-     "compare": 1320.0,
-     "url": "https://www.kith.com/products/rods02e7833-do-91",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/RODS02E7833-DO-91MegaBumperKneeHighLunarOverdyedDenimBlackMilk_12929.jpg?v=1757017881&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Femme LA Marsielle Slipper - Celestial Sage",
-     "pct": 50,
-     "price": 100.0,
-     "compare": 199.0,
-     "url": "https://www.kith.com/products/femariselle-sage",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/FEMARISELLE-SAGEFemmeLAMarsielleSlipperCelestialSage_6433.jpg?v=1794590458&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Nike Blazy - Pine Green / Sail / White",
-     "pct": 49,
-     "price": 48.0,
-     "compare": 95.0,
-     "url": "https://www.kith.com/products/nkim2523-300",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKIM2523-300NIKEBLAZYPINEGREENPINEGREEN-SAIL-WHITE_218.jpg?v=1787241123&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "VANS GS Super Lowpro Shoe - Black",
-     "pct": 49,
-     "price": 33.0,
-     "compare": 64.95,
-     "url": "https://www.kith.com/products/vn000z14cjk1",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Big-Kids-Super-Lowpro-Shoe-VANS-HERO_38a70217-9fc2-4ef0-82f6-9b2ac887ded5.jpg?v=1781708549&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "UGG TD Tasman II - Misty Wisteria",
-     "pct": 49,
-     "price": 38.0,
-     "compare": 75.0,
-     "url": "https://www.kith.com/products/ug1019066t-myw",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/1019066T-MYW_1.jpg?v=1774964553&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Birkenstock Kids Arizona Essentials - Surf Green",
-     "pct": 49,
-     "price": 18.0,
-     "compare": 35.0,
-     "url": "https://www.kith.com/products/br1026753",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/1026753_side.jpg?v=1771599287&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "New Balance PS 740 - Arid Stone",
-     "pct": 49,
-     "price": 43.0,
-     "compare": 85.0,
-     "url": "https://www.kith.com/products/nbpz740sa",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PZ740SA_2.jpg?v=1765990829&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "UGG Toddler Tasman II - Pink Bloom",
-     "pct": 49,
-     "price": 38.0,
-     "compare": 75.0,
-     "url": "https://www.kith.com/products/ug1019066t-pblm",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/1019066T-PBLM_1.jpg?v=1764091858&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Nike TD Dunk Low  - Cement Grey / Team Orange",
-     "pct": 49,
-     "price": 28.0,
-     "compare": 55.0,
-     "url": "https://www.kith.com/products/nkfb9107-011",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_FB9107-011_PHSRH000-2000.jpg?v=1764091739&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "VANS LX Authentic 44 - White",
-     "pct": 49,
-     "price": 43.0,
-     "compare": 85.0,
-     "url": "https://www.kith.com/products/vn000db8cjd1",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/VN000DB8CJD1VansFuLxAuthentic44CjdTweedWhite_1192.jpg?v=1761573351&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "VANS LX Classic Slip-On 98 - Black",
-     "pct": 49,
-     "price": 43.0,
-     "compare": 85.0,
-     "url": "https://www.kith.com/products/vn000d9wblk1",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/VN000D9WBLK1VansFuLxClassicSlip-On98BlkTweedBlack_1175.jpg?v=1761573298&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "VANS Super LoPro - Sepia Rose",
-     "pct": 49,
-     "price": 43.0,
-     "compare": 85.0,
-     "url": "https://www.kith.com/products/vn000d83o3n1",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Premium-Mary-Jane-Super-Lowpro-Shoe.jpg?v=1757617521&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "UGG Kids Bea Mary Jane - Black",
-     "pct": 49,
-     "price": 48.0,
-     "compare": 95.0,
-     "url": "https://www.kith.com/products/ug1166552k-blk",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/6552KBLK_01.jpg?v=1794590467&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "UGG Kids Bea Mary Jane - Mustard Seed",
-     "pct": 49,
-     "price": 48.0,
-     "compare": 95.0,
-     "url": "https://www.kith.com/products/ug1166552k-mdsd",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/1166552k-mdsd-inset_1800x1800_f11d2ef4-519f-494e-8714-39172dc368d1.jpg?v=1794590468&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Nike TD Force 1 Low Easyon - White / Multi-Color / Terra Blue",
-     "pct": 49,
-     "price": 33.0,
-     "compare": 65.0,
-     "url": "https://www.kith.com/products/nkfn4891-100",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/6F189CBA-4C04-48CC-B226-96EA209D03AD.jpg?v=1794856282&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Nike Cortez - White / Black / Light Photo Blue / Sail / Team Orange",
-     "pct": 49,
-     "price": 43.0,
-     "compare": 85.0,
-     "url": "https://www.kith.com/products/nkdm4044-100",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/DM4044-100-PHSRH000-2000_1.jpg?v=1794856272&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "PHAIDON The Game of Patterns",
-     "pct": 44,
-     "price": 5.0,
-     "compare": 9.0,
-     "url": "https://www.kith.com/products/ph9780714861876",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PH9780714861876-FRONT_ab9e63dd-7b85-47b4-92f6-b1c7307038a1.jpg?v=1747425591&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Simon & Schuster Like So",
-     "pct": 42,
-     "price": 11.0,
-     "compare": 19.0,
-     "url": "https://www.kith.com/products/ss-9781665917544",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/SS-9781665917544-FRONT.jpg?v=1716231077&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Chronicle Something Great",
-     "pct": 42,
-     "price": 11.0,
-     "compare": 19.0,
-     "url": "https://www.kith.com/products/chr-9781646141715",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/CHR-9781646141715-FRONT.jpg?v=1694024816&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Kiko + GG Kuruma Car - Green",
-     "pct": 41,
-     "price": 13.0,
-     "compare": 22.0,
-     "url": "https://www.kith.com/products/kgg-k001-gr",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KGG-K001-GR-FRONT.jpg?v=1749238850&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Kiko + GG Kuruma Car - Orange",
-     "pct": 41,
-     "price": 13.0,
-     "compare": 22.0,
-     "url": "https://www.kith.com/products/kgg-k001-or",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KGG-K001-OR-FRONT.jpg?v=1749238867&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "MACK Books Say Yes Joseph Desler Costa",
-     "pct": 41,
-     "price": 44.0,
-     "compare": 74.0,
-     "url": "https://www.kith.com/products/mack9781739606701",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/MACK9781739606701-FRONT.jpg?v=1710885436&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Simon & Schuster Octopuses Have Zero Bones",
-     "pct": 41,
-     "price": 13.0,
-     "compare": 22.0,
-     "url": "https://www.kith.com/products/ss-9781735311524",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/SS-9781735311524-FRONT.jpg?v=1700607665&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Penguin The Creative Act: A Way of Being",
-     "pct": 41,
-     "price": 19.0,
-     "compare": 32.0,
-     "url": "https://www.kith.com/products/p9780593652886",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/P9780593652886-FRONT.jpg?v=1688413045&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Kiko + GG Kuruma Car - Pink",
-     "pct": 41,
-     "price": 13.0,
-     "compare": 22.0,
-     "url": "https://www.kith.com/products/kgg-k001-pk",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/products/KGG-K001-PK_1.jpg?v=1647032595&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "New Balance Abzorb 1890 - Black / Silver Metallic / Black Cement",
-     "pct": 40,
-     "price": 108.0,
-     "compare": 180.0,
-     "url": "https://www.kith.com/products/nwbu189093h",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/u189093h_nb_02_i.jpg?v=1794501721&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Loewe Grip Aqua Shoe - Deep Saffron / Black",
-     "pct": 40,
-     "price": 660.0,
-     "compare": 1100.0,
-     "url": "https://www.kith.com/products/mgrp282x060212-0212",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/MGRP282X060212-0212LoeweGRIPAQUASHOEDEEPSAFRONBLACK.jpg?v=1794598952&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Femme LA Sicilian Slipper - Mauve",
-     "pct": 40,
-     "price": 119.0,
-     "compare": 199.0,
-     "url": "https://www.kith.com/products/fesicilian-mau",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/FESICILIAN-MAUFemmeSicilianSlipperMauve_158.jpg?v=1787763300&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Femme LA Tokyo Thong Sandal - Nude",
-     "pct": 40,
-     "price": 119.0,
-     "compare": 199.0,
-     "url": "https://www.kith.com/products/fetokyo-nude",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Previews_FETOKYO-NUDEFemmeTokyoThongSandalNude_231.jpg?v=1782488243&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Femme LA GG Sandal - Mirrored Silver",
-     "pct": 40,
-     "price": 149.0,
-     "compare": 249.0,
-     "url": "https://www.kith.com/products/feggsandal-slv",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/gg-heel-mirrored-silver-femme-la-8805101.jpg?v=1765903236&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Femme LA G63 Slingblack - Burgundy",
-     "pct": 40,
-     "price": 119.0,
-     "compare": 199.0,
-     "url": "https://www.kith.com/products/feg63sling-brg",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/G63Slingback120-Burgundy1.jpg?v=1769011735&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Nike Shox R4 - Black / Metallic Silver / Light Crimson",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://www.kith.com/products/nkar3565-011",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKAR3565-011-Front.jpg?v=1794590487&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Nike Air Force 1 '07 - Mini Jewel White / Gorge Green / Metallic Gold",
-     "pct": 40,
-     "price": 72.0,
-     "compare": 120.0,
-     "url": "https://www.kith.com/products/nkib6543-102",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKIB6543-102NikeAirForce107MiniJewelWhiteGorgeGreenMetallicGold_1165.jpg?v=1755526664&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Femme LA Sicilian Slipper - Black",
-     "pct": 40,
-     "price": 119.0,
-     "compare": 199.0,
-     "url": "https://www.kith.com/products/fesicilian-black",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/FESICILIAN-BLACKFemmeLASicilianSlipperBlack_6440.jpg?v=1794590457&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Femme LA Sicilian Slipper - Latte Lizard",
-     "pct": 40,
-     "price": 119.0,
-     "compare": 199.0,
-     "url": "https://www.kith.com/products/fesicilian-latte",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/FESICILIAN-LATTEFemmeSicilianSlipperLatteLizard_10333.jpg?v=1794590458&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Birkenstock WMNS Tokio Suede - Black",
-     "pct": 40,
-     "price": 96.0,
-     "compare": 160.0,
-     "url": "https://www.kith.com/products/br1028348",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/BR1028348-Front.jpg?v=1794590475&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Femme LA Maeve Slipper - Champagne",
-     "pct": 40,
-     "price": 119.0,
-     "compare": 199.0,
-     "url": "https://www.kith.com/products/femaeve-cha",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/FEMAEVE-CHAFemmeMaeveSlipperChampagne_8363.jpg?v=1794590628&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Jordan PS Jordan 3 Retro - Obsidian / Track Red / Chalk / Chalk",
-     "pct": 29,
-     "price": 67.0,
-     "compare": 95.0,
-     "url": "https://www.kith.com/products/jorhq0783-400",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_HQ0783-400_PHSRH001-2000.jpg?v=1795617727&width=400",
-     "g": "M",
-     "c": "Tops"
-    }
-   ]
-  },
-  {
    "brand": "LoveShackFancy",
    "domain": "www.loveshackfancy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1685,
-   "on_sale": 665,
+   "checked": 1683,
+   "on_sale": 664,
    "max_pct": 86,
    "median_pct": 30,
    "top": [
@@ -2017,16 +1325,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Mini Octavia Floral Patchwork Pouch",
-     "pct": 40,
-     "price": 57.0,
-     "compare": 95.0,
-     "url": "https://www.loveshackfancy.com/products/mini-octavia-pouch-la474-3320",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/MINIOCTAVIAPOUCH-IVORY_CHAPPARAL.jpg?v=1770656108&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
      "title": "Little Girls Courtley Eyelet Active Dress",
      "pct": 40,
      "price": 90.0,
@@ -2135,6 +1433,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/D3052-3233_TARRAGONDRESS_WHITE_013.jpg?v=1775060804&width=400",
      "g": "W",
      "c": "Dresses"
+    },
+    {
+     "title": "Hawthorn Cotton Eyelet Blouse",
+     "pct": 40,
+     "price": 255.0,
+     "compare": 425.0,
+     "url": "https://www.loveshackfancy.com/products/hawthorn-top-t1512-3233",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/PDP_2white.jpg?v=1775489885&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "MR FANCY Kai Blue Floral Swim Shorts",
@@ -3175,8 +2483,8 @@
    "domain": "www.ullajohnson.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1275,
-   "on_sale": 611,
+   "checked": 1281,
+   "on_sale": 617,
    "max_pct": 60,
    "median_pct": 50,
    "top": [
@@ -3431,6 +2739,106 @@
      "c": "Dresses"
     },
     {
+     "title": "Vidri Cami Cotton Dress - Midnight",
+     "pct": 40,
+     "price": 282.0,
+     "compare": 470.0,
+     "url": "https://www.ullajohnson.com/products/vidri-cami-cotton-dress-midnight",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA260159_MIDNIGHT_1.jpg?v=1796751266&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Edlyn Satin Pant - Noir",
+     "pct": 40,
+     "price": 390.0,
+     "compare": 650.0,
+     "url": "https://www.ullajohnson.com/products/edlyn-satin-pant-noir",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA260410_NOIR_1.jpg?v=1796750751&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Etta Silk Dress - Noir Mille Fleur",
+     "pct": 40,
+     "price": 594.0,
+     "compare": 990.0,
+     "url": "https://www.ullajohnson.com/products/etta-sl-silk-dress-noir-mille-fleur",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA260126_NOIRMILLE-FLEUR_1.jpg?v=1796750185&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Josephine Silk Top - Prussian",
+     "pct": 40,
+     "price": 234.0,
+     "compare": 390.0,
+     "url": "https://www.ullajohnson.com/products/josephine-ss-silk-top-prussian",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA260222_PRUSSIAN_1.jpg?v=1796749817&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Nadira Jacquard Top - Vesper",
+     "pct": 40,
+     "price": 270.0,
+     "compare": 450.0,
+     "url": "https://www.ullajohnson.com/products/nadira-jacquard-top-vesper",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA260764_RAVEN_1.jpg?v=1796748805&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Neri Jersey Top - Celeste Floral",
+     "pct": 40,
+     "price": 174.0,
+     "compare": 290.0,
+     "url": "https://www.ullajohnson.com/products/neri-ls-jersey-top-celeste-floral",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA260812_CELESTEFLORAL_1.jpg?v=1796748679&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Sylvie Silk Dress - Eclipse",
+     "pct": 40,
+     "price": 510.0,
+     "compare": 850.0,
+     "url": "https://www.ullajohnson.com/products/sylvie-sl-silk-dress-eclipse",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA260158_ECLIPSE_1.jpg?v=1796748451&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Elia Midi Skirt - Pearled Ivory",
+     "pct": 40,
+     "price": 294.0,
+     "compare": 490.0,
+     "url": "https://www.ullajohnson.com/products/elia-midi-skirt-pearled-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA260310_PEARLEDIVORY_1.jpg?v=1796748057&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Elise Silk Blouse - Forsythia",
+     "pct": 40,
+     "price": 294.0,
+     "compare": 490.0,
+     "url": "https://www.ullajohnson.com/products/elise-ss-silk-blouse-forsythia",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/EliseSilkBlouseForsythiaFA260218.jpg?v=1796747726&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Asha Jersey Top - Claret Floral",
+     "pct": 40,
+     "price": 234.0,
+     "compare": 390.0,
+     "url": "https://www.ullajohnson.com/products/asha-ls-jersey-top-claret-floral",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA260819_CLARETFLORAL_1.jpg?v=1796746342&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
      "title": "Marlie Knit Pullover with Embellishment - Militaire",
      "pct": 40,
      "price": 534.0,
@@ -3577,106 +2985,6 @@
      "compare": 450.0,
      "url": "https://www.ullajohnson.com/products/effie-sl-silk-top-blush-mille-fleur",
      "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_EffieSLSilkTop_FA260237_BLUSHMILLE-FLEUR_new_01_main.jpg?v=1784907428&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Dorothea Sleeveless Silk Gown - Cerise",
-     "pct": 40,
-     "price": 960.0,
-     "compare": 1600.0,
-     "url": "https://www.ullajohnson.com/products/dorothea-sl-silk-gown-cerise",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_DorotheaSLSilkGown_FA260125_CERISE_01_MAIN.jpg?v=1783522755&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Clarisse Trumpet Midi Skirt - Midnight",
-     "pct": 40,
-     "price": 234.0,
-     "compare": 390.0,
-     "url": "https://www.ullajohnson.com/products/clarisse-trumpet-midi-skirt-midnight",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_ClarisseTrumpetMidiSkirt_FA260321_MIDNIGHT_01_MAIN.jpg?v=1782996133&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Brielle Cashmere Tank - Driftwood",
-     "pct": 40,
-     "price": 210.0,
-     "compare": 350.0,
-     "url": "https://www.ullajohnson.com/products/brielle-cashmere-tank-driftwood",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_BrielleCashmereTank_FA260714_DRIFTWOOD_01_MAIN.jpg?v=1788187480&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Brielle Cashmere Tank - Cerulean",
-     "pct": 40,
-     "price": 210.0,
-     "compare": 350.0,
-     "url": "https://www.ullajohnson.com/products/brielle-cashmere-tank-cerulean",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_BrielleCashmereTank_FA260714_CERULEAN_01_MAIN.jpg?v=1788187443&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Ardis Long Sleeve Silk Dress - Noir",
-     "pct": 40,
-     "price": 720.0,
-     "compare": 1200.0,
-     "url": "https://www.ullajohnson.com/products/ardis-ls-silk-dress-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_ArdisLSSilkDress_FA260123_NOIR_01_MAIN.jpg?v=1784898666&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Anastasia Silk Gown - Noir",
-     "pct": 40,
-     "price": 840.0,
-     "compare": 1400.0,
-     "url": "https://www.ullajohnson.com/products/anastasia-silk-gown-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_AnastasiaSilkGown_FA260129_NOIR_01_MAIN.jpg?v=1784898757&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Anastasia Silk Gown - Beryl",
-     "pct": 40,
-     "price": 840.0,
-     "compare": 1400.0,
-     "url": "https://www.ullajohnson.com/products/anastasia-silk-gown-beryl",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_AnastasiaSilkGown_FA260129_BERYL_01_Main_1.jpg?v=1786061115&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Briar Glasses - Sand Tortoise",
-     "pct": 40,
-     "price": 192.0,
-     "compare": 320.0,
-     "url": "https://www.ullajohnson.com/products/briar-glasses-sand-tortoise",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA261308UNRETOUCHED_web.jpg?v=1784060486&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Lark Silk Fringe Skirt - Malachite",
-     "pct": 40,
-     "price": 900.0,
-     "compare": 1500.0,
-     "url": "https://www.ullajohnson.com/products/lark-silk-fringe-skirt-malachite",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLA-JOHNSON_Lark-Silk-Fringe-Skirt_FA260300_MALACHITE_01_Main.jpg?v=1787689908&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Willa Silk Fringe Top - Creme",
-     "pct": 40,
-     "price": 660.0,
-     "compare": 1100.0,
-     "url": "https://www.ullajohnson.com/products/willa-silk-fringe-top-creme",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_WillaSilkFringeTop_FA260200_CREME_01_Main_33dcec92-fcee-4132-aadd-881b24bbdb5f.jpg?v=1786710943&width=400",
      "g": "W",
      "c": "Tops"
     }
@@ -5813,11 +5121,21 @@
    "domain": "www.khaite.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1240,
-   "on_sale": 361,
+   "checked": 1242,
+   "on_sale": 363,
    "max_pct": 50,
    "median_pct": 40,
    "top": [
+    {
+     "title": "Danielle Stretch Jean in Warwick",
+     "pct": 50,
+     "price": 310.0,
+     "compare": 620.0,
+     "url": "https://www.khaite.com/products/danielle-jean-in-warwick",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/DANIELLE-JEAN_WARWICK_1032925031-031_GHOST_jpg.jpg?v=1758831895&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
     {
      "title": "Sigi Jacket in Black Leather",
      "pct": 50,
@@ -6059,16 +5377,6 @@
      "c": "Shoes"
     },
     {
-     "title": "Lorelai Sweater in Black",
-     "pct": 50,
-     "price": 495.0,
-     "compare": 990.0,
-     "url": "https://www.khaite.com/products/lorelai-top-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/LORELAI-SWEATER_BLACK_18161534-200_GHOST.jpg?v=1768487675&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
      "title": "Shellar Jacket in Classic Brown Leather",
      "pct": 47,
      "price": 2375.0,
@@ -6119,6 +5427,56 @@
      "c": "Outerwear"
     },
     {
+     "title": "Liria Kitten Heel Sandal in Dattero Suede",
+     "pct": 40,
+     "price": 648.0,
+     "compare": 1080.0,
+     "url": "https://www.khaite.com/products/liria-kitten-heel-sandal-35-in-dattero",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/LIRIA-ANKLE-STRAP-SANDAL-35_DATTERO_F3124-1046-775_A.jpg?v=1777501420&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Wyatt Jacket in White",
+     "pct": 40,
+     "price": 708.0,
+     "compare": 1180.0,
+     "url": "https://www.khaite.com/products/wyatt-jacket-with-corduroy-collar-in-white",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/WYATT-JACKET_WHITE_1192913100-100_GHOST.jpg?v=1768485678&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Daria Jean in Carlyle",
+     "pct": 40,
+     "price": 372.0,
+     "compare": 620.0,
+     "url": "https://www.khaite.com/products/daria-jean-in-carlyle",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/DARIA-JEAN_CARLYLE_1048902078-078_GHOST.jpg?v=1768486552&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Marlow Mule in Black Glazed Leather",
+     "pct": 40,
+     "price": 708.0,
+     "compare": 1180.0,
+     "url": "https://www.khaite.com/products/marlow-mule-55-in-black-leather",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/MARLOW-MULE-55_BLACK_F3108-1027-200_A.jpg?v=1768488198&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Daria Jean in Boone",
+     "pct": 40,
+     "price": 372.0,
+     "compare": 620.0,
+     "url": "https://www.khaite.com/products/daria-jean-in-boone",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/DARIA-JEAN_BOONE_1048916009-009_GHOST.jpg?v=1768486541&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
      "title": "Zelda Top in Black",
      "pct": 40,
      "price": 888.0,
@@ -6127,16 +5485,6 @@
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/ZELDA-TOP_BLACK-CLOUD-SILK_24923031-200_GHOST.jpg?v=1777560109&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "Leta Sweater in Biscotti",
-     "pct": 40,
-     "price": 708.0,
-     "compare": 1180.0,
-     "url": "https://www.khaite.com/products/leta-sweater-in-biscotti",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/LETA_BISCOTTI_CASHMERE_GHOST.jpg?v=1746663008&width=400",
-     "g": "W",
-     "c": "Knitwear"
     },
     {
      "title": "Wyatt Jacket in Dumas",
@@ -6149,16 +5497,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Finley Jean in Dumas",
-     "pct": 40,
-     "price": 408.0,
-     "compare": 680.0,
-     "url": "https://www.khaite.com/products/finley-jean-in-dumas",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/FINLEY-JEAN_DUMAS_1186926068-068_GHOST.jpg?v=1777558723&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "Harmon Coat in Black Washed Leather",
      "pct": 40,
      "price": 4140.0,
@@ -6167,16 +5505,6 @@
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/HARMON-JACKET_BLACK-LEATHER_62281007-200_GHOST_75ab0286-5433-4000-8a86-8564e708bf9e.jpg?v=1769104245&width=400",
      "g": "W",
      "c": "Outerwear"
-    },
-    {
-     "title": "Lotta Cardigan in Parchment",
-     "pct": 40,
-     "price": 1680.0,
-     "compare": 2800.0,
-     "url": "https://www.khaite.com/products/lotta-cardigan-in-parchment",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/LOTTA-CARDIGAN_PARCHMENT_18274137-684_GHOST_copy.jpg?v=1777559182&width=400",
-     "g": "W",
-     "c": "Knitwear"
     },
     {
      "title": "Raelle Short in Black",
@@ -6297,26 +5625,6 @@
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/JODIE-JACKET_BLACK_6197729-200_GHOST_jpg.jpg?v=1752850616&width=400",
      "g": "W",
      "c": "Outerwear"
-    },
-    {
-     "title": "Callum Pant in Black Textured Lamb",
-     "pct": 40,
-     "price": 1920.0,
-     "compare": 3200.0,
-     "url": "https://www.khaite.com/products/callum-pant-in-black-textured-lamb",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/CALLUM-PANT_BLACK_3171729-200_GHOST_35b66c23-a4e3-49dc-b163-61db1869d6e8.jpg?v=1771612294&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Riley Skirt in Tea Stain with White Dots",
-     "pct": 40,
-     "price": 1560.0,
-     "compare": 2600.0,
-     "url": "https://www.khaite.com/products/riley-skirt-in-large-dot-tea-stain",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/RILEY-SKIRT_LARGE-DOT-TEA-STAIN_41823020-660_GHOST.jpg?v=1768488596&width=400",
-     "g": "W",
-     "c": "Bottoms"
     }
    ]
   },
@@ -7219,19 +6527,9 @@
    "currency": "USD",
    "checked": 966,
    "on_sale": 300,
-   "max_pct": 52,
-   "median_pct": 22,
+   "max_pct": 42,
+   "median_pct": 21,
    "top": [
-    {
-     "title": "High-Waist Slice Capri - Black",
-     "pct": 52,
-     "price": 62.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/w5769r-high-waist-slice-capri-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W5769R_01_2_340bb358-3083-48a8-9b98-2d5a593d9068.jpg?v=1593473033&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
     {
      "title": "Women's Strappy Siren Grip Sock - Soft Mulberry",
      "pct": 42,
@@ -7241,26 +6539,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0411W_05276_b1_s1_a1.jpg?v=1705688067&width=400",
      "g": "W",
      "c": "Accessories"
-    },
-    {
-     "title": "Airlift Line Up Bra - Chestnut",
-     "pct": 41,
-     "price": 58.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/w9533r-airlift-line-up-bra-chestnut",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9681R_03500_b1_s1_a1_1_m191.jpg?v=1724276187&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "5\" Airbrush High-Waist Biker Short - Pink Summer Crush",
-     "pct": 41,
-     "price": 46.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6311r-airbrush-high-waist-5-biker-short-pink-summer-crush",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6311R_05443_b1_s1_a4_1_m18_b07615fe-fc58-46ba-87b4-c9cc548ac2b1.jpg?v=1722967862&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "Airlift High-Waist Game Changer Legging - Black",
@@ -7273,14 +6551,14 @@
      "c": "Bottoms"
     },
     {
-     "title": "Idol Performance Tee - ALO Blue",
+     "title": "Good Shade Puffer Bucket Hat - Burgundy Truffle",
      "pct": 41,
-     "price": 52.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/m1179r-idol-performance-tee-alo-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/M1179R_03848_b1_s3_a1_m28.jpg?v=1622754644&width=400",
-     "g": "M",
-     "c": "Bottoms"
+     "price": 46.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/a0656u-good-shade-puffer-bucket-hat-burgundy-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0656U_05815_b1_s1_a1.jpg?v=1731556764&width=400",
+     "g": "W",
+     "c": "Accessories"
     },
     {
      "title": "Satin Off-Duty Cap - Winter Ivy",
@@ -7323,24 +6601,14 @@
      "c": "Bottoms"
     },
     {
-     "title": "7/8 High-Waist Airlift Legging - Pink Summer Crush",
-     "pct": 40,
-     "price": 80.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-pink-summer-crush",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5766R_05443_b1_s1_a1_1_m54_53581d6b-bf03-4cf0-916b-994602d3d62d.jpg?v=1723765106&width=400",
+     "title": "Alosoft Ribbed Revelation Tank - Botanical Green",
+     "pct": 41,
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-botanical-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05444_b1_s1_a4_1_m54.jpg?v=1724278313&width=400",
      "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "MVP Jacket - Black",
-     "pct": 40,
-     "price": 106.0,
-     "compare": 178.0,
-     "url": "https://www.aloyoga.com/products/w4507r-mvp-jacket-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4507R_01_b1_s1_a1_1_m89.jpg?v=1701287295&width=400",
-     "g": "W",
-     "c": "Outerwear"
+     "c": "Tops"
     },
     {
      "title": "Prime Trench - Toasted Almond",
@@ -7351,6 +6619,46 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4620R_05131_b1_s1_a1_1_m91_15ecb56b-34c5-437c-9f58-34b962c082eb.jpg?v=1742961403&width=400",
      "g": "W",
      "c": "Outerwear"
+    },
+    {
+     "title": "Unisex Throwback Sock - Limestone/White",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0357u-unisex-throwback-sock-limestone-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0043U_04466_b1_s1_a2.jpg?v=1746651031&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Unisex Throwback Sock - Charcoal Green/Ivory",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0357u-unisex-throwback-sock-charcoal-green-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0357U_06469_b1_s1_a1_8f1222e9-f25f-4fb0-ab1e-2366f810ce1c.jpg?v=1738610675&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Unisex Throwback Sock - Marathon Blue/White",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0357u-unisex-throwback-sock-marathon-blue-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0357U_06140_b1_s1_a1.jpg?v=1742097839&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Alosoft Headband - Mushroom",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0370u-alosoft-headband-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0370U_06149_b1_s1_a1_1.jpg?v=1739220349&width=400",
+     "g": "W",
+     "c": "Accessories"
     },
     {
      "title": "Performance Conquer Headband - Steel Grey",
@@ -7413,82 +6721,62 @@
      "c": "Accessories"
     },
     {
-     "title": "Match Point Short - Macadamia",
+     "title": "Airlift Solar Visor - Spearmint",
      "pct": 31,
      "price": 54.0,
      "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6334r-match-point-short-macadamia",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_04831_b2_s1_a1_m239_8c976eee-4fb3-4621-80c0-d97f1538cb6b.jpg?v=1747074876&width=400",
-     "g": "W",
-     "c": "Bottoms"
+     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-spearmint",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0648U_06326_b1_s1_a1.jpg?v=1747805622&width=400",
+     "g": "U",
+     "c": "Accessories"
     },
     {
-     "title": "Airlift Mesh Divine Long Sleeve Bra - Black",
+     "title": "Airlift Suit Up Bra - Spruce Green/White",
      "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/w9830r-airlift-mesh-divine-long-sleeve-bra-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9830R_01_b1_s1_a1_1_m207.jpg?v=1743436932&width=400",
+     "price": 61.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/w9780r-airlift-suit-up-bra-spruce-green-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9780R_06045_b1_s1_a1_1_m54.jpg?v=1739815731&width=400",
      "g": "W",
      "c": "Tops"
     },
     {
-     "title": "Ribbed Sea Coast Cropped Short Sleeve Tee - Ivory",
-     "pct": 31,
-     "price": 40.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/w1445r-ribbed-sea-coast-cropped-short-sleeve-tee-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1445R_03299_b1_s1_a1_1_m76.jpg?v=1698276797&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "5\" Airbrush High-Waist Biker Short - Pink Quartz",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6311r-airbrush-high-waist-5-biker-short-pink-quartz",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6311R_06027_b1_s1_a1_m207.jpg?v=1747165474&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Women's Strappy Siren Grip Sock - Smoky Quartz",
-     "pct": 31,
-     "price": 33.0,
-     "compare": 48.0,
-     "url": "https://www.aloyoga.com/products/a0411w-womens-strappy-siren-grip-sock-smoky-quartz",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0411W_02512_b1_s1_a1.jpg?v=1741697058&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Ribbed Sea Coast Long Sleeve Dress - Black",
-     "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/w8287r-ribbed-sea-coast-long-sleeve-dress-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8287R_01_b1_s1_a1_m18.jpg?v=1731040358&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Airlift High-Waist Suit Up Legging - Burgundy Truffle/Black",
-     "pct": 31,
-     "price": 100.0,
-     "compare": 144.0,
-     "url": "https://www.aloyoga.com/products/w51428r-airlift-high-waist-suit-up-legging-burgundy-truffle-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51428R_05838_b1_s1_a1_m191.jpg?v=1730950647&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "7\" Conquer React Performance Short - Mushroom",
+     "title": "Aspire Tank - Taupe/White",
      "pct": 31,
      "price": 47.0,
      "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_05498_b1_s1_a1_1_m221.jpg?v=1739238540&width=400",
+     "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-taupe-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_06356_b2_s1_a2_m207.jpg?v=1750703403&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "5\" Revival 2-in-1 Short - Espresso/Black",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/m6114r-5-revival-2-in-1-short-espresso-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6114R_04101_b1_s3_a1_m180.jpg?v=1732040629&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7/8 High-Waist Airbrush Legging - Pink Quartz",
+     "pct": 31,
+     "price": 82.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/w5604r-7-8-high-waist-airbrush-legging-pink-quartz",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5604R_06027_b1_s1_a1_m189.jpg?v=1744020760&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Triumph Tee - Stealth Green",
+     "pct": 31,
+     "price": 40.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/m1257r-triumph-tee-stealth-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1257R_04672_b1_s3_a1_m225.jpg?v=1734050063&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -7563,12 +6851,12 @@
      "c": "Bottoms"
     },
     {
-     "title": "5\" Revival 2-in-1 Short - Espresso/Black",
+     "title": "Cargo Ripstop Trouser - Black",
      "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/m6114r-5-revival-2-in-1-short-espresso-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6114R_04101_b1_s3_a1_m180.jpg?v=1732040629&width=400",
+     "price": 82.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_01_b1_s1_a1_1_m214.jpg?v=1747865224&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -7893,6 +7181,16 @@
      "c": "Bottoms"
     },
     {
+     "title": "7\" Repetition Short - Bluestone",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-bluestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6154R_04352_b1_s1_a2_m243.jpg?v=1760083926&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
      "title": "Double Take Short Sleeve - Bluestone",
      "pct": 20,
      "price": 70.0,
@@ -7911,16 +7209,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5151R_04352_b1_s3_a1_1_m93.jpg?v=1705599869&width=400",
      "g": "M",
      "c": "Bottoms"
-    },
-    {
-     "title": "Chill Crew Neck Pullover - Clover Green",
-     "pct": 20,
-     "price": 86.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/m3207r-chill-crew-pullover-clover-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3207R_06663_b2_s1_a1_m214.jpg?v=1763968489&width=400",
-     "g": "M",
-     "c": "Outerwear"
     }
    ]
   },
@@ -7929,7 +7217,7 @@
    "domain": "www.loefflerrandall.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1075,
+   "checked": 1076,
    "on_sale": 282,
    "max_pct": 60,
    "median_pct": 40,
@@ -9575,8 +8863,8 @@
    "domain": "www.allbirds.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 320,
-   "on_sale": 153,
+   "checked": 315,
+   "on_sale": 152,
    "max_pct": 60,
    "median_pct": 30,
    "top": [
@@ -10217,7 +9505,7 @@
    "domain": "fearofgod.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 1054,
+   "checked": 1107,
    "on_sale": 152,
    "max_pct": 50,
    "median_pct": 50,
@@ -11364,7 +10652,7 @@
    "cat": "street",
    "currency": "USD",
    "checked": 428,
-   "on_sale": 67,
+   "on_sale": 71,
    "max_pct": 63,
    "median_pct": 34,
    "top": [
@@ -11709,6 +10997,16 @@
      "c": "Accessories"
     },
     {
+     "title": "Long Sleeve Pique Top",
+     "pct": 27,
+     "price": 108.0,
+     "compare": 148.0,
+     "url": "https://noahny.com/products/long-sleeve-pique-top",
+     "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/NOAH_KN238SS26_LS_PIQUE_TOP-458.jpg?v=1770411917&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
      "title": "Floral Hoodie",
      "pct": 27,
      "price": 108.0,
@@ -11747,16 +11045,6 @@
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/A249SS24_TASSEL_BELT_0791.jpg?v=1705881484&width=400",
      "g": "M",
      "c": "Accessories"
-    },
-    {
-     "title": "Oversized Cargo Shirt",
-     "pct": 25,
-     "price": 148.0,
-     "compare": 198.0,
-     "url": "https://noahny.com/products/oversized-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/S162SS26_Oversized-Shirt-1707.jpg?v=1772731063&width=400",
-     "g": "M",
-     "c": "Tops"
     },
     {
      "title": "Classic Rugby",
@@ -11799,14 +11087,24 @@
      "c": "Knitwear"
     },
     {
-     "title": "Moc Boot",
-     "pct": 24,
-     "price": 248.0,
-     "compare": 328.0,
-     "url": "https://noahny.com/products/moc-boot",
-     "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/FW046FW24_MOC_BOOT_0271.jpg?v=1761228489&width=400",
+     "title": "Striped Pointelle Tee",
+     "pct": 23,
+     "price": 98.0,
+     "compare": 128.0,
+     "url": "https://noahny.com/products/striped-pointelle-tee",
+     "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/NOAHNY_FW26_FLATLAY13458.jpg?v=1786368672&width=400",
      "g": "M",
-     "c": "Shoes"
+     "c": "Knitwear"
+    },
+    {
+     "title": "Pitch Top",
+     "pct": 23,
+     "price": 98.0,
+     "compare": 128.0,
+     "url": "https://noahny.com/products/v-neck-top",
+     "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/NOAHNY_FW26_FLATLAY13434.jpg?v=1786368384&width=400",
+     "g": "M",
+     "c": "Knitwear"
     },
     {
      "title": "Argyle Shetland Cardigan",
@@ -11909,6 +11207,16 @@
      "c": "Bottoms"
     },
     {
+     "title": "Striped Mariner Top",
+     "pct": 20,
+     "price": 158.0,
+     "compare": 198.0,
+     "url": "https://noahny.com/products/oversized-striped-rugby-top-1",
+     "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/NOAH_KN240SS26_OVERSIZED_STRIPED_RUGBY-319.jpg?v=1770411493&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
      "title": "Rugby Football Jersey",
      "pct": 20,
      "price": 198.0,
@@ -11927,26 +11235,6 @@
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/J096FW25_DOUBLE_BRESTED_BLAZER_BROWN_PLAID_0810.jpg?v=1756414767&width=400",
      "g": "M",
      "c": "Outerwear"
-    },
-    {
-     "title": "Ripstop Cargo Short",
-     "pct": 20,
-     "price": 158.0,
-     "compare": 198.0,
-     "url": "https://noahny.com/products/ripstop-cargo-short-1",
-     "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SH071SS25_RIP_STOP_CARGO_SHORT_0170.jpg?v=1744901046&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Seersucker Belted Single-Pleat Trousers",
-     "pct": 20,
-     "price": 398.0,
-     "compare": 498.0,
-     "url": "https://noahny.com/products/seersucker-belted-double-pleat-trousers",
-     "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/P124SS25_SEERSUCKER_BELTED_SINGLE_PLEAT_TROUSER_0634.jpg?v=1741196445&width=400",
-     "g": "M",
-     "c": "Bottoms"
     }
    ]
   },
@@ -13549,11 +12837,63 @@
    ]
   },
   {
+   "brand": "Kith",
+   "domain": "www.kith.com",
+   "cat": "multi",
+   "currency": "USD",
+   "checked": 5000,
+   "on_sale": 4,
+   "max_pct": 70,
+   "median_pct": 50,
+   "top": [
+    {
+     "title": "GUIZIO Low Rise Paillette Skirt - Chocolate",
+     "pct": 70,
+     "price": 89.4,
+     "compare": 298.0,
+     "url": "https://www.kith.com/products/dgf23313w020-choco",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/DGF23313W020-CHOCO-Detail.jpg?v=1793213943&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Chamula Cancun Loafer - Black",
+     "pct": 50,
+     "price": 99.0,
+     "compare": 198.0,
+     "url": "https://www.kith.com/products/ch6101-597-ss26",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/CH6101-597-SS26ChamulaCancunBlack_11.jpg?v=1786043014&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Chamula Cancun Loafer - Brown",
+     "pct": 50,
+     "price": 99.0,
+     "compare": 198.0,
+     "url": "https://www.kith.com/products/ch6101-593-ss26",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/CH6101-593-SS26ChamulaCancunBrown2_33.jpg?v=1786043018&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Jordan PS Jordan 3 Retro - Obsidian / Track Red / Chalk / Chalk",
+     "pct": 29,
+     "price": 67.0,
+     "compare": 95.0,
+     "url": "https://www.kith.com/products/jorhq0783-400",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_HQ0783-400_PHSRH001-2000.jpg?v=1795617727&width=400",
+     "g": "M",
+     "c": "Tops"
+    }
+   ]
+  },
+  {
    "brand": "Madhappy",
    "domain": "madhappy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 878,
+   "checked": 879,
    "on_sale": 1,
    "max_pct": 75,
    "median_pct": 75,
@@ -13619,7 +12959,7 @@
    "domain": "www.citizensofhumanity.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 937,
+   "checked": 912,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -13641,7 +12981,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1006,
+   "checked": 1044,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -13674,7 +13014,7 @@
    "domain": "www.stussy.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 971,
+   "checked": 972,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -13707,7 +13047,7 @@
    "domain": "gallerydept.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 283,
+   "checked": 280,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -13718,23 +13058,14 @@
    "domain": "ericemanuel.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 844,
-   "on_sale": 0,
-   "max_pct": 0,
-   "median_pct": 0,
-   "top": []
-  },
-  {
-   "brand": "Awake NY",
-   "domain": "awakenyclothing.com",
-   "cat": "street",
-   "currency": "USD",
-   "checked": 244,
+   "checked": 841,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
    "top": []
   }
  ],
- "failed": []
+ "failed": [
+  "awakenyclothing.com"
+ ]
 }
