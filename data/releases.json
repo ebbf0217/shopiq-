@@ -1,13 +1,189 @@
 {
- "fetched_at": "2026-12-07T00:23:33+00:00",
+ "fetched_at": "2026-12-08T04:31:05+00:00",
  "brands": [
   {
    "brand": "Supreme",
    "source": "SupremeCommunity",
    "source_url": "https://www.supremecommunity.com/droplists/",
    "shop": "https://shop.supreme.com",
-   "checked": "2026-12-07T00:23:33+00:00",
+   "checked": "2026-12-08T04:31:05+00:00",
    "weeks": [
+    {
+     "date": "2026-12-10",
+     "week": 17,
+     "season": "Fall Winter 2026",
+     "url": "https://www.supremecommunity.com/season/fall-winter2026/droplist/2026-12-10/",
+     "items": [
+      {
+       "title": "Supreme®/Gremlins Santa Stripe + Gizmo Figures",
+       "category": "accessories",
+       "price": null,
+       "votes": 585,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-neca-gremlins-7-santa-stripe-gizmo-figures_group-shots_1_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-neca-gremlins-7-santa-stripe-gizmo-figures/"
+      },
+      {
+       "title": "WINDSTOPPER® Zip Gloves",
+       "category": "accessories",
+       "price": null,
+       "votes": 189,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-windstopper-zip-gloves_group-shots_1_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-windstopper-zip-gloves/"
+      },
+      {
+       "title": "Holy Night Tee",
+       "category": "t-shirts",
+       "price": null,
+       "votes": 166,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-holy-night-tee-dfbace0c_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/holy-night-tee/"
+      },
+      {
+       "title": "Supreme®/Lady Death® Sweater",
+       "category": "tops-sweaters",
+       "price": null,
+       "votes": 157,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-supreme-lady-death-sweater_group-shots_3_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-lady-death-sweater/"
+      },
+      {
+       "title": "2-in-1 Meissen® GORE-TEX Shell + Reversible 700-Fill Down Jacket",
+       "category": "jackets",
+       "price": null,
+       "votes": 89,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/jackets/supreme-2-in-1-meissen-gore-tex-shell-reversible-700-fill-down-jacket_group-shots_19_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-2-in-1-meissen-gore-tex-shell-reversible-700-fill-down-jacket/"
+      },
+      {
+       "title": "Supreme®/Lady Death® Shirt",
+       "category": "shirts",
+       "price": null,
+       "votes": 77,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/shirts/supreme-supreme-lady-death-shirt_multicolor_1_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-lady-death-shirt/"
+      },
+      {
+       "title": "WINDSTOPPER® Balaclava",
+       "category": "hats",
+       "price": null,
+       "votes": 69,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-windstopper-balaclava_group-shots_1_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-windstopper-balaclava/"
+      },
+      {
+       "title": "Supreme®/Lady Death® Tray",
+       "category": "accessories",
+       "price": null,
+       "votes": 59,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-lady-death-tray_multicolor_1_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-lady-death-tray/"
+      },
+      {
+       "title": "WINDSTOPPER® Beanie",
+       "category": "hats",
+       "price": null,
+       "votes": 39,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-windstopper-beanie_group-shots_1_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-windstopper-beanie/"
+      },
+      {
+       "title": "Horus Tee",
+       "category": "t-shirts",
+       "price": null,
+       "votes": 37,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-horus-tee-6d539519_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/horus-tee/"
+      },
+      {
+       "title": "Love Hooded Sweatshirt",
+       "category": "sweatshirts",
+       "price": null,
+       "votes": 23,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/sweatshirts/supreme-love-hooded-sweatshirt_group-shots_4_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-love-hooded-sweatshirt/"
+      },
+      {
+       "title": "Faux Fur Collar Car Coat",
+       "category": "jackets",
+       "price": null,
+       "votes": 12,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/jackets/supreme-faux-fur-collar-car-coat_group-shots_5_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-faux-fur-collar-car-coat/"
+      },
+      {
+       "title": "Fair Isle Football Top",
+       "category": "tops-sweaters",
+       "price": null,
+       "votes": 6,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-fair-isle-football-top_group-shots_3_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-fair-isle-football-top/"
+      },
+      {
+       "title": "Irises Tee",
+       "category": "t-shirts",
+       "price": null,
+       "votes": -5,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-irises-tee-14b4349b_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/irises-tee/"
+      },
+      {
+       "title": "WINDSTOPPER® Facemask",
+       "category": "accessories",
+       "price": null,
+       "votes": -6,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-windstopper-facemask_group-shots_2_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-windstopper-facemask/"
+      },
+      {
+       "title": "Supreme®/Meissen® Jacquard Baggy Jean",
+       "category": "pants",
+       "price": null,
+       "votes": -11,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/pants/supreme-baroque-jacquard-baggy-jean_group-shots_2_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-baroque-jacquard-baggy-jean/"
+      },
+      {
+       "title": "Leather Cargo Pant",
+       "category": "pants",
+       "price": null,
+       "votes": -13,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/pants/supreme-leather-cargo-pant_group-shots_2_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-leather-cargo-pant/"
+      },
+      {
+       "title": "Drugs L/S Tee",
+       "category": "t-shirts",
+       "price": null,
+       "votes": -15,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-drugs-l-s-tee-0714afa8_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/drugs-l-s-tee/"
+      },
+      {
+       "title": "Sequin Adjustable New Era®",
+       "category": "hats",
+       "price": null,
+       "votes": -18,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-sequin-adjustable-new-era_group-shots_1_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-sequin-adjustable-new-era/"
+      },
+      {
+       "title": "Crypt Tee",
+       "category": "t-shirts",
+       "price": null,
+       "votes": -55,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-mummies-tee-c99ac5d2_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/crypt-tee/"
+      },
+      {
+       "title": "Curve 6-Panel",
+       "category": "hats",
+       "price": null,
+       "votes": -67,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-running-6-panel_group-shots_1_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-running-6-panel/"
+      }
+     ]
+    },
     {
      "date": "2026-12-03",
      "week": 16,
@@ -18,7 +194,7 @@
        "title": "Box Logo Hooded Sweatshirt",
        "category": "sweatshirts",
        "price": 168.0,
-       "votes": 967,
+       "votes": 970,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/sweatshirts/supreme-washed-box-logo-hooded-sweatshirt_group-shots_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-washed-box-logo-hooded-sweatshirt/"
       },
@@ -34,7 +210,7 @@
        "title": "Leather Card Holder",
        "category": "accessories",
        "price": 158.0,
-       "votes": 295,
+       "votes": 297,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-leather-bifold-card-holder_group-shots_6_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-leather-bifold-card-holder/"
       },
@@ -50,7 +226,7 @@
        "title": "Supreme®/Lambretta X300",
        "category": "accessories",
        "price": 9998.0,
-       "votes": 193,
+       "votes": 194,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-lambretta-x300_silver_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-lambretta-x300/"
       },
@@ -98,7 +274,7 @@
        "title": "Overprint Jacquard Denim Camp Cap",
        "category": "hats",
        "price": 58.0,
-       "votes": 77,
+       "votes": 78,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-overprint-jacquard-denim-camp-cap_groupshots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-overprint-jacquard-denim-camp-cap/"
       },
@@ -106,7 +282,7 @@
        "title": "Overprint Jacquard Denim Trucker Jacket",
        "category": "jackets",
        "price": 368.0,
-       "votes": 72,
+       "votes": 73,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/jackets/supreme-overprint-jacquard-denim-trucker-jacket_group-shots_5_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-overprint-jacquard-denim-trucker-jacket/"
       },
@@ -114,7 +290,7 @@
        "title": "Spartan Mesh Back 6-Panel",
        "category": "hats",
        "price": 48.0,
-       "votes": 61,
+       "votes": 62,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-spartan-mesh-back-6-panel_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-spartan-mesh-back-6-panel/"
       },
@@ -130,7 +306,7 @@
        "title": "Multi Crochet Beanie",
        "category": "hats",
        "price": 98.0,
-       "votes": 53,
+       "votes": 52,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-multi-crochet-beanie_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-multi-crochet-beanie/"
       },
@@ -154,7 +330,7 @@
        "title": "Studded Leather Belt",
        "category": "accessories",
        "price": 298.0,
-       "votes": 29,
+       "votes": 28,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-studded-leather-belt_group-shots_4_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-studded-leather-belt/"
       },
@@ -162,7 +338,7 @@
        "title": "Studded Leather Key Loop",
        "category": "accessories",
        "price": 30.0,
-       "votes": 26,
+       "votes": 27,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-studded-leather-key-loop_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-studded-leather-key-loop/"
       },
@@ -199,214 +375,6 @@
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-studded-leather-lighter-holder/"
       }
      ]
-    },
-    {
-     "date": "2026-11-27",
-     "week": 15,
-     "season": "Fall Winter 2026",
-     "url": "https://www.supremecommunity.com/season/fall-winter2026/droplist/2026-11-27/",
-     "items": [
-      {
-       "title": "Supreme®/The North Face® Bones Hooded Fleece Jacket",
-       "category": "jackets",
-       "price": 268.0,
-       "votes": 763,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/supreme-the-north-face-bones-hooded-fleece-jacket_composite-1795431806_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-hooded-fleece-jacket/"
-      },
-      {
-       "title": "Supreme®/The North Face® Bones Mountain Jacket",
-       "category": "jackets",
-       "price": 498.0,
-       "votes": 420,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/supreme-the-north-face-bones-mountain-jacket_composite-1795431835_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-mountain-jacket/"
-      },
-      {
-       "title": "Christmas L/S Top",
-       "category": "tops-sweaters",
-       "price": 118.0,
-       "votes": 398,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-christmas-l-s-top_group-shots_3_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-christmas-l-s-top/"
-      },
-      {
-       "title": "Supreme®/The North Face® Bones Etip™ Gloves",
-       "category": "accessories",
-       "price": 78.0,
-       "votes": 282,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-supreme-the-north-face-bones-gloves-e00878a3_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-gloves/"
-      },
-      {
-       "title": "Supreme®/The North Face® Bones Nuptse Jacket",
-       "category": "jackets",
-       "price": 498.0,
-       "votes": 220,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/supreme-the-north-face-bones-nuptse-jacket_composite-1795431881_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-nuptse-jacket/"
-      },
-      {
-       "title": "Supreme®/The North Face® Bones S/S Top",
-       "category": "tops-sweaters",
-       "price": 60.0,
-       "votes": 184,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/supreme-the-north-face-bones-s-s-top_composite-1795431913_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-s-s-top/"
-      },
-      {
-       "title": "Supreme®/Spalding® 18-Ball Cart",
-       "category": "accessories",
-       "price": 1598.0,
-       "votes": 172,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-spalding-18-ball-cart_red_1_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-spalding-18-ball-cart/"
-      },
-      {
-       "title": "Supreme®/The North Face® Bones Lightweight Balaclava",
-       "category": "hats",
-       "price": 68.0,
-       "votes": 137,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/supreme-the-north-face-bones-balaclava_composite-1795431791_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-balaclava/"
-      },
-      {
-       "title": "Spellout Appliqué Zip Up Hooded Sweatshirt",
-       "category": "sweatshirts",
-       "price": 188.0,
-       "votes": 134,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/sweatshirts/supreme-cut-out-zip-up-hooded-sweatshirt_group-shots_3_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-cut-out-zip-up-hooded-sweatshirt/"
-      },
-      {
-       "title": "Supreme®/Billet BMX® Valve Stem Caps (Pack of 2)",
-       "category": "accessories",
-       "price": 48.0,
-       "votes": 103,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-billet-bmx-valve-stem-caps_group-shots_1_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-billet-bmx-valve-stem-caps/"
-      },
-      {
-       "title": "Leather Appliqué Earflap 6-Panel",
-       "category": "hats",
-       "price": 78.0,
-       "votes": 96,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-leather-applique-earflap-6-panel_group-shots_2_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-leather-applique-earflap-6-panel/"
-      },
-      {
-       "title": "New Era® Rhinestone Big Logo Beanie",
-       "category": "hats",
-       "price": 48.0,
-       "votes": 96,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-new-era-rhinestone-big-logo-beanie_group-shots_1_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-new-era-rhinestone-big-logo-beanie/"
-      },
-      {
-       "title": "Supreme®/The North Face® Bones Backpack",
-       "category": "bags",
-       "price": 168.0,
-       "votes": 94,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/supreme-the-north-face-bones-backpack_composite-1795431773_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-backpack/"
-      },
-      {
-       "title": "Supreme®/Evil Ernie Tray",
-       "category": "accessories",
-       "price": 68.0,
-       "votes": 56,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-evil-ernie-tray_multicolor_1_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-evil-ernie-tray/"
-      },
-      {
-       "title": "Stickers Camp Cap",
-       "category": "hats",
-       "price": 58.0,
-       "votes": 49,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-stickers-camp-cap_group-shots_1_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-stickers-camp-cap/"
-      },
-      {
-       "title": "Supreme®/b.b. Simon® New Era® Beanie",
-       "category": "hats",
-       "price": 98.0,
-       "votes": 49,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-supreme-b-b-simon-new-era-beanie_group-shots_1_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-b-b-simon-new-era-beanie/"
-      },
-      {
-       "title": "Supreme®/The North Face® Bones Mountain Pant",
-       "category": "pants",
-       "price": 398.0,
-       "votes": 35,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/supreme-the-north-face-bones-mountain-pant_composite-1795431866_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-the-north-face-bones-mountain-pant/"
-      },
-      {
-       "title": "Sequin Lined Hooded Zip Up Sweater",
-       "category": "tops-sweaters",
-       "price": 298.0,
-       "votes": 34,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-sequin-faux-fur-hooded-zip-up-sweater_group-shots_8_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-sequin-faux-fur-hooded-zip-up-sweater/"
-      },
-      {
-       "title": "Plaid Wool Suit",
-       "category": "jackets",
-       "price": 898.0,
-       "votes": 34,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-supreme-wool-suit_composite-1795445668_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-wool-suit/"
-      },
-      {
-       "title": "Spellout Appliqué Sweatpant",
-       "category": "pants",
-       "price": 188.0,
-       "votes": 29,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/pants/supreme-cut-out-sweatpant_group-shots_2_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-cut-out-sweatpant/"
-      },
-      {
-       "title": "Paneled Adjustable New Era®",
-       "category": "hats",
-       "price": 54.0,
-       "votes": 11,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-paneled-adjustable-new-era_group-shots_1_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-paneled-adjustable-new-era/"
-      },
-      {
-       "title": "Jesus Christ Hooded Sweatshirt",
-       "category": "sweatshirts",
-       "price": 168.0,
-       "votes": -12,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/sweatshirts/supreme-jesus-hooded-sweatshirt_group-shots_3_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-jesus-hooded-sweatshirt/"
-      },
-      {
-       "title": "Spellout Appliqué Camp Cap",
-       "category": "hats",
-       "price": 54.0,
-       "votes": -24,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-spellout-camp-cap_group-shots_1_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-spellout-camp-cap/"
-      },
-      {
-       "title": "Cheer Beanie",
-       "category": "hats",
-       "price": 40.0,
-       "votes": -27,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-cheer-beanie_group-shots_1_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-cheer-beanie/"
-      },
-      {
-       "title": "Supreme®/Evil Ernie S/S Shirt",
-       "category": "shirts",
-       "price": 158.0,
-       "votes": -32,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/shirts/supreme-supreme-evil-ernie-s-s-shirt_multicolor_1_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-evil-ernie-s-s-shirt/"
-      }
-     ]
     }
    ]
   },
@@ -415,1261 +383,565 @@
    "source": "PalaceCommunity",
    "source_url": "https://www.palacecmty.com/droplists/",
    "shop": "https://shop-usa.palaceskateboards.com",
-   "checked": "2026-12-07T00:23:33+00:00",
+   "checked": "2026-12-08T04:31:05+00:00",
    "weeks": [
     {
-     "date": "2026-11-27",
-     "week": 1,
-     "season": "Holiday 2026",
-     "url": "https://www.palacecmty.com/collections/holiday-2026/droplist/2026-11-27/",
+     "date": "2026-12-11",
+     "week": 3,
+     "season": "Palace Carhartt Wip 2026",
+     "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/droplist/2026-12-11/",
      "items": [
       {
-       "title": "BASICALLY A TECH DECK BLACK",
-       "category": "skateboard hardware",
-       "price": 12.0,
-       "votes": 17,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-basically-a-tech-deck-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-basically-a-tech-deck-black/"
+       "title": "PALACE CARHARTT DUCK T-SHIRT LIBERICA",
+       "category": "t-shirts",
+       "price": null,
+       "votes": 12,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-liberica-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-liberica/"
       },
       {
-       "title": "REVERSIBLE FLAKEY FLEECE JACKET DARK GREEN",
+       "title": "PALACE CARHARTT CANVAS MILTER JACKET CAMO / PEANUT",
        "category": "jackets",
-       "price": 298.0,
-       "votes": 8,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-reversible-flakey-fleece-jacket-dark-green-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-reversible-flakey-fleece-jacket-dark-green/"
+       "price": null,
+       "votes": 7,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-milter-jacket-camo-peanut-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-milter-jacket-camo-peanut/"
       },
       {
-       "title": "BIKO BIRO MESH JERSEY PURPLE",
-       "category": "custom tops",
-       "price": 148.0,
-       "votes": 8,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-biko-biro-mesh-jersey-purple-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-biko-biro-mesh-jersey-purple/"
+       "title": "PALACE CARHARTT DUCK T-SHIRT OUTER SPACE",
+       "category": "t-shirts",
+       "price": null,
+       "votes": 4,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-outer-space-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-outer-space/"
       },
       {
-       "title": "CRUSHER LONGSLEEVE BLACK",
-       "category": "custom tops",
-       "price": 58.0,
-       "votes": 6,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-crusher-longsleeve-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-crusher-longsleeve-black/"
-      },
-      {
-       "title": "P 6-PANEL LEOPARD",
+       "title": "PALACE CARHARTT CANVAS ICON CAP CAMO / PEANUT",
        "category": "hats",
-       "price": 48.0,
-       "votes": 4,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-p-6-panel-leopard-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-p-6-panel-leopard/"
-      },
-      {
-       "title": "POSH EARFLAP 5-PANEL FAUX LEATHER BLACK",
-       "category": "hats",
-       "price": 68.0,
-       "votes": 4,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-posh-earflap-5-panel-faux-leather-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-posh-earflap-5-panel-faux-leather-black/"
-      },
-      {
-       "title": "MURAL CUSHION BLACK / WHITE",
-       "category": "accessories",
-       "price": 158.0,
-       "votes": 4,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-mural-cushion-black-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-mural-cushion-black-white/"
-      },
-      {
-       "title": "REVERSIBLE FLAKEY FLEECE JACKET LUNAR ROCK",
-       "category": "jackets",
-       "price": 298.0,
+       "price": null,
        "votes": 3,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-reversible-flakey-fleece-jacket-lunar-rock-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-reversible-flakey-fleece-jacket-lunar-rock/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-icon-cap-camo-peanut-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-icon-cap-camo-peanut/"
       },
       {
-       "title": "POSH ZIP SHIRT BROWN HOUNDSTOOTH",
+       "title": "PALACE CARHARTT CANVAS DUFFLE BAG CAMO / PEANUT",
+       "category": "luggage",
+       "price": null,
+       "votes": 3,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-duffle-bag-camo-peanut-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-duffle-bag-camo-peanut/"
+      },
+      {
+       "title": "PALACE CARHARTT CORDUROY CRAFT SHIRT PEANUT",
        "category": "shirting",
-       "price": 208.0,
-       "votes": 3,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-posh-zip-shirt-brown-houndstooth-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-posh-zip-shirt-brown-houndstooth/"
-      },
-      {
-       "title": "POLARTEC 200 1/4 ZIP JACKET ULTIMATE GREY",
-       "category": "jackets",
-       "price": 198.0,
-       "votes": 3,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-1-4-zip-jacket-ultimate-grey-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-1-4-zip-jacket-ultimate-grey/"
-      },
-      {
-       "title": "TRI DROPS T-SHIRT BLACK",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 3,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-tri-drops-t-shirt-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-tri-drops-t-shirt-black/"
-      },
-      {
-       "title": "FLAKEY CREW KNIT NAVY",
-       "category": "sweatshirts",
-       "price": 198.0,
-       "votes": 3,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-flakey-crew-knit-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-flakey-crew-knit-navy/"
-      },
-      {
-       "title": "POLARTEC 200 GLOVES BLACK",
-       "category": "accessories",
-       "price": 58.0,
-       "votes": 3,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-gloves-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-gloves-black/"
-      },
-      {
-       "title": "X*X MUG WHITE",
-       "category": "accessories",
-       "price": 38.0,
-       "votes": 3,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-xxx-mug-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-xxx-mug-white/"
-      },
-      {
-       "title": "PALACE TF SHOP HOOD TOKYO GREY MARL",
-       "category": "sweatshirts",
        "price": null,
        "votes": 3,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-hood-tokyo-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-hood-tokyo-grey-marl/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-corduroy-craft-shirt-peanut-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-corduroy-craft-shirt-peanut/"
       },
       {
-       "title": "BIKO BIRO DENIM JACKET WHITE",
+       "title": "PALACE CARHARTT CANVAS OG CHORE COAT PURE INDIGO / DARK NAVY",
        "category": "jackets",
-       "price": 268.0,
+       "price": null,
        "votes": 2,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-biko-biro-denim-jacket-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-biko-biro-denim-jacket-white/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-og-chore-coat-pure-indigo-dark-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-og-chore-coat-pure-indigo-dark-navy/"
       },
       {
-       "title": "POLARTEC 200 1/4 ZIP JACKET DARK GREEN",
-       "category": "jackets",
-       "price": 198.0,
+       "title": "PALACE CARHARTT CANVAS ICON CAP PURE INDIGO / DARK NAVY",
+       "category": "hats",
+       "price": null,
        "votes": 2,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-1-4-zip-jacket-dark-green-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-1-4-zip-jacket-dark-green/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-icon-cap-pure-indigo-dark-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-icon-cap-pure-indigo-dark-navy/"
       },
       {
-       "title": "DOWN LEATHER PUFFA JACKET DARK BROWN",
-       "category": "jackets",
-       "price": 1898.0,
+       "title": "PALACE CARHARTT HOOD PEANUT",
+       "category": "sweatshirts",
+       "price": null,
        "votes": 2,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-down-leather-puffa-jacket-dark-brown-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-down-leather-puffa-jacket-dark-brown/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-hood-peanut-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-hood-peanut/"
       },
       {
-       "title": "TRI DROPS T-SHIRT WHITE",
-       "category": "t-shirts",
-       "price": 48.0,
+       "title": "PALACE CARHARTT SOCKS DOVE GREY",
+       "category": "socks",
+       "price": null,
        "votes": 2,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-tri-drops-t-shirt-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-tri-drops-t-shirt-white/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-socks-dove-grey-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-socks-dove-grey/"
       },
       {
-       "title": "ARCH HOODED BOMBER JACKET BLACK",
-       "category": "jackets",
-       "price": 288.0,
-       "votes": 2,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-hooded-bomber-jacket-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-hooded-bomber-jacket-black/"
-      },
-      {
-       "title": "MURAL BELT BLACK",
-       "category": "accessories",
-       "price": 158.0,
-       "votes": 2,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-mural-belt-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-mural-belt-black/"
-      },
-      {
-       "title": "BIKO BIRO MESH JERSEY BLACK",
-       "category": "custom tops",
-       "price": 148.0,
-       "votes": 2,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-biko-biro-mesh-jersey-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-biko-biro-mesh-jersey-black/"
-      },
-      {
-       "title": "BIKO BIRO P90 BAGGY JEAN WHITE",
+       "title": "PALACE CARHARTT CANVAS DOUBLE KNEE PANT CAMO / PEANUT",
        "category": "trousers",
-       "price": 198.0,
-       "votes": 2,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-biko-biro-p90-baggy-jean-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-biko-biro-p90-baggy-jean-white/"
+       "price": null,
+       "votes": 1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-wip-canvas-double-knee-pant-camo-peanut-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-double-knee-pant-camo-peanut/"
       },
       {
-       "title": "POSH ZIP SHIRT BLACK HOUNDSTOOTH",
+       "title": "PALACE CARHARTT CANVAS DOUBLE KNEE PANT PURE INDIGO / DARK NAVY",
+       "category": "trousers",
+       "price": null,
+       "votes": 1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-wip-canvas-double-knee-pant-pure-indigo-dark-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-double-knee-pant-pure-indigo-dark-navy/"
+      },
+      {
+       "title": "PALACE CARHARTT CORDUROY CRAFT SHIRT OUTER SPACE",
        "category": "shirting",
-       "price": 208.0,
-       "votes": 2,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-posh-zip-shirt-black-houndstooth-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-posh-zip-shirt-black-houndstooth/"
-      },
-      {
-       "title": "OVAL LONGSLEEVE NAVY",
-       "category": "custom tops",
-       "price": 78.0,
+       "price": null,
        "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-oval-longsleeve-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-oval-longsleeve-navy/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-corduroy-craft-shirt-outer-space-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-corduroy-craft-shirt-outer-space/"
       },
       {
-       "title": "PALMATION T-SHIRT RACEY RED",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palmation-t-shirt-racey-red-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palmation-t-shirt-racey-red/"
-      },
-      {
-       "title": "X*X T-SHIRT WHITE",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-xxx-t-shirt-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-xxx-t-shirt-white/"
-      },
-      {
-       "title": "BOTTLE OPENER NECKLACE SILVER",
-       "category": "jewellery",
-       "price": 128.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-bottle-opener-necklace-silver-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-bottle-opener-necklace-silver/"
-      },
-      {
-       "title": "ARCH JOGGER NAVY",
-       "category": "trousers",
-       "price": 158.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-jogger-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-jogger-navy/"
-      },
-      {
-       "title": "ARCH JOGGER GREY MARL",
-       "category": "trousers",
-       "price": 158.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-jogger-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-jogger-grey-marl/"
-      },
-      {
-       "title": "OVAL LONGSLEEVE GREY MARL",
-       "category": "custom tops",
-       "price": 78.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-oval-longsleeve-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-oval-longsleeve-grey-marl/"
-      },
-      {
-       "title": "ARCH HOODED BOMBER JACKET NAVY",
+       "title": "PALACE CARHARTT CANVAS MILTER JACKET PURE INDIGO / DARK NAVY",
        "category": "jackets",
-       "price": 288.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-hooded-bomber-jacket-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-hooded-bomber-jacket-navy/"
-      },
-      {
-       "title": "HITTA CREW WOODLAND CAMO",
-       "category": "sweatshirts",
-       "price": 148.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-hitta-crew-woodland-camo-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-hitta-crew-woodland-camo/"
-      },
-      {
-       "title": "POSH EARFLAP 5-PANEL BROWN HOUNDSTOOTH",
-       "category": "hats",
-       "price": 68.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-posh-earflap-5-panel-brown-houndstooth-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-posh-earflap-5-panel-brown-houndstooth/"
-      },
-      {
-       "title": "MURAL ASHTRAY SILVER",
-       "category": "accessories",
-       "price": 88.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-mural-ashtray-silver-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-mural-ashtray-silver/"
-      },
-      {
-       "title": "CRUSHER LONGSLEEVE POP ORANGE",
-       "category": "custom tops",
-       "price": 58.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-crusher-longsleeve-pop-orange-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-crusher-longsleeve-pop-orange/"
-      },
-      {
-       "title": "CRUSHER LONGSLEEVE WHITE",
-       "category": "custom tops",
-       "price": 58.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-crusher-longsleeve-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-crusher-longsleeve-white/"
-      },
-      {
-       "title": "BASICALLY A WEBBING KEYRING BLACK",
-       "category": "accessories",
-       "price": 18.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-basically-a-webbing-keyring-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-basically-a-webbing-keyring-black/"
-      },
-      {
-       "title": "BOTTLE CAP NECKLACE GOLD",
-       "category": "jewellery",
-       "price": 128.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-bottle-cap-necklace-gold-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-bottle-cap-necklace-gold/"
-      },
-      {
-       "title": "PALMATION T-SHIRT BLACK",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palmation-t-shirt-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palmation-t-shirt-black/"
-      },
-      {
-       "title": "PALACE TF SHOP T-SHIRT FUKUOKA BLACK",
-       "category": "t-shirts",
        "price": null,
        "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-fukuoka-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-fukuoka-black/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-milter-jacket-pure-indigo-dark-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-milter-jacket-pure-indigo-dark-navy/"
       },
       {
-       "title": "TRI DROPS T-SHIRT NAVY",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-tri-drops-t-shirt-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-tri-drops-t-shirt-navy/"
-      },
-      {
-       "title": "PALMATION T-SHIRT GREY MARL",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palmation-t-shirt-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palmation-t-shirt-grey-marl/"
-      },
-      {
-       "title": "POLARTEC EARFLAP TRICOOL RUNNER NAVY",
+       "title": "PALACE CARHARTT BEANIE LIBERICA",
        "category": "hats",
-       "price": 68.0,
+       "price": null,
        "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-earflap-tricool-runner-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-earflap-tricool-runner-navy/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-beanie-liberica-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-beanie-liberica/"
       },
       {
-       "title": "X*X T-SHIRT BLACK",
-       "category": "t-shirts",
-       "price": 48.0,
+       "title": "PALACE CARHARTT BEANIE OUTER SPACE",
+       "category": "hats",
+       "price": null,
        "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-xxx-t-shirt-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-xxx-t-shirt-black/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-beanie-outer-space-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-beanie-outer-space/"
       },
       {
-       "title": "X*X T-SHIRT NAVY",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-xxx-t-shirt-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-xxx-t-shirt-navy/"
-      },
-      {
-       "title": "X*X T-SHIRT GREY MARL",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-xxx-t-shirt-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-xxx-t-shirt-grey-marl/"
-      },
-      {
-       "title": "TRI DROPS T-SHIRT PERFECT BLUE",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-tri-drops-t-shirt-perfect-blue-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-tri-drops-t-shirt-perfect-blue/"
-      },
-      {
-       "title": "TRI DROPS T-SHIRT RACEY GREEN",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-tri-drops-t-shirt-racey-green-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-tri-drops-t-shirt-racey-green/"
-      },
-      {
-       "title": "REVERSIBLE FLAKEY FLEECE JACKET BLACK",
+       "title": "PALACE CARHARTT CANVAS OG CHORE COAT CAMO / PEANUT",
        "category": "jackets",
-       "price": 298.0,
+       "price": null,
        "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-reversible-flakey-fleece-jacket-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-reversible-flakey-fleece-jacket-black/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-og-chore-coat-camo-peanut-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-og-chore-coat-camo-peanut/"
       },
       {
-       "title": "CRUSHER ZIP HOOD BLACK",
-       "category": "sweatshirts",
-       "price": 178.0,
+       "title": "PALACE CARHARTT CORDUROY CRAFT SHIRT LIBERICA",
+       "category": "shirting",
+       "price": null,
        "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-crusher-zip-hood-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-crusher-zip-hood-black/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-corduroy-craft-shirt-liberica-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-corduroy-craft-shirt-liberica/"
       },
       {
-       "title": "X*X T-SHIRT POP ORANGE",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-xxx-t-shirt-pop-orange-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-xxx-t-shirt-pop-orange/"
-      },
-      {
-       "title": "POLARTEC GAITER BEANIE DARK GREEN",
-       "category": "hats",
-       "price": 52.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-gaiter-beanie-dark-green-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-gaiter-beanie-dark-green/"
-      },
-      {
-       "title": "POLARTEC 200 GLOVES FUZZY PINK",
-       "category": "accessories",
-       "price": 58.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-gloves-fuzzy-pink-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-gloves-fuzzy-pink/"
-      },
-      {
-       "title": "POLARTEC GAITER BEANIE FUZZY PINK",
-       "category": "hats",
-       "price": 52.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-gaiter-beanie-fuzzy-pink-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-gaiter-beanie-fuzzy-pink/"
-      },
-      {
-       "title": "POLARTEC GAITER BEANIE CARBON BLACK",
-       "category": "hats",
-       "price": 52.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-gaiter-beanie-carbon-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-gaiter-beanie-carbon-black/"
-      },
-      {
-       "title": "POLARTEC EARFLAP TRICOOL RUNNER DARK GREEN",
-       "category": "hats",
-       "price": 68.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-earflap-tricool-runner-dark-green-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-earflap-tricool-runner-dark-green/"
-      },
-      {
-       "title": "P 6-PANEL REALTREE EDGE",
-       "category": "hats",
-       "price": 48.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-p-6-panel-realtree-edge-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-p-6-panel-realtree-edge/"
-      },
-      {
-       "title": "ARCH ZIP HOOD NAVY",
+       "title": "PALACE CARHARTT HOOD LIBERICA",
        "category": "sweatshirts",
-       "price": 178.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-zip-hood-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-zip-hood-navy/"
+       "price": null,
+       "votes": 1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-hood-liberica-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-hood-liberica/"
       },
       {
-       "title": "HOLIDAY STICKER PACK MULTI",
-       "category": "accessories",
-       "price": 8.0,
+       "title": "PALACE CARHARTT CANVAS DUFFLE BAG PURE INDIGO / DARK NAVY",
+       "category": "luggage",
+       "price": null,
        "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-holiday-sticker-pack-multi-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-holiday-sticker-pack-multi/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-duffle-bag-pure-indigo-dark-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-duffle-bag-pure-indigo-dark-navy/"
       },
       {
-       "title": "PALACE TF SHOP T-SHIRT SINGAPORE BLACK",
+       "title": "PALACE CARHARTT BEANIE PEANUT",
+       "category": "hats",
+       "price": null,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-beanie-peanut-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-beanie-peanut/"
+      },
+      {
+       "title": "PALACE CARHARTT HOOD OUTER SPACE",
+       "category": "sweatshirts",
+       "price": null,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-hood-outer-space-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-hood-outer-space/"
+      },
+      {
+       "title": "PALACE CARHARTT SOCKS OUTER SPACE",
+       "category": "socks",
+       "price": null,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-socks-outer-space-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-socks-outer-space/"
+      },
+      {
+       "title": "PALACE CARHARTT DUCK T-SHIRT DOVE GREY",
        "category": "t-shirts",
        "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-singapore-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-singapore-black/"
-      },
-      {
-       "title": "PALACE TF SHOP T-SHIRT SHANGHAI BLACK",
-       "category": "t-shirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-shanghai-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-shanghai-black/"
-      },
-      {
-       "title": "PALACE TF SHOP T-SHIRT SEOUL BLACK",
-       "category": "t-shirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-seoul-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-seoul-black/"
-      },
-      {
-       "title": "PALACE TF SHOP T-SHIRT OSAKA BLACK",
-       "category": "t-shirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-osaka-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-osaka-black/"
-      },
-      {
-       "title": "PALACE TF SHOP T-SHIRT NEW YORK BLACK",
-       "category": "t-shirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-new-york-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-new-york-black/"
-      },
-      {
-       "title": "POLARTEC 200 P3 HOOD NAVY",
-       "category": "sweatshirts",
-       "price": 178.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-p3-hood-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-p3-hood-navy/"
-      },
-      {
-       "title": "ARCH HOODED BOMBER JACKET MAROONISH",
-       "category": "jackets",
-       "price": 288.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-hooded-bomber-jacket-maroonish-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-hooded-bomber-jacket-maroonish/"
-      },
-      {
-       "title": "ARCH ZIP HOOD GREY MARL",
-       "category": "sweatshirts",
-       "price": 178.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-zip-hood-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-zip-hood-grey-marl/"
-      },
-      {
-       "title": "P 6-PANEL DARK ROYAL",
-       "category": "hats",
-       "price": 48.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-p-6-panel-dark-royal-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-p-6-panel-dark-royal/"
-      },
-      {
-       "title": "BULLDOG BAUBLE OSAKA",
-       "category": "accessories",
-       "price": 42.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-bulldog-bauble-osaka-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-bulldog-bauble-osaka/"
-      },
-      {
-       "title": "CRUSHER ZIP HOOD GREY MARL",
-       "category": "sweatshirts",
-       "price": 178.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-crusher-zip-hood-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-crusher-zip-hood-grey-marl/"
-      },
-      {
-       "title": "PALMATION T-SHIRT NAVY",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palmation-t-shirt-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palmation-t-shirt-navy/"
-      },
-      {
-       "title": "PALACE TF SHOP T-SHIRT HONG KONG BLACK",
-       "category": "t-shirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-hong-kong-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-hong-kong-black/"
-      },
-      {
-       "title": "PALACE TF SHOP T-SHIRT LONDON BLACK",
-       "category": "t-shirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-london-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-london-black/"
-      },
-      {
-       "title": "PALACE TF SHOP T-SHIRT LOS ANGELES BLACK",
-       "category": "t-shirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-los-angeles-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-los-angeles-black/"
-      },
-      {
-       "title": "BASICALLY A WEBBING KEYRING WHITE",
-       "category": "accessories",
-       "price": 18.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-basically-a-webbing-keyring-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-basically-a-webbing-keyring-white/"
-      },
-      {
-       "title": "ARCH ZIP HOOD BLACK",
-       "category": "sweatshirts",
-       "price": 178.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-zip-hood-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-zip-hood-black/"
-      },
-      {
-       "title": "FLAKEY CREW KNIT OFF WHITE",
-       "category": "sweatshirts",
-       "price": 198.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-flakey-crew-knit-off-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-flakey-crew-knit-off-white/"
-      },
-      {
-       "title": "PALACE TF SHOP HOOD SHANGHAI GREY MARL",
-       "category": "sweatshirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-hood-shanghai-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-hood-shanghai-grey-marl/"
-      },
-      {
-       "title": "HITTA CREW NAVY",
-       "category": "sweatshirts",
-       "price": 148.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-hitta-crew-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-hitta-crew-navy/"
-      },
-      {
-       "title": "HITTA CREW BLACK",
-       "category": "sweatshirts",
-       "price": 148.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-hitta-crew-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-hitta-crew-black/"
-      },
-      {
-       "title": "HITTA CREW GREY MARL",
-       "category": "sweatshirts",
-       "price": 148.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-hitta-crew-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-hitta-crew-grey-marl/"
-      },
-      {
-       "title": "FLAKEY BEANIE BLACK",
-       "category": "hats",
-       "price": 42.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-flakey-beanie-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-flakey-beanie-black/"
-      },
-      {
-       "title": "FLAKEY BEANIE NAVY",
-       "category": "hats",
-       "price": 42.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-flakey-beanie-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-flakey-beanie-navy/"
-      },
-      {
-       "title": "POLARTEC 200 GLOVES NAVY",
-       "category": "accessories",
-       "price": 58.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-gloves-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-gloves-navy/"
-      },
-      {
-       "title": "OVAL LONGSLEEVE BLACK",
-       "category": "custom tops",
-       "price": 78.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-oval-longsleeve-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-oval-longsleeve-black/"
-      },
-      {
-       "title": "P 6-PANEL CORAL",
-       "category": "hats",
-       "price": 48.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-p-6-panel-coral-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-p-6-panel-coral/"
-      },
-      {
-       "title": "P 6-PANEL RACEY GREEN",
-       "category": "hats",
-       "price": 48.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-p-6-panel-racey-green-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-p-6-panel-racey-green/"
-      },
-      {
-       "title": "PALACE TF SHOP HOOD HONG KONG GREY MARL",
-       "category": "sweatshirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-hood-hong-kong-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-hood-hong-kong-grey-marl/"
-      },
-      {
-       "title": "PALACE TF SHOP HOOD LONDON GREY MARL",
-       "category": "sweatshirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-hood-london-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-hood-london-grey-marl/"
-      },
-      {
-       "title": "PALACE TF SHOP HOOD LOS ANGELES GREY MARL",
-       "category": "sweatshirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-hood-los-angeles-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-hood-los-angeles-grey-marl/"
-      },
-      {
-       "title": "PALACE TF SHOP HOOD NEW YORK GREY MARL",
-       "category": "sweatshirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-hood-new-york-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-hood-new-york-grey-marl/"
-      },
-      {
-       "title": "PALACE TF SHOP HOOD FUKUOKA GREY MARL",
-       "category": "sweatshirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-hood-fukuoka-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-hood-fukuoka-grey-marl/"
-      },
-      {
-       "title": "P 6-PANEL BLACK",
-       "category": "hats",
-       "price": 48.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-p-6-panel-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-p-6-panel-black/"
-      },
-      {
-       "title": "PALACE TF SHOP T-SHIRT TOKYO BLACK",
-       "category": "t-shirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-tokyo-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-t-shirt-tokyo-black/"
-      },
-      {
-       "title": "POLARTEC 200 1/4 ZIP JACKET BLACK",
-       "category": "jackets",
-       "price": 198.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-1-4-zip-jacket-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-1-4-zip-jacket-black/"
-      },
-      {
-       "title": "POLARTEC 200 P3 HOOD ULTIMATE GREY",
-       "category": "sweatshirts",
-       "price": 178.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-p3-hood-ultimate-grey-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-p3-hood-ultimate-grey/"
-      },
-      {
-       "title": "POLARTEC EARFLAP TRICOOL RUNNER CARBON BLACK",
-       "category": "hats",
-       "price": 68.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-earflap-tricool-runner-carbon-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-earflap-tricool-runner-carbon-black/"
-      },
-      {
-       "title": "POLARTEC 200 GLOVES DARK GREEN",
-       "category": "accessories",
-       "price": 58.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-gloves-dark-green-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-gloves-dark-green/"
-      },
-      {
-       "title": "PALMATION T-SHIRT WHITE",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palmation-t-shirt-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palmation-t-shirt-white/"
-      },
-      {
-       "title": "PERTEX PUFFA EARWARMER BLACK",
-       "category": "hats",
-       "price": 42.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-pertex-puffa-earwarmer-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-pertex-puffa-earwarmer-black/"
-      },
-      {
-       "title": "PERTEX PUFFA EARWARMER GREY",
-       "category": "hats",
-       "price": 42.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-pertex-puffa-earwarmer-grey-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-pertex-puffa-earwarmer-grey/"
-      },
-      {
-       "title": "PALACE TF SHOP HOOD OSAKA GREY MARL",
-       "category": "sweatshirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-hood-osaka-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-hood-osaka-grey-marl/"
-      },
-      {
-       "title": "PALACE TF SHOP HOOD SEOUL GREY MARL",
-       "category": "sweatshirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-hood-seoul-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-hood-seoul-grey-marl/"
-      },
-      {
-       "title": "PALACE TF SHOP HOOD SINGAPORE GREY MARL",
-       "category": "sweatshirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-tf-shop-hood-singapore-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-tf-shop-hood-singapore-grey-marl/"
-      },
-      {
-       "title": "PALMATION T-SHIRT WOODLAND CAMO",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palmation-t-shirt-woodland-camo-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palmation-t-shirt-woodland-camo/"
-      },
-      {
-       "title": "POSH EARFLAP 5-PANEL BLACK HOUNDSTOOTH",
-       "category": "hats",
-       "price": 68.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-posh-earflap-5-panel-black-houndstooth-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-posh-earflap-5-panel-black-houndstooth/"
-      },
-      {
-       "title": "TRI DROPS T-SHIRT GREY MARL",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-tri-drops-t-shirt-grey-marl-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-tri-drops-t-shirt-grey-marl/"
-      },
-      {
-       "title": "POLARTEC GAITER BEANIE RAY BLUE",
-       "category": "hats",
-       "price": 52.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-gaiter-beanie-ray-blue-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-gaiter-beanie-ray-blue/"
-      },
-      {
-       "title": "X*X PIN BADGE BLACK",
-       "category": "accessories",
-       "price": 8.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-xxx-pin-badge-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-xxx-pin-badge-black/"
-      },
-      {
-       "title": "FLAKEY CREW KNIT BLACK",
-       "category": "sweatshirts",
-       "price": 198.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-flakey-crew-knit-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-flakey-crew-knit-black/"
-      },
-      {
-       "title": "POLARTEC 200 P3 HOOD DARK GREEN",
-       "category": "sweatshirts",
-       "price": 178.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-p3-hood-dark-green-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-p3-hood-dark-green/"
-      },
-      {
-       "title": "X*X T-SHIRT CHOCCO BROWN",
-       "category": "t-shirts",
-       "price": 48.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-xxx-t-shirt-chocco-brown-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-xxx-t-shirt-chocco-brown/"
-      },
-      {
-       "title": "POLARTEC 200 P3 HOOD BLACK",
-       "category": "sweatshirts",
-       "price": 178.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-p3-hood-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-p3-hood-black/"
-      },
-      {
-       "title": "ARCH JOGGER BLACK",
-       "category": "trousers",
-       "price": 158.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-jogger-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-jogger-black/"
-      },
-      {
-       "title": "POLARTEC 200 1/4 ZIP JACKET RAY BLUE",
-       "category": "jackets",
-       "price": 198.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-1-4-zip-jacket-ray-blue-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-1-4-zip-jacket-ray-blue/"
-      },
-      {
-       "title": "BULLDOG BAUBLE SEOUL",
-       "category": "accessories",
-       "price": 42.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-bulldog-bauble-seoul-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-bulldog-bauble-seoul/"
-      },
-      {
-       "title": "POLARTEC EARFLAP TRICOOL RUNNER FUZZY PINK",
-       "category": "hats",
-       "price": 68.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-earflap-tricool-runner-fuzzy-pink-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-earflap-tricool-runner-fuzzy-pink/"
-      },
-      {
-       "title": "POLARTEC 200 P3 HOOD FUZZY PINK",
-       "category": "sweatshirts",
-       "price": 178.0,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-polartec-200-p3-hood-fuzzy-pink-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-polartec-200-p3-hood-fuzzy-pink/"
-      },
-      {
-       "title": "FLAKEY BEANIE WHITE",
-       "category": "hats",
-       "price": 42.0,
        "votes": -1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-flakey-beanie-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-flakey-beanie-white/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-dove-grey-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-dove-grey/"
+      },
+      {
+       "title": "PALACE CARHARTT SOCKS LIBERICA",
+       "category": "socks",
+       "price": null,
+       "votes": -1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-socks-liberica-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-socks-liberica/"
+      },
+      {
+       "title": "PALACE CARHARTT DUCK T-SHIRT PEANUT",
+       "category": "t-shirts",
+       "price": null,
+       "votes": -1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-peanut-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-peanut/"
       }
      ]
     },
     {
-     "date": "2026-11-20",
-     "week": 7,
-     "season": "Palace Bape 2026",
-     "url": "https://www.palacecmty.com/collections/palace-bape-2026/droplist/2026-11-20/",
+     "date": "2026-12-04",
+     "week": 2,
+     "season": "Holiday 2026",
+     "url": "https://www.palacecmty.com/collections/holiday-2026/droplist/2026-12-04/",
      "items": [
       {
-       "title": "PALACE BAPE CAMO FULL ZIP HOODIE GREEN",
-       "category": "sweatshirts",
-       "price": 549.0,
-       "votes": 67,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-camo-full-zip-hood-green-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-camo-full-zip-hood-green/"
-      },
-      {
-       "title": "PALACE BAPE FULL ZIP HOODIE BLACK",
-       "category": "sweatshirts",
-       "price": 449.0,
-       "votes": 46,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-full-zip-hood-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-full-zip-hood-black/"
-      },
-      {
-       "title": "PALACE BAPE MONOGRAM RELAXED FIT TEE WHITE",
-       "category": "t-shirts",
-       "price": 149.0,
-       "votes": 44,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-monogram-t-shirt-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-monogram-t-shirt-white/"
-      },
-      {
-       "title": "PALACE BAPE MONOGRAM RELAXED FIT TEE BLACK",
-       "category": "t-shirts",
-       "price": 149.0,
-       "votes": 38,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-monogram-t-shirt-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-monogram-t-shirt-black/"
-      },
-      {
-       "title": "PALACE BAPE BOARD 8.5",
-       "category": "skateboard hardware",
-       "price": 88.0,
-       "votes": 32,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-board-8-5-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-board-8-5/"
-      },
-      {
-       "title": "PALACE BAPE CREWNECK SWEATSHIRT GREY",
-       "category": "sweatshirts",
-       "price": 345.0,
-       "votes": 31,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-crewneck-sweatshirt-grey-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-crewneck-sweatshirt-grey/"
-      },
-      {
-       "title": "PALACE BAPE CAMO PULLOVER HOODIE GREEN",
-       "category": "sweatshirts",
-       "price": 425.0,
-       "votes": 31,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-camo-pullover-hood-green-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-camo-pullover-hood-green/"
-      },
-      {
-       "title": "PALACE BAPE BABY MILO RELAXED FIT TEE PINK",
-       "category": "t-shirts",
-       "price": 149.0,
-       "votes": 31,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-baby-milo-t-shirt-pink-2_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-baby-milo-t-shirt-pink/"
-      },
-      {
-       "title": "PALACE BAPE VARSITY JACKET NAVY",
+       "title": "N2-B PARKA ARMY OLIVE",
        "category": "jackets",
-       "price": 1189.0,
-       "votes": 28,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-varsity-jacket-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-varsity-jacket-navy/"
-      },
-      {
-       "title": "PALACE BAPE DOWN JACKET GREEN",
-       "category": "jackets",
-       "price": 809.0,
-       "votes": 28,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-down-jacket-green-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-down-jacket-green/"
-      },
-      {
-       "title": "PALACE BAPE DOWN JACKET MULTI",
-       "category": "jackets",
-       "price": 809.0,
-       "votes": 28,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-down-jacket-multi-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-down-jacket-multi/"
-      },
-      {
-       "title": "PALACE BAPE MONOGRAM LOGO MULTI LOGO RELAXED FIT JERSEY WHITE",
-       "category": "custom tops",
-       "price": 259.0,
-       "votes": 27,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-monogram-logo-multi-logo-jersey-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-monogram-logo-multi-logo-jersey-white/"
-      },
-      {
-       "title": "PALACE BAPE BABY MILO RELAXED FIT TEE WHITE",
-       "category": "t-shirts",
-       "price": 149.0,
-       "votes": 25,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-baby-milo-t-shirt-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-baby-milo-t-shirt-white/"
-      },
-      {
-       "title": "PALACE BAPE BOARD 8.375",
-       "category": "skateboard hardware",
-       "price": 88.0,
-       "votes": 24,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-board-8-375-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-board-8-375/"
-      },
-      {
-       "title": "PALACE BAPE MONOGRAM LOGO MULTI LOGO RELAXED FIT JERSEY BLACK",
-       "category": "custom tops",
-       "price": 259.0,
-       "votes": 24,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-monogram-logo-multi-logo-jersey-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-monogram-logo-multi-logo-jersey-black/"
-      },
-      {
-       "title": "PALACE BAPE DENIM PANTS LIGHT WASH",
-       "category": "trousers",
-       "price": 415.0,
-       "votes": 18,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-denim-pants-light-wash-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-denim-pants-light-wash/"
-      },
-      {
-       "title": "PALACE BAPE CAMO CAP CAMO",
-       "category": "hats",
-       "price": 149.0,
-       "votes": 17,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-camo-cap-camo-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-camo-cap-camo/"
-      },
-      {
-       "title": "PALACE BAPE APE HEAD RELAXED FIT TEE WHITE",
-       "category": "t-shirts",
-       "price": 149.0,
-       "votes": 17,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-ape-head-t-shirt-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-ape-head-t-shirt-white/"
-      },
-      {
-       "title": "PALACE BAPE SLEEVE DETACHABLE RAIN JACKET GREEN",
-       "category": "jackets",
-       "price": 629.0,
-       "votes": 17,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-sleeve-detachable-rain-jacket-green-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-sleeve-detachable-rain-jacket-green/"
-      },
-      {
-       "title": "PALACE BAPE HAT GREEN",
-       "category": "hats",
-       "price": 189.0,
-       "votes": 16,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-hat-green-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-hat-green/"
-      },
-      {
-       "title": "PALACE BAPE CREWNECK SWEATSHIRT BLACK",
-       "category": "sweatshirts",
-       "price": 345.0,
-       "votes": 16,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-crewneck-sweatshirt-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-crewneck-sweatshirt-black/"
-      },
-      {
-       "title": "PALACE BAPE DENIM PANTS INDIGO",
-       "category": "trousers",
-       "price": 415.0,
-       "votes": 15,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-denim-pants-indigo-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-denim-pants-indigo/"
-      },
-      {
-       "title": "PALACE BAPE CLASSIC LEATHER DOWN JACKET BROWN",
-       "category": "jackets",
-       "price": 1999.0,
-       "votes": 14,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-classic-down-jacket-brown-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-classic-down-jacket-brown/"
-      },
-      {
-       "title": "PALACE BAPE PULLOVER HOODIE BLACK",
-       "category": "sweatshirts",
-       "price": 379.0,
-       "votes": 14,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-pullover-hood-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-pullover-hood-black/"
-      },
-      {
-       "title": "PALACE BAPE CAMO TRUCKER CAP GREEN",
-       "category": "hats",
-       "price": 189.0,
-       "votes": 11,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-camo-trucker-cap-green-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-camo-trucker-cap-green/"
-      },
-      {
-       "title": "PALACE BAPE CAMO TRUCKER CAP MULTI",
-       "category": "hats",
-       "price": 189.0,
-       "votes": 9,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-camo-trucker-cap-multi-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-camo-trucker-cap-multi/"
-      },
-      {
-       "title": "PALACE BAPE APE HEAD RELAXED FIT TEE SAX BLUE",
-       "category": "t-shirts",
-       "price": 149.0,
-       "votes": 9,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-ape-head-t-shirt-sax-blue-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-ape-head-t-shirt-sax-blue/"
-      },
-      {
-       "title": "PALACE BAPE DENIM JACKET LIGHT WASH",
-       "category": "jackets",
-       "price": 549.0,
-       "votes": 8,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-denim-jacket-light-wash-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-denim-jacket-light-wash/"
-      },
-      {
-       "title": "PALACE BAPE DENIM JACKET INDIGO",
-       "category": "jackets",
-       "price": 549.0,
-       "votes": 8,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-denim-jacket-indigo-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-denim-jacket-indigo/"
-      },
-      {
-       "title": "PALACE BAPE HAT MULTI",
-       "category": "hats",
-       "price": 189.0,
-       "votes": 8,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-hat-multi-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-hat-multi/"
-      },
-      {
-       "title": "PALACE BAPE CAP BLACK",
-       "category": "hats",
-       "price": 125.0,
-       "votes": 7,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-cap-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-cap-black/"
-      },
-      {
-       "title": "PALACE BAPE EARMUFFS GREEN",
-       "category": "accessories",
-       "price": 119.0,
-       "votes": 7,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-earmuffs-green-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-earmuffs-green/"
-      },
-      {
-       "title": "PALACE BAPE TRUCKER CAP WHITE",
-       "category": "hats",
-       "price": 149.0,
-       "votes": 7,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-trucker-cap-white-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-trucker-cap-white/"
-      },
-      {
-       "title": "PALACE BAPE EARMUFFS MULTI",
-       "category": "accessories",
-       "price": 119.0,
+       "price": 398.0,
        "votes": 5,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-earmuffs-multi-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-earmuffs-multi/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-n2-b-parka-army-olive-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-n2-b-parka-army-olive/"
       },
       {
-       "title": "PALACE BAPE SLEEVE DETACHABLE RAIN JACKET BLACK",
-       "category": "jackets",
-       "price": 549.0,
+       "title": "OVAL FLEECE BLACK",
+       "category": "sweatshirts",
+       "price": 258.0,
+       "votes": 5,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-oval-fleece-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-oval-fleece-black/"
+      },
+      {
+       "title": "CRANIUM ZIP HOOD BLACK",
+       "category": "sweatshirts",
+       "price": 178.0,
+       "votes": 5,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-cranium-zip-hood-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-cranium-zip-hood-black/"
+      },
+      {
+       "title": "MURAL QUILTED SHIRT BLACK",
+       "category": "shirting",
+       "price": 208.0,
        "votes": 3,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-bape-2026/palace-bape-sleeve-detachable-rain-jacket-black-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-bape-2026/palace-bape-sleeve-detachable-rain-jacket-black/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-mural-quilted-shirt-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-mural-quilted-shirt-black/"
+      },
+      {
+       "title": "OVAL FLEECE CHALKY GREEN",
+       "category": "sweatshirts",
+       "price": 258.0,
+       "votes": 3,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-oval-fleece-chalky-green-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-oval-fleece-chalky-green/"
+      },
+      {
+       "title": "N2-B PARKA PETROL",
+       "category": "jackets",
+       "price": 398.0,
+       "votes": 2,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-n2-b-parka-petrol-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-n2-b-parka-petrol/"
+      },
+      {
+       "title": "OVAL FLEECE RACEY GREEN",
+       "category": "sweatshirts",
+       "price": 258.0,
+       "votes": 2,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-oval-fleece-racey-green-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-oval-fleece-racey-green/"
+      },
+      {
+       "title": "CRANIUM ZIP HOOD GREY MARL",
+       "category": "sweatshirts",
+       "price": 178.0,
+       "votes": 1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-cranium-zip-hood-grey-marl-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-cranium-zip-hood-grey-marl/"
+      },
+      {
+       "title": "HAIRY OVAL NEIN CUFF BEANIE WOODLAND CAMO",
+       "category": "hats",
+       "price": 42.0,
+       "votes": 1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-hairy-oval-nein-cuff-beanie-woodland-camo-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-hairy-oval-nein-cuff-beanie-woodland-camo/"
+      },
+      {
+       "title": "PALACE TEDDY BEAR BROWN",
+       "category": "accessories",
+       "price": 88.0,
+       "votes": 1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-teddy-bear-brown-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-teddy-bear-brown/"
+      },
+      {
+       "title": "ARCH HEAVY T-SHIRT WHITE",
+       "category": "t-shirts",
+       "price": 68.0,
+       "votes": 1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-heavy-t-shirt-white-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-heavy-t-shirt-white/"
+      },
+      {
+       "title": "ARCH P FRAME 5-PANEL SNAPBACK BLACK",
+       "category": "hats",
+       "price": 48.0,
+       "votes": 1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-p-frame-5-panel-snapback-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-p-frame-5-panel-snapback-black/"
+      },
+      {
+       "title": "ARCH HEAVY T-SHIRT BLACK",
+       "category": "t-shirts",
+       "price": 68.0,
+       "votes": 1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-heavy-t-shirt-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-heavy-t-shirt-black/"
+      },
+      {
+       "title": "BIT GRIPPY P3 CREW NAVY",
+       "category": "sweatshirts",
+       "price": 148.0,
+       "votes": 1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-bit-grippy-p3-crew-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-bit-grippy-p3-crew-navy/"
+      },
+      {
+       "title": "MURAL HOOD KNIT BLACK",
+       "category": "sweatshirts",
+       "price": 218.0,
+       "votes": 1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-mural-hood-knit-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-mural-hood-knit-black/"
+      },
+      {
+       "title": "OVAL HOOD BLACK",
+       "category": "sweatshirts",
+       "price": 158.0,
+       "votes": 1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-oval-hood-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-oval-hood-black/"
+      },
+      {
+       "title": "N2-B PARKA BLACK",
+       "category": "jackets",
+       "price": 398.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-n2-b-parka-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-n2-b-parka-black/"
+      },
+      {
+       "title": "ARCH HEAVY T-SHIRT GREY MARL",
+       "category": "t-shirts",
+       "price": 68.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-heavy-t-shirt-grey-marl-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-heavy-t-shirt-grey-marl/"
+      },
+      {
+       "title": "ARCH HEAVY T-SHIRT NAVY",
+       "category": "t-shirts",
+       "price": 68.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-heavy-t-shirt-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-heavy-t-shirt-navy/"
+      },
+      {
+       "title": "ARCH HEAVY T-SHIRT RACEY GREEN",
+       "category": "t-shirts",
+       "price": 68.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-heavy-t-shirt-racey-green-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-heavy-t-shirt-racey-green/"
+      },
+      {
+       "title": "BIT GRIPPY P3 CREW BLACK",
+       "category": "sweatshirts",
+       "price": 148.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-bit-grippy-p3-crew-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-bit-grippy-p3-crew-black/"
+      },
+      {
+       "title": "BIT GRIPPY P3 CREW CHOCCO BROWN",
+       "category": "sweatshirts",
+       "price": 148.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-bit-grippy-p3-crew-chocco-brown-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-bit-grippy-p3-crew-chocco-brown/"
+      },
+      {
+       "title": "BIT GRIPPY P3 CREW RACEY GREEN",
+       "category": "sweatshirts",
+       "price": 148.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-bit-grippy-p3-crew-racey-green-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-bit-grippy-p3-crew-racey-green/"
+      },
+      {
+       "title": "BIT GRIPPY P3 CREW GREY MARL",
+       "category": "sweatshirts",
+       "price": 148.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-bit-grippy-p3-crew-grey-marl-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-bit-grippy-p3-crew-grey-marl/"
+      },
+      {
+       "title": "HAIRY OVAL NEIN CUFF BEANIE BLACK",
+       "category": "hats",
+       "price": 42.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-hairy-oval-nein-cuff-beanie-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-hairy-oval-nein-cuff-beanie-black/"
+      },
+      {
+       "title": "HAIRY OVAL NEIN CUFF BEANIE LUNAR ROCK",
+       "category": "hats",
+       "price": 42.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-hairy-oval-nein-cuff-beanie-lunar-rock-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-hairy-oval-nein-cuff-beanie-lunar-rock/"
+      },
+      {
+       "title": "HAIRY OVAL NEIN CUFF BEANIE NAVY",
+       "category": "hats",
+       "price": 42.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-hairy-oval-nein-cuff-beanie-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-hairy-oval-nein-cuff-beanie-navy/"
+      },
+      {
+       "title": "MURAL EARFLAP BEANIE CHILL PINK",
+       "category": "hats",
+       "price": 52.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-mural-earflap-beanie-chill-pink-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-mural-earflap-beanie-chill-pink/"
+      },
+      {
+       "title": "MURAL EARFLAP BEANIE BLACK",
+       "category": "hats",
+       "price": 52.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-mural-earflap-beanie-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-mural-earflap-beanie-black/"
+      },
+      {
+       "title": "MURAL HOOD KNIT CHILL PINK",
+       "category": "sweatshirts",
+       "price": 218.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-mural-hood-knit-chill-pink-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-mural-hood-knit-chill-pink/"
+      },
+      {
+       "title": "MURAL EARFLAP BEANIE NAVY",
+       "category": "hats",
+       "price": 52.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-mural-earflap-beanie-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-mural-earflap-beanie-navy/"
+      },
+      {
+       "title": "PALACE NEW ERA MURAL P 59FIFTY NAVY",
+       "category": "hats",
+       "price": 58.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-new-era-mural-p-59fifty-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-new-era-mural-p-59fifty-navy/"
+      },
+      {
+       "title": "PALACE NEW ERA MURAL P 59FIFTY BLACK",
+       "category": "hats",
+       "price": 58.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-new-era-mural-p-59fifty-black-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-new-era-mural-p-59fifty-black/"
+      },
+      {
+       "title": "MURAL QUILTED SHIRT RED",
+       "category": "shirting",
+       "price": 208.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-mural-quilted-shirt-red-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-mural-quilted-shirt-red/"
+      },
+      {
+       "title": "ARCH P FRAME 5-PANEL SNAPBACK NAVY",
+       "category": "hats",
+       "price": 48.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-p-frame-5-panel-snapback-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-p-frame-5-panel-snapback-navy/"
+      },
+      {
+       "title": "OVAL HOOD GREY MARL",
+       "category": "sweatshirts",
+       "price": 158.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-oval-hood-grey-marl-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-oval-hood-grey-marl/"
+      },
+      {
+       "title": "OVAL HOOD NAVY",
+       "category": "sweatshirts",
+       "price": 158.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-oval-hood-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-oval-hood-navy/"
+      },
+      {
+       "title": "ARCH P FRAME 5-PANEL SNAPBACK RACEY GREEN",
+       "category": "hats",
+       "price": 48.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-arch-p-frame-5-panel-snapback-racey-green-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-arch-p-frame-5-panel-snapback-racey-green/"
+      },
+      {
+       "title": "PALACE NEW ERA MURAL P 59FIFTY REALTREE EDGE",
+       "category": "hats",
+       "price": 58.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-palace-new-era-mural-p-59fifty-realtree-edge-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-palace-new-era-mural-p-59fifty-realtree-edge/"
+      },
+      {
+       "title": "MURAL QUILTED SHIRT NAVY",
+       "category": "shirting",
+       "price": 208.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-mural-quilted-shirt-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-mural-quilted-shirt-navy/"
+      },
+      {
+       "title": "OVAL HOOD WOODLAND CAMO",
+       "category": "sweatshirts",
+       "price": 158.0,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-oval-hood-woodland-camo-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-oval-hood-woodland-camo/"
+      },
+      {
+       "title": "CRANIUM ZIP HOOD NAVY",
+       "category": "sweatshirts",
+       "price": 178.0,
+       "votes": -1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/holiday-2026/holiday-2026-cranium-zip-hood-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/holiday-2026/holiday-2026-cranium-zip-hood-navy/"
       }
      ]
     }

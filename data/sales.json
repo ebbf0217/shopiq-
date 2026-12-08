@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T13:36:16+00:00",
+ "fetched_at": "2026-12-08T04:26:18+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8,9 +8,9 @@
    "cat": "american",
    "currency": "USD",
    "checked": 4998,
-   "on_sale": 4262,
+   "on_sale": 4339,
    "max_pct": 85,
-   "median_pct": 55,
+   "median_pct": 50,
    "top": [
     {
      "title": "The Ribbed Scoopneck Dress | Black",
@@ -910,7 +910,7 @@
    "cat": "multi",
    "currency": "USD",
    "checked": 5000,
-   "on_sale": 2334,
+   "on_sale": 2316,
    "max_pct": 80,
    "median_pct": 40,
    "top": [
@@ -1095,74 +1095,74 @@
      "c": "Tops"
     },
     {
-     "title": "PUMA WMNS Speedcat Wedge Lustre - PUMA Silver / Vapor Gray",
+     "title": "New Balance TDS MT2 - Dry Lime / Black",
      "pct": 50,
-     "price": 65.0,
-     "compare": 130.0,
-     "url": "https://www.kith.com/products/pu408366-01",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU408366-01SpeedcatWedgeLustreWnsPUMASilverVaporGray_6066.jpg?v=1788357852&width=400",
+     "price": 70.0,
+     "compare": 139.99,
+     "url": "https://www.kith.com/products/nbmt26i9",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-13at3.24.41PM.jpg?v=1786709126&width=400",
      "g": "M",
      "c": "Tops"
     },
     {
-     "title": "PUMA Speedcat Embellished - PUMA Black / Frosted Ivory",
+     "title": "New Balance TDS MT2 - Burnt Orange / Blacktop",
      "pct": 50,
-     "price": 55.0,
-     "compare": 110.0,
-     "url": "https://www.kith.com/products/pu407256-01",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU407256-01SpeedcatEmbellishedPUMABlack-FrostedIvory_31.jpg?v=1788966197&width=400",
+     "price": 70.0,
+     "compare": 139.99,
+     "url": "https://www.kith.com/products/nbmt27xk",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-13at3.29.48PM.jpg?v=1786709186&width=400",
      "g": "M",
      "c": "Tops"
     },
     {
-     "title": "PUMA Suede Vibram® - PUMA Black",
+     "title": "Common Projects Achilles - Premium Brown",
      "pct": 50,
-     "price": 75.0,
-     "compare": 150.0,
-     "url": "https://www.kith.com/products/pu40692004",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU40692004PumaSuedeVibramPumaBlack.jpg?v=1792061965&width=400",
+     "price": 288.0,
+     "compare": 575.0,
+     "url": "https://www.kith.com/products/cp2572-3621",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/0400022804399_BROWN.jpg?v=1786634344&width=400",
      "g": "M",
      "c": "Tops"
     },
     {
-     "title": "PUMA Achillium - Shadow Gray / PUMA Black",
+     "title": "Common Projects Tennis Low Top Sneaker - Army Green",
      "pct": 50,
-     "price": 65.0,
-     "compare": 130.0,
-     "url": "https://www.kith.com/products/pu40716702",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU40716702AchilliumPumaBlack-FlatDarkGray_37.jpg?v=1788966365&width=400",
+     "price": 293.0,
+     "compare": 585.0,
+     "url": "https://www.kith.com/products/cp2542-5773",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/96b62384-7049-497a-ae8e-c732885e2c1e.jpg?v=1786634345&width=400",
      "g": "M",
      "c": "Tops"
     },
     {
-     "title": "PUMA Suede Vibram® - Chocotart / PUMA Black",
+     "title": "Camper WMNS Anita Leather Ankle Boot - Black",
      "pct": 50,
-     "price": 75.0,
-     "compare": 150.0,
-     "url": "https://www.kith.com/products/pu40692001",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU40692001PumaSuedeVibramChocotart-PUMABlack.jpg?v=1792061875&width=400",
+     "price": 135.0,
+     "compare": 270.0,
+     "url": "https://www.kith.com/products/cmk400840-001",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/camper_c619068e-01cd-41ae-8527-aa76612cf1ba.jpg?v=1786634344&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Converse Chuck 70 Canvas - Bog Down / Egret / Black",
+     "pct": 50,
+     "price": 45.0,
+     "compare": 90.0,
+     "url": "https://www.kith.com/products/cna18162f",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/A18162C_A_107X1_1f0ac3cb-853e-4f65-93be-8eab14394131.jpg?v=1786634342&width=400",
      "g": "M",
      "c": "Tops"
     },
     {
-     "title": "PUMA Achillium - Pistachio / Deep Olive",
+     "title": "Birkenstock WMNS Arizona Rivets - Pepper",
      "pct": 50,
-     "price": 65.0,
-     "compare": 130.0,
-     "url": "https://www.kith.com/products/pu40716701",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU40716701PumaAchilliumPistachio-DeepOlive_46.jpg?v=1788966284&width=400",
+     "price": 80.0,
+     "compare": 158.95,
+     "url": "https://www.kith.com/products/bir1032876",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-10at5.15.35PM.jpg?v=1786467741&width=400",
      "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "PUMA WMNS Speedcat Ballet Etoile - Créme De Mint / Gum",
-     "pct": 50,
-     "price": 50.0,
-     "compare": 100.0,
-     "url": "https://www.kith.com/products/pu407681-01",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PU407681-01PumaSpeedcatBalletEtoileWnsCremeDeMint-Gum_56.jpg?v=1789059749&width=400",
-     "g": "M",
-     "c": "Tops"
+     "c": "Shoes"
     },
     {
      "title": "Femme LA Ale Sandal - Nude",
@@ -3165,8 +3165,8 @@
    "domain": "www.ullajohnson.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1282,
-   "on_sale": 618,
+   "checked": 1275,
+   "on_sale": 611,
    "max_pct": 60,
    "median_pct": 50,
    "top": [
@@ -3677,7 +3677,7 @@
    "domain": "bbcicecream.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 1880,
+   "checked": 1887,
    "on_sale": 578,
    "max_pct": 70,
    "median_pct": 50,
@@ -4549,7 +4549,7 @@
    "domain": "www.staud.clothing",
    "cat": "american",
    "currency": "USD",
-   "checked": 1973,
+   "checked": 1972,
    "on_sale": 555,
    "max_pct": 75,
    "median_pct": 30,
@@ -5803,30 +5803,20 @@
    "domain": "www.khaite.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1251,
-   "on_sale": 372,
+   "checked": 1240,
+   "on_sale": 361,
    "max_pct": 50,
    "median_pct": 40,
    "top": [
     {
-     "title": "Danielle Stretch Jean in Warwick",
+     "title": "Sigi Jacket in Black Leather",
      "pct": 50,
-     "price": 310.0,
-     "compare": 620.0,
-     "url": "https://www.khaite.com/products/danielle-jean-in-warwick",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/DANIELLE-JEAN_WARWICK_1032925031-031_GHOST_jpg.jpg?v=1758831895&width=400",
+     "price": 4200.0,
+     "compare": 8400.0,
+     "url": "https://www.khaite.com/products/sigi-jacket-in-black-leather",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/SIGI-JACKET_BLACK-LEATHER_6200937-200_GHOST_jpg.jpg?v=1757970268&width=400",
      "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Jett D'Orsay Low Pump in Python-Embossed Taupe",
-     "pct": 50,
-     "price": 445.0,
-     "compare": 890.0,
-     "url": "https://www.khaite.com/products/jett-dorsay-pump-45-in-taupe",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/JETT-DORSAY-PUMP-45_TAUPE_F2041-803-461_A.jpg?v=1777501271&width=400",
-     "g": "W",
-     "c": "Shoes"
+     "c": "Outerwear"
     },
     {
      "title": "Harvey Over-the-Knee High Boot in Zebra Print Haircalf and Black Suede",
@@ -5929,16 +5919,6 @@
      "c": "Accessories"
     },
     {
-     "title": "Avers Beanie in Black and Camel Multi",
-     "pct": 50,
-     "price": 295.0,
-     "compare": 590.0,
-     "url": "https://www.khaite.com/products/avers-beanie-in-black-camel-multi",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/AVERS-BEANIE_BLACK-CAMEL-MULTI_18095615-633_A_jpg.jpg?v=1759199531&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
      "title": "Avers Beanie in Ecru Multi",
      "pct": 50,
      "price": 295.0,
@@ -5975,16 +5955,6 @@
      "compare": 1920.0,
      "url": "https://www.khaite.com/products/n-a",
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/APOLLO_OTK_FLAT_BLACK_7192_Product_ba396bce-04c9-4e1e-9ac8-a2300983333e.jpg?v=1747859977&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Marfa Ankle Boot in Coffee Suede",
-     "pct": 50,
-     "price": 740.0,
-     "compare": 1480.0,
-     "url": "https://www.khaite.com/products/marfa-classic-flat-ankle-boot-in-coffee",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/MARFA_COFFEE_1321_Product_1.jpg?v=1747859991&width=400",
      "g": "W",
      "c": "Shoes"
     },
@@ -6059,6 +6029,36 @@
      "c": "Bottoms"
     },
     {
+     "title": "Jett D'Orsay Pump in Black Patent Leather",
+     "pct": 50,
+     "price": 490.0,
+     "compare": 980.0,
+     "url": "https://www.khaite.com/products/jett-dorsay-pump-85-in-black-1",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/JETT-DORSAY-PUMP-85_BLACK-PATENT_F2040-938-200_A.jpg?v=1777928049&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Jett D'Orsay Low Pump in Black Glazed Leather",
+     "pct": 50,
+     "price": 445.0,
+     "compare": 890.0,
+     "url": "https://www.khaite.com/products/jett-dorsay-pump-45-in-black",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/JETT-DORSAY-PUMP-45_BLACK_F2041-943-200_A_jpg.jpg?v=1752850694&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Lorelai Sweater in Black",
+     "pct": 50,
+     "price": 495.0,
+     "compare": 990.0,
+     "url": "https://www.khaite.com/products/lorelai-top-in-black",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/LORELAI-SWEATER_BLACK_18161534-200_GHOST.jpg?v=1768487675&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
      "title": "Shellar Jacket in Classic Brown Leather",
      "pct": 47,
      "price": 2375.0,
@@ -6109,6 +6109,26 @@
      "c": "Outerwear"
     },
     {
+     "title": "Zelda Top in Black",
+     "pct": 40,
+     "price": 888.0,
+     "compare": 1480.0,
+     "url": "https://www.khaite.com/products/zelda-top-in-black",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/ZELDA-TOP_BLACK-CLOUD-SILK_24923031-200_GHOST.jpg?v=1777560109&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Leta Sweater in Biscotti",
+     "pct": 40,
+     "price": 708.0,
+     "compare": 1180.0,
+     "url": "https://www.khaite.com/products/leta-sweater-in-biscotti",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/LETA_BISCOTTI_CASHMERE_GHOST.jpg?v=1746663008&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
      "title": "Wyatt Jacket in Dumas",
      "pct": 40,
      "price": 768.0,
@@ -6125,16 +6145,6 @@
      "compare": 680.0,
      "url": "https://www.khaite.com/products/finley-jean-in-dumas",
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/FINLEY-JEAN_DUMAS_1186926068-068_GHOST.jpg?v=1777558723&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Daria Jean in Carlyle",
-     "pct": 40,
-     "price": 372.0,
-     "compare": 620.0,
-     "url": "https://www.khaite.com/products/daria-jean-in-carlyle",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/DARIA-JEAN_CARLYLE_1048902078-078_GHOST.jpg?v=1768486552&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -6175,26 +6185,6 @@
      "compare": 1980.0,
      "url": "https://www.khaite.com/products/clover-pant-in-grey-melange",
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/CLOVER_WOOL_GREY-MELANGE_GHOST.jpg?v=1747936729&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Clover Pant in Camel",
-     "pct": 40,
-     "price": 1188.0,
-     "compare": 1980.0,
-     "url": "https://www.khaite.com/products/clover-pant-in-camel",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/CLOVER_WOOL_CAMEL_GHOST.jpg?v=1747936760&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Auggie Short in Black Wool",
-     "pct": 40,
-     "price": 648.0,
-     "compare": 1080.0,
-     "url": "https://www.khaite.com/products/auggie-short-in-black-1",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/AUGGIE-SHORT_BLACK-TROPICAL-WOOL_3205587-200_GHOST_fe79a3a7-f3c6-4d20-9604-e0bb46e7b9b3.jpg?v=1778684195&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -6259,16 +6249,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Salm Dress in Cream",
-     "pct": 40,
-     "price": 3720.0,
-     "compare": 6200.0,
-     "url": "https://www.khaite.com/products/salm-dress-in-cream",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/SALM-DRESS_CREAM_5610582-103_GHOST.jpg?v=1768488806&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
      "title": "Rohen Pant in Dark Navy",
      "pct": 40,
      "price": 768.0,
@@ -6307,6 +6287,26 @@
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/JODIE-JACKET_BLACK_6197729-200_GHOST_jpg.jpg?v=1752850616&width=400",
      "g": "W",
      "c": "Outerwear"
+    },
+    {
+     "title": "Callum Pant in Black Textured Lamb",
+     "pct": 40,
+     "price": 1920.0,
+     "compare": 3200.0,
+     "url": "https://www.khaite.com/products/callum-pant-in-black-textured-lamb",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/CALLUM-PANT_BLACK_3171729-200_GHOST_35b66c23-a4e3-49dc-b163-61db1869d6e8.jpg?v=1771612294&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Riley Skirt in Tea Stain with White Dots",
+     "pct": 40,
+     "price": 1560.0,
+     "compare": 2600.0,
+     "url": "https://www.khaite.com/products/riley-skirt-in-large-dot-tea-stain",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/RILEY-SKIRT_LARGE-DOT-TEA-STAIN_41823020-660_GHOST.jpg?v=1768488596&width=400",
+     "g": "W",
+     "c": "Bottoms"
     }
    ]
   },
@@ -7208,20 +7208,10 @@
    "cat": "active",
    "currency": "USD",
    "checked": 968,
-   "on_sale": 307,
-   "max_pct": 62,
-   "median_pct": 30,
+   "on_sale": 298,
+   "max_pct": 42,
+   "median_pct": 21,
    "top": [
-    {
-     "title": "High-Waist Ripped Warrior Legging - Gravel",
-     "pct": 62,
-     "price": 55.0,
-     "compare": 144.0,
-     "url": "https://www.aloyoga.com/products/w5555r-high-waist-ripped-warrior-legging-gravel",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W5555R_01347_b1_s1_a1_m19.jpg?v=1645638155&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
     {
      "title": "Women's Strappy Siren Grip Sock - Soft Mulberry",
      "pct": 42,
@@ -7233,22 +7223,12 @@
      "c": "Accessories"
     },
     {
-     "title": "Idol Performance Tee - ALO Blue",
+     "title": "Goddess Ribbed Short Sleeve Dress - Black",
      "pct": 41,
-     "price": 52.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/m1179r-idol-performance-tee-alo-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/M1179R_03848_b1_s3_a1_m28.jpg?v=1622754644&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Double Trouble Tennis Dress - Black",
-     "pct": 41,
-     "price": 82.0,
-     "compare": 138.0,
-     "url": "https://www.aloyoga.com/products/w8175r-airlift-double-trouble-tennis-dress-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8175R_01_b1_s1_a4_dSP26_m191.jpg?v=1771614980&width=400",
+     "price": 64.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/w8201r-goddess-ribbed-short-sleeve-dress-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8201R_01_b1_s1_a1_1_m91.jpg?v=1761939954&width=400",
      "g": "W",
      "c": "Swim"
     },
@@ -7283,12 +7263,12 @@
      "c": "Bottoms"
     },
     {
-     "title": "Airlift Mesh Coastline Bra - Botanical Green",
+     "title": "Alosoft Ribbed Revelation Tank - Botanical Green",
      "pct": 41,
-     "price": 44.0,
-     "compare": 74.0,
-     "url": "https://www.aloyoga.com/products/w9754r-airlift-mesh-coastline-bra-botanical-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9754R_05444_b1_s1_a1_1_m184_3ee7df51-0c94-4661-8e1b-01d7edee3534.jpg?v=1715811557&width=400",
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-botanical-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05444_b1_s1_a4_1_m54.jpg?v=1724278313&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -7363,14 +7343,34 @@
      "c": "Accessories"
     },
     {
-     "title": "Unisex Half-Crew Throwback Sock - White/Crystal Clear Blue",
+     "title": "Bead It Oversized Scrunchie - Neon Bubblegum",
      "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-white-crystal-clear-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_6160_b1_s1_a1.jpg?v=1743071320&width=400",
-     "g": "U",
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-neon-bubblegum",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/a0494u_06279_b1_s1_a2.jpg?v=1751442448&width=400",
+     "g": "W",
      "c": "Accessories"
+    },
+    {
+     "title": "7\" Conquer React Performance Short - Mushroom",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_05498_b1_s1_a1_1_m221.jpg?v=1739238540&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Alosoft Serve It Up Skirt - Seashell Blue",
+     "pct": 31,
+     "price": 61.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/w6484r-alosoft-serve-it-up-skirt-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6484R_05442_b1_s1_a1_m218.jpg?v=1749467823&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
      "title": "Goddess Ribbed Go-To Tank - Taupe",
@@ -7379,36 +7379,6 @@
      "compare": 68.0,
      "url": "https://www.aloyoga.com/products/w2737r-goddess-ribbed-go-to-tank-taupe",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2737R_04481_b1_s1_a3_m54.jpg?v=1750703170&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Coastal Terry Button Up - Black",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/m1235r-coastal-terry-button-up-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1235R_01_b1_s1_a1_1_m221.jpg?v=1759331491&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Micro Corduroy Winter Break Mock Neck - Toffee",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w1426r-micro-corduroy-winter-break-mock-neck-toffee",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W1426R_04568_b1_s1_a1_1_m18_117e4312-8e19-414a-85fd-9679fb393f12.jpg?v=1677274571&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "All Day Tank - Steel Grey",
-     "pct": 31,
-     "price": 40.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/w2730r-all-day-tank-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2730R_05541_b1_s1_a5_1_m177_4c8bb374-e388-45f1-9789-c33160b15994.jpg?v=1734054619&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -7430,16 +7400,6 @@
      "url": "https://www.aloyoga.com/products/m6144r-7-crinkle-nylon-excursion-cargo-short-black",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6144R_01_b1_s1_a1_1_m180_6f8303b9-db12-439a-9d43-041df7949f26.jpg?v=1747181502&width=400",
      "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft High-Waist 7/8 Highlight Legging - Dark Pink Quartz Heather",
-     "pct": 31,
-     "price": 75.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/w51104r-alosoft-high-waist-7-8-highlight-legging-dark-pink-quartz-heather-1",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51104R_06049_b1_s1_a1_1_m54_f8b6f6b0-1b50-4d4d-91d6-695c7588aafc.jpg?v=1744656423&width=400",
-     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -7473,13 +7433,33 @@
      "c": "Accessories"
     },
     {
-     "title": "Chill Short - Mushroom",
+     "title": "Airlift Intrigue Bra - Steel Grey",
      "pct": 31,
      "price": 54.0,
      "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m6122r-chill-short-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_05498_b1_s1_a1_1_m214.jpg?v=1739238395&width=400",
-     "g": "M",
+     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-steel-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9679R_05541_b1_s1_a1_1_m191.jpg?v=1734376544&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airlift Solar Visor - Crystal Clear Blue",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-crystal-clear-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0684U_06030_b1_s1_a2.jpg?v=1743529917&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Alosoft High-Waist 7/8 Relay Legging - Candy Red/White",
+     "pct": 31,
+     "price": 79.0,
+     "compare": 114.0,
+     "url": "https://www.aloyoga.com/products/w54177r-alosoft-high-waist-7-8-relay-legging-candy-red-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54177R_06335_b2_s1_a1_m18.jpg?v=1745900940&width=400",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -7529,6 +7509,26 @@
      "compare": 68.0,
      "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-winter-ivy",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_05819_b1_s1_a1_1_m180.jpg?v=1732566909&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "5\" Revival 2-in-1 Short - Espresso/Black",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/m6114r-5-revival-2-in-1-short-espresso-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6114R_04101_b1_s3_a1_m180.jpg?v=1732040629&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Cargo Ripstop Trouser - Black",
+     "pct": 31,
+     "price": 82.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_01_b1_s1_a1_1_m214.jpg?v=1747865224&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -7853,6 +7853,16 @@
      "c": "Bottoms"
     },
     {
+     "title": "7\" Repetition Short - Bluestone",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-bluestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6154R_04352_b1_s1_a2_m243.jpg?v=1760083926&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
      "title": "Double Take Short Sleeve - Bluestone",
      "pct": 20,
      "price": 70.0,
@@ -7871,16 +7881,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5151R_04352_b1_s3_a1_1_m93.jpg?v=1705599869&width=400",
      "g": "M",
      "c": "Bottoms"
-    },
-    {
-     "title": "Chill Crew Neck Pullover - Clover Green",
-     "pct": 20,
-     "price": 86.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/m3207r-chill-crew-pullover-clover-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3207R_06663_b2_s1_a1_m214.jpg?v=1763968489&width=400",
-     "g": "M",
-     "c": "Outerwear"
     }
    ]
   },
@@ -7889,7 +7889,7 @@
    "domain": "www.loefflerrandall.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1074,
+   "checked": 1075,
    "on_sale": 282,
    "max_pct": 60,
    "median_pct": 40,
@@ -8181,15 +8181,15 @@
    "domain": "www.abercrombie.com",
    "cat": "american",
    "currency": "KRW",
-   "checked": 437,
-   "on_sale": 266,
+   "checked": 441,
+   "on_sale": 270,
    "max_pct": 85,
    "median_pct": 44,
    "top": [
     {
      "title": "The Ohio State University Graphic Crew Sweater",
-     "price": 20372.0,
-     "compare": 135903.0,
+     "price": 20377.0,
+     "compare": 135939.0,
      "url": "https://www.abercrombie.com/shop/wd/p/the-ohio-state-university-graphic-crew-sweater-62374827",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_120-5183-00522-500_prod1?policy=product-medium",
      "g": "M",
@@ -8198,18 +8198,18 @@
     },
     {
      "title": "Oversized Budweiser Graphic Crew Sweater",
-     "price": 27167.0,
-     "compare": 135903.0,
+     "price": 27174.0,
+     "compare": 135939.0,
      "url": "https://www.abercrombie.com/shop/wd/p/oversized-western-graphic-crew-sweater-61761388",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_120-5211-00569-150_life1?policy=product-medium",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_120-5211-00569-150_prod1?policy=product-medium",
      "g": "M",
      "c": "Knitwear",
      "pct": 80
     },
     {
      "title": "Western Denim Button-Up Shirt",
-     "price": 23090.0,
-     "compare": 106004.0,
+     "price": 23096.0,
+     "compare": 106032.0,
      "url": "https://www.abercrombie.com/shop/wd/p/budweiser-denim-button-up-shirt-61761363",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_125-5264-00311-200_prod1?policy=product-medium",
      "g": "M",
@@ -8218,8 +8218,8 @@
     },
     {
      "title": "Poplin Pull-On Short",
-     "price": 17654.0,
-     "compare": 74746.0,
+     "price": 17658.0,
+     "compare": 74766.0,
      "url": "https://www.abercrombie.com/shop/wd/p/poplin-pull-on-short-63168352",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6069-00307-500_prod1?policy=product-medium",
      "g": "M",
@@ -8228,18 +8228,18 @@
     },
     {
      "title": "Floral Stitched Tie-Waist Sweater Tank",
-     "price": 17654.0,
-     "compare": 74746.0,
+     "price": 17658.0,
+     "compare": 74766.0,
      "url": "https://www.abercrombie.com/shop/wd/p/floral-stitched-tie-waist-sweater-tank-62932322",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_150-6053-00728-900_model1?policy=product-medium",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_150-6053-00728-900_prod1?policy=product-medium",
      "g": "W",
      "c": "Knitwear",
      "pct": 76
     },
     {
      "title": "A&F AirCloud Mockneck Puffer",
-     "price": 47552.0,
-     "compare": 190264.0,
+     "price": 47565.0,
+     "compare": 190314.0,
      "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-aircloud-mockneck-puffer-62375343",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_132-5179-00069-220_prod1?policy=product-medium",
      "g": "M",
@@ -8247,19 +8247,9 @@
      "pct": 75
     },
     {
-     "title": "High Rise Loose Short",
-     "price": 27167.0,
-     "compare": 101927.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/high-rise-loose-short-62932881",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_149-6216-00405-276_prod1?policy=product-medium",
-     "g": "W",
-     "c": "Bottoms",
-     "pct": 73
-    },
-    {
      "title": "Budweiser Graphic Crew Sweatshirt",
-     "price": 31244.0,
-     "compare": 108722.0,
+     "price": 31252.0,
+     "compare": 108751.0,
      "url": "https://www.abercrombie.com/shop/wd/p/guinness-graphic-crew-sweatshirt-58837827",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_122-5648-01189-100_prod1?policy=product-medium",
      "g": "M",
@@ -8268,38 +8258,28 @@
     },
     {
      "title": "Curve Love Mid Rise 90s Straight Jean",
-     "price": 36680.0,
-     "compare": 122312.0,
+     "price": 36690.0,
+     "compare": 122345.0,
      "url": "https://www.abercrombie.com/shop/wd/p/curve-love-mid-rise-90s-straight-jean-57733535",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_155-4471-00716-275_model1?policy=product-medium",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_155-4471-00716-275_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms",
      "pct": 70
     },
     {
      "title": "Seersucker Pull-On Short",
-     "price": 27167.0,
-     "compare": 88337.0,
+     "price": 27174.0,
+     "compare": 88360.0,
      "url": "https://www.abercrombie.com/shop/wd/p/seersucker-pull-on-short-63168351",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6078-00298-302_prod1?policy=product-medium",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6078-00298-302_model1?policy=product-medium",
      "g": "M",
      "c": "Bottoms",
      "pct": 69
     },
     {
-     "title": "Textural Henley Sweater Tank",
-     "price": 23090.0,
-     "compare": 74746.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/textural-henley-sweater-tank-63022322",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_150-6264-00772-300_prod1?policy=product-medium",
-     "g": "W",
-     "c": "Knitwear",
-     "pct": 69
-    },
-    {
      "title": "High Rise Sunday Wide Leg Sweatpant",
-     "price": 31244.0,
-     "compare": 101927.0,
+     "price": 31252.0,
+     "compare": 101954.0,
      "url": "https://www.abercrombie.com/shop/wd/p/essential-sunday-wide-leg-sweatpant-59215319",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_147-6055-00189-178_prod1?policy=product-medium",
      "g": "W",
@@ -8308,8 +8288,8 @@
     },
     {
      "title": "Smocked Waist Sleep Short",
-     "price": 17654.0,
-     "compare": 54361.0,
+     "price": 17658.0,
+     "compare": 54375.0,
      "url": "https://www.abercrombie.com/shop/wd/p/smocked-waist-sleep-short-63373326",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_146-6062-00098-220_prod1?policy=product-medium",
      "g": "W",
@@ -8317,39 +8297,9 @@
      "pct": 68
     },
     {
-     "title": "YPB studioFLEX Bike Short",
-     "price": 20372.0,
-     "compare": 61156.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/ypb-studioflex-bike-short-62515891",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_119-6072-00170-613_prod1?policy=product-medium",
-     "g": "W",
-     "c": "Bottoms",
-     "pct": 67
-    },
-    {
-     "title": "Curve Love High Rise Loose Short",
-     "price": 33962.0,
-     "compare": 101927.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/curve-love-high-rise-loose-short-62932880",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_149-6218-00406-276_prod1?policy=product-medium",
-     "g": "W",
-     "c": "Bottoms",
-     "pct": 67
-    },
-    {
-     "title": "High Rise Sunday Terry Wide Leg Sweatpant",
-     "price": 31244.0,
-     "compare": 88337.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/high-rise-sunday-terry-wide-leg-sweatpant-63708347",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_147-6062-00211-550_prod1?policy=product-medium",
-     "g": "W",
-     "c": "Bottoms",
-     "pct": 65
-    },
-    {
      "title": "100% Cotton Squareneck Crochet Tank",
-     "price": 31244.0,
-     "compare": 88337.0,
+     "price": 31252.0,
+     "compare": 88360.0,
      "url": "https://www.abercrombie.com/shop/wd/p/100-cotton-squareneck-crochet-tank-63820325",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_150-6144-00782-100_prod1?policy=product-medium",
      "g": "W",
@@ -8358,8 +8308,8 @@
     },
     {
      "title": "Team USA Graphic Short",
-     "price": 27167.0,
-     "compare": 74746.0,
+     "price": 27174.0,
+     "compare": 74766.0,
      "url": "https://www.abercrombie.com/shop/wd/p/team-usa-graphic-short-63583821",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6094-00343-204_model1?policy=product-medium",
      "g": "M",
@@ -8367,69 +8317,39 @@
      "pct": 64
     },
     {
+     "title": "100% Cotton Knit Button-Through Polo",
+     "price": 36690.0,
+     "compare": 101954.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/100-cotton-knit-button-through-polo-63583862",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_120-6070-00714-250_prod1?policy=product-medium",
+     "g": "M",
+     "c": "Knitwear",
+     "pct": 64
+    },
+    {
      "title": "Cincinnati Bengals Varsity Bomber Jacket",
-     "price": 108709.0,
-     "compare": 298986.0,
+     "price": 108737.0,
+     "compare": 299065.0,
      "url": "https://www.abercrombie.com/shop/wd/p/new-york-jets-varsity-bomber-jacket-62523319",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_132-4081-00110-908_prod1?policy=product-medium",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_132-4081-00110-908_model1?policy=product-medium",
      "g": "M",
      "c": "Outerwear",
      "pct": 64
     },
     {
-     "title": "100% Cotton Knit Button-Through Polo",
-     "price": 36680.0,
-     "compare": 101927.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/100-cotton-knit-button-through-polo-63583862",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_120-6070-00714-250_model1?policy=product-medium",
-     "g": "M",
-     "c": "Knitwear",
-     "pct": 64
-    },
-    {
-     "title": "Kansas City Chiefs Graphic Crew Sweatshirt",
-     "price": 44834.0,
-     "compare": 122312.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/tampa-bay-buccaneers-graphic-crew-sweatshirt-60035322",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_122-4129-00463-100_model1?policy=product-medium",
-     "g": "M",
-     "c": "Knitwear",
-     "pct": 63
-    },
-    {
-     "title": "Kansas City Chiefs Baggy Cinched Sweatpant",
-     "price": 44807.0,
-     "compare": 122312.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/san-francisco-49ers-baggy-cinched-sweatpant-61537320",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_134-5072-00124-122_prod1?policy=product-medium",
-     "g": "M",
-     "c": "Bottoms",
-     "pct": 63
-    },
-    {
-     "title": "YPB sculptLUX Sweetheart Sports Bra",
-     "price": 20372.0,
-     "compare": 54361.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/ypb-sculptlux-sweetheart-sports-bra-63567820",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_115-6029-00335-425_prod1?policy=product-medium",
-     "g": "W",
-     "c": "Tops",
-     "pct": 63
-    },
-    {
      "title": "Curve Love Mid Rise 90s Straight Jean",
-     "price": 44834.0,
-     "compare": 122312.0,
+     "price": 44846.0,
+     "compare": 122345.0,
      "url": "https://www.abercrombie.com/shop/wd/p/curve-love-mid-rise-90s-straight-jean-58773360",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_155-5191-00915-275_model1?policy=product-medium",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_155-5191-00915-275_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms",
      "pct": 63
     },
     {
      "title": "Bra-Free Babydoll Cutout Beaded Maxi Dress",
-     "price": 81528.0,
-     "compare": 217444.0,
+     "price": 81550.0,
+     "compare": 217502.0,
      "url": "https://www.abercrombie.com/shop/wd/p/bra-free-babydoll-cutout-beaded-maxi-dress-63820319",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_159-6457-00483-111_prod1?policy=product-medium",
      "g": "W",
@@ -8437,9 +8357,99 @@
      "pct": 63
     },
     {
+     "title": "YPB sculptLUX Sweetheart Sports Bra",
+     "price": 20377.0,
+     "compare": 54375.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/ypb-sculptlux-sweetheart-sports-bra-63567820",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_115-6029-00335-425_prod1?policy=product-medium",
+     "g": "W",
+     "c": "Tops",
+     "pct": 63
+    },
+    {
+     "title": "100% Cotton Plainfront Short",
+     "price": 33971.0,
+     "compare": 88360.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/100-cotton-plainfront-short-63583852",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6204-00318-100_model1?policy=product-medium",
+     "g": "M",
+     "c": "Bottoms",
+     "pct": 62
+    },
+    {
+     "title": "Sea Fade Pull-On Short",
+     "price": 33971.0,
+     "compare": 88360.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/sea-fade-pull-on-short-62788821",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6092-00280-208_model1?policy=product-medium",
+     "g": "M",
+     "c": "Bottoms",
+     "pct": 62
+    },
+    {
+     "title": "Sea Fade Plainfront Short",
+     "price": 33971.0,
+     "compare": 88360.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/sea-fade-plainfront-short-63725336",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6194-00304-900_model1?policy=product-medium",
+     "g": "M",
+     "c": "Bottoms",
+     "pct": 62
+    },
+    {
+     "title": "A&F Go-To Short",
+     "price": 33971.0,
+     "compare": 88360.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-go-to-short-63724326",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_128-6028-00226-900_prod1?policy=product-medium",
+     "g": "M",
+     "c": "Bottoms",
+     "pct": 62
+    },
+    {
+     "title": "V-Neck Sweater Vest",
+     "price": 33971.0,
+     "compare": 88360.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/v-neck-sweater-vest-63921819",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_150-6034-00715-300_model1?policy=product-medium",
+     "g": "W",
+     "c": "Outerwear",
+     "pct": 62
+    },
+    {
+     "title": "YPB studioFLEX Scrunch Sports Bra",
+     "price": 23096.0,
+     "compare": 61172.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/ypb-studioflex-scrunch-sports-bra-64259819",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_115-6101-00341-613_model1?policy=product-medium",
+     "g": "W",
+     "c": "Tops",
+     "pct": 62
+    },
+    {
+     "title": "Philadelphia Eagles Graphic Crew Sweatshirt",
+     "price": 47538.0,
+     "compare": 122345.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/tampa-bay-buccaneers-graphic-crew-sweatshirt-60035322",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_122-4151-00367-100_prod1?policy=product-medium",
+     "g": "M",
+     "c": "Knitwear",
+     "pct": 61
+    },
+    {
+     "title": "USA Hockey Graphic Tee",
+     "price": 31252.0,
+     "compare": 61172.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/usa-hockey-graphic-tee-62821323",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_123-26010-00815-100_prod1?policy=product-medium",
+     "g": "M",
+     "c": "Tops",
+     "pct": 49
+    },
+    {
      "title": "Point Collar Button-Up Shirt",
-     "price": 44834.0,
-     "compare": 88337.0,
+     "price": 44846.0,
+     "compare": 88360.0,
      "url": "https://www.abercrombie.com/shop/wd/p/point-collar-button-up-shirt-63826865",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_125-6539-00460-178_prod1?policy=product-medium",
      "g": "M",
@@ -8447,19 +8457,9 @@
      "pct": 49
     },
     {
-     "title": "YPB sculptLUX Strappy-Back Tank",
-     "price": 31244.0,
-     "compare": 61156.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/ypb-sculptlux-strappy-back-tank-62515887",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_115-6055-00300-440_prod1?policy=product-medium",
-     "g": "W",
-     "c": "Tops",
-     "pct": 49
-    },
-    {
      "title": "Bra-Free Linen-Blend Denim Tie-Back Cami",
-     "price": 44834.0,
-     "compare": 88337.0,
+     "price": 44846.0,
+     "compare": 88360.0,
      "url": "https://www.abercrombie.com/shop/wd/p/bra-free-linen-blend-denim-tie-back-cami-63151842",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_140-6132-00496-202_prod1?policy=product-medium",
      "g": "W",
@@ -8468,8 +8468,8 @@
     },
     {
      "title": "YPB studioFLEX Curve Love Double-Layered Sports Bra",
-     "price": 31244.0,
-     "compare": 61156.0,
+     "price": 31252.0,
+     "compare": 61172.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-studioflex-curve-love-double-layered-sports-bra-63708846",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_115-6290-00465-900_prod1?policy=product-medium",
      "g": "W",
@@ -8477,29 +8477,29 @@
      "pct": 49
     },
     {
-     "title": "Bra-Free Rib Scoop Neck Tank",
-     "price": 17654.0,
-     "compare": 33976.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/bra-free-scoopneck-rib-tank-62344910",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_139-6262-00546-210_prod1?policy=product-medium",
+     "title": "YPB sculptLUX Strappy-Back Tank",
+     "price": 31252.0,
+     "compare": 61172.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/ypb-sculptlux-strappy-back-tank-62515887",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_115-6055-00300-440_prod1?policy=product-medium",
      "g": "W",
      "c": "Tops",
+     "pct": 49
+    },
+    {
+     "title": "Short-Sleeve Vodka Soda Graphic Skimming Tee",
+     "price": 20377.0,
+     "compare": 39422.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/short-sleeve-vodka-soda-graphic-skimming-tee-59528488",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_157-5440-00358-250_prod1?policy=product-medium",
+     "g": "W",
+     "c": "Bottoms",
      "pct": 48
     },
     {
-     "title": "A&F Resort Shirt",
-     "price": 67938.0,
-     "compare": 129108.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-resort-shirt-64134337",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_125-6282-00430-419_model1?policy=product-medium",
-     "g": "M",
-     "c": "Tops",
-     "pct": 47
-    },
-    {
      "title": "The A&F Getaway Pant",
-     "price": 61143.0,
-     "compare": 115517.0,
+     "price": 61159.0,
+     "compare": 115548.0,
      "url": "https://www.abercrombie.com/shop/wd/p/seersucker-baggy-breezy-pull-on-pant-62600359",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_130-6094-00359-405_model1?policy=product-medium",
      "g": "M",
@@ -8508,8 +8508,8 @@
     },
     {
      "title": "Linen-Blend Baggy Trouser",
-     "price": 67938.0,
-     "compare": 129108.0,
+     "price": 67956.0,
+     "compare": 129142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/linen-blend-baggy-trouser-61822825",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_130-6050-00301-900_prod1?policy=product-medium",
      "g": "M",
@@ -8517,39 +8517,49 @@
      "pct": 47
     },
     {
-     "title": "Relaxed Pleated Chino",
-     "price": 67938.0,
-     "compare": 129108.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/relaxed-pleated-chino-63504013",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_130-26007-00458-200_life1?policy=product-medium",
-     "g": "M",
-     "c": "Other",
-     "pct": 47
-    },
-    {
      "title": "Sperry Graphic Popover Hoodie",
-     "price": 67938.0,
-     "compare": 129108.0,
+     "price": 67956.0,
+     "compare": 129142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/sperry-graphic-popover-hoodie-63349867",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_122-6213-01404-212_model1?policy=product-medium",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_122-6213-01404-212_prod1?policy=product-medium",
      "g": "M",
      "c": "Knitwear",
      "pct": 47
     },
     {
-     "title": "100% Linen 2-Pocket Shirt",
-     "price": 61143.0,
-     "compare": 115517.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/100-linen-2-pocket-shirt-63936340",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_125-6336-00409-178_prod1?policy=product-medium",
+     "title": "Relaxed Pleated Chino",
+     "price": 67956.0,
+     "compare": 129142.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/relaxed-pleated-chino-63504013",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_130-26007-00458-200_prod1?policy=product-medium",
+     "g": "M",
+     "c": "Other",
+     "pct": 47
+    },
+    {
+     "title": "Linen-Blend Relaxed Straight Trouser",
+     "price": 61159.0,
+     "compare": 115548.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/linen-blend-relaxed-straight-trouser-62828913",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_130-6176-00137-335_prod1?policy=product-medium",
+     "g": "M",
+     "c": "Bottoms",
+     "pct": 47
+    },
+    {
+     "title": "A&F Resort Shirt",
+     "price": 67956.0,
+     "compare": 129142.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-resort-shirt-64134337",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_125-6282-00430-419_prod1?policy=product-medium",
      "g": "M",
      "c": "Tops",
      "pct": 47
     },
     {
      "title": "High Rise Satin Maxi Set Skirt",
-     "price": 67938.0,
-     "compare": 129108.0,
+     "price": 67956.0,
+     "compare": 129142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/high-rise-satin-maxi-set-skirt-63820323",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_159-6794-00008-201_prod1?policy=product-medium",
      "g": "W",
@@ -8557,9 +8567,19 @@
      "pct": 47
     },
     {
+     "title": "YPB On The Go Puffer Vest",
+     "price": 95116.0,
+     "compare": 176720.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/ypb-on-the-go-puffer-vest-62250347",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_105-5016-00036-325_prod1?policy=product-medium",
+     "g": "M",
+     "c": "Outerwear",
+     "pct": 46
+    },
+    {
      "title": "High Rise Satin Short",
-     "price": 47552.0,
-     "compare": 88337.0,
+     "price": 47565.0,
+     "compare": 88360.0,
      "url": "https://www.abercrombie.com/shop/wd/p/high-rise-satin-short-63820857",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_149-6428-00183-900_model1?policy=product-medium",
      "g": "W",
@@ -8568,8 +8588,8 @@
     },
     {
      "title": "Satin Sleep Pant",
-     "price": 36680.0,
-     "compare": 67951.0,
+     "price": 36690.0,
+     "compare": 67969.0,
      "url": "https://www.abercrombie.com/shop/wd/p/satin-sleep-pant-59214851",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_146-4071-00042-950_prod1?policy=product-medium",
      "g": "W",
@@ -8578,8 +8598,8 @@
     },
     {
      "title": "Merino Wool-Blend V-Neck Sweater Vest",
-     "price": 47552.0,
-     "compare": 88337.0,
+     "price": 47565.0,
+     "compare": 88360.0,
      "url": "https://www.abercrombie.com/shop/wd/p/merino-wool-blend-v-neck-sweater-vest-64123891",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_150-6155-00847-290_prod1?policy=product-medium",
      "g": "W",
@@ -8587,19 +8607,19 @@
      "pct": 46
     },
     {
-     "title": "100% Linen High Rise Short",
-     "price": 47552.0,
-     "compare": 88337.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/100-linen-high-rise-short-63310324",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_149-6466-00190-240_prod1?policy=product-medium",
+     "title": "Bra-Free Soft Matte Seamless Fabric Bodysuit",
+     "price": 36690.0,
+     "compare": 67969.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/bra-free-soft-matte-seamless-bodysuit-62932832",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_139-6634-00571-500_prod1?policy=product-medium",
      "g": "W",
-     "c": "Bottoms",
+     "c": "Tops",
      "pct": 46
     },
     {
      "title": "The A&F Collins Slim Linen-Blend Suit Pant",
-     "price": 81528.0,
-     "compare": 149493.0,
+     "price": 81550.0,
+     "compare": 149532.0,
      "url": "https://www.abercrombie.com/shop/wd/p/the-a-and-f-collins-slim-linen-blend-suit-pant-62612843",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_130-6175-00010-400_model1?policy=product-medium",
      "g": "M",
@@ -8607,19 +8627,9 @@
      "pct": 45
     },
     {
-     "title": "Wool-Blend Double-Breasted Coat",
-     "price": 163070.0,
-     "compare": 298986.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/wool-blend-double-breasted-coat-62252849",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_132-5187-00066-900_prod1?policy=product-medium",
-     "g": "M",
-     "c": "Outerwear",
-     "pct": 45
-    },
-    {
      "title": "Essential Popover Hoodie",
-     "price": 61143.0,
-     "compare": 108722.0,
+     "price": 61159.0,
+     "compare": 108751.0,
      "url": "https://www.abercrombie.com/shop/wd/p/essential-popover-hoodie-61980823",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_122-5739-01290-226_prod1?policy=product-medium",
      "g": "M",
@@ -8627,9 +8637,19 @@
      "pct": 44
     },
     {
+     "title": "Athletic Baggy Jean",
+     "price": 67956.0,
+     "compare": 122345.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/athletic-baggy-jean-58414449",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_131-4248-00290-280_prod1?policy=product-medium",
+     "g": "M",
+     "c": "Bottoms",
+     "pct": 44
+    },
+    {
      "title": "Ultra Baggy Jean",
-     "price": 67938.0,
-     "compare": 122312.0,
+     "price": 67956.0,
+     "compare": 122345.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ultra-baggy-jean-57768819",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_131-4228-00221-278_prod1?policy=product-medium",
      "g": "M",
@@ -8637,29 +8657,9 @@
      "pct": 44
     },
     {
-     "title": "Athletic Baggy Jean",
-     "price": 67938.0,
-     "compare": 122312.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/athletic-baggy-jean-58414449",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_131-4248-00290-280_model1?policy=product-medium",
-     "g": "M",
-     "c": "Bottoms",
-     "pct": 44
-    },
-    {
-     "title": "Whitney Houston Graphic Crew Sweatshirt",
-     "price": 67938.0,
-     "compare": 122312.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/britney-spears-graphic-crew-sweatshirt-60725320",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_122-5139-00798-906_model2?policy=product-medium",
-     "g": "M",
-     "c": "Knitwear",
-     "pct": 44
-    },
-    {
      "title": "Baggy Workwear Jean",
-     "price": 67938.0,
-     "compare": 122312.0,
+     "price": 67956.0,
+     "compare": 122345.0,
      "url": "https://www.abercrombie.com/shop/wd/p/baggy-workwear-jean-57184906",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_131-4185-00174-900_prod1?policy=product-medium",
      "g": "M",
@@ -8667,29 +8667,29 @@
      "pct": 44
     },
     {
-     "title": "A&F Go-To Athletic Fit Pant",
-     "price": 61143.0,
-     "compare": 108722.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-go-to-athletic-fit-pant-58414364",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_130-4103-00009-200_prod1?policy=product-medium",
+     "title": "Corduroy Baggy Trouser",
+     "price": 61159.0,
+     "compare": 108751.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/corduroy-baggy-trouser-61708955",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_130-5229-00278-400_model1?policy=product-medium",
      "g": "M",
      "c": "Bottoms",
      "pct": 44
     },
     {
-     "title": "The A&F Collins Athletic Fit Slim 100% Linen Blazer",
-     "price": 135889.0,
-     "compare": 244625.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/the-a-and-f-collins-athletic-fit-slim-100-linen-blazer-63583335",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_132-6027-00224-410_prod1?policy=product-medium",
+     "title": "Miller High Life Graphic Drop-Shoulder Tank",
+     "price": 33971.0,
+     "compare": 61172.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/miller-high-life-graphic-drop-shoulder-tank-62829220",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_123-6091-00018-150_model1?policy=product-medium",
      "g": "M",
-     "c": "Outerwear",
+     "c": "Tops",
      "pct": 44
     },
     {
      "title": "Linen-Blend Low Rise Ultra Loose Drawstring Jean",
-     "price": 67938.0,
-     "compare": 122312.0,
+     "price": 67956.0,
+     "compare": 122345.0,
      "url": "https://www.abercrombie.com/shop/wd/p/linen-blend-low-rise-ultra-loose-drawstring-jean-62590376",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_155-6746-01760-278_prod1?policy=product-medium",
      "g": "W",
@@ -8697,19 +8697,9 @@
      "pct": 44
     },
     {
-     "title": "Twill Button-Up Shirt",
-     "price": 81528.0,
-     "compare": 115517.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/twill-button-up-shirt-64134868",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_125-6544-00515-208_prod1?policy=product-medium",
-     "g": "M",
-     "c": "Tops",
-     "pct": 29
-    },
-    {
      "title": "Heritage Heavyweight Popover Hoodie",
-     "price": 81528.0,
-     "compare": 115517.0,
+     "price": 81550.0,
+     "compare": 115548.0,
      "url": "https://www.abercrombie.com/shop/wd/p/heritage-heavyweight-popover-hoodie-64134879",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_122-6752-01697-220_prod1?policy=product-medium",
      "g": "M",
@@ -8717,19 +8707,9 @@
      "pct": 29
     },
     {
-     "title": "YPB neoKNIT MAX Pintuck Relaxed Straight Leg Bottom",
-     "price": 81528.0,
-     "compare": 115517.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/ypb-neoknit-max-pintuck-relaxed-straight-leg-bottom-64287412",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_116-6138-00130-440_prod1?policy=product-medium",
-     "g": "M",
-     "c": "Bottoms",
-     "pct": 29
-    },
-    {
      "title": "Tailored Linen-Blend Relaxed Straight Trouser",
-     "price": 81528.0,
-     "compare": 115517.0,
+     "price": 81550.0,
+     "compare": 115548.0,
      "url": "https://www.abercrombie.com/shop/wd/p/relaxed-straight-trouser-63059819",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_130-6285-00149-400_prod1?policy=product-medium",
      "g": "M",
@@ -8737,19 +8717,49 @@
      "pct": 29
     },
     {
+     "title": "Twill Button-Up Shirt",
+     "price": 81550.0,
+     "compare": 115548.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/twill-button-up-shirt-64134868",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_125-6544-00515-208_prod1?policy=product-medium",
+     "g": "M",
+     "c": "Tops",
+     "pct": 29
+    },
+    {
+     "title": "YPB neoKNIT MAX Pintuck Relaxed Straight Leg Bottom",
+     "price": 81550.0,
+     "compare": 115548.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/ypb-neoknit-max-pintuck-relaxed-straight-leg-bottom-64287412",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_116-6138-00130-440_prod1?policy=product-medium",
+     "g": "M",
+     "c": "Bottoms",
+     "pct": 29
+    },
+    {
+     "title": "YPB Short-Sleeve Golf Windshirt",
+     "price": 81550.0,
+     "compare": 115548.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/ypb-short-sleeve-golf-windshirt-64260823",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_105-26904-00052-900_prod1?policy=product-medium",
+     "g": "M",
+     "c": "Bottoms",
+     "pct": 29
+    },
+    {
      "title": "YPB studioFLEX 7/8-Length Legging",
-     "price": 67938.0,
-     "compare": 95132.0,
+     "price": 67956.0,
+     "compare": 95157.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-studioflex-78-length-legging-63568832",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_119-6156-00406-440_prod1?policy=product-medium",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_119-6156-00406-440_model1?policy=product-medium",
      "g": "W",
      "c": "Bottoms",
      "pct": 29
     },
     {
      "title": "Nipped-Waist Suiting Blazer",
-     "price": 135889.0,
-     "compare": 190264.0,
+     "price": 135925.0,
+     "compare": 190314.0,
      "url": "https://www.abercrombie.com/shop/wd/p/nipped-waist-suiting-blazer-62723943",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_144-6140-00526-370_prod1?policy=product-medium",
      "g": "W",
@@ -8758,8 +8768,8 @@
     },
     {
      "title": "YPB sweatWIK Tee",
-     "price": 44807.0,
-     "compare": 61156.0,
+     "price": 44819.0,
+     "compare": 61172.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-sweatwik-tee-62948851",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_118-6119-00134-900_prod1?policy=product-medium",
      "g": "M",
@@ -8768,8 +8778,8 @@
     },
     {
      "title": "Heritage Heavyweight V-Neck Sweatshirt",
-     "price": 74733.0,
-     "compare": 101927.0,
+     "price": 74753.0,
+     "compare": 101954.0,
      "url": "https://www.abercrombie.com/shop/wd/p/heritage-heavyweight-v-neck-sweatshirt-64166819",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_122-26039-01822-220_life1?policy=product-medium",
      "g": "M",
@@ -8778,8 +8788,8 @@
     },
     {
      "title": "YPB ACDC Performance Cotton-Blend Gym Tee",
-     "price": 54347.0,
-     "compare": 74746.0,
+     "price": 54362.0,
+     "compare": 74766.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ypb-performance-cotton-blend-pump-cover-tee-62524336",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_118-6255-00226-105_model1?policy=product-medium",
      "g": "M",
@@ -8788,8 +8798,8 @@
     },
     {
      "title": "100% Merino Wool Crew Cardigan",
-     "price": 108709.0,
-     "compare": 149493.0,
+     "price": 108737.0,
+     "compare": 149532.0,
      "url": "https://www.abercrombie.com/shop/wd/p/100-merino-wool-crew-cardigan-64260320",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_120-26014-00116-100_prod1?policy=product-medium",
      "g": "M",
@@ -8798,8 +8808,8 @@
     },
     {
      "title": "100% Cotton Crochet-Style Button-Up Shirt",
-     "price": 74733.0,
-     "compare": 101927.0,
+     "price": 74753.0,
+     "compare": 101954.0,
      "url": "https://www.abercrombie.com/shop/wd/p/100-cotton-crochet-style-button-up-shirt-64134819",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_120-6168-00732-520_prod1?policy=product-medium",
      "g": "M",
@@ -8807,9 +8817,19 @@
      "pct": 27
     },
     {
+     "title": "YPB studioFLEX Bike Short",
+     "price": 44846.0,
+     "compare": 61172.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/ypb-studioflex-bike-short-62515891",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_119-6251-00255-425_model1?policy=product-medium",
+     "g": "W",
+     "c": "Bottoms",
+     "pct": 27
+    },
+    {
      "title": "Ultra High Rise Satin Mini Skort",
-     "price": 74733.0,
-     "compare": 101927.0,
+     "price": 74753.0,
+     "compare": 101954.0,
      "url": "https://www.abercrombie.com/shop/wd/p/ultra-high-rise-satin-mini-skort-64123842",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_143-6520-00415-900_model1?policy=product-medium",
      "g": "W",
@@ -8818,8 +8838,8 @@
     },
     {
      "title": "Wool-Blend Cable Crew Sweater",
-     "price": 108709.0,
-     "compare": 149493.0,
+     "price": 108737.0,
+     "compare": 149532.0,
      "url": "https://www.abercrombie.com/shop/wd/p/wool-blend-cable-crew-sweater-64260338",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_150-26054-01016-178_prod1?policy=product-medium",
      "g": "W",
@@ -8828,8 +8848,8 @@
     },
     {
      "title": "Van Gogh Scenic Cardigan",
-     "price": 95118.0,
-     "compare": 129108.0,
+     "price": 95143.0,
+     "compare": 129142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/van-gogh-scenic-cardigan-64134321",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_120-6045-00084-205_model1?policy=product-medium",
      "g": "M",
@@ -8837,9 +8857,19 @@
      "pct": 26
     },
     {
+     "title": "Patchwork Cable Cardigan",
+     "price": 95143.0,
+     "compare": 129142.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/patchwork-cable-cardigan-64285819",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_120-6023-00082-210_prod1?policy=product-medium",
+     "g": "M",
+     "c": "Knitwear",
+     "pct": 26
+    },
+    {
      "title": "Heritage Heavyweight Popover Hoodie",
-     "price": 95118.0,
-     "compare": 129108.0,
+     "price": 95143.0,
+     "compare": 129142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/heritage-heavyweight-logo-popover-hoodie-64134869",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_122-6342-01565-310_prod1?policy=product-medium",
      "g": "M",
@@ -8847,19 +8877,9 @@
      "pct": 26
     },
     {
-     "title": "A&F Timeless Wide Leg Trouser",
-     "price": 95118.0,
-     "compare": 129108.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-timeless-adjustable-wide-leg-trouser-63799826",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_156-26096-01428-900_prod1?policy=product-medium",
-     "g": "W",
-     "c": "Bottoms",
-     "pct": 26
-    },
-    {
      "title": "A&F Forme Kick Flare Pant",
-     "price": 95118.0,
-     "compare": 129108.0,
+     "price": 95143.0,
+     "compare": 129142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-forme-kick-flare-pant-63799837",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_156-26098-01426-900_prod1?policy=product-medium",
      "g": "W",
@@ -8868,8 +8888,8 @@
     },
     {
      "title": "Curve Love A&F Forme Kick Flare Pant",
-     "price": 95118.0,
-     "compare": 129108.0,
+     "price": 95143.0,
+     "compare": 129142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/curve-love-a-and-f-forme-kick-flare-pant-63799840",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_156-26099-01427-900_prod1?policy=product-medium",
      "g": "W",
@@ -8877,19 +8897,19 @@
      "pct": 26
     },
     {
-     "title": "High Rise Crepe Tailored Palazzo Pant",
-     "price": 95118.0,
-     "compare": 129108.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/high-rise-crepe-tailored-palazzo-pant-62771836",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_156-6268-01193-178_model1?policy=product-medium",
+     "title": "A&F Timeless Wide Leg Trouser",
+     "price": 95143.0,
+     "compare": 129142.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-timeless-adjustable-wide-leg-trouser-63799826",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_156-26096-01428-900_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms",
      "pct": 26
     },
     {
      "title": "High Rise Crepe Tailored Palazzo Pant",
-     "price": 95118.0,
-     "compare": 129108.0,
+     "price": 95143.0,
+     "compare": 129142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/high-rise-crepe-tailored-palazzo-pant-62771838",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_156-6267-01192-900_prod1?policy=product-medium",
      "g": "W",
@@ -8898,8 +8918,8 @@
     },
     {
      "title": "Curve Love High Rise Crepe Tailored Palazzo Pant",
-     "price": 95118.0,
-     "compare": 129108.0,
+     "price": 95143.0,
+     "compare": 129142.0,
      "url": "https://www.abercrombie.com/shop/wd/p/curve-love-high-rise-crepe-tailored-palazzo-pant-62771839",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_156-6238-01190-900_prod1?policy=product-medium",
      "g": "W",
@@ -8907,44 +8927,24 @@
      "pct": 26
     },
     {
+     "title": "High Rise Crepe Tailored Palazzo Pant",
+     "price": 95143.0,
+     "compare": 129142.0,
+     "url": "https://www.abercrombie.com/shop/wd/p/high-rise-crepe-tailored-palazzo-pant-62771836",
+     "img": "https://img.abercrombie.com/is/image/anf/KIC_156-6268-01193-178_prod1?policy=product-medium",
+     "g": "W",
+     "c": "Bottoms",
+     "pct": 26
+    },
+    {
      "title": "A&F Gemma Chambray Wide Leg Pull-On Pant",
-     "price": 81528.0,
-     "compare": 108722.0,
+     "price": 81550.0,
+     "compare": 108751.0,
      "url": "https://www.abercrombie.com/shop/wd/p/a-and-f-gemma-chambray-high-rise-wide-leg-pull-on-pant-63328394",
      "img": "https://img.abercrombie.com/is/image/anf/KIC_156-6273-01235-235_prod1?policy=product-medium",
      "g": "W",
      "c": "Bottoms",
      "pct": 25
-    },
-    {
-     "title": "Classic Suiting Blazer Skort",
-     "price": 122299.0,
-     "compare": 163083.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/classic-suiting-blazer-skort-63567326",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_159-6544-00938-406_prod1?policy=product-medium",
-     "g": "W",
-     "c": "Outerwear",
-     "pct": 25
-    },
-    {
-     "title": "Satin Button-Through Shirt",
-     "price": 81528.0,
-     "compare": 108722.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/satin-button-through-shirt-64123885",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_140-26032-00240-900_model1?policy=product-medium",
-     "g": "W",
-     "c": "Tops",
-     "pct": 25
-    },
-    {
-     "title": "Ford Long-Sleeve Premium Heavyweight 2.0 Tee",
-     "price": 67938.0,
-     "compare": 88337.0,
-     "url": "https://www.abercrombie.com/shop/wd/p/long-sleeve-premium-heavyweight-20-tee-63492517",
-     "img": "https://img.abercrombie.com/is/image/anf/KIC_123-6232-00783-100_prod1?policy=product-medium",
-     "g": "M",
-     "c": "Tops",
-     "pct": 23
     }
    ]
   },
@@ -9535,7 +9535,7 @@
    "domain": "www.allbirds.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 321,
+   "checked": 320,
    "on_sale": 153,
    "max_pct": 60,
    "median_pct": 30,
@@ -10897,628 +10897,6 @@
    ]
   },
   {
-   "brand": "Hellstar",
-   "domain": "hellstar.com",
-   "cat": "street",
-   "currency": "USD",
-   "checked": 274,
-   "on_sale": 95,
-   "max_pct": 70,
-   "median_pct": 38,
-   "top": [
-    {
-     "title": "P2P Sports Sweatpants",
-     "pct": 70,
-     "price": 90.0,
-     "compare": 300.0,
-     "url": "https://hellstar.com/products/hssp1sw01-blk-black-marathon-sweatpants",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/Artboard6copy3.jpg?v=1796069183&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "HStar Sweatshorts",
-     "pct": 68,
-     "price": 80.0,
-     "compare": 250.0,
-     "url": "https://hellstar.com/products/hs11sho4-gry-grey-h-star-wing-3-4-short",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/Artboard2copy5_1bba4b15-51c4-4abe-8b56-d6aa231cc76a.jpg?v=1796069425&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "HStar Sweatshorts",
-     "pct": 68,
-     "price": 80.0,
-     "compare": 250.0,
-     "url": "https://hellstar.com/products/hs11sho4-wht-white-h-star-wing-3-4-short",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/Artboard5copy5.jpg?v=1796069458&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hellstar No Guts No Glory! Hoodie",
-     "pct": 67,
-     "price": 100.0,
-     "compare": 300.0,
-     "url": "https://hellstar.com/products/77a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52616_99f3936d-148d-4f01-9878-6a0d89209e63.jpg?v=1796068904&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Hellstar Sports Future Flame Hoodie",
-     "pct": 64,
-     "price": 100.0,
-     "compare": 275.0,
-     "url": "https://hellstar.com/products/65a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52641_c3bb77ab-d5de-44dd-a715-b1fd007d6f47.jpg?v=1796068857&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "No Guts No Glory! Sweatpants",
-     "pct": 64,
-     "price": 90.0,
-     "compare": 250.0,
-     "url": "https://hellstar.com/products/hsspswe01-blk-black-no-guts-no-glory-sweatpants",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2025.02.26.Hellstar76168.jpg?v=1796069005&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "HS Gothic Sweatpants",
-     "pct": 64,
-     "price": 90.0,
-     "compare": 250.0,
-     "url": "https://hellstar.com/products/hssp1sw02-blk-black-hs-gothic-sweatpants",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/BLKSWEATSFRT.jpg?v=1796069129&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hellstar Nylon Pants w/ Flame",
-     "pct": 60,
-     "price": 100.0,
-     "compare": 250.0,
-     "url": "https://hellstar.com/products/58a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52723_02939eb8-b5cc-4fc4-b9bc-d4d6bcf0a935.jpg?v=1796069384&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "LED Logo Mouthguards w/ Strap",
-     "pct": 60,
-     "price": 8.0,
-     "compare": 20.0,
-     "url": "https://hellstar.com/products/led-logo-mouthguards",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-657_bed19ea5-47db-4358-9298-895515a8c0f5.png?v=1786573352&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "HS Mouthguards w/ Strap",
-     "pct": 60,
-     "price": 8.0,
-     "compare": 20.0,
-     "url": "https://hellstar.com/products/hs-mouthguards",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-654.png?v=1786560965&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Tribal Rev Mouthguards w/ Strap",
-     "pct": 60,
-     "price": 8.0,
-     "compare": 20.0,
-     "url": "https://hellstar.com/products/tribal-rev-mouthguards",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-651.png?v=1786560931&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Hellstar Shiesty",
-     "pct": 60,
-     "price": 40.0,
-     "compare": 100.0,
-     "url": "https://hellstar.com/products/hs02bal001-gry-grey-balaclava",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/greyshiesty2.png?v=1770336189&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Hellstar Shiesty",
-     "pct": 60,
-     "price": 40.0,
-     "compare": 100.0,
-     "url": "https://hellstar.com/products/hs02bal001-wht-white-balaclava",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2025.03.24.Hellstar-101.jpg?v=1770336131&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "If You Dont Like Us Beat Us Sweatpants",
-     "pct": 55,
-     "price": 90.0,
-     "compare": 200.0,
-     "url": "https://hellstar.com/products/71a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52700_ef888a08-4999-49f3-a24c-d6c447c87590.jpg?v=1796069065&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "No Guts No Glory! Hoodie",
-     "pct": 55,
-     "price": 100.0,
-     "compare": 220.0,
-     "url": "https://hellstar.com/products/hssp1ho1-blk-black-no-guts-no-glory-hoodie",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/Artboard1_363b32a3-b07b-470a-b97d-7350fc5eec0e.jpg?v=1756511434&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Mockneck Compression T-Shirt",
-     "pct": 54,
-     "price": 30.0,
-     "compare": 65.0,
-     "url": "https://hellstar.com/products/hsspco04-blk-black-mockneck-compression-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-551.png?v=1786050574&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Skull Cap",
-     "pct": 54,
-     "price": 30.0,
-     "compare": 65.0,
-     "url": "https://hellstar.com/products/hsspcap01-gry-grey-hs-cursive-skull-cap-grey",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.02.10.Hellstar-147_copy.png?v=1774719744&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Skull Cap",
-     "pct": 54,
-     "price": 30.0,
-     "compare": 65.0,
-     "url": "https://hellstar.com/products/hsspcap01-wht-white-hs-cursive-skull-cap-white",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.02.10.Hellstar-156_copy.png?v=1774719661&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Flame Girl Arm Sleeves",
-     "pct": 50,
-     "price": 10.0,
-     "compare": 20.0,
-     "url": "https://hellstar.com/products/flame-girl-arm-sleeves",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-707.png?v=1785879339&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "HS Sports Arm Sleeves",
-     "pct": 50,
-     "price": 10.0,
-     "compare": 20.0,
-     "url": "https://hellstar.com/products/hs-sports-arm-sleeves",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-695.png?v=1785873583&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Hellstar Sports Gel Sweatpants",
-     "pct": 49,
-     "price": 90.0,
-     "compare": 175.0,
-     "url": "https://hellstar.com/products/47a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/BLUESWEATS2_f834ebae-7738-4bbd-8eb5-b0ecbf0de4db.jpg?v=1796069309&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hellstar Sports Sweatpants w/ Flame",
-     "pct": 49,
-     "price": 90.0,
-     "compare": 175.0,
-     "url": "https://hellstar.com/products/70a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52681_ff639f59-7bf7-4168-a29d-538adbf83a72.jpg?v=1796069219&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hellstar Sports Double Hit Logo Sweatpant",
-     "pct": 49,
-     "price": 90.0,
-     "compare": 175.0,
-     "url": "https://hellstar.com/products/67a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52695_c0e184c8-5b67-4b43-bc86-e0f07b8d6fd9.jpg?v=1796068972&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hellstar No Guts No Glory! Sweatpants",
-     "pct": 49,
-     "price": 90.0,
-     "compare": 175.0,
-     "url": "https://hellstar.com/products/76a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52685_aeea8af9-3c45-4f31-9e7d-6e99dcb8040c.jpg?v=1796069035&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hellstar Sports Sweatpants w/ Flame",
-     "pct": 49,
-     "price": 90.0,
-     "compare": 175.0,
-     "url": "https://hellstar.com/products/75a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/BLUESWEATS1_06833787-c708-4eb4-9c34-efab570f3093.jpg?v=1796069252&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "No Guts No Glory T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/no-guts-no-glory-t-shirt-red",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_1f4d5269-4056-4e2f-a4bd-1c8148d3d684.png?v=1795655016&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Hellstar Sports 96' T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hellstar-sports-96-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_4bfc3aff-07b3-4df7-ac89-4a167569b94f.png?v=1795655033&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Hellstar Sports Pop-out T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hellstar-sports-pop-out-t-shirt-black-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_093458b3-cfb2-437b-920c-f8c6ad568900.png?v=1795655034&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Flame Tribal Motion T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/flame-tribal-motion-t-shirt-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_44fb33dc-13e0-4f7e-bb32-ded0f1a28245.png?v=1795655016&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "No Guts No Glory T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/no-guts-no-glory-t-shirt-white",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_8432310d-1594-4904-b902-b34046d22a51.png?v=1795655016&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Flame Tribal Motion T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/flame-tribal-motion-t-shirt-black-yellow",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_7ecb8c4d-2294-4f23-b8d5-fe1327c3495c.png?v=1795655033&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Flame Tribal Motion T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/flame-tribal-motion-t-shirt-black-green",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_2ebffb32-0682-4c4a-8145-5b7ed1bc7701.png?v=1795655034&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Hellstar Sports Pop-out T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hellstar-sports-pop-out-t-shirt-black-white",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_2212877e-756e-4632-bda3-d42656146cd5.png?v=1795655034&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Hellstar Sports Pop-out T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hellstar-sports-pop-out-t-shirt-black-red",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_d9ce4f30-e029-40b5-930b-be39acdc6c56.png?v=1795655016&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Hellstar Sports Logo T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte19-blk-black-hellstar-sports-logo-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-530.png?v=1784070995&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Hellstar Sports Logo T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte17-wht-white-hellstar-sports-logo-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-527.png?v=1784071029&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Beat Us! T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte20-wht-white-beat-us-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/WhiteHellStarBeatUsTee1copy.png?v=1785886015&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "NY Tribal Sports T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte17-blk-black-ny-tribal-sports-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.05.14.Hellstar-600.png?v=1780599506&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "LA Tribal Sports T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte19-wht-white-la-tribal-sports-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.05.14.Hellstar-603.png?v=1780599573&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Hellstar Sports Logo T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte16-wht-white-hellstar-sports-logo-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.05.14.Hellstar-615.png?v=1780599398&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Hellstar XXL Atheltics T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte10-blk-black-hs-xxl-athletics-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.19.Hellstar-127.png?v=1774721657&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Flame Tribal Motion T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte1-blk-black-flame-tribal-and-stripes-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6210.png?v=1774653691&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Marathon T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte4-blk-black-wings-runners-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6000.png?v=1774653371&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Flame Tribal Motion T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte5-wht-white-flame-tribal-and-stripes-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6330.png?v=1774653814&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Marathon T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte12-wht-white-hs-marathon-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6300.png?v=1774653775&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "HStar Dot Hoodie",
-     "pct": 29,
-     "price": 100.0,
-     "compare": 140.0,
-     "url": "https://hellstar.com/products/hstar-hoodie",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_2fce0a80-deaf-491b-b8ec-40ddb544ae52.png?v=1795655049&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Run to the Light Hoodie",
-     "pct": 29,
-     "price": 100.0,
-     "compare": 140.0,
-     "url": "https://hellstar.com/products/marathon-hoodie-black-white",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_de428dd0-c322-4079-9222-c7775f0affec.png?v=1795655049&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Marathon Hoodie",
-     "pct": 29,
-     "price": 100.0,
-     "compare": 140.0,
-     "url": "https://hellstar.com/products/marathon-hoodie-black-red",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_7880cd49-b9a7-4906-bd91-13f3e1c76b4a.png?v=1795655049&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "P2P Hype Flight Hoodie",
-     "pct": 29,
-     "price": 100.0,
-     "compare": 140.0,
-     "url": "https://hellstar.com/products/hsspho2-blk-black-hs-tech-hoodie",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-654.png?v=1774713845&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Marathon Hoodie",
-     "pct": 29,
-     "price": 100.0,
-     "compare": 140.0,
-     "url": "https://hellstar.com/products/hssp01ho2-wht-white-hs-marathon-hoodie",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6510.png?v=1774653994&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "P2P Hype Flight Hoodie",
-     "pct": 29,
-     "price": 100.0,
-     "compare": 140.0,
-     "url": "https://hellstar.com/products/hssp01ho1-wht-white-p2p-hype-flight-hoodie",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-657.png?v=1774713765&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "HS Sport Logo Sweatband - Single Width 2-Pack",
-     "pct": 25,
-     "price": 6.0,
-     "compare": 8.0,
-     "url": "https://hellstar.com/products/hs-sport-logo-sweatband-single-width-2-pack",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_8b05f455-7451-42cd-8475-3ff969da6b58.png?v=1795717908&width=400",
-     "g": "M",
-     "c": "Other"
-    },
-    {
-     "title": "Skin and Bones T-Shirt",
-     "pct": 25,
-     "price": 90.0,
-     "compare": 120.0,
-     "url": "https://hellstar.com/products/hshw26te1-wht-white-halloween-zipper-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/1.png?v=1792186571&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Halloween Masks T-Shirt",
-     "pct": 25,
-     "price": 90.0,
-     "compare": 120.0,
-     "url": "https://hellstar.com/products/hshw26te1-blk-black-halloween-26-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/4.png?v=1792186504&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "No Guts No Glory! Sweatpants",
-     "pct": 25,
-     "price": 90.0,
-     "compare": 120.0,
-     "url": "https://hellstar.com/products/hssp01sw1-gry-grey-no-guts-no-glory-sweatpant",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-512.png?v=1774652631&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Mockneck Compression T-Shirt",
-     "pct": 25,
-     "price": 30.0,
-     "compare": 40.0,
-     "url": "https://hellstar.com/products/hsspco01-gry-grey-mockneck-compression-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.02.10.Hellstar-109copy.png?v=1774721883&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Mockneck Compression T-Shirt",
-     "pct": 25,
-     "price": 30.0,
-     "compare": 40.0,
-     "url": "https://hellstar.com/products/hsspco01-wht-white-mockneck-compression-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.02.10.Hellstar-106copy.png?v=1774721851&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Mockneck Compression T-Shirt",
-     "pct": 25,
-     "price": 30.0,
-     "compare": 40.0,
-     "url": "https://hellstar.com/products/hsspco01-blk-black-mockneck-compression-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.02.10.Hellstar-118copy.png?v=1774721822&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Gradient Flame Sweatpants",
-     "pct": 25,
-     "price": 90.0,
-     "compare": 120.0,
-     "url": "https://hellstar.com/products/hssp01sw2-gry-grey-tribal-splash-sweatpants",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/S3f.png?v=1774656151&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "HS Sport Logo Sweatband - Double Width 2-Pack",
-     "pct": 20,
-     "price": 8.0,
-     "compare": 10.0,
-     "url": "https://hellstar.com/products/hs-sport-logo-sweatband-double-width-2-pack",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_cf79ab7b-1f59-47ac-b37b-6a96f1c3a58a.png?v=1795717869&width=400",
-     "g": "M",
-     "c": "Other"
-    },
-    {
-     "title": "Hype Flight 3/4 Shorts - Black",
-     "pct": 20,
-     "price": 80.0,
-     "compare": 100.0,
-     "url": "https://hellstar.com/products/hsspsh04-blk-black-3-4-shorts-arrow",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.05.14.Hellstar-527.png?v=1780598415&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    }
-   ]
-  },
-  {
    "brand": "HOMMEGIRLS",
    "domain": "www.hommegirls.com",
    "cat": "american",
@@ -12533,6 +11911,508 @@
    ]
   },
   {
+   "brand": "Hellstar",
+   "domain": "hellstar.com",
+   "cat": "street",
+   "currency": "USD",
+   "checked": 274,
+   "on_sale": 65,
+   "max_pct": 70,
+   "median_pct": 41,
+   "top": [
+    {
+     "title": "P2P Sports Sweatpants",
+     "pct": 70,
+     "price": 90.0,
+     "compare": 300.0,
+     "url": "https://hellstar.com/products/hssp1sw01-blk-black-marathon-sweatpants",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/Artboard6copy3.jpg?v=1796069183&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "HStar Sweatshorts",
+     "pct": 68,
+     "price": 80.0,
+     "compare": 250.0,
+     "url": "https://hellstar.com/products/hs11sho4-gry-grey-h-star-wing-3-4-short",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/Artboard2copy5_1bba4b15-51c4-4abe-8b56-d6aa231cc76a.jpg?v=1796069425&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "HStar Sweatshorts",
+     "pct": 68,
+     "price": 80.0,
+     "compare": 250.0,
+     "url": "https://hellstar.com/products/hs11sho4-wht-white-h-star-wing-3-4-short",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/Artboard5copy5.jpg?v=1796069458&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Hellstar No Guts No Glory! Hoodie",
+     "pct": 67,
+     "price": 100.0,
+     "compare": 300.0,
+     "url": "https://hellstar.com/products/77a",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52616_99f3936d-148d-4f01-9878-6a0d89209e63.jpg?v=1796068904&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Hellstar Sports Future Flame Hoodie",
+     "pct": 64,
+     "price": 100.0,
+     "compare": 275.0,
+     "url": "https://hellstar.com/products/65a",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52641_c3bb77ab-d5de-44dd-a715-b1fd007d6f47.jpg?v=1796068857&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "No Guts No Glory! Sweatpants",
+     "pct": 64,
+     "price": 90.0,
+     "compare": 250.0,
+     "url": "https://hellstar.com/products/hsspswe01-blk-black-no-guts-no-glory-sweatpants",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2025.02.26.Hellstar76168.jpg?v=1796069005&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "HS Gothic Sweatpants",
+     "pct": 64,
+     "price": 90.0,
+     "compare": 250.0,
+     "url": "https://hellstar.com/products/hssp1sw02-blk-black-hs-gothic-sweatpants",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/BLKSWEATSFRT.jpg?v=1796069129&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Hellstar Nylon Pants w/ Flame",
+     "pct": 60,
+     "price": 100.0,
+     "compare": 250.0,
+     "url": "https://hellstar.com/products/58a",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52723_02939eb8-b5cc-4fc4-b9bc-d4d6bcf0a935.jpg?v=1796069384&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "If You Dont Like Us Beat Us Sweatpants",
+     "pct": 55,
+     "price": 90.0,
+     "compare": 200.0,
+     "url": "https://hellstar.com/products/71a",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52700_ef888a08-4999-49f3-a24c-d6c447c87590.jpg?v=1796069065&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "No Guts No Glory! Hoodie",
+     "pct": 55,
+     "price": 100.0,
+     "compare": 220.0,
+     "url": "https://hellstar.com/products/hssp1ho1-blk-black-no-guts-no-glory-hoodie",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/Artboard1_363b32a3-b07b-470a-b97d-7350fc5eec0e.jpg?v=1756511434&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Skull Cap",
+     "pct": 54,
+     "price": 30.0,
+     "compare": 65.0,
+     "url": "https://hellstar.com/products/hsspcap01-gry-grey-hs-cursive-skull-cap-grey",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.02.10.Hellstar-147_copy.png?v=1774719744&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Skull Cap",
+     "pct": 54,
+     "price": 30.0,
+     "compare": 65.0,
+     "url": "https://hellstar.com/products/hsspcap01-wht-white-hs-cursive-skull-cap-white",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.02.10.Hellstar-156_copy.png?v=1774719661&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Hellstar Sports Gel Sweatpants",
+     "pct": 49,
+     "price": 90.0,
+     "compare": 175.0,
+     "url": "https://hellstar.com/products/47a",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/BLUESWEATS2_f834ebae-7738-4bbd-8eb5-b0ecbf0de4db.jpg?v=1796069309&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Hellstar Sports Sweatpants w/ Flame",
+     "pct": 49,
+     "price": 90.0,
+     "compare": 175.0,
+     "url": "https://hellstar.com/products/70a",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52681_ff639f59-7bf7-4168-a29d-538adbf83a72.jpg?v=1796069219&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Hellstar Sports Double Hit Logo Sweatpant",
+     "pct": 49,
+     "price": 90.0,
+     "compare": 175.0,
+     "url": "https://hellstar.com/products/67a",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52695_c0e184c8-5b67-4b43-bc86-e0f07b8d6fd9.jpg?v=1796068972&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Hellstar No Guts No Glory! Sweatpants",
+     "pct": 49,
+     "price": 90.0,
+     "compare": 175.0,
+     "url": "https://hellstar.com/products/76a",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52685_aeea8af9-3c45-4f31-9e7d-6e99dcb8040c.jpg?v=1796069035&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Hellstar Sports Sweatpants w/ Flame",
+     "pct": 49,
+     "price": 90.0,
+     "compare": 175.0,
+     "url": "https://hellstar.com/products/75a",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/BLUESWEATS1_06833787-c708-4eb4-9c34-efab570f3093.jpg?v=1796069252&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "No Guts No Glory T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/no-guts-no-glory-t-shirt-red",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_1f4d5269-4056-4e2f-a4bd-1c8148d3d684.png?v=1795655016&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Hellstar Sports 96' T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/hellstar-sports-96-t-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_4bfc3aff-07b3-4df7-ac89-4a167569b94f.png?v=1795655033&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Hellstar Sports Pop-out T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/hellstar-sports-pop-out-t-shirt-black-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_093458b3-cfb2-437b-920c-f8c6ad568900.png?v=1795655034&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Flame Tribal Motion T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/flame-tribal-motion-t-shirt-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_44fb33dc-13e0-4f7e-bb32-ded0f1a28245.png?v=1795655016&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "No Guts No Glory T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/no-guts-no-glory-t-shirt-white",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_8432310d-1594-4904-b902-b34046d22a51.png?v=1795655016&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Flame Tribal Motion T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/flame-tribal-motion-t-shirt-black-yellow",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_7ecb8c4d-2294-4f23-b8d5-fe1327c3495c.png?v=1795655033&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Flame Tribal Motion T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/flame-tribal-motion-t-shirt-black-green",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_2ebffb32-0682-4c4a-8145-5b7ed1bc7701.png?v=1795655034&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Hellstar Sports Pop-out T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/hellstar-sports-pop-out-t-shirt-black-white",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_2212877e-756e-4632-bda3-d42656146cd5.png?v=1795655034&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Hellstar Sports Pop-out T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/hellstar-sports-pop-out-t-shirt-black-red",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_d9ce4f30-e029-40b5-930b-be39acdc6c56.png?v=1795655016&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Hellstar Sports Logo T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/hsspte19-blk-black-hellstar-sports-logo-t-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-530.png?v=1784070995&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Hellstar Sports Logo T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/hsspte17-wht-white-hellstar-sports-logo-t-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-527.png?v=1784071029&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Beat Us! T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/hsspte20-wht-white-beat-us-t-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/WhiteHellStarBeatUsTee1copy.png?v=1785886015&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "NY Tribal Sports T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/hsspte17-blk-black-ny-tribal-sports-t-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.05.14.Hellstar-600.png?v=1780599506&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "LA Tribal Sports T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/hsspte19-wht-white-la-tribal-sports-t-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.05.14.Hellstar-603.png?v=1780599573&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Hellstar Sports Logo T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/hsspte16-wht-white-hellstar-sports-logo-t-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.05.14.Hellstar-615.png?v=1780599398&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Hellstar XXL Atheltics T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/hsspte10-blk-black-hs-xxl-athletics-t-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.19.Hellstar-127.png?v=1774721657&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Flame Tribal Motion T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/hsspte1-blk-black-flame-tribal-and-stripes-t-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6210.png?v=1774653691&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Marathon T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/hsspte4-blk-black-wings-runners-t-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6000.png?v=1774653371&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Flame Tribal Motion T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/hsspte5-wht-white-flame-tribal-and-stripes-t-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6330.png?v=1774653814&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Marathon T-Shirt",
+     "pct": 41,
+     "price": 50.0,
+     "compare": 85.0,
+     "url": "https://hellstar.com/products/hsspte12-wht-white-hs-marathon-t-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6300.png?v=1774653775&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "HStar Dot Hoodie",
+     "pct": 29,
+     "price": 100.0,
+     "compare": 140.0,
+     "url": "https://hellstar.com/products/hstar-hoodie",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_2fce0a80-deaf-491b-b8ec-40ddb544ae52.png?v=1795655049&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Run to the Light Hoodie",
+     "pct": 29,
+     "price": 100.0,
+     "compare": 140.0,
+     "url": "https://hellstar.com/products/marathon-hoodie-black-white",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_de428dd0-c322-4079-9222-c7775f0affec.png?v=1795655049&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Marathon Hoodie",
+     "pct": 29,
+     "price": 100.0,
+     "compare": 140.0,
+     "url": "https://hellstar.com/products/marathon-hoodie-black-red",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_7880cd49-b9a7-4906-bd91-13f3e1c76b4a.png?v=1795655049&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "P2P Hype Flight Hoodie",
+     "pct": 29,
+     "price": 100.0,
+     "compare": 140.0,
+     "url": "https://hellstar.com/products/hsspho2-blk-black-hs-tech-hoodie",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-654.png?v=1774713845&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Marathon Hoodie",
+     "pct": 29,
+     "price": 100.0,
+     "compare": 140.0,
+     "url": "https://hellstar.com/products/hssp01ho2-wht-white-hs-marathon-hoodie",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6510.png?v=1774653994&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "P2P Hype Flight Hoodie",
+     "pct": 29,
+     "price": 100.0,
+     "compare": 140.0,
+     "url": "https://hellstar.com/products/hssp01ho1-wht-white-p2p-hype-flight-hoodie",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-657.png?v=1774713765&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Skin and Bones T-Shirt",
+     "pct": 25,
+     "price": 90.0,
+     "compare": 120.0,
+     "url": "https://hellstar.com/products/hshw26te1-wht-white-halloween-zipper-t-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/1.png?v=1792186571&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Halloween Masks T-Shirt",
+     "pct": 25,
+     "price": 90.0,
+     "compare": 120.0,
+     "url": "https://hellstar.com/products/hshw26te1-blk-black-halloween-26-t-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/4.png?v=1792186504&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "No Guts No Glory! Sweatpants",
+     "pct": 25,
+     "price": 90.0,
+     "compare": 120.0,
+     "url": "https://hellstar.com/products/hssp01sw1-gry-grey-no-guts-no-glory-sweatpant",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-512.png?v=1774652631&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Mockneck Compression T-Shirt",
+     "pct": 25,
+     "price": 30.0,
+     "compare": 40.0,
+     "url": "https://hellstar.com/products/hsspco01-wht-white-mockneck-compression-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.02.10.Hellstar-106copy.png?v=1774721851&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Gradient Flame Sweatpants",
+     "pct": 25,
+     "price": 90.0,
+     "compare": 120.0,
+     "url": "https://hellstar.com/products/hssp01sw2-gry-grey-tribal-splash-sweatpants",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/S3f.png?v=1774656151&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Hype Flight 3/4 Shorts - Black",
+     "pct": 20,
+     "price": 80.0,
+     "compare": 100.0,
+     "url": "https://hellstar.com/products/hsspsh04-blk-black-3-4-shorts-arrow",
+     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.05.14.Hellstar-527.png?v=1780598415&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    }
+   ]
+  },
+  {
    "brand": "BY FAR",
    "domain": "www.byfar.com",
    "cat": "designer",
@@ -13059,8 +12939,8 @@
    "domain": "kingspider.co",
    "cat": "street",
    "currency": "USD",
-   "checked": 890,
-   "on_sale": 56,
+   "checked": 904,
+   "on_sale": 57,
    "max_pct": 59,
    "median_pct": 50,
    "top": [
@@ -13425,6 +13305,16 @@
      "c": "Bottoms"
     },
     {
+     "title": "RHINESTONE WEB HAT",
+     "pct": 33,
+     "price": 40.0,
+     "compare": 60.0,
+     "url": "https://kingspider.co/products/onyx-rhinestone-web-hat",
+     "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/RHINESTONEWEBCAPBLACK_1.jpg?v=1796330983&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
      "title": "LEGACY SWEATPANT",
      "pct": 29,
      "price": 125.0,
@@ -13623,7 +13513,7 @@
    "domain": "madhappy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 865,
+   "checked": 878,
    "on_sale": 1,
    "max_pct": 75,
    "median_pct": 75,
@@ -13645,7 +13535,7 @@
    "domain": "www.apc.fr",
    "cat": "french",
    "currency": "EUR",
-   "checked": 1036,
+   "checked": 1037,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -13667,7 +13557,7 @@
    "domain": "www.agolde.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 640,
+   "checked": 639,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -13678,7 +13568,7 @@
    "domain": "www.r13denim.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 814,
+   "checked": 801,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -13711,7 +13601,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1009,
+   "checked": 1007,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -13744,7 +13634,7 @@
    "domain": "www.stussy.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 970,
+   "checked": 971,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
