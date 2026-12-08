@@ -98,9 +98,10 @@ HANDLE_GENDER = {
     "www.apc.fr": (re.compile(r"-([fhm])\d{5}(?:-\d+)?$"), {"f": "W", "h": "M", "m": "U"}),   # femme, homme, mixte
     "www.outdoorvoices.com": (re.compile(r"^([wm])-"), {"w": "W", "m": "M"}),
 }
-# stores whose new-arrivals collection lags their releases: products published in the last
-# FRESH_DAYS days that the collection leaves out are put ahead of it, newest first
-FRESH_FIRST = {"madhappy.com"}
+# a new-arrivals collection is stale when the store's newest product is more than STALE_DAYS
+# newer than anything in it; then products published in the last FRESH_DAYS days that are
+# newer than the collection go ahead of it, newest first
+STALE_DAYS = 5
 FRESH_DAYS = 14
 MIN_PER_GENDER = 10   # sale items of each of women's and men's kept per band, when the store has them
 
@@ -347,13 +348,19 @@ def scan(domain, cat, new_handle):
         # no new-arrivals collection answered: use the most recently published products instead
         newest = sorted(products, key=lambda p: p.get("published_at") or p.get("created_at") or "", reverse=True)
         first, new_handle = {"products": newest[:NEW_PER_BRAND]}, "all"
-    elif domain in FRESH_FIRST:
-        cutoff = datetime.now(timezone.utc) - timedelta(days=FRESH_DAYS)
+    else:
+        # a collection the brand has stopped updating: recent releases it leaves out go ahead of it
+        ts = lambda p: parse_ts(p.get("published_at") or p.get("created_at"))
+        floor = datetime.now(timezone.utc) - timedelta(days=FRESH_DAYS)
         listed = {p.get("handle") for p in first["products"]}
+        coll_newest = max((ts(p) for p in first["products"] if ts(p)), default=floor)
         fresh = [p for p in products if p.get("handle") not in listed and is_fashion(p)
-                 and (parse_ts(p.get("published_at") or p.get("created_at")) or cutoff) > cutoff]
-        fresh.sort(key=lambda p: p.get("published_at") or p.get("created_at") or "", reverse=True)
-        first = {"products": (fresh + first["products"])[:NEW_PER_BRAND]}
+                 and ts(p) and ts(p) > max(coll_newest, floor)]
+        if fresh and max(ts(p) for p in fresh) - coll_newest > timedelta(days=STALE_DAYS):
+            fresh.sort(key=ts, reverse=True)
+            print(f"{domain}: collection {new_handle} is stale, {len(fresh)} newer products put first",
+                  file=sys.stderr)
+            first = {"products": (fresh + first["products"])[:NEW_PER_BRAND]}
     gender_of = lambda h: "W" if re.search(r"women|^w-", h) else "M" if re.search(r"(^|-)m(en)?(s)?-|-men$", h) else None
     colls = [(new_handle, gender_of(new_handle), first)]
     if domain in MEN_NEW:
