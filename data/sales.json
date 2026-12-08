@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T04:26:18+00:00",
+ "fetched_at": "2026-12-08T08:42:25+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8,9 +8,9 @@
    "cat": "american",
    "currency": "USD",
    "checked": 4998,
-   "on_sale": 4339,
+   "on_sale": 4195,
    "max_pct": 85,
-   "median_pct": 50,
+   "median_pct": 60,
    "top": [
     {
      "title": "The Ribbed Scoopneck Dress | Black",
@@ -263,6 +263,26 @@
      "c": "Bottoms"
     },
     {
+     "title": "Cropped Luxe Fleece Hoodie | Cashmere Blue",
+     "pct": 49,
+     "price": 43.0,
+     "compare": 85.0,
+     "url": "https://www.everlane.com/products/f-swts-frc-crhd-ls-blu",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-10-25_F-SWTS-FRC-CRHD-LS-BLU_01.jpg?v=1791238125&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "RetroSoft Cotton One-Shoulder Tank | Mayfly",
+     "pct": 49,
+     "price": 18.0,
+     "compare": 35.0,
+     "url": "https://www.everlane.com/products/womens-retrosoft-cotton-oneshoulder-tank-mayfly",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2fe72642_429e.jpg?v=1775689205&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
      "title": "RetroSoft Cotton One-Shoulder Tank | Aleutian",
      "pct": 49,
      "price": 18.0,
@@ -279,6 +299,26 @@
      "compare": 35.0,
      "url": "https://www.everlane.com/products/womens-scoop-neck-tank-in-pointelle-deep-navy",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/14d7be36_ad05.jpg?v=1772006418&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Cropped Luxe Fleece Hoodie | Navy",
+     "pct": 49,
+     "price": 43.0,
+     "compare": 85.0,
+     "url": "https://www.everlane.com/products/womens-cropped-luxe-fleece-hoodie-navy",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/a4d025bf_e5ed.jpg?v=1757439208&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Cropped Luxe Fleece Hoodie | Bone",
+     "pct": 49,
+     "price": 43.0,
+     "compare": 85.0,
+     "url": "https://www.everlane.com/products/womens-cropped-luxe-fleece-hoodie-bone",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/78de46b8_f04c.jpg?v=1757439208&width=400",
      "g": "W",
      "c": "Knitwear"
     },
@@ -360,6 +400,16 @@
      "url": "https://www.everlane.com/products/womens-track-oversized-crew-hthr-grey",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/220c9450_a53a.jpg?v=1750093640&width=400",
      "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "The 100% Human® Crew | White",
+     "pct": 49,
+     "price": 18.0,
+     "compare": 35.0,
+     "url": "https://www.everlane.com/products/unisex-human-crew-sprint-white",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/6a9f7e29_1c70.jpg?v=1753411399&width=400",
+     "g": "U",
      "c": "Knitwear"
     },
     {
@@ -461,46 +511,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2bd979ee_ac80.jpg?v=1750093744&width=400",
      "g": "W",
      "c": "Other"
-    },
-    {
-     "title": "The Cotton High-Rise Bikini | Dark Sage",
-     "pct": 47,
-     "price": 8.0,
-     "compare": 15.0,
-     "url": "https://www.everlane.com/products/womens-high-rise-bikini-dark-sage",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/be0f5d99_9c95.jpg?v=1750093744&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "The Cotton Bikini | Dark Sage",
-     "pct": 47,
-     "price": 8.0,
-     "compare": 15.0,
-     "url": "https://www.everlane.com/products/womens-bikini-dark-sage",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/cd799ee2_754f.jpg?v=1750093743&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "The Off-Duty Long-Sleeve Tee | Pale Heather Grey",
-     "pct": 46,
-     "price": 37.0,
-     "compare": 68.0,
-     "url": "https://www.everlane.com/products/womens-premium-weight-jersey-top-pale-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/841d87fc_904c.jpg?v=1753411677&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "The Mariner Oversized Tee | Navy / Bone",
-     "pct": 46,
-     "price": 37.0,
-     "compare": 68.0,
-     "url": "https://www.everlane.com/products/womens-mariner-oversized-tee-navy-bone",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/b8002eea_0194.jpg?v=1753411935&width=400",
-     "g": "W",
-     "c": "Knitwear"
     },
     {
      "title": "The Essential Organic Long-Sleeve Tee | Graphite",
@@ -7207,11 +7217,21 @@
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 968,
-   "on_sale": 298,
-   "max_pct": 42,
-   "median_pct": 21,
+   "checked": 966,
+   "on_sale": 301,
+   "max_pct": 52,
+   "median_pct": 22,
    "top": [
+    {
+     "title": "High-Waist Slice Capri - Black",
+     "pct": 52,
+     "price": 62.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/w5769r-high-waist-slice-capri-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W5769R_01_2_340bb358-3083-48a8-9b98-2d5a593d9068.jpg?v=1593473033&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
     {
      "title": "Women's Strappy Siren Grip Sock - Soft Mulberry",
      "pct": 42,
@@ -7223,14 +7243,54 @@
      "c": "Accessories"
     },
     {
-     "title": "Goddess Ribbed Short Sleeve Dress - Black",
+     "title": "Airlift Line Up Bra - Chestnut",
      "pct": 41,
-     "price": 64.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/w8201r-goddess-ribbed-short-sleeve-dress-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8201R_01_b1_s1_a1_1_m91.jpg?v=1761939954&width=400",
+     "price": 58.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/w9533r-airlift-line-up-bra-chestnut",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9681R_03500_b1_s1_a1_1_m191.jpg?v=1724276187&width=400",
      "g": "W",
-     "c": "Swim"
+     "c": "Tops"
+    },
+    {
+     "title": "5\" Airbrush High-Waist Biker Short - Pink Summer Crush",
+     "pct": 41,
+     "price": 46.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6311r-airbrush-high-waist-5-biker-short-pink-summer-crush",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6311R_05443_b1_s1_a4_1_m18_b07615fe-fc58-46ba-87b4-c9cc548ac2b1.jpg?v=1722967862&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airlift High-Waist Game Changer Legging - Black",
+     "pct": 41,
+     "price": 82.0,
+     "compare": 138.0,
+     "url": "https://www.aloyoga.com/products/w51248r-airlift-high-waist-game-changer-legging-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51248R_01_b1_s1_a1_1_m54.jpg?v=1708546080&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Idol Performance Tee - ALO Blue",
+     "pct": 41,
+     "price": 52.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/m1179r-idol-performance-tee-alo-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/M1179R_03848_b1_s3_a1_m28.jpg?v=1622754644&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Satin Off-Duty Cap - Winter Ivy",
+     "pct": 41,
+     "price": 58.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/a0637u-satin-off-duty-cap-winter-ivy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0637U_05819_b1_s1_a2.jpg?v=1732650113&width=400",
+     "g": "W",
+     "c": "Accessories"
     },
     {
      "title": "Mid-Rise Showdown Trouser - Dark Cactus",
@@ -7263,14 +7323,34 @@
      "c": "Bottoms"
     },
     {
-     "title": "Alosoft Ribbed Revelation Tank - Botanical Green",
-     "pct": 41,
-     "price": 40.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-botanical-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05444_b1_s1_a4_1_m54.jpg?v=1724278313&width=400",
+     "title": "7/8 High-Waist Airlift Legging - Pink Summer Crush",
+     "pct": 40,
+     "price": 80.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-pink-summer-crush",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5766R_05443_b1_s1_a1_1_m54_53581d6b-bf03-4cf0-916b-994602d3d62d.jpg?v=1723765106&width=400",
      "g": "W",
-     "c": "Tops"
+     "c": "Bottoms"
+    },
+    {
+     "title": "7/8 High-Waist Airlift Legging - Soft Mulberry",
+     "pct": 40,
+     "price": 80.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-soft-mulberry",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5766R_05276_b1_s1_a1_1_m18.jpg?v=1704427492&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "MVP Jacket - Black",
+     "pct": 40,
+     "price": 106.0,
+     "compare": 178.0,
+     "url": "https://www.aloyoga.com/products/w4507r-mvp-jacket-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4507R_01_b1_s1_a1_1_m89.jpg?v=1701287295&width=400",
+     "g": "W",
+     "c": "Outerwear"
     },
     {
      "title": "Prime Trench - Toasted Almond",
@@ -7343,14 +7423,64 @@
      "c": "Accessories"
     },
     {
-     "title": "Bead It Oversized Scrunchie - Neon Bubblegum",
-     "pct": 32,
-     "price": 26.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-neon-bubblegum",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/a0494u_06279_b1_s1_a2.jpg?v=1751442448&width=400",
+     "title": "Match Point Short - Macadamia",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6334r-match-point-short-macadamia",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_04831_b2_s1_a1_m239_8c976eee-4fb3-4621-80c0-d97f1538cb6b.jpg?v=1747074876&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airlift Mesh Divine Long Sleeve Bra - Black",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/w9830r-airlift-mesh-divine-long-sleeve-bra-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9830R_01_b1_s1_a1_1_m207.jpg?v=1743436932&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Ribbed Sea Coast Cropped Short Sleeve Tee - Ivory",
+     "pct": 31,
+     "price": 40.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/w1445r-ribbed-sea-coast-cropped-short-sleeve-tee-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1445R_03299_b1_s1_a1_1_m76.jpg?v=1698276797&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "5\" Airbrush High-Waist Biker Short - Pink Quartz",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6311r-airbrush-high-waist-5-biker-short-pink-quartz",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6311R_06027_b1_s1_a1_m207.jpg?v=1747165474&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Women's Strappy Siren Grip Sock - Smoky Quartz",
+     "pct": 31,
+     "price": 33.0,
+     "compare": 48.0,
+     "url": "https://www.aloyoga.com/products/a0411w-womens-strappy-siren-grip-sock-smoky-quartz",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0411W_02512_b1_s1_a1.jpg?v=1741697058&width=400",
      "g": "W",
      "c": "Accessories"
+    },
+    {
+     "title": "Ribbed Sea Coast Long Sleeve Dress - Black",
+     "pct": 31,
+     "price": 82.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/w8287r-ribbed-sea-coast-long-sleeve-dress-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8287R_01_b1_s1_a1_m18.jpg?v=1731040358&width=400",
+     "g": "W",
+     "c": "Swim"
     },
     {
      "title": "7\" Conquer React Performance Short - Mushroom",
@@ -7360,46 +7490,6 @@
      "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-mushroom",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_05498_b1_s1_a1_1_m221.jpg?v=1739238540&width=400",
      "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft Serve It Up Skirt - Seashell Blue",
-     "pct": 31,
-     "price": 61.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/w6484r-alosoft-serve-it-up-skirt-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6484R_05442_b1_s1_a1_m218.jpg?v=1749467823&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Goddess Ribbed Go-To Tank - Taupe",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2737r-goddess-ribbed-go-to-tank-taupe",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2737R_04481_b1_s1_a3_m54.jpg?v=1750703170&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "7\" Crinkle Nylon Excursion Cargo Short - Black",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/m6144r-7-crinkle-nylon-excursion-cargo-short-black-womens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6144R_01_b1_s1_a1_1_m161_e1028c90-d41e-4ff1-a75f-4ad575063c69.jpg?v=1718316258&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "7\" Crinkle Nylon Excursion Cargo Short - Black",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/m6144r-7-crinkle-nylon-excursion-cargo-short-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6144R_01_b1_s1_a1_1_m180_6f8303b9-db12-439a-9d43-041df7949f26.jpg?v=1747181502&width=400",
-     "g": "U",
      "c": "Bottoms"
     },
     {
@@ -7420,46 +7510,6 @@
      "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-espresso",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_04064_b1_s1_a2_m180.jpg?v=1760118365&width=400",
      "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Women's Lettuce Edge Sock - Pink Quartz",
-     "pct": 31,
-     "price": 22.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0660w-womens-lettuce-edge-sock-pink-quartz",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0660W_06027_b1_s1_a1.jpg?v=1744005048&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Airlift Intrigue Bra - Steel Grey",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9679R_05541_b1_s1_a1_1_m191.jpg?v=1734376544&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airlift Solar Visor - Crystal Clear Blue",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-crystal-clear-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0684U_06030_b1_s1_a2.jpg?v=1743529917&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Alosoft High-Waist 7/8 Relay Legging - Candy Red/White",
-     "pct": 31,
-     "price": 79.0,
-     "compare": 114.0,
-     "url": "https://www.aloyoga.com/products/w54177r-alosoft-high-waist-7-8-relay-legging-candy-red-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54177R_06335_b2_s1_a1_m18.jpg?v=1745900940&width=400",
-     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -7519,16 +7569,6 @@
      "compare": 98.0,
      "url": "https://www.aloyoga.com/products/m6114r-5-revival-2-in-1-short-espresso-black",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6114R_04101_b1_s3_a1_m180.jpg?v=1732040629&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cargo Ripstop Trouser - Black",
-     "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_01_b1_s1_a1_1_m214.jpg?v=1747865224&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -7853,16 +7893,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "7\" Repetition Short - Bluestone",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-bluestone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6154R_04352_b1_s1_a2_m243.jpg?v=1760083926&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
      "title": "Double Take Short Sleeve - Bluestone",
      "pct": 20,
      "price": 70.0,
@@ -7881,6 +7911,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5151R_04352_b1_s3_a1_1_m93.jpg?v=1705599869&width=400",
      "g": "M",
      "c": "Bottoms"
+    },
+    {
+     "title": "Chill Crew Neck Pullover - Clover Green",
+     "pct": 20,
+     "price": 86.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/m3207r-chill-crew-pullover-clover-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3207R_06663_b2_s1_a1_m214.jpg?v=1763968489&width=400",
+     "g": "M",
+     "c": "Outerwear"
     }
    ]
   },
