@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T18:35:56+00:00",
+ "fetched_at": "2026-12-09T05:51:35+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8,7 +8,7 @@
    "cat": "american",
    "currency": "USD",
    "checked": 4998,
-   "on_sale": 4194,
+   "on_sale": 4192,
    "max_pct": 85,
    "median_pct": 60,
    "top": [
@@ -883,16 +883,6 @@
      "c": "Knitwear"
     },
     {
-     "title": "Luxe Fleece Crew Pullover | Estate Blue",
-     "pct": 29,
-     "price": 60.0,
-     "compare": 85.0,
-     "url": "https://www.everlane.com/products/mens-luxe-fleece-crew-pullover-estate-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/e07c8004_5d92.jpg?v=1769540412&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
      "title": "Classic Piqué Polo | Heathered Open Air",
      "pct": 29,
      "price": 48.0,
@@ -931,6 +921,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/ad3dcbaa_96f6.jpg?v=1769548861&width=400",
      "g": "M",
      "c": "Knitwear"
+    },
+    {
+     "title": "Relaxed Barn Jacket | Olive Night",
+     "pct": 25,
+     "price": 111.0,
+     "compare": 148.0,
+     "url": "https://www.everlane.com/products/mens-relaxed-barn-jacket-olive-night",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/25a55306_590a.jpg?v=1769032805&width=400",
+     "g": "M",
+     "c": "Outerwear"
     }
    ]
   },
@@ -2995,7 +2995,7 @@
    "domain": "bbcicecream.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 1887,
+   "checked": 1888,
    "on_sale": 578,
    "max_pct": 70,
    "median_pct": 50,
@@ -3867,7 +3867,7 @@
    "domain": "www.staud.clothing",
    "cat": "american",
    "currency": "USD",
-   "checked": 1972,
+   "checked": 1971,
    "on_sale": 555,
    "max_pct": 75,
    "median_pct": 30,
@@ -4509,7 +4509,7 @@
    "domain": "www.rowingblazers.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 707,
+   "checked": 708,
    "on_sale": 413,
    "max_pct": 70,
    "median_pct": 40,
@@ -6521,698 +6521,6 @@
    ]
   },
   {
-   "brand": "Alo Yoga",
-   "domain": "www.aloyoga.com",
-   "cat": "active",
-   "currency": "USD",
-   "checked": 966,
-   "on_sale": 300,
-   "max_pct": 42,
-   "median_pct": 21,
-   "top": [
-    {
-     "title": "Women's Strappy Siren Grip Sock - Soft Mulberry",
-     "pct": 42,
-     "price": 28.0,
-     "compare": 48.0,
-     "url": "https://www.aloyoga.com/products/a0411w-womens-strappy-siren-grip-sock-soft-mulberry",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0411W_05276_b1_s1_a1.jpg?v=1705688067&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Airlift High-Waist Game Changer Legging - Black",
-     "pct": 41,
-     "price": 82.0,
-     "compare": 138.0,
-     "url": "https://www.aloyoga.com/products/w51248r-airlift-high-waist-game-changer-legging-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51248R_01_b1_s1_a1_1_m54.jpg?v=1708546080&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Good Shade Puffer Bucket Hat - Burgundy Truffle",
-     "pct": 41,
-     "price": 46.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0656u-good-shade-puffer-bucket-hat-burgundy-truffle",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0656U_05815_b1_s1_a1.jpg?v=1731556764&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Satin Off-Duty Cap - Winter Ivy",
-     "pct": 41,
-     "price": 58.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/a0637u-satin-off-duty-cap-winter-ivy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0637U_05819_b1_s1_a2.jpg?v=1732650113&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Mid-Rise Showdown Trouser - Dark Cactus",
-     "pct": 41,
-     "price": 94.0,
-     "compare": 158.0,
-     "url": "https://www.aloyoga.com/products/w51214r-mid-rise-showdown-trouser-dark-cactus",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51214R_04059_b1_s1_a1_1_m89.jpg?v=1690418649&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft Ribbed Revelation Tank - Steel Grey",
-     "pct": 41,
-     "price": 40.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05541_b1_s1_a1_1_m76.jpg?v=1734054623&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Alolux High-Waist Me Time Short - Winter Ivy",
-     "pct": 41,
-     "price": 38.0,
-     "compare": 64.0,
-     "url": "https://www.aloyoga.com/products/w6368r-alolux-high-waist-me-time-short-winter-ivy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6368R_05819_b1_s1_a1_1_m54.jpg?v=1739423712&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft Ribbed Revelation Tank - Botanical Green",
-     "pct": 41,
-     "price": 40.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-botanical-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05444_b1_s1_a4_1_m54.jpg?v=1724278313&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Prime Trench - Toasted Almond",
-     "pct": 40,
-     "price": 148.0,
-     "compare": 248.0,
-     "url": "https://www.aloyoga.com/products/w4620r-prime-trench-toasted-almond",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4620R_05131_b1_s1_a1_1_m91_15ecb56b-34c5-437c-9f58-34b962c082eb.jpg?v=1742961403&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Unisex Throwback Sock - Limestone/White",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0357u-unisex-throwback-sock-limestone-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0043U_04466_b1_s1_a2.jpg?v=1746651031&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Unisex Throwback Sock - Charcoal Green/Ivory",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0357u-unisex-throwback-sock-charcoal-green-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0357U_06469_b1_s1_a1_8f1222e9-f25f-4fb0-ab1e-2366f810ce1c.jpg?v=1738610675&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Unisex Throwback Sock - Marathon Blue/White",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0357u-unisex-throwback-sock-marathon-blue-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0357U_06140_b1_s1_a1.jpg?v=1742097839&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Alosoft Headband - Mushroom",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0370u-alosoft-headband-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0370U_06149_b1_s1_a1_1.jpg?v=1739220349&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Performance Conquer Headband - Steel Grey",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0518u-performance-conquer-headband-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0518U_05541_b1_s1_a1.jpg?v=1734054781&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Unisex Half-Crew Throwback Sock - White/Seashell Blue",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-white-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_05506_b1_s1_a1_1.jpg?v=1715967967&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Fresh Mini Scrunchie 3-Pack - Crystal Clear Blue/White/Navy",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0290u-fresh-mini-scrunchie-3-pack-crystal-clear-blue-white-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0290U_06467_b1_s1_a1.jpg?v=1743068020&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Sheer Glow Bra - Seashell Blue",
-     "pct": 32,
-     "price": 30.0,
-     "compare": 44.0,
-     "url": "https://www.aloyoga.com/products/w9760r-sheer-glow-bra-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9760R_05442_b2_s1_a1_m18.jpg?v=1749541900&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Bead It Oversized Scrunchie - Spearmint",
-     "pct": 32,
-     "price": 26.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-spearmint",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_06326_b1_s1_a2_m.jpg?v=1747803185&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Women's Pulse Grip Sock - Candy Red",
-     "pct": 32,
-     "price": 26.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0485w-womens-pulse-grip-sock-candy-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0485W_06281_b1_s1_a3_m161.jpg?v=1746032135&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Airlift Solar Visor - Spearmint",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-spearmint",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0648U_06326_b1_s1_a1.jpg?v=1747805622&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Airlift Suit Up Bra - Spruce Green/White",
-     "pct": 31,
-     "price": 61.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/w9780r-airlift-suit-up-bra-spruce-green-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9780R_06045_b1_s1_a1_1_m54.jpg?v=1739815731&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Aspire Tank - Taupe/White",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-taupe-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_06356_b2_s1_a2_m207.jpg?v=1750703403&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "5\" Revival 2-in-1 Short - Espresso/Black",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/m6114r-5-revival-2-in-1-short-espresso-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6114R_04101_b1_s3_a1_m180.jpg?v=1732040629&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "7/8 High-Waist Airbrush Legging - Pink Quartz",
-     "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/w5604r-7-8-high-waist-airbrush-legging-pink-quartz",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5604R_06027_b1_s1_a1_m189.jpg?v=1744020760&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Triumph Tee - Stealth Green",
-     "pct": 31,
-     "price": 40.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/m1257r-triumph-tee-stealth-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1257R_04672_b1_s3_a1_m225.jpg?v=1734050063&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cargo Ripstop Trouser - Bone",
-     "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-bone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_03040_b1_s3_a3_1_m93.jpg?v=1710200936&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cargo Ripstop Trouser - Espresso",
-     "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_04064_b1_s1_a2_m180.jpg?v=1760118365&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Conquer Reform Long Sleeve With Hood - Seashell Blue",
-     "pct": 31,
-     "price": 75.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/m3199r-conquer-reform-long-sleeve-with-hood-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3199R_05442_b1_s1_a1_m236.jpg?v=1750065799&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "7\" Conquer React Performance Short - Charcoal Green Heather",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-charcoal-green-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_06111_b1_s1_a1_1_m221.jpg?v=1738174109&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Conquer Muscle Tank - Mushroom",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m2066r-conquer-muscle-tank-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M2066R_05498_b1_s1_a1_1_m221.jpg?v=1739238475&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "7\" Repetition Short - Winter Ivy",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-winter-ivy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6128R_05819_b1_s1_a1_1_m214.jpg?v=1732566851&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "7\" Conquer React Performance Short - Winter Ivy",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-winter-ivy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_05819_b1_s1_a1_1_m180.jpg?v=1732566909&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cargo Ripstop Trouser - Black",
-     "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_01_b1_s1_a1_1_m214.jpg?v=1747865224&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Women's Plush Lush Sock - Burgundy",
-     "pct": 22,
-     "price": 25.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0429w-plush-lush-sock-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0429W_06465_b2_s1_a1.jpg?v=1757540978&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Unisex Half-Crew Scrunch Sock - Bright Red",
-     "pct": 22,
-     "price": 25.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0838u-unisex-half-crew-scrunch-sock-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0838U_06662_b1_s1_a1.jpg?v=1763637801&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Women's Lettuce Edge Sock - Bright Red",
-     "pct": 22,
-     "price": 25.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0660w-womens-lettuce-edge-sock-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0660W_06662_b1_s1_a1.jpg?v=1763637580&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Unisex Half-Crew Understated Sock - Bright Red",
-     "pct": 22,
-     "price": 25.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0649u-unisex-half-crew-understated-sock-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0649U_06662_b1_s1_a3.jpg?v=1787093172&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Sheer Glow Tank - Ivory",
-     "pct": 21,
-     "price": 46.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/w2763r-sheer-glow-tank-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2763R_03299_b1_s1_a1_1_m205.jpg?v=1734054812&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "7\" Circuit Short - Green Olive",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m6123r-7-circuit-short-green-olive",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6123R_06464_b2_s1_a6_m180.jpg?v=1770149618&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Conquer Reform Crewneck Short Sleeve - Clover Green",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-clover-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_06663_b1_s1_a2_m198.jpg?v=1775153832&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Love Knots Tie Scrunchie - Bluestone",
-     "pct": 21,
-     "price": 27.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0225u-love-knots-tie-scrunchie-bluestone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0225U_04352_b1_s1_a1.jpg?v=1759901530&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Airlift Rhythm Scrunchie - Brownstone",
-     "pct": 21,
-     "price": 38.0,
-     "compare": 48.0,
-     "url": "https://www.aloyoga.com/products/a0851u-airlift-rhythm-scrunchie-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0851U_06659_b1_s1_a1.jpg?v=1762150365&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Notable Beanie - Bluestone",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0499u-notable-beanie-bluestone-mens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0499U_04352_b1_s1_a5.jpg?v=1762560791&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Notable Beanie - Bluestone",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0499u-notable-beanie-bluestone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0499U_04352_b1_s1_a2.jpg?v=1763080615&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Fresh Mini Scrunchie 3-Pack - Ballet Pink/Raisinette/Steel Grey",
-     "pct": 21,
-     "price": 27.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0290u-fresh-mini-scrunchie-3-pack-ballet-pink-raisinette-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0290U_05651_b1_s1_a2_1.jpg?v=1723488427&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Airlift Solar Visor - Bright Red",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0684U_06662_b1_s1_a3_e1aecc22-65f5-43dc-802e-9a2c3d2d628e.jpg?v=1764974910&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Airlift Solar Visor - Pink Wild Rose",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-pink-wild-rose",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0684U_06463_b1_s1_a3.jpg?v=1753982575&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Fresh Mini Scrunchie 3-Pack - Burgundy/Pink Wild Rose/Ivory",
-     "pct": 21,
-     "price": 27.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0290u-fresh-mini-scrunchie-3-pack-burgundy-pink-wild-rose-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/a0290u_06562_b1_s1_a2.jpg?v=1753850408&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Alosoft Back For More Tee - Bright Red",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06662_b2_s1_a1_m190.jpg?v=1763958013&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Match Point Tennis Skirt - Burgundy",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6240r-match-point-tennis-skirt-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6240R_06465_b1_s1_a3_m177.jpg?v=1757419467&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Notable Beanie - Bright Red",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0499u-notable-beanie-bright-red-mens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0499U_06662_b1_s1_a3.jpg?v=1763657683&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Notable Beanie - Bright Red",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0499u-notable-beanie-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0499U_06662_b1_s1_a1.jpg?v=1764709575&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Women's Pulse Grip Sock - Pink Wild Rose",
-     "pct": 21,
-     "price": 30.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0485w-womens-pulse-grip-sock-pink-wild-rose",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0485W_06463_b1_s1_a3.jpg?v=1753850752&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Match Point Short - Pink Wild Rose",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6334r-match-point-short-pink-wild-rose",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_06463_b2_s1_a1_m240.jpg?v=1753432137&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Headband - Bright Red",
-     "pct": 21,
-     "price": 30.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0054u-airlift-headband-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0054U_06662_b1_s1_a3.jpg?v=1763743612&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Women's Pivot Barre Sock - Bright Red",
-     "pct": 21,
-     "price": 30.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0094w-womens-pivot-barre-sock-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0094W_06662_b1_s1_a1.jpg?v=1763664705&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "ALO Vapor Crewneck Short Sleeve - Clover Green",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m1228r-alo-vapor-crewneck-short-sleeve-clover-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1228R_06663_b1_s1_a6_m214_37c61d3d-5881-4c48-b95c-4bc797d04559.jpg?v=1764004793&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft Back For More Tee - Brownstone",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06659_b1_s1_a2_m189.jpg?v=1762151435&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "7\" Repetition Short - Green Olive",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-green-olive",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6154R_06464_b2_s1_a1_m257.jpg?v=1757355178&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "7\" Conquer React Performance Short - Burgundy",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_06465_b1_s1_a3_m243.jpg?v=1758574962&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Triumph Tee - Burgundy",
-     "pct": 21,
-     "price": 46.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/m1257r-triumph-tee-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1257R_06465_b1_s1_a1_m253.jpg?v=1757925510&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Conquer Reform Crewneck Short Sleeve - Green Olive",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-green-olive",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_06464_b2_s1_a1_m245.jpg?v=1757355949&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Conquer Reform Crewneck Short Sleeve - Bluestone",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-bluestone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_04352_b2_s1_a2_m245_1787b5e6-9037-424c-aee3-6d43a9d60142.jpg?v=1760482753&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "5\" Adapt Running Short - Bluestone",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m6141r-5-adapt-running-short-bluestone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6141R_04352_b1_s3_a1_1_m93.jpg?v=1705599480&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Chill Short - Bluestone",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m6122r-chill-short-bluestone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_04352_b1_s1_a1_1_m93.jpg?v=1710287096&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "7\" Repetition Short - Bluestone",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-bluestone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6154R_04352_b1_s1_a2_m243.jpg?v=1760083926&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Double Take Short Sleeve - Bluestone",
-     "pct": 20,
-     "price": 70.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-bluestone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_04352_b1_s1_a2_m243.jpg?v=1760084350&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Chill Sweatpant - Bluestone",
-     "pct": 20,
-     "price": 94.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/m5151r-chill-sweatpant-bluestone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5151R_04352_b1_s3_a1_1_m93.jpg?v=1705599869&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    }
-   ]
-  },
-  {
    "brand": "Loeffler Randall",
    "domain": "www.loefflerrandall.com",
    "cat": "designer",
@@ -8277,11 +7585,683 @@
    ]
   },
   {
+   "brand": "Alo Yoga",
+   "domain": "www.aloyoga.com",
+   "cat": "active",
+   "currency": "USD",
+   "checked": 965,
+   "on_sale": 235,
+   "max_pct": 52,
+   "median_pct": 30,
+   "top": [
+    {
+     "title": "High-Waist Slice Capri - Black",
+     "pct": 52,
+     "price": 62.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/w5769r-high-waist-slice-capri-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W5769R_01_2_340bb358-3083-48a8-9b98-2d5a593d9068.jpg?v=1593473033&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Women's Strappy Siren Grip Sock - Soft Mulberry",
+     "pct": 42,
+     "price": 28.0,
+     "compare": 48.0,
+     "url": "https://www.aloyoga.com/products/a0411w-womens-strappy-siren-grip-sock-soft-mulberry",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0411W_05276_b1_s1_a1.jpg?v=1705688067&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "5\" Airbrush High-Waist Biker Short - Pink Summer Crush",
+     "pct": 41,
+     "price": 46.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6311r-airbrush-high-waist-5-biker-short-pink-summer-crush",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6311R_05443_b1_s1_a4_1_m18_b07615fe-fc58-46ba-87b4-c9cc548ac2b1.jpg?v=1722967862&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airlift High-Waist Game Changer Legging - Black",
+     "pct": 41,
+     "price": 82.0,
+     "compare": 138.0,
+     "url": "https://www.aloyoga.com/products/w51248r-airlift-high-waist-game-changer-legging-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51248R_01_b1_s1_a1_1_m54.jpg?v=1708546080&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Good Shade Puffer Bucket Hat - Burgundy Truffle",
+     "pct": 41,
+     "price": 46.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/a0656u-good-shade-puffer-bucket-hat-burgundy-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0656U_05815_b1_s1_a1.jpg?v=1731556764&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Mid-Rise Showdown Trouser - Dark Cactus",
+     "pct": 41,
+     "price": 94.0,
+     "compare": 158.0,
+     "url": "https://www.aloyoga.com/products/w51214r-mid-rise-showdown-trouser-dark-cactus",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51214R_04059_b1_s1_a1_1_m89.jpg?v=1690418649&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Alosoft Ribbed Revelation Tank - Steel Grey",
+     "pct": 41,
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-steel-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05541_b1_s1_a1_1_m76.jpg?v=1734054623&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Alolux High-Waist Me Time Short - Winter Ivy",
+     "pct": 41,
+     "price": 38.0,
+     "compare": 64.0,
+     "url": "https://www.aloyoga.com/products/w6368r-alolux-high-waist-me-time-short-winter-ivy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6368R_05819_b1_s1_a1_1_m54.jpg?v=1739423712&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Alosoft Ribbed Revelation Tank - Botanical Green",
+     "pct": 41,
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-botanical-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05444_b1_s1_a4_1_m54.jpg?v=1724278313&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "7/8 High-Waist Airlift Legging - Pink Summer Crush",
+     "pct": 40,
+     "price": 80.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-pink-summer-crush",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5766R_05443_b1_s1_a1_1_m54_53581d6b-bf03-4cf0-916b-994602d3d62d.jpg?v=1723765106&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Prime Trench - Toasted Almond",
+     "pct": 40,
+     "price": 148.0,
+     "compare": 248.0,
+     "url": "https://www.aloyoga.com/products/w4620r-prime-trench-toasted-almond",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4620R_05131_b1_s1_a1_1_m91_15ecb56b-34c5-437c-9f58-34b962c082eb.jpg?v=1742961403&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Micro Plisse Oversize Scrunchie - Burgundy Truffle",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0742u-micro-plisse-oversize-scrunchie-burgundy-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0742U_05815_b1_s1_a2.jpg?v=1731555566&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Unisex Throwback Sock - Charcoal Green/Ivory",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0357u-unisex-throwback-sock-charcoal-green-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0357U_06469_b1_s1_a1_8f1222e9-f25f-4fb0-ab1e-2366f810ce1c.jpg?v=1738610675&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Unisex Throwback Sock - Marathon Blue/White",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0357u-unisex-throwback-sock-marathon-blue-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0357U_06140_b1_s1_a1.jpg?v=1742097839&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Performance Conquer Headband - Steel Grey",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0518u-performance-conquer-headband-steel-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0518U_05541_b1_s1_a1.jpg?v=1734054781&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Unisex Half-Crew Throwback Sock - White/Seashell Blue",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-white-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_05506_b1_s1_a1_1.jpg?v=1715967967&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Fresh Mini Scrunchie 3-Pack - Crystal Clear Blue/White/Navy",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0290u-fresh-mini-scrunchie-3-pack-crystal-clear-blue-white-navy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0290U_06467_b1_s1_a1.jpg?v=1743068020&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Sheer Glow Bra - Seashell Blue",
+     "pct": 32,
+     "price": 30.0,
+     "compare": 44.0,
+     "url": "https://www.aloyoga.com/products/w9760r-sheer-glow-bra-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9760R_05442_b2_s1_a1_m18.jpg?v=1749541900&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Bead It Oversized Scrunchie - Spearmint",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-spearmint",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_06326_b1_s1_a2_m.jpg?v=1747803185&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Women's Pulse Grip Sock - Candy Red",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0485w-womens-pulse-grip-sock-candy-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0485W_06281_b1_s1_a3_m161.jpg?v=1746032135&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Bead It Oversized Scrunchie - Neon Bubblegum",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-neon-bubblegum",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/a0494u_06279_b1_s1_a2.jpg?v=1751442448&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "4\" Alosoft High-Waist Heart Throb Short - Seashell Blue Heather/White",
+     "pct": 31,
+     "price": 58.0,
+     "compare": 84.0,
+     "url": "https://www.aloyoga.com/products/w6518r-alosoft-heart-throb-short-seashell-blue-heather-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6518R_06355_b1_s1_a6_m218.jpg?v=1749466690&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Match Point Short - Macadamia",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6334r-match-point-short-macadamia",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_04831_b2_s1_a1_m239_8c976eee-4fb3-4621-80c0-d97f1538cb6b.jpg?v=1747074876&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airlift Mesh Divine Long Sleeve Bra - Black",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/w9830r-airlift-mesh-divine-long-sleeve-bra-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9830R_01_b1_s1_a1_1_m207.jpg?v=1743436932&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "High-Waist Airlift Legging - Spruce Green",
+     "pct": 31,
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-spruce-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51312R_06023_b1_s1_a1_1_m54.jpg?v=1739241769&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Triumph Tee - Stealth Green",
+     "pct": 31,
+     "price": 40.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/m1257r-triumph-tee-stealth-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1257R_04672_b1_s3_a1_m225.jpg?v=1734050063&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "5\" Revival 2-in-1 Short - Espresso/Black",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/m6114r-5-revival-2-in-1-short-espresso-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6114R_04101_b1_s3_a1_m180.jpg?v=1732040629&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Cargo Ripstop Trouser - Bone",
+     "pct": 31,
+     "price": 82.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-bone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_03040_b1_s3_a3_1_m93.jpg?v=1710200936&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Cargo Ripstop Trouser - Espresso",
+     "pct": 31,
+     "price": 82.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-espresso",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_04064_b1_s1_a2_m180.jpg?v=1760118365&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Conquer Reform Long Sleeve With Hood - Seashell Blue",
+     "pct": 31,
+     "price": 75.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/m3199r-conquer-reform-long-sleeve-with-hood-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3199R_05442_b1_s1_a1_m236.jpg?v=1750065799&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "7\" Conquer React Performance Short - Charcoal Green Heather",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-charcoal-green-heather",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_06111_b1_s1_a1_1_m221.jpg?v=1738174109&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7\" Repetition Short - Winter Ivy",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-winter-ivy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6128R_05819_b1_s1_a1_1_m214.jpg?v=1732566851&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7\" Conquer React Performance Short - Winter Ivy",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-winter-ivy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_05819_b1_s1_a1_1_m180.jpg?v=1732566909&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Cargo Ripstop Trouser - Black",
+     "pct": 31,
+     "price": 82.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_01_b1_s1_a1_1_m214.jpg?v=1747865224&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Conquer React Performance Pant - Black",
+     "pct": 30,
+     "price": 89.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/m5142r-conquer-react-performance-pant-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5142R_01_b1_s1_a1_1_m214.jpg?v=1747862111&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Women's Plush Lush Sock - Burgundy",
+     "pct": 22,
+     "price": 25.0,
+     "compare": 32.0,
+     "url": "https://www.aloyoga.com/products/a0429w-plush-lush-sock-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0429W_06465_b2_s1_a1.jpg?v=1757540978&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Unisex Half-Crew Scrunch Sock - Bright Red",
+     "pct": 22,
+     "price": 25.0,
+     "compare": 32.0,
+     "url": "https://www.aloyoga.com/products/a0838u-unisex-half-crew-scrunch-sock-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0838U_06662_b1_s1_a1.jpg?v=1763637801&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Women's Lettuce Edge Sock - Bright Red",
+     "pct": 22,
+     "price": 25.0,
+     "compare": 32.0,
+     "url": "https://www.aloyoga.com/products/a0660w-womens-lettuce-edge-sock-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0660W_06662_b1_s1_a1.jpg?v=1763637580&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Unisex Half-Crew Understated Sock - Bright Red",
+     "pct": 22,
+     "price": 25.0,
+     "compare": 32.0,
+     "url": "https://www.aloyoga.com/products/a0649u-unisex-half-crew-understated-sock-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0649U_06662_b1_s1_a3.jpg?v=1787093172&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Airlift Rhythm Scrunchie - Brownstone",
+     "pct": 21,
+     "price": 38.0,
+     "compare": 48.0,
+     "url": "https://www.aloyoga.com/products/a0851u-airlift-rhythm-scrunchie-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0851U_06659_b1_s1_a1.jpg?v=1762150365&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Fresh Mini Scrunchie 3-Pack - Burgundy/Pink Wild Rose/Ivory",
+     "pct": 21,
+     "price": 27.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0290u-fresh-mini-scrunchie-3-pack-burgundy-pink-wild-rose-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/a0290u_06562_b1_s1_a2.jpg?v=1753850408&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Alosoft Back For More Tee - Bright Red",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06662_b2_s1_a1_m190.jpg?v=1763958013&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Women's Pulse Grip Sock - Pink Wild Rose",
+     "pct": 21,
+     "price": 30.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0485w-womens-pulse-grip-sock-pink-wild-rose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0485W_06463_b1_s1_a3.jpg?v=1753850752&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Airlift Headband - Bright Red",
+     "pct": 21,
+     "price": 30.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0054u-airlift-headband-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0054U_06662_b1_s1_a3.jpg?v=1763743612&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Women's Pivot Barre Sock - Bright Red",
+     "pct": 21,
+     "price": 30.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0094w-womens-pivot-barre-sock-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0094W_06662_b1_s1_a1.jpg?v=1763664705&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Alosoft Back For More Tee - Brownstone",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06659_b1_s1_a2_m189.jpg?v=1762151435&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Alosoft Back For More Tee - Candlelight Yellow",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-candlelight-yellow",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06645_b2_s1_a1_m191.jpg?v=1766048744&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Aspire Tank - Bright Red/White",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-bright-red-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_0930_b1_s1_a3_m261.jpg?v=1763642268&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Splendor Bra - Candlelight Yellow/White",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9351rg-splendor-bra-candlelight-yellow-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9351RG_0997_b2_s1_a1_m177.jpg?v=1766050677&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "High-Waist Socialite Short - Candlelight Yellow",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6522r-high-waist-socialite-short-candlelight-yellow",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6522R_06645_b2_s1_a1_m190.jpg?v=1766052162&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "ALO Softsculpt Precision Bra - Green Olive",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9858r-alo-softsculpt-precision-bra-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9858R_06464_b1_s1_a3_m191_47613da3-e720-4e5e-966b-5d47c89aff47.jpg?v=1757007628&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Ribbed En Pointe Tank - Burgundy",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9777r-ribbed-en-pointe-tank-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9777R_06465_b1_s1_a1_m54_bb5ce3b3-7bef-4a0d-9783-36bbbd518eb3.jpg?v=1757623665&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Wild Thing Bra - Pink Wild Rose",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9609r-wild-thing-bra-pink-wild-rose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9609R_06463_b1_s1_a4_m191.jpg?v=1753710887&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airlift Intrigue Bra - Pink Wild Rose",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-pink-wild-rose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9557R_06463_b2_s1_a1_m143.jpg?v=1753429014&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airbrush Streamlined Bra Tank - Pink Wild Rose/White",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9538r-airbrush-streamlined-bra-tank-pink-wild-rose-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9538R_06515_b2_s1_a1_m143.jpg?v=1753424698&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Splendor Bra - Lunar Grey/White",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9351rg-splendor-bra-lunar-grey-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9351RG_06513_b1_s1_a2_m18.jpg?v=1754633478&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Goddess Ribbed Go-To Tank - Green Olive",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2737r-goddess-ribbed-go-to-tank-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2737R_06464_b2_s1_a1_m54_a9443bf7-3daa-42bd-a0c4-53ec118123d9.jpg?v=1756405761&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Aspire Tank - Pink Wild Rose/White",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-pink-wild-rose-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_06515_b1_s1_a3_m177_d0cbbd12-04bb-4c18-aee7-8c2684bb03eb.jpg?v=1753982380&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "7\" Conquer React Performance Short - Burgundy",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_06465_b1_s1_a3_m243.jpg?v=1758574962&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Fresh Mini Scrunchie (3-Pack) - Green Olive/Lunar Grey/White",
+     "pct": 21,
+     "price": 27.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0290u-fresh-mini-scrunchie-3-pack-green-olive-lunar-grey-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0290U_06710_b1_s1_a1.jpg?v=1755859134&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Conquer Reform Crewneck Short Sleeve - Bluestone",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-bluestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_04352_b2_s1_a2_m245_1787b5e6-9037-424c-aee3-6d43a9d60142.jpg?v=1760482753&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7\" Repetition Short - Bluestone",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-bluestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6154R_04352_b1_s1_a2_m243.jpg?v=1760083926&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Waffle Lounge Hoodie - Clover Green",
+     "pct": 20,
+     "price": 118.0,
+     "compare": 148.0,
+     "url": "https://www.aloyoga.com/products/m3311r-waffle-lounge-hoodie-clover-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3311R_06663_b1_s1_a1_m214_208f3581-45de-49c1-9e23-433c7cd87a93.jpg?v=1765999693&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Double Take Short Sleeve - Brownstone",
+     "pct": 20,
+     "price": 70.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_06659_b2_s1_a1_m243.jpg?v=1763420794&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Cotton Canvas Full Zip Hoodie - Gravel",
+     "pct": 20,
+     "price": 198.0,
+     "compare": 248.0,
+     "url": "https://www.aloyoga.com/products/m4199r-cotton-canvas-full-zip-hoodie-gravel",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4199R_01347_b2_s1_a1_m257_26ac164d-b1d0-48c4-9fd6-8fa95cf962c1.jpg?v=1758154965&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Cotton Canvas Coaches Jacket - Burgundy",
+     "pct": 20,
+     "price": 182.0,
+     "compare": 228.0,
+     "url": "https://www.aloyoga.com/products/m4201r-cotton-canvas-coaches-jacket-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4201R_06465_b1_s1_a2_m243.jpg?v=1757968582&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    }
+   ]
+  },
+  {
    "brand": "Brain Dead",
    "domain": "wearebraindead.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 519,
+   "checked": 520,
    "on_sale": 214,
    "max_pct": 50,
    "median_pct": 50,
@@ -8859,648 +8839,6 @@
    ]
   },
   {
-   "brand": "Allbirds",
-   "domain": "www.allbirds.com",
-   "cat": "american",
-   "currency": "USD",
-   "checked": 315,
-   "on_sale": 152,
-   "max_pct": 60,
-   "median_pct": 30,
-   "top": [
-    {
-     "title": "Women's Varsity Strap - Multi (Natural White Sole)",
-     "pct": 60,
-     "price": 46.0,
-     "compare": 115.0,
-     "url": "https://www.allbirds.com/products/womens-varsity-strap",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12590_26Q2_Womens-Varsity-Strap-Multi-Natural-White-Sole_PDP_LEFT.png?v=1766771238&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Varsity Airy - Blizzard (Blizzard Sole)",
-     "pct": 60,
-     "price": 48.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/womens-varsity-airy-blizzard",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12444_26Q2_Womens-Varsity-Airy-Blizzard-Blizzard-Sole_PDP_LEFT.png?v=1770677960&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Cruiser Canvas - Auburn (Warm White Sole)",
-     "pct": 60,
-     "price": 30.0,
-     "compare": 75.0,
-     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-auburn",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12438_26Q1_Cruiser-Canvas-Auburn-Warm-White_PDP_LEFT_cceb74e2-4e2c-42cb-91b4-4b23348c9baa.png?v=1768946300&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Tree Breezer - Jet Black (Black Sole)",
-     "pct": 60,
-     "price": 42.0,
-     "compare": 105.0,
-     "url": "https://www.allbirds.com/products/womens-tree-breezers-jet-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TB1WJBK_SHOE_LEFT_GLOBAL_WOMENS_TREE_BREEZER_JET_BLACK_BLACK.png?v=1751060487&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Canvas Cruiser - Dusty Pink (Warm White Sole)",
-     "pct": 60,
-     "price": 30.0,
-     "compare": 75.0,
-     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-dusty-pink",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12511_26Q1_Cruiser-Canvas-Dusty-Pink-Warm-White_PDP_LEFT_b68bd20a-0ad7-4406-9579-d8f852b91e0f.png?v=1774476314&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Canvas Cruiser Slip On - Blizzard (Blizzard Sole)",
-     "pct": 60,
-     "price": 30.0,
-     "compare": 75.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-canvas-blizzard",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12697_26Q1_Cruiser-Slip-On-Canvas-Blizzard-Blizzard_PDP_LEFT.png?v=1768946765&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Cruiser Terralux™ - Light Grey (Light Gum Sole)",
-     "pct": 60,
-     "price": 54.0,
-     "compare": 135.0,
-     "url": "https://www.allbirds.com/products/womens-cruiser-terralux-light-grey",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12527_26Q1_Cruiser-Terralux-Light-Grey-Light-Gum-Sole_PDP_LEFT_e200bbf7-14f7-45c4-acb1-231e419b3048.png?v=1768947806&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Cruiser Slip On Terry - Warm White (Warm White Sole)",
-     "pct": 60,
-     "price": 44.0,
-     "compare": 110.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-terry",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12372_26Q1_Cruiser-Slip-On-Terry-Warm-White-Warm-White_PDP_LEFT.png?v=1774566113&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Varsity Strap - Mushroom (Blizzard Sole)",
-     "pct": 60,
-     "price": 46.0,
-     "compare": 115.0,
-     "url": "https://www.allbirds.com/products/womens-varsity-strap-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12584_26Q2_Womens-Varsity-Strap-Mushroom-Blizzard-Sole_PDP_LEFT.png?v=1766771105&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Varsity Strap - Blizzard (Blizzard Sole)",
-     "pct": 60,
-     "price": 46.0,
-     "compare": 115.0,
-     "url": "https://www.allbirds.com/products/womens-varsity-strap-blizzard",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12441_26Q2_Womens-Varsity-Strap-Blizzard-Blizzard-Sole_PDP_LEFT.png?v=1766770213&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Allbirds Slide Terry - Ochre/Warm White (Ochre Sole)",
-     "pct": 50,
-     "price": 30.0,
-     "compare": 60.0,
-     "url": "https://www.allbirds.com/products/womens-allbirds-slide-terry-ochre-warm-white",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12668_26Q2_Allbirds-Slide-Terry-Ochre-Warm-White-Ochre-Sole_PDP_LEFT.png?v=1774474916&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Allbirds Slide Terry - Warm White",
-     "pct": 50,
-     "price": 30.0,
-     "compare": 60.0,
-     "url": "https://www.allbirds.com/products/womens-allbirds-slide-terry",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12675_26Q2_Allbirds-Slide-Terry-Warm-White_PDP_LEFT.png?v=1774475042&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Allbirds Slide - Verdant Green",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/mens-allbirds-slide-verdant-green",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12659_26Q1_Allbirds-Slide-Verdant-Green_PDP_LEFT.png?v=1769463080&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Allbirds Slide - Spice",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/mens-allbirds-slide",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12655_26Q1_Allbirds-Slide-Spice_PDP_LEFT.png?v=1769463077&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Allbirds Slide - Anthracite",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/mens-allbirds-slide-anthracite",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12411_26Q1_Allbirds-Slide-Anthracite_PDP_LEFT_24dca340-50d5-49fb-8f78-4b8ccb83cfcd.png?v=1769735331&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Allbirds Slide - Natural Black",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/mens-allbirds-slide-natural-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12650_26Q1_Allbirds-Slide-Natural-Black_PDP_LEFT.png?v=1769463077&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Allbirds Slide - Mushroom",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/mens-allbirds-slide-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12589_26Q1_Allbirds-Slide-Mushroom_PDP_LEFT.png?v=1769463080&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Allbirds Slide - Natural Black",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/womens-allbirds-slide-natural-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12650_26Q1_Allbirds-Slide-Natural-Black_PDP_LEFT_3ec961d2-c588-4a68-8a4a-b93aa44ecb42.png?v=1769463781&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Allbirds Slide - Mushroom",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/womens-allbirds-slide-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12589_26Q1_Allbirds-Slide-Mushroom_PDP_LEFT_7c5fc76e-d7a3-45ac-bf42-c44de7032dd9.png?v=1769463783&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Allbirds Slide - Anthracite",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/womens-allbirds-slide-anthracite",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12411_26Q1_Allbirds-Slide-Anthracite_PDP_LEFT.png?v=1769463781&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Allbirds Wool Slipper - Light Tan",
-     "pct": 42,
-     "price": 30.0,
-     "compare": 52.0,
-     "url": "https://www.allbirds.com/products/allbirds-slipper",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12022_25Q4_Wool-Slipper-Light-Tan-Light-Tan-Sole_PDP_LEFT.png?v=1759335798&width=400",
-     "g": "U",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Cruiser Terry - Warm White (Warm White Sole)",
-     "pct": 40,
-     "price": 69.0,
-     "compare": 115.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-terry",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12370_26Q1_Cruiser-Terry-Warm-White-Warm-White_PDP_LEFT_f79ee143-f5b7-419a-8cfe-68557b63b868.png?v=1774566144&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Varsity - Parchment (Blizzard Sole)",
-     "pct": 40,
-     "price": 72.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/mens-varsity",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12270_26Q1_Mens-Varsity-Parchment-Blizzard-Sole_PDP_LEFT.png?v=1765307399&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Varsity Airy - Mushroom (Natural White Sole)",
-     "pct": 40,
-     "price": 72.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/womens-varsity-airy-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12611_26Q2_Womens-Varsity-Airy-Mushroom-Natural-White_PDP_LEFT.png?v=1770677960&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Tree Glider - Natural White/Beige (Blizzard Sole)",
-     "pct": 40,
-     "price": 84.0,
-     "compare": 140.0,
-     "url": "https://www.allbirds.com/products/womens-tree-gliders",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11070_24Q2_Tree-Glider-Natural-White-Blizzard_PDP_LEFT__1_12d49ca8-3cd6-4455-923e-1d1cc7ca72ae.png?v=1756486808&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Tree Runner - Jet Black (Black Sole)",
-     "pct": 40,
-     "price": 60.0,
-     "compare": 100.0,
-     "url": "https://www.allbirds.com/products/womens-tree-runners-jet-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TR3MJBK080_SHOE_LEFT_GLOBAL_MENS_TREE_RUNNER_JET_BLACK_BLACK_0cbecca6-6282-4afe-9a47-4b0c20cf91e6.png?v=1751165441&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Varsity - Light Burnt Olive (Natural White Sole)",
-     "pct": 40,
-     "price": 72.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/womens-varsity-light-burnt-olive",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12515_26Q2_Womens-Varsity-Light-Burnt-Olive-Natural-White-Sole_PDP_LEFT.png?v=1766770826&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Allbirds Flip Flop - Natural Black",
-     "pct": 40,
-     "price": 30.0,
-     "compare": 50.0,
-     "url": "https://www.allbirds.com/products/mens-allbirds-flip-flop-natural-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12629_26Q1_Allbirds-Flip-Flop-Natural-Black_PDP_LEFT.png?v=1769462015&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Cruiser Canvas - Blizzard (Blizzard Sole)",
-     "pct": 40,
-     "price": 45.0,
-     "compare": 75.0,
-     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-blizzard",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12442_26Q1_Cruiser-Canvas-Blizzard-Blizzard_PDP_LEFT.png?v=1768946330&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Allbirds Flip Flop - Mid Yellow",
-     "pct": 40,
-     "price": 30.0,
-     "compare": 50.0,
-     "url": "https://www.allbirds.com/products/mens-allbirds-flip-flop-mid-yellow",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12597_26Q1_Allbirds-Flip-Flop-Mid-Yellow_PDP_LEFT.png?v=1769462015&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Wool Runner NZ Mid Waterproof - Natural Black (Natural Black Sole)",
-     "pct": 40,
-     "price": 96.0,
-     "compare": 160.0,
-     "url": "https://www.allbirds.com/products/womens-wool-runner-nz-mid-waterproof-natural-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12032_25Q3_Wool-Runner-NZ-Mid-Waterproof-Natural-Black-Natural-Black-Sole_PDP_LEFT.png?v=1757724109&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Wool Runner NZ Waterproof - Dark Grey (Light Grey Sole)",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://www.allbirds.com/products/womens-wool-runner-nz-waterproof",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12007_25Q3_Wool-Runner-NZ-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_LEFT_661497d5-dfd4-4daf-9e6f-919d7f36207d.png?v=1757524569&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Wool Runner NZ Waterproof - Natural Black (Natural Black Sole)",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://www.allbirds.com/products/womens-wool-runner-nz-waterproof-natural-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12019_25Q3_Wool-Runner-NZ-Waterproof-Natural-Black-Natural-Black-Sole_PDP_LEFT_c8ea63c3-de51-42aa-b782-44d01cdd024c.png?v=1757524534&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Strider - Blizzard (Blizzard Sole)",
-     "pct": 40,
-     "price": 78.0,
-     "compare": 130.0,
-     "url": "https://www.allbirds.com/products/womens-strider",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11646_25Q3_Strider-Blizzard-Blizzard-Sole_PDP_LEFT__1_2a49ed4e-da52-4e17-8154-7781e5764ad7.png?v=1754950959&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Tree Runner - Navy Night (White Sole)",
-     "pct": 40,
-     "price": 60.0,
-     "compare": 100.0,
-     "url": "https://www.allbirds.com/products/womens-tree-runners-navy-night",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TR3MNNW080_SHOE_LEFT_GLOBAL_MENS_TREE_RUNNER_NAVY_NIGHT_WHITE_v2_1997bb94-52da-461d-b337-47f3599f37b3.png?v=1751166686&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Tree Runner - Jet Black (White Sole)",
-     "pct": 40,
-     "price": 60.0,
-     "compare": 100.0,
-     "url": "https://www.allbirds.com/products/womens-tree-runners-jet-black-white",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TR3MJBW080_SHOE_LEFT_GLOBAL_MENS_TREE_RUNNER_JET_BLACK_WHITE_c081cf2c-e25d-4bbf-aaff-7412be639de5.png?v=1751165490&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Canvas Cruiser Slip On - Blizzard (Blizzard Sole)",
-     "pct": 38,
-     "price": 46.5,
-     "compare": 75.0,
-     "url": "https://www.allbirds.com/products/womens-cruiser-slip-on-canvas-blizzard",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12697_26Q1_Cruiser-Slip-On-Canvas-Blizzard-Blizzard_PDP_LEFT_15e15eed-bb31-416b-b88e-8367f88bf614.png?v=1768946937&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole)",
-     "pct": 30,
-     "price": 84.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/mens-wool-cruiser-soft-eucalyptus-burnt-olive-sole",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12857M085-SOFTEUCALYPTUS_SIDE_TRANSPARENT.png?v=1793753487&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Tree Breezer - Warm Camel (Dark Anthracite Sole)",
-     "pct": 20,
-     "price": 84.0,
-     "compare": 105.0,
-     "url": "https://www.allbirds.com/products/womens-tree-breezer-warm-camel-dark",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12336_26Q1_Tree-Breezer-Warm-Caramel-Dark-Anthracite_PDP_LEFT.png?v=1765244451&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Tree Glider - Warm White/Multi (Natural White Sole)",
-     "pct": 20,
-     "price": 112.0,
-     "compare": 140.0,
-     "url": "https://www.allbirds.com/products/womens-tree-glider-warm-white-burnt-olive",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12366_26Q1_Tree-Glider-Warm-White-Multi-Natural-White_PDP_LEFT.png?v=1765305013&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Tree Pipers - Natural White/True Navy (Blizzard Sole)",
-     "pct": 20,
-     "price": 84.0,
-     "compare": 105.0,
-     "url": "https://www.allbirds.com/products/womens-tree-pipers-natural-white-true-navy",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A10586M090_Tree_Piper_LEFT_Global_Mens_Tree_Natural_White_True_Navy_Blizzard-1200x1200.png?v=1725047251&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Runner NZ Slip On - Light Grey (Light Grey Sole)",
-     "pct": 20,
-     "price": 84.0,
-     "compare": 105.0,
-     "url": "https://www.allbirds.com/products/womens-runner-nz-slip-on-light-grey",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12558_26Q1_Runner-NZ-Slip-On-Light-Grey-Light-Grey_PDP_LEFT_ac2914e0-07bf-4d18-9478-e4b51d81d340.png?v=1768951468&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's SuperLight Wool Runners - Natural Black (Blizzard Sole)",
-     "pct": 20,
-     "price": 96.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/womens-superlight-wool-runners-natural-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A10561M080_Natural_Black_Blizzard_LEFT_7e4d4cf2-e0b4-4017-8f48-939a37865595.png?v=1781889545&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Cruiser Canvas - Anthracite (Natural White Sole)",
-     "pct": 20,
-     "price": 60.0,
-     "compare": 75.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-canvas",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12405_26Q1_Cruiser-Canvas-Anthracite-Natural-White_PDP_LEFT_df58554d-c598-43ea-8ec2-e1f1c0155ccf.png?v=1768955521&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Varsity Airy - Anthracite (Blizzard Sole)",
-     "pct": 20,
-     "price": 96.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/mens-varsity-airy",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12395_26Q1_Mens-Varsity-Airy-Anthracite-Blizzard-Sole_PDP_LEFT.png?v=1770677122&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Kiwi Clog - Dark Camel (Stony Cream Sole)",
-     "pct": 20,
-     "price": 88.0,
-     "compare": 110.0,
-     "url": "https://www.allbirds.com/products/mens-kiwi-clog",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12147_25Q4_Kiwi-Clog-Dark-Camel-Stony-Cream-Sole_PDP_LEFT.png?v=1761687788&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Wool Runner NZ - Natural White (Natural White Sole)",
-     "pct": 20,
-     "price": 88.0,
-     "compare": 110.0,
-     "url": "https://www.allbirds.com/products/womens-wool-runner-nz-natural-white",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12035_25Q3_Wool_Runner_NZ_Natural_White_Natural_White_Sole_PDP_LEFT_7b11b9eb-8dc9-49ac-b83a-b264a86a7d7c.png?v=1753734151&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Runner NZ Terralux™ - Toasted Coconut (Natural White Sole)",
-     "pct": 20,
-     "price": 108.0,
-     "compare": 135.0,
-     "url": "https://www.allbirds.com/products/mens-runner-nz-terralux-toasted-coconut",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12312_26Q1_Runner-NZ-Terralux-Toasted-Coconut-Natural-White_PDP_LEFT.png?v=1768955118&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Runner NZ Terralux™ - Anthracite (Dark Anthracite Sole)",
-     "pct": 20,
-     "price": 108.0,
-     "compare": 135.0,
-     "url": "https://www.allbirds.com/products/mens-runner-nz-terralux",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12422_26Q1_Runner-NZ-Terralux-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768955022&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Varsity Terralux™ - Anthracite (Dark Anthracite Sole)",
-     "pct": 20,
-     "price": 116.0,
-     "compare": 145.0,
-     "url": "https://www.allbirds.com/products/mens-varsity-terralux",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12419_26Q3_Varsity-Terralux-Anthracite-Dark-Anthracite-Sole_PDP_LEFT.png?v=1768955197&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Runner NZ Jersey - Light Grey/Anthracite (Blizzard Sole)",
-     "pct": 20,
-     "price": 88.0,
-     "compare": 110.0,
-     "url": "https://www.allbirds.com/products/mens-runner-nz-jersey",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12561_26Q1_Runner-NZ-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT.png?v=1774551567&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Cruiser Jersey - Light Grey/Anthracite (Blizzard Sole)",
-     "pct": 20,
-     "price": 92.0,
-     "compare": 115.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-jersey",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12559_26Q1_Cruiser-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT_af3b952e-f5dc-4727-8fbc-d46edc97563d.png?v=1774561545&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Varsity Jersey - Light Grey/Anthracite (Blizzard Sole)",
-     "pct": 20,
-     "price": 104.0,
-     "compare": 130.0,
-     "url": "https://www.allbirds.com/products/mens-varsity-jersey",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12544_26Q1_Mens-Varsity-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT.png?v=1774545286&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Breezer Mary Jane - Dusty Pink (Dusty Pink Sole)",
-     "pct": 20,
-     "price": 92.0,
-     "compare": 115.0,
-     "url": "https://www.allbirds.com/products/womens-breezer-mary-jane-dusty-pink",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12378_26Q2_Breezer-Mary-Jane-Dusty-Pink-Dusty-Pink-Sole_PDP_LEFT.png?v=1774475317&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Cruiser Terralux™ - Toasted Coconut (Medium Gum Sole)",
-     "pct": 20,
-     "price": 108.0,
-     "compare": 135.0,
-     "url": "https://www.allbirds.com/products/womens-cruiser-terralux",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12310_26Q1_Cruiser-Terralux-Toasted-Coconut-Medium-Gum-Sole_PDP_LEFT_90ebc329-384e-4b59-b55a-e3a83dce20d5.png?v=1768947833&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Cruiser Terralux™ - Anthracite (Dark Gum Sole)",
-     "pct": 20,
-     "price": 108.0,
-     "compare": 135.0,
-     "url": "https://www.allbirds.com/products/womens-cruiser-terralux-anthracite",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12400_26Q1_Cruiser-Terralux-Anthracite-Dark-Gum-Sole_PDP_LEFT_de5033a4-865e-453b-9e28-be689e8db05c.png?v=1768947772&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Wool Cruiser - Natural Black (Natural White Sole)",
-     "pct": 20,
-     "price": 84.0,
-     "compare": 105.0,
-     "url": "https://www.allbirds.com/products/mens-wool-cruiser-natural-black-white",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11813_25Q3_Wool-Cruiser-Natural-Black-Natural-White-Sole_PDP_LEFT__1_7e07a1de-3e6c-4a74-b5a9-ec33c6fd3281.png?v=1756337613&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Dasher NZ - Blizzard (Blizzard Sole)",
-     "pct": 20,
-     "price": 112.0,
-     "compare": 140.0,
-     "url": "https://www.allbirds.com/products/mens-dasher-nz-blizzard",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12447_26Q1_Dasher-NZ-Blizzard-Blizzard_PDP_LEFT.png?v=1768948090&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Cruiser Slip On - Blizzard (Blizzard Sole)",
-     "pct": 20,
-     "price": 80.0,
-     "compare": 100.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-blizzard",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12451_26Q1_Cruiser-Slip-On-Blizzard-Blizzard-Sole_PDP_LEFT.png?v=1768947079&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Cruiser - Verdant Green (Blizzard Sole)",
-     "pct": 20,
-     "price": 84.0,
-     "compare": 105.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-verdant-green",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12335_26Q1_Cruiser-Verdant-Green-Blizzard-Sole_PDP_LEFT_129905ba-94b9-4762-bfd9-68d58131ed07.png?v=1765237313&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Varsity - Ochre (Natural White Sole)",
-     "pct": 20,
-     "price": 96.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/mens-varsity-ochre",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12259_26Q1_Mens-Varsity-Ochre-Natural-White_PDP_LEFT.png?v=1765307400&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Cruiser - Verdant Green (Blizzard Sole)",
-     "pct": 20,
-     "price": 84.0,
-     "compare": 105.0,
-     "url": "https://www.allbirds.com/products/womens-cruiser-verdant-green",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12335_26Q1_Cruiser-Verdant-Green-Blizzard-Sole_PDP_LEFT.png?v=1765237075&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Varsity Airy - Mushroom (Blizzard Sole)",
-     "pct": 20,
-     "price": 96.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/mens-varsity-airy-mushroom-blizzard",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12569_26Q1_Mens-Varsity-Airy-Mushroom-Blizzard-Sole_PDP_LEFT.png?v=1770677122&width=400",
-     "g": "M",
-     "c": "Shoes"
-    }
-   ]
-  },
-  {
    "brand": "Fear of God",
    "domain": "fearofgod.com",
    "cat": "street",
@@ -9859,6 +9197,648 @@
      "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0017_9CS26_WKL10_2666.jpg?v=1772663374&width=400",
      "g": "W",
      "c": "Outerwear"
+    }
+   ]
+  },
+  {
+   "brand": "Allbirds",
+   "domain": "www.allbirds.com",
+   "cat": "american",
+   "currency": "USD",
+   "checked": 314,
+   "on_sale": 151,
+   "max_pct": 60,
+   "median_pct": 30,
+   "top": [
+    {
+     "title": "Women's Varsity Strap - Multi (Natural White Sole)",
+     "pct": 60,
+     "price": 46.0,
+     "compare": 115.0,
+     "url": "https://www.allbirds.com/products/womens-varsity-strap",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12590_26Q2_Womens-Varsity-Strap-Multi-Natural-White-Sole_PDP_LEFT.png?v=1766771238&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Varsity Airy - Blizzard (Blizzard Sole)",
+     "pct": 60,
+     "price": 48.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/womens-varsity-airy-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12444_26Q2_Womens-Varsity-Airy-Blizzard-Blizzard-Sole_PDP_LEFT.png?v=1770677960&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Cruiser Canvas - Auburn (Warm White Sole)",
+     "pct": 60,
+     "price": 30.0,
+     "compare": 75.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-auburn",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12438_26Q1_Cruiser-Canvas-Auburn-Warm-White_PDP_LEFT_cceb74e2-4e2c-42cb-91b4-4b23348c9baa.png?v=1768946300&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Breezer - Jet Black (Black Sole)",
+     "pct": 60,
+     "price": 42.0,
+     "compare": 105.0,
+     "url": "https://www.allbirds.com/products/womens-tree-breezers-jet-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TB1WJBK_SHOE_LEFT_GLOBAL_WOMENS_TREE_BREEZER_JET_BLACK_BLACK.png?v=1751060487&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Canvas Cruiser - Dusty Pink (Warm White Sole)",
+     "pct": 60,
+     "price": 30.0,
+     "compare": 75.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-dusty-pink",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12511_26Q1_Cruiser-Canvas-Dusty-Pink-Warm-White_PDP_LEFT_b68bd20a-0ad7-4406-9579-d8f852b91e0f.png?v=1774476314&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Canvas Cruiser Slip On - Blizzard (Blizzard Sole)",
+     "pct": 60,
+     "price": 30.0,
+     "compare": 75.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-canvas-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12697_26Q1_Cruiser-Slip-On-Canvas-Blizzard-Blizzard_PDP_LEFT.png?v=1768946765&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Cruiser Terralux™ - Light Grey (Light Gum Sole)",
+     "pct": 60,
+     "price": 54.0,
+     "compare": 135.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-terralux-light-grey",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12527_26Q1_Cruiser-Terralux-Light-Grey-Light-Gum-Sole_PDP_LEFT_e200bbf7-14f7-45c4-acb1-231e419b3048.png?v=1768947806&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Cruiser Slip On Terry - Warm White (Warm White Sole)",
+     "pct": 60,
+     "price": 44.0,
+     "compare": 110.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-terry",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12372_26Q1_Cruiser-Slip-On-Terry-Warm-White-Warm-White_PDP_LEFT.png?v=1774566113&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Varsity Strap - Mushroom (Blizzard Sole)",
+     "pct": 60,
+     "price": 46.0,
+     "compare": 115.0,
+     "url": "https://www.allbirds.com/products/womens-varsity-strap-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12584_26Q2_Womens-Varsity-Strap-Mushroom-Blizzard-Sole_PDP_LEFT.png?v=1766771105&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Varsity Strap - Blizzard (Blizzard Sole)",
+     "pct": 60,
+     "price": 46.0,
+     "compare": 115.0,
+     "url": "https://www.allbirds.com/products/womens-varsity-strap-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12441_26Q2_Womens-Varsity-Strap-Blizzard-Blizzard-Sole_PDP_LEFT.png?v=1766770213&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Allbirds Slide Terry - Ochre/Warm White (Ochre Sole)",
+     "pct": 50,
+     "price": 30.0,
+     "compare": 60.0,
+     "url": "https://www.allbirds.com/products/womens-allbirds-slide-terry-ochre-warm-white",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12668_26Q2_Allbirds-Slide-Terry-Ochre-Warm-White-Ochre-Sole_PDP_LEFT.png?v=1774474916&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Allbirds Slide Terry - Warm White",
+     "pct": 50,
+     "price": 30.0,
+     "compare": 60.0,
+     "url": "https://www.allbirds.com/products/womens-allbirds-slide-terry",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12675_26Q2_Allbirds-Slide-Terry-Warm-White_PDP_LEFT.png?v=1774475042&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Slide - Verdant Green",
+     "pct": 45,
+     "price": 30.0,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-slide-verdant-green",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12659_26Q1_Allbirds-Slide-Verdant-Green_PDP_LEFT.png?v=1769463080&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Slide - Spice",
+     "pct": 45,
+     "price": 30.0,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-slide",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12655_26Q1_Allbirds-Slide-Spice_PDP_LEFT.png?v=1769463077&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Slide - Anthracite",
+     "pct": 45,
+     "price": 30.0,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-slide-anthracite",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12411_26Q1_Allbirds-Slide-Anthracite_PDP_LEFT_24dca340-50d5-49fb-8f78-4b8ccb83cfcd.png?v=1769735331&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Slide - Natural Black",
+     "pct": 45,
+     "price": 30.0,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-slide-natural-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12650_26Q1_Allbirds-Slide-Natural-Black_PDP_LEFT.png?v=1769463077&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Slide - Mushroom",
+     "pct": 45,
+     "price": 30.0,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-slide-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12589_26Q1_Allbirds-Slide-Mushroom_PDP_LEFT.png?v=1769463080&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Allbirds Slide - Natural Black",
+     "pct": 45,
+     "price": 30.0,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/womens-allbirds-slide-natural-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12650_26Q1_Allbirds-Slide-Natural-Black_PDP_LEFT_3ec961d2-c588-4a68-8a4a-b93aa44ecb42.png?v=1769463781&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Allbirds Slide - Mushroom",
+     "pct": 45,
+     "price": 30.0,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/womens-allbirds-slide-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12589_26Q1_Allbirds-Slide-Mushroom_PDP_LEFT_7c5fc76e-d7a3-45ac-bf42-c44de7032dd9.png?v=1769463783&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Allbirds Wool Slipper - Light Tan",
+     "pct": 42,
+     "price": 30.0,
+     "compare": 52.0,
+     "url": "https://www.allbirds.com/products/allbirds-slipper",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12022_25Q4_Wool-Slipper-Light-Tan-Light-Tan-Sole_PDP_LEFT.png?v=1759335798&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Cruiser Terry - Warm White (Warm White Sole)",
+     "pct": 40,
+     "price": 69.0,
+     "compare": 115.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-terry",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12370_26Q1_Cruiser-Terry-Warm-White-Warm-White_PDP_LEFT_f79ee143-f5b7-419a-8cfe-68557b63b868.png?v=1774566144&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Varsity - Parchment (Blizzard Sole)",
+     "pct": 40,
+     "price": 72.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/mens-varsity",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12270_26Q1_Mens-Varsity-Parchment-Blizzard-Sole_PDP_LEFT.png?v=1765307399&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Varsity Airy - Mushroom (Natural White Sole)",
+     "pct": 40,
+     "price": 72.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/womens-varsity-airy-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12611_26Q2_Womens-Varsity-Airy-Mushroom-Natural-White_PDP_LEFT.png?v=1770677960&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Glider - Natural White/Beige (Blizzard Sole)",
+     "pct": 40,
+     "price": 84.0,
+     "compare": 140.0,
+     "url": "https://www.allbirds.com/products/womens-tree-gliders",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11070_24Q2_Tree-Glider-Natural-White-Blizzard_PDP_LEFT__1_12d49ca8-3cd6-4455-923e-1d1cc7ca72ae.png?v=1756486808&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Runner - Jet Black (Black Sole)",
+     "pct": 40,
+     "price": 60.0,
+     "compare": 100.0,
+     "url": "https://www.allbirds.com/products/womens-tree-runners-jet-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TR3MJBK080_SHOE_LEFT_GLOBAL_MENS_TREE_RUNNER_JET_BLACK_BLACK_0cbecca6-6282-4afe-9a47-4b0c20cf91e6.png?v=1751165441&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Varsity - Light Burnt Olive (Natural White Sole)",
+     "pct": 40,
+     "price": 72.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/womens-varsity-light-burnt-olive",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12515_26Q2_Womens-Varsity-Light-Burnt-Olive-Natural-White-Sole_PDP_LEFT.png?v=1766770826&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Flip Flop - Natural Black",
+     "pct": 40,
+     "price": 30.0,
+     "compare": 50.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-flip-flop-natural-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12629_26Q1_Allbirds-Flip-Flop-Natural-Black_PDP_LEFT.png?v=1769462015&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Cruiser Canvas - Blizzard (Blizzard Sole)",
+     "pct": 40,
+     "price": 45.0,
+     "compare": 75.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12442_26Q1_Cruiser-Canvas-Blizzard-Blizzard_PDP_LEFT.png?v=1768946330&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Flip Flop - Mid Yellow",
+     "pct": 40,
+     "price": 30.0,
+     "compare": 50.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-flip-flop-mid-yellow",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12597_26Q1_Allbirds-Flip-Flop-Mid-Yellow_PDP_LEFT.png?v=1769462015&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Wool Runner NZ Mid Waterproof - Natural Black (Natural Black Sole)",
+     "pct": 40,
+     "price": 96.0,
+     "compare": 160.0,
+     "url": "https://www.allbirds.com/products/womens-wool-runner-nz-mid-waterproof-natural-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12032_25Q3_Wool-Runner-NZ-Mid-Waterproof-Natural-Black-Natural-Black-Sole_PDP_LEFT.png?v=1757724109&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Wool Runner NZ Waterproof - Dark Grey (Light Grey Sole)",
+     "pct": 40,
+     "price": 90.0,
+     "compare": 150.0,
+     "url": "https://www.allbirds.com/products/womens-wool-runner-nz-waterproof",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12007_25Q3_Wool-Runner-NZ-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_LEFT_661497d5-dfd4-4daf-9e6f-919d7f36207d.png?v=1757524569&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Wool Runner NZ Waterproof - Natural Black (Natural Black Sole)",
+     "pct": 40,
+     "price": 90.0,
+     "compare": 150.0,
+     "url": "https://www.allbirds.com/products/womens-wool-runner-nz-waterproof-natural-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12019_25Q3_Wool-Runner-NZ-Waterproof-Natural-Black-Natural-Black-Sole_PDP_LEFT_c8ea63c3-de51-42aa-b782-44d01cdd024c.png?v=1757524534&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Strider - Blizzard (Blizzard Sole)",
+     "pct": 40,
+     "price": 78.0,
+     "compare": 130.0,
+     "url": "https://www.allbirds.com/products/womens-strider",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11646_25Q3_Strider-Blizzard-Blizzard-Sole_PDP_LEFT__1_2a49ed4e-da52-4e17-8154-7781e5764ad7.png?v=1754950959&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Runner - Navy Night (White Sole)",
+     "pct": 40,
+     "price": 60.0,
+     "compare": 100.0,
+     "url": "https://www.allbirds.com/products/womens-tree-runners-navy-night",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TR3MNNW080_SHOE_LEFT_GLOBAL_MENS_TREE_RUNNER_NAVY_NIGHT_WHITE_v2_1997bb94-52da-461d-b337-47f3599f37b3.png?v=1751166686&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Runner - Jet Black (White Sole)",
+     "pct": 40,
+     "price": 60.0,
+     "compare": 100.0,
+     "url": "https://www.allbirds.com/products/womens-tree-runners-jet-black-white",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TR3MJBW080_SHOE_LEFT_GLOBAL_MENS_TREE_RUNNER_JET_BLACK_WHITE_c081cf2c-e25d-4bbf-aaff-7412be639de5.png?v=1751165490&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Canvas Cruiser Slip On - Blizzard (Blizzard Sole)",
+     "pct": 38,
+     "price": 46.5,
+     "compare": 75.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-slip-on-canvas-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12697_26Q1_Cruiser-Slip-On-Canvas-Blizzard-Blizzard_PDP_LEFT_15e15eed-bb31-416b-b88e-8367f88bf614.png?v=1768946937&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Wool Cruiser - Port (Port Sole)",
+     "pct": 30,
+     "price": 84.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/womens-wool-cruiser-port-port-sole",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12858W090-PORT_SIDE_TRANSPARENT.png?v=1793836076&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole)",
+     "pct": 30,
+     "price": 84.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/mens-wool-cruiser-soft-eucalyptus-burnt-olive-sole",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12857M085-SOFTEUCALYPTUS_SIDE_TRANSPARENT.png?v=1793753487&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Breezer - Warm Camel (Dark Anthracite Sole)",
+     "pct": 20,
+     "price": 84.0,
+     "compare": 105.0,
+     "url": "https://www.allbirds.com/products/womens-tree-breezer-warm-camel-dark",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12336_26Q1_Tree-Breezer-Warm-Caramel-Dark-Anthracite_PDP_LEFT.png?v=1765244451&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Glider - Warm White/Multi (Natural White Sole)",
+     "pct": 20,
+     "price": 112.0,
+     "compare": 140.0,
+     "url": "https://www.allbirds.com/products/womens-tree-glider-warm-white-burnt-olive",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12366_26Q1_Tree-Glider-Warm-White-Multi-Natural-White_PDP_LEFT.png?v=1765305013&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Pipers - Natural White/True Navy (Blizzard Sole)",
+     "pct": 20,
+     "price": 84.0,
+     "compare": 105.0,
+     "url": "https://www.allbirds.com/products/womens-tree-pipers-natural-white-true-navy",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A10586M090_Tree_Piper_LEFT_Global_Mens_Tree_Natural_White_True_Navy_Blizzard-1200x1200.png?v=1725047251&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Runner NZ Slip On - Light Grey (Light Grey Sole)",
+     "pct": 20,
+     "price": 84.0,
+     "compare": 105.0,
+     "url": "https://www.allbirds.com/products/womens-runner-nz-slip-on-light-grey",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12558_26Q1_Runner-NZ-Slip-On-Light-Grey-Light-Grey_PDP_LEFT_ac2914e0-07bf-4d18-9478-e4b51d81d340.png?v=1768951468&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's SuperLight Wool Runners - Natural Black (Blizzard Sole)",
+     "pct": 20,
+     "price": 96.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/womens-superlight-wool-runners-natural-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A10561M080_Natural_Black_Blizzard_LEFT_7e4d4cf2-e0b4-4017-8f48-939a37865595.png?v=1781889545&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Cruiser Canvas - Anthracite (Natural White Sole)",
+     "pct": 20,
+     "price": 60.0,
+     "compare": 75.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-canvas",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12405_26Q1_Cruiser-Canvas-Anthracite-Natural-White_PDP_LEFT_df58554d-c598-43ea-8ec2-e1f1c0155ccf.png?v=1768955521&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Varsity Airy - Anthracite (Blizzard Sole)",
+     "pct": 20,
+     "price": 96.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/mens-varsity-airy",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12395_26Q1_Mens-Varsity-Airy-Anthracite-Blizzard-Sole_PDP_LEFT.png?v=1770677122&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Kiwi Clog - Dark Camel (Stony Cream Sole)",
+     "pct": 20,
+     "price": 88.0,
+     "compare": 110.0,
+     "url": "https://www.allbirds.com/products/mens-kiwi-clog",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12147_25Q4_Kiwi-Clog-Dark-Camel-Stony-Cream-Sole_PDP_LEFT.png?v=1761687788&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Wool Runner NZ - Natural White (Natural White Sole)",
+     "pct": 20,
+     "price": 88.0,
+     "compare": 110.0,
+     "url": "https://www.allbirds.com/products/womens-wool-runner-nz-natural-white",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12035_25Q3_Wool_Runner_NZ_Natural_White_Natural_White_Sole_PDP_LEFT_7b11b9eb-8dc9-49ac-b83a-b264a86a7d7c.png?v=1753734151&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Runner NZ Terralux™ - Toasted Coconut (Natural White Sole)",
+     "pct": 20,
+     "price": 108.0,
+     "compare": 135.0,
+     "url": "https://www.allbirds.com/products/mens-runner-nz-terralux-toasted-coconut",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12312_26Q1_Runner-NZ-Terralux-Toasted-Coconut-Natural-White_PDP_LEFT.png?v=1768955118&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Runner NZ Terralux™ - Anthracite (Dark Anthracite Sole)",
+     "pct": 20,
+     "price": 108.0,
+     "compare": 135.0,
+     "url": "https://www.allbirds.com/products/mens-runner-nz-terralux",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12422_26Q1_Runner-NZ-Terralux-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768955022&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Varsity Terralux™ - Anthracite (Dark Anthracite Sole)",
+     "pct": 20,
+     "price": 116.0,
+     "compare": 145.0,
+     "url": "https://www.allbirds.com/products/mens-varsity-terralux",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12419_26Q3_Varsity-Terralux-Anthracite-Dark-Anthracite-Sole_PDP_LEFT.png?v=1768955197&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Runner NZ Jersey - Light Grey/Anthracite (Blizzard Sole)",
+     "pct": 20,
+     "price": 88.0,
+     "compare": 110.0,
+     "url": "https://www.allbirds.com/products/mens-runner-nz-jersey",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12561_26Q1_Runner-NZ-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT.png?v=1774551567&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Cruiser Jersey - Light Grey/Anthracite (Blizzard Sole)",
+     "pct": 20,
+     "price": 92.0,
+     "compare": 115.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-jersey",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12559_26Q1_Cruiser-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT_af3b952e-f5dc-4727-8fbc-d46edc97563d.png?v=1774561545&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Varsity Jersey - Light Grey/Anthracite (Blizzard Sole)",
+     "pct": 20,
+     "price": 104.0,
+     "compare": 130.0,
+     "url": "https://www.allbirds.com/products/mens-varsity-jersey",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12544_26Q1_Mens-Varsity-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT.png?v=1774545286&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Breezer Mary Jane - Dusty Pink (Dusty Pink Sole)",
+     "pct": 20,
+     "price": 92.0,
+     "compare": 115.0,
+     "url": "https://www.allbirds.com/products/womens-breezer-mary-jane-dusty-pink",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12378_26Q2_Breezer-Mary-Jane-Dusty-Pink-Dusty-Pink-Sole_PDP_LEFT.png?v=1774475317&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Cruiser Terralux™ - Toasted Coconut (Medium Gum Sole)",
+     "pct": 20,
+     "price": 108.0,
+     "compare": 135.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-terralux",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12310_26Q1_Cruiser-Terralux-Toasted-Coconut-Medium-Gum-Sole_PDP_LEFT_90ebc329-384e-4b59-b55a-e3a83dce20d5.png?v=1768947833&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Cruiser Terralux™ - Anthracite (Dark Gum Sole)",
+     "pct": 20,
+     "price": 108.0,
+     "compare": 135.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-terralux-anthracite",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12400_26Q1_Cruiser-Terralux-Anthracite-Dark-Gum-Sole_PDP_LEFT_de5033a4-865e-453b-9e28-be689e8db05c.png?v=1768947772&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Wool Cruiser - Natural Black (Natural White Sole)",
+     "pct": 20,
+     "price": 84.0,
+     "compare": 105.0,
+     "url": "https://www.allbirds.com/products/mens-wool-cruiser-natural-black-white",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11813_25Q3_Wool-Cruiser-Natural-Black-Natural-White-Sole_PDP_LEFT__1_7e07a1de-3e6c-4a74-b5a9-ec33c6fd3281.png?v=1756337613&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Dasher NZ - Blizzard (Blizzard Sole)",
+     "pct": 20,
+     "price": 112.0,
+     "compare": 140.0,
+     "url": "https://www.allbirds.com/products/mens-dasher-nz-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12447_26Q1_Dasher-NZ-Blizzard-Blizzard_PDP_LEFT.png?v=1768948090&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Cruiser Slip On - Blizzard (Blizzard Sole)",
+     "pct": 20,
+     "price": 80.0,
+     "compare": 100.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12451_26Q1_Cruiser-Slip-On-Blizzard-Blizzard-Sole_PDP_LEFT.png?v=1768947079&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Cruiser - Verdant Green (Blizzard Sole)",
+     "pct": 20,
+     "price": 84.0,
+     "compare": 105.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-verdant-green",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12335_26Q1_Cruiser-Verdant-Green-Blizzard-Sole_PDP_LEFT_129905ba-94b9-4762-bfd9-68d58131ed07.png?v=1765237313&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Varsity - Ochre (Natural White Sole)",
+     "pct": 20,
+     "price": 96.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/mens-varsity-ochre",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12259_26Q1_Mens-Varsity-Ochre-Natural-White_PDP_LEFT.png?v=1765307400&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Cruiser - Verdant Green (Blizzard Sole)",
+     "pct": 20,
+     "price": 84.0,
+     "compare": 105.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-verdant-green",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12335_26Q1_Cruiser-Verdant-Green-Blizzard-Sole_PDP_LEFT.png?v=1765237075&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Varsity Airy - Mushroom (Blizzard Sole)",
+     "pct": 20,
+     "price": 96.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/mens-varsity-airy-mushroom-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12569_26Q1_Mens-Varsity-Airy-Mushroom-Blizzard-Sole_PDP_LEFT.png?v=1770677122&width=400",
+     "g": "M",
+     "c": "Shoes"
     }
    ]
   },
@@ -12842,7 +12822,7 @@
    "cat": "multi",
    "currency": "USD",
    "checked": 5000,
-   "on_sale": 4,
+   "on_sale": 3,
    "max_pct": 70,
    "median_pct": 50,
    "top": [
@@ -12875,16 +12855,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/CH6101-593-SS26ChamulaCancunBrown2_33.jpg?v=1786043018&width=400",
      "g": "M",
      "c": "Shoes"
-    },
-    {
-     "title": "Jordan PS Jordan 3 Retro - Obsidian / Track Red / Chalk / Chalk",
-     "pct": 29,
-     "price": 67.0,
-     "compare": 95.0,
-     "url": "https://www.kith.com/products/jorhq0783-400",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_HQ0783-400_PHSRH001-2000.jpg?v=1795617727&width=400",
-     "g": "M",
-     "c": "Tops"
     }
    ]
   },
@@ -12893,7 +12863,7 @@
    "domain": "madhappy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 879,
+   "checked": 883,
    "on_sale": 1,
    "max_pct": 75,
    "median_pct": 75,
@@ -12948,7 +12918,7 @@
    "domain": "www.r13denim.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 801,
+   "checked": 802,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -12981,7 +12951,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1044,
+   "checked": 1005,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -13025,7 +12995,7 @@
    "domain": "www.buckmason.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 420,
+   "checked": 418,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -13047,7 +13017,7 @@
    "domain": "gallerydept.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 280,
+   "checked": 279,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,

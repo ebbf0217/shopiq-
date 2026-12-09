@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-08T04:31:05+00:00",
+ "fetched_at": "2026-12-09T05:56:34+00:00",
  "brands": [
   {
    "brand": "Supreme",
    "source": "SupremeCommunity",
    "source_url": "https://www.supremecommunity.com/droplists/",
    "shop": "https://shop.supreme.com",
-   "checked": "2026-12-08T04:31:05+00:00",
+   "checked": "2026-12-09T05:56:34+00:00",
    "weeks": [
     {
      "date": "2026-12-10",
@@ -17,168 +17,176 @@
       {
        "title": "Supreme®/Gremlins Santa Stripe + Gizmo Figures",
        "category": "accessories",
-       "price": null,
-       "votes": 585,
+       "price": 58.0,
+       "votes": 726,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-neca-gremlins-7-santa-stripe-gizmo-figures_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-neca-gremlins-7-santa-stripe-gizmo-figures/"
       },
       {
        "title": "WINDSTOPPER® Zip Gloves",
        "category": "accessories",
-       "price": null,
-       "votes": 189,
+       "price": 68.0,
+       "votes": 251,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-windstopper-zip-gloves_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-windstopper-zip-gloves/"
       },
       {
        "title": "Holy Night Tee",
        "category": "t-shirts",
-       "price": null,
-       "votes": 166,
+       "price": 44.0,
+       "votes": 217,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-holy-night-tee-dfbace0c_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/holy-night-tee/"
       },
       {
        "title": "Supreme®/Lady Death® Sweater",
        "category": "tops-sweaters",
-       "price": null,
-       "votes": 157,
+       "price": 188.0,
+       "votes": 181,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-supreme-lady-death-sweater_group-shots_3_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-lady-death-sweater/"
       },
       {
        "title": "2-in-1 Meissen® GORE-TEX Shell + Reversible 700-Fill Down Jacket",
        "category": "jackets",
-       "price": null,
-       "votes": 89,
+       "price": 648.0,
+       "votes": 104,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/jackets/supreme-2-in-1-meissen-gore-tex-shell-reversible-700-fill-down-jacket_group-shots_19_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-2-in-1-meissen-gore-tex-shell-reversible-700-fill-down-jacket/"
       },
       {
-       "title": "Supreme®/Lady Death® Shirt",
-       "category": "shirts",
-       "price": null,
-       "votes": 77,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/shirts/supreme-supreme-lady-death-shirt_multicolor_1_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-lady-death-shirt/"
-      },
-      {
        "title": "WINDSTOPPER® Balaclava",
        "category": "hats",
-       "price": null,
-       "votes": 69,
+       "price": 58.0,
+       "votes": 103,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-windstopper-balaclava_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-windstopper-balaclava/"
       },
       {
+       "title": "Supreme®/Lady Death® Shirt",
+       "category": "shirts",
+       "price": 188.0,
+       "votes": 84,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/shirts/supreme-supreme-lady-death-shirt_multicolor_1_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-lady-death-shirt/"
+      },
+      {
+       "title": "Supreme®/Alpha Industries® Wool Hooded Bomber Jacket",
+       "category": "jackets",
+       "price": 898.0,
+       "votes": 80,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/jackets/supreme-supreme-alpha-industries-wool-hooded-bomber-jacket_group-shots_7_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-alpha-industries-wool-hooded-bomber-jacket/"
+      },
+      {
        "title": "Supreme®/Lady Death® Tray",
        "category": "accessories",
-       "price": null,
-       "votes": 59,
+       "price": 68.0,
+       "votes": 67,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-lady-death-tray_multicolor_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-lady-death-tray/"
       },
       {
-       "title": "WINDSTOPPER® Beanie",
-       "category": "hats",
-       "price": null,
-       "votes": 39,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-windstopper-beanie_group-shots_1_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-windstopper-beanie/"
-      },
-      {
        "title": "Horus Tee",
        "category": "t-shirts",
-       "price": null,
-       "votes": 37,
+       "price": 44.0,
+       "votes": 62,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-horus-tee-6d539519_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/horus-tee/"
       },
       {
+       "title": "WINDSTOPPER® Beanie",
+       "category": "hats",
+       "price": 48.0,
+       "votes": 56,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-windstopper-beanie_group-shots_1_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-windstopper-beanie/"
+      },
+      {
+       "title": "GORE-TEX Camp Cap",
+       "category": "hats",
+       "price": 58.0,
+       "votes": 55,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-gore-tex-camp-cap_group-shots_1_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-gore-tex-camp-cap/"
+      },
+      {
        "title": "Love Hooded Sweatshirt",
        "category": "sweatshirts",
-       "price": null,
-       "votes": 23,
+       "price": 168.0,
+       "votes": 31,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/sweatshirts/supreme-love-hooded-sweatshirt_group-shots_4_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-love-hooded-sweatshirt/"
       },
       {
-       "title": "Faux Fur Collar Car Coat",
-       "category": "jackets",
-       "price": null,
-       "votes": 12,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/jackets/supreme-faux-fur-collar-car-coat_group-shots_5_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-faux-fur-collar-car-coat/"
-      },
-      {
        "title": "Fair Isle Football Top",
        "category": "tops-sweaters",
-       "price": null,
-       "votes": 6,
+       "price": 118.0,
+       "votes": 17,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-fair-isle-football-top_group-shots_3_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-fair-isle-football-top/"
       },
       {
+       "title": "Drugs L/S Tee",
+       "category": "t-shirts",
+       "price": 54.0,
+       "votes": 3,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-drugs-l-s-tee-0714afa8_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/drugs-l-s-tee/"
+      },
+      {
        "title": "Irises Tee",
        "category": "t-shirts",
-       "price": null,
-       "votes": -5,
+       "price": 44.0,
+       "votes": -4,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-irises-tee-14b4349b_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/irises-tee/"
       },
       {
        "title": "WINDSTOPPER® Facemask",
        "category": "accessories",
-       "price": null,
-       "votes": -6,
+       "price": 48.0,
+       "votes": -10,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-windstopper-facemask_group-shots_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-windstopper-facemask/"
       },
       {
-       "title": "Supreme®/Meissen® Jacquard Baggy Jean",
-       "category": "pants",
-       "price": null,
-       "votes": -11,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/pants/supreme-baroque-jacquard-baggy-jean_group-shots_2_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-baroque-jacquard-baggy-jean/"
-      },
-      {
        "title": "Leather Cargo Pant",
        "category": "pants",
-       "price": null,
-       "votes": -13,
+       "price": 598.0,
+       "votes": -11,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/pants/supreme-leather-cargo-pant_group-shots_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-leather-cargo-pant/"
       },
       {
-       "title": "Drugs L/S Tee",
-       "category": "t-shirts",
-       "price": null,
-       "votes": -15,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-drugs-l-s-tee-0714afa8_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/drugs-l-s-tee/"
+       "title": "Supreme®/Meissen® Jacquard Baggy Jean",
+       "category": "pants",
+       "price": 268.0,
+       "votes": -18,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/pants/supreme-baroque-jacquard-baggy-jean_group-shots_2_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-baroque-jacquard-baggy-jean/"
       },
       {
        "title": "Sequin Adjustable New Era®",
        "category": "hats",
-       "price": null,
-       "votes": -18,
+       "price": 68.0,
+       "votes": -36,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-sequin-adjustable-new-era_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-sequin-adjustable-new-era/"
       },
       {
        "title": "Crypt Tee",
        "category": "t-shirts",
-       "price": null,
-       "votes": -55,
+       "price": 44.0,
+       "votes": -62,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-mummies-tee-c99ac5d2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/crypt-tee/"
       },
       {
        "title": "Curve 6-Panel",
        "category": "hats",
-       "price": null,
-       "votes": -67,
+       "price": 48.0,
+       "votes": -84,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-running-6-panel_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-running-6-panel/"
       }
@@ -194,7 +202,7 @@
        "title": "Box Logo Hooded Sweatshirt",
        "category": "sweatshirts",
        "price": 168.0,
-       "votes": 970,
+       "votes": 973,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/sweatshirts/supreme-washed-box-logo-hooded-sweatshirt_group-shots_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-washed-box-logo-hooded-sweatshirt/"
       },
@@ -202,7 +210,7 @@
        "title": "Medicine Sweater",
        "category": "tops-sweaters",
        "price": 248.0,
-       "votes": 342,
+       "votes": 343,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-medicine-sweater_group-shots_5_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-medicine-sweater/"
       },
@@ -210,7 +218,7 @@
        "title": "Leather Card Holder",
        "category": "accessories",
        "price": 158.0,
-       "votes": 297,
+       "votes": 298,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-leather-bifold-card-holder_group-shots_6_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-leather-bifold-card-holder/"
       },
@@ -258,7 +266,7 @@
        "title": "Box Logo Sweatpant",
        "category": "pants",
        "price": 168.0,
-       "votes": 106,
+       "votes": 107,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/pants/supreme-washed-box-logo-sweatpant_group-shots_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-washed-box-logo-sweatpant/"
       },
@@ -266,7 +274,7 @@
        "title": "Overprint Fade Hooded Sweatshirt",
        "category": "sweatshirts",
        "price": 168.0,
-       "votes": 91,
+       "votes": 92,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/sweatshirts/supreme-overprint-fade-hooded-sweatshirt_groupshots_3_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-overprint-fade-hooded-sweatshirt/"
       },
@@ -282,7 +290,7 @@
        "title": "Overprint Jacquard Denim Trucker Jacket",
        "category": "jackets",
        "price": 368.0,
-       "votes": 73,
+       "votes": 74,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/jackets/supreme-overprint-jacquard-denim-trucker-jacket_group-shots_5_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-overprint-jacquard-denim-trucker-jacket/"
       },
@@ -338,7 +346,7 @@
        "title": "Studded Leather Key Loop",
        "category": "accessories",
        "price": 30.0,
-       "votes": 27,
+       "votes": 28,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-studded-leather-key-loop_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-studded-leather-key-loop/"
       },
@@ -383,7 +391,7 @@
    "source": "PalaceCommunity",
    "source_url": "https://www.palacecmty.com/droplists/",
    "shop": "https://shop-usa.palaceskateboards.com",
-   "checked": "2026-12-08T04:31:05+00:00",
+   "checked": "2026-12-09T05:56:34+00:00",
    "weeks": [
     {
      "date": "2026-12-11",
@@ -395,7 +403,7 @@
        "title": "PALACE CARHARTT DUCK T-SHIRT LIBERICA",
        "category": "t-shirts",
        "price": null,
-       "votes": 12,
+       "votes": 11,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-liberica-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-liberica/"
       },
@@ -403,33 +411,89 @@
        "title": "PALACE CARHARTT CANVAS MILTER JACKET CAMO / PEANUT",
        "category": "jackets",
        "price": null,
-       "votes": 7,
+       "votes": 10,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-milter-jacket-camo-peanut-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-milter-jacket-camo-peanut/"
       },
       {
-       "title": "PALACE CARHARTT DUCK T-SHIRT OUTER SPACE",
-       "category": "t-shirts",
+       "title": "PALACE CARHARTT CANVAS MILTER JACKET PURE INDIGO / DARK NAVY",
+       "category": "jackets",
        "price": null,
-       "votes": 4,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-outer-space-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-outer-space/"
+       "votes": 6,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-milter-jacket-pure-indigo-dark-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-milter-jacket-pure-indigo-dark-navy/"
       },
       {
-       "title": "PALACE CARHARTT CANVAS ICON CAP CAMO / PEANUT",
-       "category": "hats",
+       "title": "PALACE CARHARTT CANVAS OG CHORE COAT PURE INDIGO / DARK NAVY",
+       "category": "jackets",
        "price": null,
-       "votes": 3,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-icon-cap-camo-peanut-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-icon-cap-camo-peanut/"
+       "votes": 5,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-og-chore-coat-pure-indigo-dark-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-og-chore-coat-pure-indigo-dark-navy/"
       },
       {
        "title": "PALACE CARHARTT CANVAS DUFFLE BAG CAMO / PEANUT",
        "category": "luggage",
        "price": null,
-       "votes": 3,
+       "votes": 5,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-duffle-bag-camo-peanut-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-duffle-bag-camo-peanut/"
+      },
+      {
+       "title": "PALACE CARHARTT HOOD LIBERICA",
+       "category": "sweatshirts",
+       "price": null,
+       "votes": 5,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-hood-liberica-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-hood-liberica/"
+      },
+      {
+       "title": "PALACE CARHARTT HOOD PEANUT",
+       "category": "sweatshirts",
+       "price": null,
+       "votes": 4,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-hood-peanut-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-hood-peanut/"
+      },
+      {
+       "title": "PALACE CARHARTT BEANIE LIBERICA",
+       "category": "hats",
+       "price": null,
+       "votes": 4,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-beanie-liberica-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-beanie-liberica/"
+      },
+      {
+       "title": "PALACE CARHARTT CANVAS ICON CAP CAMO / PEANUT",
+       "category": "hats",
+       "price": null,
+       "votes": 4,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-icon-cap-camo-peanut-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-icon-cap-camo-peanut/"
+      },
+      {
+       "title": "PALACE CARHARTT CANVAS DOUBLE KNEE PANT PURE INDIGO / DARK NAVY",
+       "category": "trousers",
+       "price": null,
+       "votes": 3,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-wip-canvas-double-knee-pant-pure-indigo-dark-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-double-knee-pant-pure-indigo-dark-navy/"
+      },
+      {
+       "title": "PALACE CARHARTT CANVAS ICON CAP PURE INDIGO / DARK NAVY",
+       "category": "hats",
+       "price": null,
+       "votes": 3,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-icon-cap-pure-indigo-dark-navy-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-icon-cap-pure-indigo-dark-navy/"
+      },
+      {
+       "title": "PALACE CARHARTT CORDUROY CRAFT SHIRT LIBERICA",
+       "category": "shirting",
+       "price": null,
+       "votes": 3,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-corduroy-craft-shirt-liberica-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-corduroy-craft-shirt-liberica/"
       },
       {
        "title": "PALACE CARHARTT CORDUROY CRAFT SHIRT PEANUT",
@@ -440,28 +504,44 @@
        "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-corduroy-craft-shirt-peanut/"
       },
       {
-       "title": "PALACE CARHARTT CANVAS OG CHORE COAT PURE INDIGO / DARK NAVY",
-       "category": "jackets",
+       "title": "PALACE CARHARTT CANVAS DOUBLE KNEE PANT CAMO / PEANUT",
+       "category": "trousers",
        "price": null,
        "votes": 2,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-og-chore-coat-pure-indigo-dark-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-og-chore-coat-pure-indigo-dark-navy/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-wip-canvas-double-knee-pant-camo-peanut-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-double-knee-pant-camo-peanut/"
       },
       {
-       "title": "PALACE CARHARTT CANVAS ICON CAP PURE INDIGO / DARK NAVY",
+       "title": "PALACE CARHARTT DUCK T-SHIRT OUTER SPACE",
+       "category": "t-shirts",
+       "price": null,
+       "votes": 2,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-outer-space-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-outer-space/"
+      },
+      {
+       "title": "PALACE CARHARTT BEANIE OUTER SPACE",
        "category": "hats",
        "price": null,
        "votes": 2,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-icon-cap-pure-indigo-dark-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-icon-cap-pure-indigo-dark-navy/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-beanie-outer-space-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-beanie-outer-space/"
       },
       {
-       "title": "PALACE CARHARTT HOOD PEANUT",
+       "title": "PALACE CARHARTT HOOD OUTER SPACE",
        "category": "sweatshirts",
        "price": null,
        "votes": 2,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-hood-peanut-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-hood-peanut/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-hood-outer-space-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-hood-outer-space/"
+      },
+      {
+       "title": "PALACE CARHARTT CANVAS OG CHORE COAT CAMO / PEANUT",
+       "category": "jackets",
+       "price": null,
+       "votes": 2,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-og-chore-coat-camo-peanut-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-og-chore-coat-camo-peanut/"
       },
       {
        "title": "PALACE CARHARTT SOCKS DOVE GREY",
@@ -472,22 +552,6 @@
        "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-socks-dove-grey/"
       },
       {
-       "title": "PALACE CARHARTT CANVAS DOUBLE KNEE PANT CAMO / PEANUT",
-       "category": "trousers",
-       "price": null,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-wip-canvas-double-knee-pant-camo-peanut-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-double-knee-pant-camo-peanut/"
-      },
-      {
-       "title": "PALACE CARHARTT CANVAS DOUBLE KNEE PANT PURE INDIGO / DARK NAVY",
-       "category": "trousers",
-       "price": null,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-wip-canvas-double-knee-pant-pure-indigo-dark-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-double-knee-pant-pure-indigo-dark-navy/"
-      },
-      {
        "title": "PALACE CARHARTT CORDUROY CRAFT SHIRT OUTER SPACE",
        "category": "shirting",
        "price": null,
@@ -496,52 +560,12 @@
        "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-corduroy-craft-shirt-outer-space/"
       },
       {
-       "title": "PALACE CARHARTT CANVAS MILTER JACKET PURE INDIGO / DARK NAVY",
-       "category": "jackets",
+       "title": "PALACE CARHARTT DUCK T-SHIRT DOVE GREY",
+       "category": "t-shirts",
        "price": null,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-milter-jacket-pure-indigo-dark-navy-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-milter-jacket-pure-indigo-dark-navy/"
-      },
-      {
-       "title": "PALACE CARHARTT BEANIE LIBERICA",
-       "category": "hats",
-       "price": null,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-beanie-liberica-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-beanie-liberica/"
-      },
-      {
-       "title": "PALACE CARHARTT BEANIE OUTER SPACE",
-       "category": "hats",
-       "price": null,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-beanie-outer-space-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-beanie-outer-space/"
-      },
-      {
-       "title": "PALACE CARHARTT CANVAS OG CHORE COAT CAMO / PEANUT",
-       "category": "jackets",
-       "price": null,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-canvas-og-chore-coat-camo-peanut-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-og-chore-coat-camo-peanut/"
-      },
-      {
-       "title": "PALACE CARHARTT CORDUROY CRAFT SHIRT LIBERICA",
-       "category": "shirting",
-       "price": null,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-corduroy-craft-shirt-liberica-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-corduroy-craft-shirt-liberica/"
-      },
-      {
-       "title": "PALACE CARHARTT HOOD LIBERICA",
-       "category": "sweatshirts",
-       "price": null,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-hood-liberica-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-hood-liberica/"
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-dove-grey-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-dove-grey/"
       },
       {
        "title": "PALACE CARHARTT CANVAS DUFFLE BAG PURE INDIGO / DARK NAVY",
@@ -552,6 +576,14 @@
        "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-canvas-duffle-bag-pure-indigo-dark-navy/"
       },
       {
+       "title": "PALACE CARHARTT SOCKS LIBERICA",
+       "category": "socks",
+       "price": null,
+       "votes": 0,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-socks-liberica-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-socks-liberica/"
+      },
+      {
        "title": "PALACE CARHARTT BEANIE PEANUT",
        "category": "hats",
        "price": null,
@@ -560,36 +592,12 @@
        "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-beanie-peanut/"
       },
       {
-       "title": "PALACE CARHARTT HOOD OUTER SPACE",
-       "category": "sweatshirts",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-hood-outer-space-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-hood-outer-space/"
-      },
-      {
        "title": "PALACE CARHARTT SOCKS OUTER SPACE",
        "category": "socks",
        "price": null,
        "votes": 0,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-socks-outer-space-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-socks-outer-space/"
-      },
-      {
-       "title": "PALACE CARHARTT DUCK T-SHIRT DOVE GREY",
-       "category": "t-shirts",
-       "price": null,
-       "votes": -1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-dove-grey-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-duck-t-shirt-dove-grey/"
-      },
-      {
-       "title": "PALACE CARHARTT SOCKS LIBERICA",
-       "category": "socks",
-       "price": null,
-       "votes": -1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-carhartt-wip-2026/palace-carhartt-socks-liberica-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-carhartt-wip-2026/palace-carhartt-socks-liberica/"
       },
       {
        "title": "PALACE CARHARTT DUCK T-SHIRT PEANUT",
