@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T21:09:24+00:00",
+ "fetched_at": "2026-12-10T09:43:38+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -939,7 +939,7 @@
    "domain": "www.loveshackfancy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1684,
+   "checked": 1683,
    "on_sale": 664,
    "max_pct": 86,
    "median_pct": 30,
@@ -1722,7 +1722,7 @@
    "cat": "designer",
    "currency": "USD",
    "checked": 1312,
-   "on_sale": 648,
+   "on_sale": 650,
    "max_pct": 60,
    "median_pct": 50,
    "top": [
@@ -2991,6 +2991,628 @@
    ]
   },
   {
+   "brand": "STAUD",
+   "domain": "www.staud.clothing",
+   "cat": "american",
+   "currency": "USD",
+   "checked": 1917,
+   "on_sale": 638,
+   "max_pct": 75,
+   "median_pct": 30,
+   "top": [
+    {
+     "title": "Cece Dress | Espresso Black",
+     "pct": 75,
+     "price": 149.0,
+     "compare": 595.0,
+     "url": "https://www.staud.clothing/products/cece-dress-espresso-black",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/301-CECE_DRESS_ESBL_retouch_liner_0026_web.jpg?v=1761006032&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Bowery Leather Dress | Tiramisu",
+     "pct": 65,
+     "price": 523.0,
+     "compare": 1495.0,
+     "url": "https://www.staud.clothing/products/bowery-dress-tiramisu",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/290-BOWERY_DRESS_BROWN_1552_web.jpg?v=1722617627&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Cropped Hampton Sweater | Telluride",
+     "pct": 60,
+     "price": 150.0,
+     "compare": 375.0,
+     "url": "https://www.staud.clothing/products/cropped-hampton-sweater-telluride",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/266-CROPPED_HAMPTON_SWEATER_TELLURIDE_0251_web_950c1a48-f768-4904-a1a2-dac0bed18027.jpg?v=1764813089&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Sabine Suede Jacket | Espresso",
+     "pct": 60,
+     "price": 758.0,
+     "compare": 1895.0,
+     "url": "https://www.staud.clothing/products/sabine-suede-jacket-espresso",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/143-SABINE_SUEDE_JACKET_ESPR_1061_web.jpg?v=1752807775&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Jonah Long Coat | Riverstone",
+     "pct": 60,
+     "price": 318.0,
+     "compare": 795.0,
+     "url": "https://www.staud.clothing/products/jonah-long-jacket-riverstone",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/69-JACKSON_MIDI_TRENCH_COAT_RIVR_1806_web.jpg?v=1753394476&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Harlow Bag | Storm Fur",
+     "pct": 60,
+     "price": 158.0,
+     "compare": 395.0,
+     "url": "https://www.staud.clothing/products/harlow-bag-storm-fur",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_HARLOWBAG_STORMFUR_ECOMM_1.jpg?v=1761875052&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Gerard Sweater | Telluride",
+     "pct": 55,
+     "price": 203.0,
+     "compare": 450.0,
+     "url": "https://www.staud.clothing/products/gerard-sweater-telluride",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/26-GERARD_SWEATER_TELLURIDE_2190_web.jpg?v=1764626267&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Giada Sweater | Telluride",
+     "pct": 55,
+     "price": 178.0,
+     "compare": 395.0,
+     "url": "https://www.staud.clothing/products/giada-sweater-telluride",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/42-GIADA_SWEATER_TLRD_0099_web.jpg?v=1766088523&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Ellie Dress | Black",
+     "pct": 55,
+     "price": 178.0,
+     "compare": 395.0,
+     "url": "https://www.staud.clothing/products/ellie-dress-black",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/159-ELLIE_DRESS_BLK_0838_web_ea47330d-4dfc-4d91-964b-b38219fd2b99.jpg?v=1761697674&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Binx Leather Dress | Distressed Brown",
+     "pct": 55,
+     "price": 583.0,
+     "compare": 1295.0,
+     "url": "https://www.staud.clothing/products/binx-leather-dress-distressed-brown",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/202-BINX_LEATHER_DRESS_DSTB_0182_web_375547cc-2d7d-4c6e-82db-c9a3be3585a3.jpg?v=1761875084&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Roux Top | Black",
+     "pct": 55,
+     "price": 178.0,
+     "compare": 395.0,
+     "url": "https://www.staud.clothing/products/roux-top-black",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/140-ROUX_TOP_BLK_0920_web.jpg?v=1761095290&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Pace Short | Pool",
+     "pct": 55,
+     "price": 88.0,
+     "compare": 195.0,
+     "url": "https://www.staud.clothing/products/pace-short-pool",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435247448237_pace-short-pool_1f8a49c8-2f73-479f-81b4-d4b73cdfbac4.jpg?v=1790030994&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Mabel Mini Dress | Earth",
+     "pct": 50,
+     "price": 213.0,
+     "compare": 425.0,
+     "url": "https://www.staud.clothing/products/mabel-mini-dress-earth",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8232281047213_mabel-mini-dress-earth_eec1c5f2-e625-46e8-b055-bbaabcb56894.jpg?v=1790031276&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Crest Skirt | Leaf Suede",
+     "pct": 50,
+     "price": 398.0,
+     "compare": 795.0,
+     "url": "https://www.staud.clothing/products/crest-suede-skirt-leaf",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/80-CREST_SKIRT_LEF_0731_web.jpg?v=1761776012&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Ellie Dress | Earth",
+     "pct": 50,
+     "price": 198.0,
+     "compare": 395.0,
+     "url": "https://www.staud.clothing/products/ellie-dress-earth",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/4-ELLIE_DRESS_EART_1667_web.jpg?v=1761006105&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Noah Coat | Taupe",
+     "pct": 50,
+     "price": 498.0,
+     "compare": 995.0,
+     "url": "https://www.staud.clothing/products/noah-coat-taupe",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/144-NOAH_COAT_TAUP_1041_web.jpg?v=1752807727&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Sidney Sweater | Rouge",
+     "pct": 50,
+     "price": 173.0,
+     "compare": 345.0,
+     "url": "https://www.staud.clothing/products/sidney-sweater-rouge",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/3-SIDNEY_SWEATER_ROUG_1669_web.jpg?v=1761258210&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Liza Sweater Dress | Banff",
+     "pct": 50,
+     "price": 248.0,
+     "compare": 495.0,
+     "url": "https://www.staud.clothing/products/liza-sweater-dress-banff",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/5-LIZA_SWEATER_DRESS_BANF_retouch_tights_1305_web.jpg?v=1761258148&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Eva Sweater Dress | Ivory",
+     "pct": 50,
+     "price": 198.0,
+     "compare": 395.0,
+     "url": "https://www.staud.clothing/products/eva-sweater-dress-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/11-EVA_SWEATER_DRESS_PRCH_2283_web.jpg?v=1764811581&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Eva Sweater Dress | Heather Grey",
+     "pct": 50,
+     "price": 198.0,
+     "compare": 395.0,
+     "url": "https://www.staud.clothing/products/eva-sweater-dress-heather-grey",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/34-EVA_SWEATER_DRESS_HGR_2117_web.jpg?v=1764122640&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Phoebe Silk Dress | Truffle",
+     "pct": 50,
+     "price": 398.0,
+     "compare": 795.0,
+     "url": "https://www.staud.clothing/products/phoebe-silk-dress-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/7-PHOEBE_DRESS_TRUF_2114_web.jpg?v=1761793616&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Ellie Dress | Pomegranate",
+     "pct": 50,
+     "price": 198.0,
+     "compare": 395.0,
+     "url": "https://www.staud.clothing/products/ellie-dress-pomegranate",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/195-ELLIE_DRESS_POIN_0869_web_725a8611-e4a3-4e56-9f98-41c3a8f4672f.jpg?v=1761108305&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Bronte Silk Top | Truffle",
+     "pct": 50,
+     "price": 148.0,
+     "compare": 295.0,
+     "url": "https://www.staud.clothing/products/bronte-silk-top-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/282-BRONTE_TOP_TRUFFLE_0166_web.jpg?v=1762222103&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Bronte Silk Top | Nocturne",
+     "pct": 50,
+     "price": 148.0,
+     "compare": 295.0,
+     "url": "https://www.staud.clothing/products/bronte-silk-top-nocturne",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/94-BRONTE_TOP_NOCTURNE_0670_web.jpg?v=1761193913&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Wells Dress | White Embroidery",
+     "pct": 50,
+     "price": 248.0,
+     "compare": 495.0,
+     "url": "https://www.staud.clothing/products/wells-dress-white-embroidery",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/183-WELLS_DRESS_WHTF_0646_web_edit.jpg?v=1746566546&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Gorge Scrunchie | Jungle",
+     "pct": 49,
+     "price": 38.0,
+     "compare": 75.0,
+     "url": "https://www.staud.clothing/products/gorge-scrunchie-jungle",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_GORGESCRUNCHIE_JUNGLE_ECOM_1.jpg?v=1737672588&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Tommy Beaded Bag | Spring Day",
+     "pct": 40,
+     "price": 210.0,
+     "compare": 350.0,
+     "url": "https://www.staud.clothing/products/tommy-beaded-bag-spring-day",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_TOMMYBEADEDBAG_SPRINGDAY_ECOM_WHOLESALE_1.jpg?v=1769144144&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Soprano Jacket | Storm",
+     "pct": 40,
+     "price": 357.0,
+     "compare": 595.0,
+     "url": "https://www.staud.clothing/products/soprano-jacket-storm",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/269-SOPRANO_JACKET_STORM_0238_web.jpg?v=1763576487&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Soprano Jacket | Ivory",
+     "pct": 40,
+     "price": 357.0,
+     "compare": 595.0,
+     "url": "https://www.staud.clothing/products/soprano-jacket-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/75-SOPRANO_JACKET_IVY_1807_web.jpg?v=1764811524&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Charade Sweater Dress | Rouge",
+     "pct": 40,
+     "price": 207.0,
+     "compare": 345.0,
+     "url": "https://www.staud.clothing/products/charade-sweater-dress-rouge-102026",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/53-CHARADE_SWEATER_DRESS_ROUG_1314.jpg?v=1790676221&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Tommy Beaded Bag | Triple Scoop",
+     "pct": 40,
+     "price": 210.0,
+     "compare": 350.0,
+     "url": "https://www.staud.clothing/products/tommy-beaded-bag-triple-scoop",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_H26P6001PB-TRIP-OS_ECOM_1.jpg?v=1777088122&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Tommy Beaded Bag | SPF 0",
+     "pct": 40,
+     "price": 210.0,
+     "compare": 350.0,
+     "url": "https://www.staud.clothing/products/tommy-beaded-bag-spf-0",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_H26P6001PB-SPF-OS_ECOM_1.jpg?v=1776296179&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Tommy Beaded Bag | Staudelloni",
+     "pct": 40,
+     "price": 210.0,
+     "compare": 350.0,
+     "url": "https://www.staud.clothing/products/tommy-beaded-bag-staudelloni",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_H26P6001PB-PSTA-OS_ECOM_1_8839750e-029f-4428-9ad2-b03a2e86b2be.jpg?v=1776296182&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Laurel Sandal | Tan Suede",
+     "pct": 40,
+     "price": 165.0,
+     "compare": 275.0,
+     "url": "https://www.staud.clothing/products/laurel-sandal-tan-1",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_LAURELSANDAL_TAN_ECOMM_1_a337ea22-a677-464f-9031-7338f4d109b2.jpg?v=1726907147&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Wylie Mini Dress | Cherry",
+     "pct": 40,
+     "price": 147.0,
+     "compare": 245.0,
+     "url": "https://www.staud.clothing/products/wylie-mini-dress-cherry",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8112534028461_wylie-mini-dress-cherry_8c7e4fe5-e5ec-447b-8550-6ae18141b4d5.jpg?v=1790030706&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Alessandra Flat | Espresso",
+     "pct": 40,
+     "price": 195.0,
+     "compare": 325.0,
+     "url": "https://www.staud.clothing/products/alessandra-flat-espresso",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_ALESSANDRAFLAT_ESPRESSO_ECOMM_WHOLESALE_1_1.jpg?v=1764818745&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Maisie Linen Top | Blush Canyon",
+     "pct": 40,
+     "price": 135.0,
+     "compare": 225.0,
+     "url": "https://www.staud.clothing/products/maisie-linen-top-blush-canyon",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435243090093_maisie-linen-top-blush-canyon_0a1f04c2-4430-4a0c-a9c2-561bdb8e9e6e.jpg?v=1790031196&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Reina Dress | Red Rose",
+     "pct": 40,
+     "price": 237.0,
+     "compare": 395.0,
+     "url": "https://www.staud.clothing/products/reina-dress-red-rose",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435243450541_reina-dress-red-rose_b6e76976-05c5-4325-8ec5-cbac040e877f.jpg?v=1790030581&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Willow Dress | Tulip",
+     "pct": 40,
+     "price": 207.0,
+     "compare": 345.0,
+     "url": "https://www.staud.clothing/products/willow-dress-tulip",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435243483309_willow-dress-tulip_4062ae09-0da7-4c0a-be0b-1fc380af79dc.jpg?v=1790031274&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Oro Linen Dress | Blush Canyon",
+     "pct": 40,
+     "price": 195.0,
+     "compare": 325.0,
+     "url": "https://www.staud.clothing/products/oro-linen-dress-blush-canyon",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435243778221_oro-linen-dress-blush-canyon_1eabb751-bb2a-4680-977b-73b450525ac3.jpg?v=1790031076&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Costa Linen Dress | Dark Oak",
+     "pct": 40,
+     "price": 237.0,
+     "compare": 395.0,
+     "url": "https://www.staud.clothing/products/costa-linen-dress-dark-oak",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435244007597_costa-linen-dress-dark-oak_1ff25371-7053-4f12-8e09-b731e8e6f216.jpg?v=1790031216&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Madison Linen Dress | Natural",
+     "pct": 40,
+     "price": 297.0,
+     "compare": 495.0,
+     "url": "https://www.staud.clothing/products/madison-linen-dress-natural",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435244073133_madison-linen-dress-natural_cc3ff60d-2537-4366-bd9b-fffe991d77d0.jpg?v=1790031108&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Camryn Dress | Clear Blue",
+     "pct": 40,
+     "price": 357.0,
+     "compare": 595.0,
+     "url": "https://www.staud.clothing/products/camryn-dress-clear-blue",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435244171437_camryn-dress-clear-blue_4d590c17-fcbc-471f-ba9a-6fc7f7265804.jpg?v=1790030747&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Auden Dress | Lemon Grove",
+     "pct": 40,
+     "price": 357.0,
+     "compare": 595.0,
+     "url": "https://www.staud.clothing/products/auden-dress-lemon-grove",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435244335277_auden-dress-lemon-grove_830960e1-88dc-4a02-8e47-f4e969c1fe8d.jpg?v=1790030721&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Delia Dress | Sprout",
+     "pct": 40,
+     "price": 177.0,
+     "compare": 295.0,
+     "url": "https://www.staud.clothing/products/delia-dress-sprout",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435244466349_delia-dress-sprout_f0938599-1573-4b24-a8c2-de62c7bfcdd2.jpg?v=1790031298&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Indya Dress | White",
+     "pct": 40,
+     "price": 255.0,
+     "compare": 425.0,
+     "url": "https://www.staud.clothing/products/indya-dress-white",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435245580461_indya-dress-white_68a3d872-db7c-4cae-a8ca-08151b919d5d.jpg?v=1790030782&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Laura Linen Dress | Seaport Stripe",
+     "pct": 40,
+     "price": 270.0,
+     "compare": 450.0,
+     "url": "https://www.staud.clothing/products/laura-linen-dress-seaport-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435245809837_laura-linen-dress-seaport-stripe_fa3a8e68-d337-4911-a641-8bc7cdc8caaf.jpg?v=1790031125&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Callie Dress | Sunshine",
+     "pct": 40,
+     "price": 357.0,
+     "compare": 595.0,
+     "url": "https://www.staud.clothing/products/callie-dress-sunshine",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435245973677_callie-dress-sunshine_34244d61-7394-417a-8066-8397db64b4ee.jpg?v=1790031023&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Jaelyn Silk Dress | Mink",
+     "pct": 40,
+     "price": 417.0,
+     "compare": 695.0,
+     "url": "https://www.staud.clothing/products/jaelyn-silk-dress-mink",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/127-JAELYN_SILK_DRESS_MINK_0845_web.jpg?v=1771309230&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Nia Dress | Sprout",
+     "pct": 40,
+     "price": 297.0,
+     "compare": 495.0,
+     "url": "https://www.staud.clothing/products/nia-dress-sprout",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435246497965_nia-dress-sprout_65b470c5-8319-4851-bc87-344a5d21b919.jpg?v=1790031120&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Wally Flat Ankle Boot | Espresso",
+     "pct": 20,
+     "price": 316.0,
+     "compare": 395.0,
+     "url": "https://www.staud.clothing/products/wally-flat-ankle-boot-espresso",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WALLYFLATANKLEBOOT_ESPRESSO_ECOM_1.jpg?v=1754938384&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Wide Shaft Wally Boot | Tan Suede",
+     "pct": 20,
+     "price": 396.0,
+     "compare": 495.0,
+     "url": "https://www.staud.clothing/products/wide-shaft-wally-boot-tan-suede",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WIDESHAFTWALLYBOOT_TAN_ECOMM_1.jpg?v=1754934973&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Wide Shaft Wally Boot | Black",
+     "pct": 20,
+     "price": 396.0,
+     "compare": 495.0,
+     "url": "https://www.staud.clothing/products/wide-shaft-wally-boot-black-1",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WIDESHAFTWALLYBOOT_BLACK_ECOMM_1.jpg?v=1754934976&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Wally Flat Boot | Espresso",
+     "pct": 20,
+     "price": 396.0,
+     "compare": 495.0,
+     "url": "https://www.staud.clothing/products/wally-flat-boot-espresso",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WALLYFLATBOOT_ESPRESSO_ECOM_1_edit.jpg?v=1748978860&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Wally Boot | Patchwork Tan Suede",
+     "pct": 20,
+     "price": 476.0,
+     "compare": 595.0,
+     "url": "https://www.staud.clothing/products/wally-boot-patchwork-tan-suede",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WALLYBOOT_TANHALFPATCHWORKSUEDE_ECOM_1_edit.jpg?v=1749856796&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Wally Boot | Black Suede",
+     "pct": 20,
+     "price": 396.0,
+     "compare": 495.0,
+     "url": "https://www.staud.clothing/products/wally-boot-black-suede-1",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WALLY_BOOT_BLACK_SUPF_23_ECOM_1_1_3.jpg?v=1751912130&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Western Wally Boot | Black",
+     "pct": 20,
+     "price": 396.0,
+     "compare": 495.0,
+     "url": "https://www.staud.clothing/products/western-wally-boot-black",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WESTERNWALLYBOOT_BLACK_ECOMM_1.jpg?v=1722618672&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Western Wally Boot | Tan Suede",
+     "pct": 20,
+     "price": 396.0,
+     "compare": 495.0,
+     "url": "https://www.staud.clothing/products/western-wally-boot-tan-suede",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WESTERNWALLY_BOOT_TANSUEDE_SEASON_22_ECOM_1.jpg?v=1697723251&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Wally Flat Boot | Tan Suede",
+     "pct": 20,
+     "price": 396.0,
+     "compare": 495.0,
+     "url": "https://www.staud.clothing/products/wally-flat-boot-tan",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WALLYFLATBOOT_TAN_ECOMM_1.jpg?v=1721888148&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Western Wally Boot | Black Suede",
+     "pct": 20,
+     "price": 396.0,
+     "compare": 495.0,
+     "url": "https://www.staud.clothing/products/western-wally-boot-black-suede",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WESTERNWALLY_BOOT_BLACK_FALL_23_ECOM_1.jpg?v=1723118321&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Wally Ankle Boot | Black Suede",
+     "pct": 20,
+     "price": 316.0,
+     "compare": 395.0,
+     "url": "https://www.staud.clothing/products/wally-ankle-boot-black-suede",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WALLY_ANKLE-BOOT_BLACK_SUEDE_SUPF_23_ECOM_1_web_70cf5829-a25d-4659-8994-212c4d19c6e7.jpg?v=1689387488&width=400",
+     "g": "W",
+     "c": "Shoes"
+    }
+   ]
+  },
+  {
    "brand": "Billionaire Boys Club",
    "domain": "bbcicecream.com",
    "cat": "street",
@@ -3859,648 +4481,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BBCJP253P002_BLACK_001_1024x1024_2x_403a6728-4ec7-446a-88dc-547f7ad88c6b.png?v=1759519749&width=400",
      "g": "M",
      "c": "Bottoms"
-    }
-   ]
-  },
-  {
-   "brand": "STAUD",
-   "domain": "www.staud.clothing",
-   "cat": "american",
-   "currency": "USD",
-   "checked": 1935,
-   "on_sale": 549,
-   "max_pct": 75,
-   "median_pct": 30,
-   "top": [
-    {
-     "title": "Cece Dress | Espresso Black",
-     "pct": 75,
-     "price": 149.0,
-     "compare": 595.0,
-     "url": "https://www.staud.clothing/products/cece-dress-espresso-black",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/301-CECE_DRESS_ESBL_retouch_liner_0026_web.jpg?v=1761006032&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Bowery Leather Dress | Tiramisu",
-     "pct": 65,
-     "price": 523.0,
-     "compare": 1495.0,
-     "url": "https://www.staud.clothing/products/bowery-dress-tiramisu",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/290-BOWERY_DRESS_BROWN_1552_web.jpg?v=1722617627&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Cropped Hampton Sweater | Telluride",
-     "pct": 60,
-     "price": 150.0,
-     "compare": 375.0,
-     "url": "https://www.staud.clothing/products/cropped-hampton-sweater-telluride",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/266-CROPPED_HAMPTON_SWEATER_TELLURIDE_0251_web_950c1a48-f768-4904-a1a2-dac0bed18027.jpg?v=1764813089&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Sabine Suede Jacket | Espresso",
-     "pct": 60,
-     "price": 758.0,
-     "compare": 1895.0,
-     "url": "https://www.staud.clothing/products/sabine-suede-jacket-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/143-SABINE_SUEDE_JACKET_ESPR_1061_web.jpg?v=1752807775&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Jonah Long Coat | Riverstone",
-     "pct": 60,
-     "price": 318.0,
-     "compare": 795.0,
-     "url": "https://www.staud.clothing/products/jonah-long-jacket-riverstone",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/69-JACKSON_MIDI_TRENCH_COAT_RIVR_1806_web.jpg?v=1753394476&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Harlow Bag | Storm Fur",
-     "pct": 60,
-     "price": 158.0,
-     "compare": 395.0,
-     "url": "https://www.staud.clothing/products/harlow-bag-storm-fur",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_HARLOWBAG_STORMFUR_ECOMM_1.jpg?v=1761875052&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Binx Leather Dress | Distressed Brown",
-     "pct": 55,
-     "price": 583.0,
-     "compare": 1295.0,
-     "url": "https://www.staud.clothing/products/binx-leather-dress-distressed-brown",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/202-BINX_LEATHER_DRESS_DSTB_0182_web_375547cc-2d7d-4c6e-82db-c9a3be3585a3.jpg?v=1761875084&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Mabel Mini Dress | Earth",
-     "pct": 50,
-     "price": 213.0,
-     "compare": 425.0,
-     "url": "https://www.staud.clothing/products/mabel-mini-dress-earth",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8232281047213_mabel-mini-dress-earth_eec1c5f2-e625-46e8-b055-bbaabcb56894.jpg?v=1790031276&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Crest Skirt | Leaf Suede",
-     "pct": 50,
-     "price": 398.0,
-     "compare": 795.0,
-     "url": "https://www.staud.clothing/products/crest-suede-skirt-leaf",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/80-CREST_SKIRT_LEF_0731_web.jpg?v=1761776012&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Ellie Dress | Earth",
-     "pct": 50,
-     "price": 198.0,
-     "compare": 395.0,
-     "url": "https://www.staud.clothing/products/ellie-dress-earth",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/4-ELLIE_DRESS_EART_1667_web.jpg?v=1761006105&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Noah Coat | Taupe",
-     "pct": 50,
-     "price": 498.0,
-     "compare": 995.0,
-     "url": "https://www.staud.clothing/products/noah-coat-taupe",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/144-NOAH_COAT_TAUP_1041_web.jpg?v=1752807727&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Gerard Sweater | Telluride",
-     "pct": 50,
-     "price": 225.0,
-     "compare": 450.0,
-     "url": "https://www.staud.clothing/products/gerard-sweater-telluride",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/26-GERARD_SWEATER_TELLURIDE_2190_web.jpg?v=1764626267&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Giada Sweater | Telluride",
-     "pct": 50,
-     "price": 198.0,
-     "compare": 395.0,
-     "url": "https://www.staud.clothing/products/giada-sweater-telluride",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/42-GIADA_SWEATER_TLRD_0099_web.jpg?v=1766088523&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Sidney Sweater | Rouge",
-     "pct": 50,
-     "price": 173.0,
-     "compare": 345.0,
-     "url": "https://www.staud.clothing/products/sidney-sweater-rouge",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/3-SIDNEY_SWEATER_ROUG_1669_web.jpg?v=1761258210&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Liza Sweater Dress | Banff",
-     "pct": 50,
-     "price": 248.0,
-     "compare": 495.0,
-     "url": "https://www.staud.clothing/products/liza-sweater-dress-banff",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/5-LIZA_SWEATER_DRESS_BANF_retouch_tights_1305_web.jpg?v=1761258148&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Eva Sweater Dress | Ivory",
-     "pct": 50,
-     "price": 198.0,
-     "compare": 395.0,
-     "url": "https://www.staud.clothing/products/eva-sweater-dress-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/11-EVA_SWEATER_DRESS_PRCH_2283_web.jpg?v=1764811581&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Eva Sweater Dress | Heather Grey",
-     "pct": 50,
-     "price": 198.0,
-     "compare": 395.0,
-     "url": "https://www.staud.clothing/products/eva-sweater-dress-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/34-EVA_SWEATER_DRESS_HGR_2117_web.jpg?v=1764122640&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Phoebe Silk Dress | Truffle",
-     "pct": 50,
-     "price": 398.0,
-     "compare": 795.0,
-     "url": "https://www.staud.clothing/products/phoebe-silk-dress-truffle",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/7-PHOEBE_DRESS_TRUF_2114_web.jpg?v=1761793616&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Ellie Dress | Pomegranate",
-     "pct": 50,
-     "price": 198.0,
-     "compare": 395.0,
-     "url": "https://www.staud.clothing/products/ellie-dress-pomegranate",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/195-ELLIE_DRESS_POIN_0869_web_725a8611-e4a3-4e56-9f98-41c3a8f4672f.jpg?v=1761108305&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Ellie Dress | Black",
-     "pct": 50,
-     "price": 198.0,
-     "compare": 395.0,
-     "url": "https://www.staud.clothing/products/ellie-dress-black",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/159-ELLIE_DRESS_BLK_0838_web_ea47330d-4dfc-4d91-964b-b38219fd2b99.jpg?v=1761697674&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Bronte Silk Top | Truffle",
-     "pct": 50,
-     "price": 148.0,
-     "compare": 295.0,
-     "url": "https://www.staud.clothing/products/bronte-silk-top-truffle",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/282-BRONTE_TOP_TRUFFLE_0166_web.jpg?v=1762222103&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Bronte Silk Top | Nocturne",
-     "pct": 50,
-     "price": 148.0,
-     "compare": 295.0,
-     "url": "https://www.staud.clothing/products/bronte-silk-top-nocturne",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/94-BRONTE_TOP_NOCTURNE_0670_web.jpg?v=1761193913&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Roux Top | Black",
-     "pct": 50,
-     "price": 198.0,
-     "compare": 395.0,
-     "url": "https://www.staud.clothing/products/roux-top-black",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/140-ROUX_TOP_BLK_0920_web.jpg?v=1761095290&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Wells Dress | White Embroidery",
-     "pct": 50,
-     "price": 248.0,
-     "compare": 495.0,
-     "url": "https://www.staud.clothing/products/wells-dress-white-embroidery",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/183-WELLS_DRESS_WHTF_0646_web_edit.jpg?v=1746566546&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Calluna Dress | Chartreuse",
-     "pct": 50,
-     "price": 248.0,
-     "compare": 495.0,
-     "url": "https://www.staud.clothing/products/calluna-dress-chartreuse",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8112539435181_calluna-dress-chartreuse_efd5181c-38b0-4db0-8e14-94b48ade61bd.jpg?v=1790030903&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Gorge Scrunchie | Jungle",
-     "pct": 49,
-     "price": 38.0,
-     "compare": 75.0,
-     "url": "https://www.staud.clothing/products/gorge-scrunchie-jungle",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_GORGESCRUNCHIE_JUNGLE_ECOM_1.jpg?v=1737672588&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Soprano Jacket | Storm",
-     "pct": 40,
-     "price": 357.0,
-     "compare": 595.0,
-     "url": "https://www.staud.clothing/products/soprano-jacket-storm",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/269-SOPRANO_JACKET_STORM_0238_web.jpg?v=1763576487&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Soprano Jacket | Ivory",
-     "pct": 40,
-     "price": 357.0,
-     "compare": 595.0,
-     "url": "https://www.staud.clothing/products/soprano-jacket-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/75-SOPRANO_JACKET_IVY_1807_web.jpg?v=1764811524&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Charade Sweater Dress | Rouge",
-     "pct": 40,
-     "price": 207.0,
-     "compare": 345.0,
-     "url": "https://www.staud.clothing/products/charade-sweater-dress-rouge-102026",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/53-CHARADE_SWEATER_DRESS_ROUG_1314.jpg?v=1790676221&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Alessandra Flat | Espresso",
-     "pct": 40,
-     "price": 195.0,
-     "compare": 325.0,
-     "url": "https://www.staud.clothing/products/alessandra-flat-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_ALESSANDRAFLAT_ESPRESSO_ECOMM_WHOLESALE_1_1.jpg?v=1764818745&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Cassie Dress | Lemon Custard",
-     "pct": 40,
-     "price": 357.0,
-     "compare": 595.0,
-     "url": "https://www.staud.clothing/products/cassie-dress-lemon-custard",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/10-CASSIE_DRESS_LEMC_1582_web.jpg?v=1771282897&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Maisie Linen Top | Blush Canyon",
-     "pct": 40,
-     "price": 135.0,
-     "compare": 225.0,
-     "url": "https://www.staud.clothing/products/maisie-linen-top-blush-canyon",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435243090093_maisie-linen-top-blush-canyon_0a1f04c2-4430-4a0c-a9c2-561bdb8e9e6e.jpg?v=1790031196&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Maisie Linen Top | Palo Verde",
-     "pct": 40,
-     "price": 135.0,
-     "compare": 225.0,
-     "url": "https://www.staud.clothing/products/maisie-linen-top-palo-verde",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435243155629_maisie-linen-top-palo-verde_8cff81ba-8cce-4f27-b234-af2549a14adb.jpg?v=1790031195&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Ava Linen Top | Seaport Stripe",
-     "pct": 40,
-     "price": 147.0,
-     "compare": 245.0,
-     "url": "https://www.staud.clothing/products/ava-linen-top-seaport-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435243319469_ava-linen-top-seaport-stripe_9fd2894a-9c66-4561-a5d1-8943558fdc83.jpg?v=1790030777&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Reina Dress | Red Rose",
-     "pct": 40,
-     "price": 237.0,
-     "compare": 395.0,
-     "url": "https://www.staud.clothing/products/reina-dress-red-rose",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435243450541_reina-dress-red-rose_b6e76976-05c5-4325-8ec5-cbac040e877f.jpg?v=1790030581&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Willow Dress | Tulip",
-     "pct": 40,
-     "price": 207.0,
-     "compare": 345.0,
-     "url": "https://www.staud.clothing/products/willow-dress-tulip",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435243483309_willow-dress-tulip_4062ae09-0da7-4c0a-be0b-1fc380af79dc.jpg?v=1790031274&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Oro Linen Dress | Blush Canyon",
-     "pct": 40,
-     "price": 195.0,
-     "compare": 325.0,
-     "url": "https://www.staud.clothing/products/oro-linen-dress-blush-canyon",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435243778221_oro-linen-dress-blush-canyon_1eabb751-bb2a-4680-977b-73b450525ac3.jpg?v=1790031076&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Costa Linen Dress | Dark Oak",
-     "pct": 40,
-     "price": 237.0,
-     "compare": 395.0,
-     "url": "https://www.staud.clothing/products/costa-linen-dress-dark-oak",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435244007597_costa-linen-dress-dark-oak_1ff25371-7053-4f12-8e09-b731e8e6f216.jpg?v=1790031216&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Madison Linen Dress | Natural",
-     "pct": 40,
-     "price": 297.0,
-     "compare": 495.0,
-     "url": "https://www.staud.clothing/products/madison-linen-dress-natural",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435244073133_madison-linen-dress-natural_cc3ff60d-2537-4366-bd9b-fffe991d77d0.jpg?v=1790031108&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Camryn Dress | Clear Blue",
-     "pct": 40,
-     "price": 357.0,
-     "compare": 595.0,
-     "url": "https://www.staud.clothing/products/camryn-dress-clear-blue",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435244171437_camryn-dress-clear-blue_4d590c17-fcbc-471f-ba9a-6fc7f7265804.jpg?v=1790030747&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Auden Dress | Lemon Grove",
-     "pct": 40,
-     "price": 357.0,
-     "compare": 595.0,
-     "url": "https://www.staud.clothing/products/auden-dress-lemon-grove",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435244335277_auden-dress-lemon-grove_830960e1-88dc-4a02-8e47-f4e969c1fe8d.jpg?v=1790030721&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Albee Mini Dress | Spring Day",
-     "pct": 40,
-     "price": 297.0,
-     "compare": 495.0,
-     "url": "https://www.staud.clothing/products/albee-mini-dress-spring-day",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/106-ALBEE_MINI_DRESS_SPDY_1060_web.jpg?v=1767924471&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Delia Dress | Sprout",
-     "pct": 40,
-     "price": 177.0,
-     "compare": 295.0,
-     "url": "https://www.staud.clothing/products/delia-dress-sprout",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435244466349_delia-dress-sprout_f0938599-1573-4b24-a8c2-de62c7bfcdd2.jpg?v=1790031298&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Josie Dress | Botanica Ivory",
-     "pct": 40,
-     "price": 417.0,
-     "compare": 695.0,
-     "url": "https://www.staud.clothing/products/josie-dress-botanica-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/1-JOSIE_DRESS_BTIV_retouch_neckline_1894_web.jpg?v=1771452706&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Brea Linen Dress | Blue Haze",
-     "pct": 40,
-     "price": 207.0,
-     "compare": 345.0,
-     "url": "https://www.staud.clothing/products/brea-linen-dress-blue-haze",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435244826797_brea-linen-dress-blue-haze_894dc7ba-ce40-43ed-a36c-9d53f3b925d0.jpg?v=1790030613&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Elira Silk Dress | Key Lime Sprout",
-     "pct": 40,
-     "price": 477.0,
-     "compare": 795.0,
-     "url": "https://www.staud.clothing/products/elira-silk-dress-key-lime-sprout",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435245121709_elira-silk-dress-key-lime-sprout_be644380-5334-48a2-9670-cf2eaec97a44.jpg?v=1790031210&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Grier Dress | Ivory",
-     "pct": 40,
-     "price": 207.0,
-     "compare": 345.0,
-     "url": "https://www.staud.clothing/products/grier-dress-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435245187245_grier-dress-ivory_c56fa71b-3dcc-4a1e-bc20-e8bf40b9da9e.jpg?v=1790031230&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Indya Mini Dress | White",
-     "pct": 40,
-     "price": 207.0,
-     "compare": 345.0,
-     "url": "https://www.staud.clothing/products/indya-mini-dress-white",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435245383853_indya-mini-dress-white_d8fe80dc-2724-4b51-b976-893bfd20ca2b.jpg?v=1790031189&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Laura Linen Mini Dress | Seaport Stripe",
-     "pct": 40,
-     "price": 177.0,
-     "compare": 295.0,
-     "url": "https://www.staud.clothing/products/laura-linen-mini-dress-seaport-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435245514925_laura-linen-mini-dress-seaport-stripe_9b8658e2-471f-4353-ad4a-e141fcf6b0de.jpg?v=1790030806&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Indya Dress | White",
-     "pct": 40,
-     "price": 255.0,
-     "compare": 425.0,
-     "url": "https://www.staud.clothing/products/indya-dress-white",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435245580461_indya-dress-white_68a3d872-db7c-4cae-a8ca-08151b919d5d.jpg?v=1790030782&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Wally Flat Boot | Espresso Croco",
-     "pct": 20,
-     "price": 476.0,
-     "compare": 595.0,
-     "url": "https://www.staud.clothing/products/wally-flat-boot-espresso-croco",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WALLYFLATBOOT_ESPRESSOCROCO_ECOMM_1.jpg?v=1759208649&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Wally Flat Ankle Boot | Espresso",
-     "pct": 20,
-     "price": 316.0,
-     "compare": 395.0,
-     "url": "https://www.staud.clothing/products/wally-flat-ankle-boot-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WALLYFLATANKLEBOOT_ESPRESSO_ECOM_1.jpg?v=1754938384&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Wide Shaft Wally Boot | Tan Suede",
-     "pct": 20,
-     "price": 396.0,
-     "compare": 495.0,
-     "url": "https://www.staud.clothing/products/wide-shaft-wally-boot-tan-suede",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WIDESHAFTWALLYBOOT_TAN_ECOMM_1.jpg?v=1754934973&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Wide Shaft Wally Boot | Black",
-     "pct": 20,
-     "price": 396.0,
-     "compare": 495.0,
-     "url": "https://www.staud.clothing/products/wide-shaft-wally-boot-black-1",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WIDESHAFTWALLYBOOT_BLACK_ECOMM_1.jpg?v=1754934976&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Wally Flat Boot | Espresso",
-     "pct": 20,
-     "price": 396.0,
-     "compare": 495.0,
-     "url": "https://www.staud.clothing/products/wally-flat-boot-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WALLYFLATBOOT_ESPRESSO_ECOM_1_edit.jpg?v=1748978860&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Wally Boot | Patchwork Tan Suede",
-     "pct": 20,
-     "price": 476.0,
-     "compare": 595.0,
-     "url": "https://www.staud.clothing/products/wally-boot-patchwork-tan-suede",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WALLYBOOT_TANHALFPATCHWORKSUEDE_ECOM_1_edit.jpg?v=1749856796&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Wally Boot | Black Suede",
-     "pct": 20,
-     "price": 396.0,
-     "compare": 495.0,
-     "url": "https://www.staud.clothing/products/wally-boot-black-suede-1",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WALLY_BOOT_BLACK_SUPF_23_ECOM_1_1_3.jpg?v=1751912130&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Wally Boot | Tan Suede",
-     "pct": 20,
-     "price": 396.0,
-     "compare": 495.0,
-     "url": "https://www.staud.clothing/products/wally-boot-tan-suede-1",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WALLY_BOOT_TANSUEDE_FALL_22_ECOM_1_fd0d197a-ff8c-47d3-8123-f2d8d6f14032_3.jpg?v=1751934855&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Western Wally Boot | Black",
-     "pct": 20,
-     "price": 396.0,
-     "compare": 495.0,
-     "url": "https://www.staud.clothing/products/western-wally-boot-black",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WESTERNWALLYBOOT_BLACK_ECOMM_1.jpg?v=1722618672&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Western Wally Boot | Tan Suede",
-     "pct": 20,
-     "price": 396.0,
-     "compare": 495.0,
-     "url": "https://www.staud.clothing/products/western-wally-boot-tan-suede",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WESTERNWALLY_BOOT_TANSUEDE_SEASON_22_ECOM_1.jpg?v=1697723251&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Wally Flat Boot | Tan Suede",
-     "pct": 20,
-     "price": 396.0,
-     "compare": 495.0,
-     "url": "https://www.staud.clothing/products/wally-flat-boot-tan",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WALLYFLATBOOT_TAN_ECOMM_1.jpg?v=1721888148&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Western Wally Boot | Black Suede",
-     "pct": 20,
-     "price": 396.0,
-     "compare": 495.0,
-     "url": "https://www.staud.clothing/products/western-wally-boot-black-suede",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WESTERNWALLY_BOOT_BLACK_FALL_23_ECOM_1.jpg?v=1723118321&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Wally Ankle Boot | Black Suede",
-     "pct": 20,
-     "price": 316.0,
-     "compare": 395.0,
-     "url": "https://www.staud.clothing/products/wally-ankle-boot-black-suede",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_WALLY_ANKLE-BOOT_BLACK_SUEDE_SUPF_23_ECOM_1_web_70cf5829-a25d-4659-8994-212c4d19c6e7.jpg?v=1689387488&width=400",
-     "g": "W",
-     "c": "Shoes"
     }
    ]
   },
@@ -5603,8 +5583,8 @@
    "domain": "www.outdoorvoices.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 465,
-   "on_sale": 336,
+   "checked": 445,
+   "on_sale": 325,
    "max_pct": 83,
    "median_pct": 42,
    "top": [
@@ -6059,14 +6039,44 @@
      "c": "Tops"
     },
     {
-     "title": "OV Rec Ankle Sock",
+     "title": "Double Dip Bra",
      "pct": 42,
-     "price": 6.99,
-     "compare": 12.0,
-     "url": "https://www.outdoorvoices.com/products/ov-rec-ankle-sock-pastel-lilac",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/ankle-sock-outdoor-voices-lilac-reinforced-toe-cloudknit.jpg?v=1776645461&width=400",
-     "g": "U",
-     "c": "Accessories"
+     "price": 27.99,
+     "compare": 48.0,
+     "url": "https://www.outdoorvoices.com/products/w-double-dip-bra-twilight",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/double-dip-bra-outdoor-voices-lavender-soft-elastic.jpg?v=1776641760&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Double Dip Bra",
+     "pct": 42,
+     "price": 27.99,
+     "compare": 48.0,
+     "url": "https://www.outdoorvoices.com/products/w-double-dip-bra-navy",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/double-dip-bra-outdoor-voices-navy-soft-elastic-support.jpg?v=1776641826&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Star Bra",
+     "pct": 42,
+     "price": 27.99,
+     "compare": 48.0,
+     "url": "https://www.outdoorvoices.com/products/w-star-bra-grass",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/star-bra-outdoor-voices-green-medium-support-cloudknit_3.jpg?v=1776618809&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Apple Bra",
+     "pct": 42,
+     "price": 27.99,
+     "compare": 48.0,
+     "url": "https://www.outdoorvoices.com/products/w-apple-bra-leaf",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/apple-bra-outdoor-voices-green-plunging-neck-intersecting-straps-bubble-wrap.jpg?v=1776642583&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "OV Rec Ankle Tipped Sock",
@@ -6099,6 +6109,26 @@
      "c": "Accessories"
     },
     {
+     "title": "Desert Shirt",
+     "pct": 41,
+     "price": 57.99,
+     "compare": 98.0,
+     "url": "https://www.outdoorvoices.com/products/w-desert-shirt-salt",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/desert-shirt-outdoor-voices-light-blue-oversized-fit_4.jpg?v=1776644663&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "TechSweat Core 7/8 Legging",
+     "pct": 41,
+     "price": 69.99,
+     "compare": 118.0,
+     "url": "https://www.outdoorvoices.com/products/w-techsweat-core-7-8-legging-mineral-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W101021-TSW-MEB_TechSweat7-8Legging_MineralBlue_000.jpg?v=1778528003&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
      "title": "Joggy Dress",
      "pct": 41,
      "price": 87.99,
@@ -6127,56 +6157,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/LightSpeed_3_Short_Laurel_Wreath_021.jpg?v=1757814639&width=400",
      "g": "W",
      "c": "Bottoms"
-    },
-    {
-     "title": "Malibu Sweatpant",
-     "pct": 41,
-     "price": 51.99,
-     "compare": 88.0,
-     "url": "https://www.outdoorvoices.com/products/w-malibu-sweatpant-sports-car",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/malibu-sweatpant-outdoor-voices-pink-wide-leg-cloudknit_1.jpg?v=1776641396&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Malibu Sweatpant",
-     "pct": 41,
-     "price": 51.99,
-     "compare": 88.0,
-     "url": "https://www.outdoorvoices.com/products/w-malibu-sweatpant-navy",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/malibu-sweatpant-outdoor-voices-navy-lightweight-cotton-terry.jpg?v=1776641418&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Malibu Sweatpant",
-     "pct": 41,
-     "price": 51.99,
-     "compare": 88.0,
-     "url": "https://www.outdoorvoices.com/products/w-malibu-sweatpant-matisse",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/malibu-sweatpant-outdoor-voices-lavender-wide-leg-cloudknit.jpg?v=1776641438&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Club Skort",
-     "pct": 41,
-     "price": 39.99,
-     "compare": 68.0,
-     "url": "https://www.outdoorvoices.com/products/w-club-skort-ditsy-floral",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/club-skort-outdoor-voices-floral-performance-fabric.jpg?v=1776641929&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "CloudKnit Longsleeve",
-     "pct": 41,
-     "price": 39.99,
-     "compare": 68.0,
-     "url": "https://www.outdoorvoices.com/products/m-cloudknit-longsleeve-balsam",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/cloudknit-longsleeve-outdoor-voices-soft-activewear.jpg?v=1776643822&width=400",
-     "g": "M",
-     "c": "Tops"
     },
     {
      "title": "CloudKnit Longsleeve",
@@ -6229,6 +6209,16 @@
      "c": "Bottoms"
     },
     {
+     "title": "Everyday Classic Shortsleeve",
+     "pct": 40,
+     "price": 22.99,
+     "compare": 38.0,
+     "url": "https://www.outdoorvoices.com/products/m-everyday-classic-shortsleeve-matisse",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/M302262-CTJ-MTI_EverydayClassicShortsleeve_Matisse_000.jpg?v=1778534666&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
      "title": "Echo 3.5\" Short",
      "pct": 29,
      "price": 33.99,
@@ -6245,16 +6235,6 @@
      "compare": 78.0,
      "url": "https://www.outdoorvoices.com/products/w-lightspeed-minimal-3-skort-surf",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/lightspeed-minimal-outdoor-voices-light-blue-phone-pocket.jpg?v=1776641020&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Warmup 5\" Short",
-     "pct": 29,
-     "price": 40.99,
-     "compare": 58.0,
-     "url": "https://www.outdoorvoices.com/products/w-warmup-5in-shorts-black",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/5-inch-short-outdoor-voices-black-textured-compression.jpg?v=1776649028&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -6347,16 +6327,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/ThinkFast_Jersey_Baby_Tee_BrilliantWhite_017.jpg?v=1757814933&width=400",
      "g": "W",
      "c": "Bottoms"
-    },
-    {
-     "title": "Solar Bra",
-     "pct": 29,
-     "price": 33.97,
-     "compare": 48.0,
-     "url": "https://www.outdoorvoices.com/products/w-solar-bra-yucca",
-     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/Solar_Bra_Yucca_000.jpg?v=1757813025&width=400",
-     "g": "W",
-     "c": "Tops"
     },
     {
      "title": "Amateur Sporting Club Graphic Shortsleeve",
@@ -6475,6 +6445,26 @@
      "compare": 48.0,
      "url": "https://www.outdoorvoices.com/products/w-apple-bra-dark-bay",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/bra-outdoor-voices-brown-plunging-neck-intersecting-straps-bubble-wrap.jpg?v=1776642599&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Sport Short",
+     "pct": 29,
+     "price": 40.99,
+     "compare": 58.0,
+     "url": "https://www.outdoorvoices.com/products/w-sport-short-baby",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/sport-short-outdoor-voices-light-blue-cloudknit-wide-leg.jpg?v=1776642919&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "ThinkFast Mesh Muscle Tank",
+     "pct": 29,
+     "price": 40.99,
+     "compare": 58.0,
+     "url": "https://www.outdoorvoices.com/products/w-thinkfast-mesh-muscle-tank-brilliant-white",
+     "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/thinkfast-mesh-muscle-tank-white-lightweight-activewear-with-cooling-tech-performance-fabric-athleisure.jpg?v=1776648713&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -7560,7 +7550,7 @@
    "cat": "street",
    "currency": "USD",
    "checked": 519,
-   "on_sale": 214,
+   "on_sale": 216,
    "max_pct": 50,
    "median_pct": 50,
    "top": [
@@ -8142,19 +8132,29 @@
    "cat": "active",
    "currency": "USD",
    "checked": 737,
-   "on_sale": 193,
-   "max_pct": 75,
+   "on_sale": 190,
+   "max_pct": 52,
    "median_pct": 30,
    "top": [
     {
-     "title": "Triumph Long Sleeve Tee - Grey Heather",
-     "pct": 75,
-     "price": 17.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m3079r-triumph-long-sleeve-tee-grey-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/M3079R_01502_b1_s4_a1_1_M17.jpg?v=1605586298&width=400",
-     "g": "M",
-     "c": "Tops"
+     "title": "High-Waist Slice Capri - Black",
+     "pct": 52,
+     "price": 62.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/w5769r-high-waist-slice-capri-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W5769R_01_2_340bb358-3083-48a8-9b98-2d5a593d9068.jpg?v=1593473033&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "5\" Airbrush High-Waist Biker Short - Pink Summer Crush",
+     "pct": 41,
+     "price": 46.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6311r-airbrush-high-waist-5-biker-short-pink-summer-crush",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6311R_05443_b1_s1_a4_1_m18_b07615fe-fc58-46ba-87b4-c9cc548ac2b1.jpg?v=1722967862&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
      "title": "Alosoft Ribbed Revelation Tank - Steel Grey",
@@ -8177,16 +8177,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "7/8 High-Waist Airlift Legging - Lilac Blue",
-     "pct": 40,
-     "price": 80.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-lilac-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5766R_05135_b1_s1_a1_1_m18.jpg?v=1708648352&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "Prime Trench - Toasted Almond",
      "pct": 40,
      "price": 148.0,
@@ -8195,6 +8185,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4620R_05131_b1_s1_a1_1_m91_15ecb56b-34c5-437c-9f58-34b962c082eb.jpg?v=1742961403&width=400",
      "g": "W",
      "c": "Outerwear"
+    },
+    {
+     "title": "Unisex Half-Crew Throwback Sock - White/Spruce Green",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-white-spruce-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_06054_b1_s1_a1.jpg?v=1739414508&width=400",
+     "g": "U",
+     "c": "Accessories"
     },
     {
      "title": "Micro Plisse Oversize Scrunchie - Burgundy Truffle",
@@ -8227,16 +8227,6 @@
      "c": "Accessories"
     },
     {
-     "title": "Fresh Mini Scrunchie 3-Pack - Crystal Clear Blue/White/Navy",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0290u-fresh-mini-scrunchie-3-pack-crystal-clear-blue-white-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0290U_06467_b1_s1_a1.jpg?v=1743068020&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
      "title": "Sheer Glow Bra - Seashell Blue",
      "pct": 32,
      "price": 30.0,
@@ -8257,32 +8247,62 @@
      "c": "Accessories"
     },
     {
-     "title": "7\" Conquer React Performance Short - Winter Ivy",
+     "title": "4\" Alosoft High-Waist Heart Throb Short - Seashell Blue Heather/White",
      "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-winter-ivy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_05819_b1_s1_a1_1_m180.jpg?v=1732566909&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Serve Looks Tennis Skirt - Mars Clay",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/w6361r-grand-slam-tennis-skirt-mars-clay",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6361R_04677_b1_s1_a1_1_m54.jpg?v=1709943337&width=400",
+     "price": 58.0,
+     "compare": 84.0,
+     "url": "https://www.aloyoga.com/products/w6518r-alosoft-heart-throb-short-seashell-blue-heather-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6518R_06355_b1_s1_a6_m218.jpg?v=1749466690&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Airlift High-Waist Suit Up Legging - Spruce Green/White",
+     "title": "Aspire Tank - Taupe/White",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-taupe-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_06356_b2_s1_a2_m207.jpg?v=1750703403&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "5\" Airbrush High-Waist Biker Short - Pink Quartz",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6311r-airbrush-high-waist-5-biker-short-pink-quartz",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6311R_06027_b1_s1_a1_m207.jpg?v=1747165474&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airlift High-Waist Suit Up Legging - Burgundy Truffle/Black",
      "pct": 31,
      "price": 100.0,
      "compare": 144.0,
-     "url": "https://www.aloyoga.com/products/w51428r-airlift-high-waist-suit-up-legging-spruce-green-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51428R_06045_b1_s1_a1_1_m54.jpg?v=1739816034&width=400",
+     "url": "https://www.aloyoga.com/products/w51428r-airlift-high-waist-suit-up-legging-burgundy-truffle-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51428R_05838_b1_s1_a1_m191.jpg?v=1730950647&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Doubles Only Bra Tank - Ivory",
+     "pct": 31,
+     "price": 58.0,
+     "compare": 84.0,
+     "url": "https://www.aloyoga.com/products/w9768r-doubles-only-bra-tank-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9768R_03299_b1_s1_a1_1_m18.jpg?v=1717801350&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Polar Fleece Wintry Mix Skirt - Ivory",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/w6476r-polar-fleece-wintry-mix-skirt-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6476R_03299_b1_s1_a1_1_m231.jpg?v=1747163463&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -8297,16 +8317,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Triumph Tee - Stealth Green",
-     "pct": 31,
-     "price": 40.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/m1257r-triumph-tee-stealth-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1257R_04672_b1_s3_a1_m225.jpg?v=1734050063&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
      "title": "Airlift Alignment Bra - Smoky Quartz/White",
      "pct": 31,
      "price": 61.0,
@@ -8315,16 +8325,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9824R_03469_b1_s1_a2_m233.jpg?v=1774653232&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "Airlift Solar Visor - Seashell Blue",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0684U_05442_b1_s1_a6_a52e84b0-dadf-40a2-bdb7-19dbc2de5969.jpg?v=1750959752&width=400",
-     "g": "U",
-     "c": "Accessories"
     },
     {
      "title": "Airlift Solar Visor - Spearmint",
@@ -8397,16 +8397,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Airlift Intrigue Bra - Steel Grey",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9679R_05541_b1_s1_a1_1_m191.jpg?v=1734376544&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "Conquer Reform Long Sleeve With Hood - Seashell Blue",
      "pct": 31,
      "price": 75.0,
@@ -8445,6 +8435,26 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_01_b1_s1_a1_1_m214.jpg?v=1747865224&width=400",
      "g": "M",
      "c": "Bottoms"
+    },
+    {
+     "title": "Conquer Revitalize Pant - Black",
+     "pct": 30,
+     "price": 89.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/m5070r-revitalize-pant-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_01_b1_s1_a3_1_m198.jpg?v=1734054724&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Vantage Nylon Ripstop Track Jacket - Mushroom",
+     "pct": 30,
+     "price": 96.0,
+     "compare": 138.0,
+     "url": "https://www.aloyoga.com/products/m4166r-vantage-nylon-ripstop-track-jacket-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4166R_05498_b1_s1_a1_1_m214.jpg?v=1739238754&width=400",
+     "g": "M",
+     "c": "Outerwear"
     },
     {
      "title": "Women's Plush Lush Sock - Burgundy",
@@ -8487,14 +8497,24 @@
      "c": "Accessories"
     },
     {
-     "title": "Core Hooded Runner - Italian Plum",
+     "title": "Notable Beanie - Bright Red",
      "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m3156r-core-hooded-runner-italian-plum",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3156R_05603_b1_s1_a1_1_m198_ba7b589a-48b5-4d36-8523-41191f031d3f.jpg?v=1734054735&width=400",
-     "g": "M",
-     "c": "Tops"
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/a0499u-notable-beanie-bright-red-mens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0499U_06662_b1_s1_a3.jpg?v=1763657683&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Notable Beanie - Bright Red",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/a0499u-notable-beanie-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0499U_06662_b1_s1_a1.jpg?v=1764709575&width=400",
+     "g": "U",
+     "c": "Accessories"
     },
     {
      "title": "Conquer Reform Crewneck Short Sleeve - Clover Green",
@@ -8687,16 +8707,6 @@
      "c": "Tops"
     },
     {
-     "title": "Aspire Tank - Pink Wild Rose/White",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-pink-wild-rose-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_06515_b1_s1_a3_m177_d0cbbd12-04bb-4c18-aee7-8c2684bb03eb.jpg?v=1753982380&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "7\" Conquer React Performance Short - Burgundy",
      "pct": 21,
      "price": 54.0,
@@ -8753,7 +8763,7 @@
    "domain": "fearofgod.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 1107,
+   "checked": 1108,
    "on_sale": 152,
    "max_pct": 50,
    "median_pct": 50,
@@ -12819,7 +12829,7 @@
    "domain": "www.citizensofhumanity.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 913,
+   "checked": 917,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -12830,7 +12840,7 @@
    "domain": "www.toteme.com",
    "cat": "scandi",
    "currency": "SEK",
-   "checked": 1954,
+   "checked": 1953,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -12841,7 +12851,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1041,
+   "checked": 1003,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -12863,7 +12873,7 @@
    "domain": "www.cuyana.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 960,
+   "checked": 962,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -12885,7 +12895,7 @@
    "domain": "www.buckmason.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 418,
+   "checked": 423,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
