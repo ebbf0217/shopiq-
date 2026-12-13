@@ -1,11 +1,37 @@
 {
- "fetched_at": "2026-12-12T14:51:38+00:00",
+ "fetched_at": "2026-12-13T05:58:32+00:00",
  "tracking_since": "2026-11-24T07:03:45+00:00",
- "runs_compared": 60,
- "products_tracked": 39753,
- "new_this_run": 468,
+ "runs_compared": 61,
+ "products_tracked": 39773,
+ "new_this_run": 2,
  "total": 1135,
  "items": [
+  {
+   "title": "Marni Incense",
+   "brand": "Madhappy",
+   "g": "U",
+   "c": "Accessories",
+   "currency": "USD",
+   "url": "https://madhappy.com/products/marni-incense-multi",
+   "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Marni-Incense-Flat-01.jpg?v=1759948244&width=400",
+   "old": 50.0,
+   "new": 25.0,
+   "pct": 50,
+   "detected_at": "2026-12-13T05:58:32+00:00"
+  },
+  {
+   "title": "Italian Doeskin Station Jacket",
+   "brand": "Buck Mason",
+   "g": "W",
+   "c": "Outerwear",
+   "currency": "USD",
+   "url": "https://www.buckmason.com/products/italian-doeskin-station-jacket",
+   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/fw26-lookbook-pdp_0021_S04_AvD_BM_FLB26_117.jpg?v=1790873913&width=400",
+   "old": 298.0,
+   "new": 278.0,
+   "pct": 7,
+   "detected_at": "2026-12-13T05:58:32+00:00"
+  },
   {
    "title": "Ribbed Cropped Cardigan in Alpaca | Lavender",
    "brand": "Everlane",
@@ -14424,19 +14450,6 @@
    "detected_at": "2026-12-08T08:48:47+00:00"
   },
   {
-   "title": "Italian Doeskin Station Jacket",
-   "brand": "Buck Mason",
-   "g": "W",
-   "c": "Outerwear",
-   "currency": "USD",
-   "url": "https://www.buckmason.com/products/italian-doeskin-station-jacket",
-   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/fw26-lookbook-pdp_0021_S04_AvD_BM_FLB26_117.jpg?v=1790873913&width=400",
-   "old": 298.0,
-   "new": 278.0,
-   "pct": 7,
-   "detected_at": "2026-12-08T08:48:47+00:00"
-  },
-  {
    "title": "Crew Vest in Alpaca | Soft Blue",
    "brand": "Everlane",
    "g": "U",
@@ -14747,19 +14760,6 @@
    "new": 163070.0,
    "pct": 8,
    "detected_at": "2026-12-06T17:55:40+00:00"
-  },
-  {
-   "title": "Slim T-Shirt - Checks",
-   "brand": "Stine Goya",
-   "g": "W",
-   "c": "Tops",
-   "currency": "DKK",
-   "url": "https://www.stinegoya.com/products/slim-t-shirt-top-checks",
-   "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Slim_T-Shirt-Top-SG-EX26-T301-2585-Checks.jpg?v=1786604356&width=400",
-   "old": 1199.0,
-   "new": 599.5,
-   "pct": 50,
-   "detected_at": "2026-12-06T00:09:56+00:00"
   }
  ]
 }

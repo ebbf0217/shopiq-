@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T14:51:38+00:00",
+ "fetched_at": "2026-12-13T05:58:32+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8,7 +8,7 @@
    "cat": "american",
    "currency": "USD",
    "checked": 4998,
-   "on_sale": 4182,
+   "on_sale": 4181,
    "max_pct": 85,
    "median_pct": 60,
    "top": [
@@ -3617,8 +3617,8 @@
    "domain": "bbcicecream.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 1895,
-   "on_sale": 597,
+   "checked": 1897,
+   "on_sale": 599,
    "max_pct": 70,
    "median_pct": 50,
    "top": [
@@ -8364,7 +8364,7 @@
    "cat": "active",
    "currency": "USD",
    "checked": 737,
-   "on_sale": 139,
+   "on_sale": 143,
    "max_pct": 41,
    "median_pct": 30,
    "top": [
@@ -8419,22 +8419,102 @@
      "c": "Accessories"
     },
     {
-     "title": "Seamless Winter Warm Plush Delight Bra - Black",
+     "title": "High-Waist Airlift Legging - Spruce Green",
      "pct": 31,
-     "price": 51.0,
-     "compare": 74.0,
-     "url": "https://www.aloyoga.com/products/w9805r-seamless-winter-warm-plush-delight-bra-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9805R_01_b1_s1_a1_1_m206.jpg?v=1729295742&width=400",
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-spruce-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51312R_06023_b1_s1_a1_1_m54.jpg?v=1739241769&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Match Point Short - Macadamia",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6334r-match-point-short-macadamia",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_04831_b2_s1_a1_m239_8c976eee-4fb3-4621-80c0-d97f1538cb6b.jpg?v=1747074876&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Ribbed Modal Long Sleeve - Macadamia",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w3903r-ribbed-modal-long-sleeve-macadamia",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3903R_04831_b2_s1_a2_m18.jpg?v=1747034731&width=400",
      "g": "W",
      "c": "Tops"
     },
     {
-     "title": "4\" Alosoft High-Waist Heart Throb Short - Seashell Blue Heather/White",
+     "title": "7/8 High-Waist Airlift Legging - Spruce Green",
      "pct": 31,
-     "price": 58.0,
-     "compare": 84.0,
-     "url": "https://www.aloyoga.com/products/w6518r-alosoft-heart-throb-short-seashell-blue-heather-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6518R_06355_b1_s1_a6_m218.jpg?v=1749466690&width=400",
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-spruce-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_06023_b1_s1_a1_1_m54.jpg?v=1739241487&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7/8 High-Waist Airlift Legging - Steel Grey",
+     "pct": 31,
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-steel-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_05541_b1_s1_a1_1_m191.jpg?v=1734373383&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7\" Conquer React Performance Short - Burgundy Truffle",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-burgundy-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_05815_b1_s1_a1_1_m221.jpg?v=1734455304&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Seamless Winter Warm Plush Tank - Black",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w2782r-seamless-winter-warm-plush-tank-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2782R_01_b1_s1_a3_1_m18.jpg?v=1746471835&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "5\" Airbrush High-Waist Biker Short - Spearmint",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6311r-5-airbrush-high-waist-biker-short-spearmint",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6311R_06326_b1_s1_a4_m91.jpg?v=1747850687&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airbrush Heart Throb Bra - Crystal Clear Blue/White",
+     "pct": 31,
+     "price": 61.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/w9680r-airbrush-heart-throb-bra-crystal-clear-blue-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9680R_06047_b1_s1_a1_m189.jpg?v=1747163424&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Alosoft High-Waist 7/8 Highlight Legging - Spearmint Heather",
+     "pct": 31,
+     "price": 75.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/w51104r-alosoft-high-waist-7-8-highlight-legging-spearmint-heather",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51104R_06337_b2_s1_a1_m237.jpg?v=1747893904&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -8457,46 +8537,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1235R_01_b1_s1_a1_1_m221.jpg?v=1759331491&width=400",
      "g": "M",
      "c": "Bottoms"
-    },
-    {
-     "title": "Ribbed Modal Long Sleeve - Macadamia",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w3903r-ribbed-modal-long-sleeve-macadamia",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3903R_04831_b2_s1_a2_m18.jpg?v=1747034731&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "7/8 High-Waist Airlift Legging - Steel Grey",
-     "pct": 31,
-     "price": 93.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_05541_b1_s1_a1_1_m191.jpg?v=1734373383&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "7/8 High-Waist Airbrush Legging - Pink Quartz",
-     "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/w5604r-7-8-high-waist-airbrush-legging-pink-quartz",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5604R_06027_b1_s1_a1_m189.jpg?v=1744020760&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Conquer 1/4 Zip Reform Long Sleeve - Limestone",
-     "pct": 31,
-     "price": 75.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/m3193r-conquer-1-4-zip-reform-long-sleeve-limestone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3193R_04457_b1_s1_a1_m236.jpg?v=1746747630&width=400",
-     "g": "M",
-     "c": "Tops"
     },
     {
      "title": "Airlift Solar Visor - Spearmint",
@@ -8579,26 +8619,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Alosoft Serve It Up Skirt - Seashell Blue",
-     "pct": 31,
-     "price": 61.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/w6484r-alosoft-serve-it-up-skirt-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6484R_05442_b1_s1_a1_m218.jpg?v=1749467823&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cargo Ripstop Trouser - Bone",
-     "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-bone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_03040_b1_s3_a3_1_m93.jpg?v=1710200936&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
      "title": "Cargo Ripstop Trouser - Espresso",
      "pct": 31,
      "price": 82.0,
@@ -8607,16 +8627,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_04064_b1_s1_a2_m180.jpg?v=1760118365&width=400",
      "g": "M",
      "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Intrigue Bra - Steel Grey",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9679R_05541_b1_s1_a1_1_m191.jpg?v=1734376544&width=400",
-     "g": "W",
-     "c": "Tops"
     },
     {
      "title": "Chill Crew Neck Pullover - Mushroom",
@@ -8635,6 +8645,26 @@
      "compare": 78.0,
      "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-winter-ivy",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6128R_05819_b1_s1_a1_1_m214.jpg?v=1732566851&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Takeaway Track Pant - Limestone",
+     "pct": 30,
+     "price": 103.0,
+     "compare": 148.0,
+     "url": "https://www.aloyoga.com/products/m5172r-takeaway-track-pant-limestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5172R_04457_b1_s1_a1_m214.jpg?v=1746504008&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Scholar Straight Leg Sweatpant - Celestial Blue Heather",
+     "pct": 30,
+     "price": 131.0,
+     "compare": 188.0,
+     "url": "https://www.aloyoga.com/products/m5171r-scholar-straight-leg-sweatpant-celestial-blue-heather",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5171R_05829_b1_s1_a1_1_m180.jpg?v=1731963189&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -8669,6 +8699,16 @@
      "c": "Outerwear"
     },
     {
+     "title": "Women's Lettuce Edge Sock - Candlelight Yellow",
+     "pct": 22,
+     "price": 25.0,
+     "compare": 32.0,
+     "url": "https://www.aloyoga.com/products/a0660w-womens-lettuce-edge-sock-candlelight-yellow",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0660W_06645_b1_s1_a1.jpg?v=1765864501&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
      "title": "Women's Plush Lush Sock - Burgundy",
      "pct": 22,
      "price": 25.0,
@@ -8699,12 +8739,32 @@
      "c": "Accessories"
     },
     {
-     "title": "Splendor Bra - Candlelight Yellow/White",
+     "title": "Women's Strappy Siren Grip Sock - Burgundy",
      "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9351rg-splendor-bra-candlelight-yellow-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9351RG_0997_b2_s1_a1_m177.jpg?v=1766050677&width=400",
+     "price": 38.0,
+     "compare": 48.0,
+     "url": "https://www.aloyoga.com/products/a0411w-womens-strpy-siren-grip-sock-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0411W_06465_b1_s1_a1.jpg?v=1757416385&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Triumph Raglan Tee - Green Olive",
+     "pct": 21,
+     "price": 46.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/m1133r-triumph-raglan-tee-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1133R_06464_b1_s1_a2_m243.jpg?v=1756375556&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Wild Thing Bra - Candlelight Yellow",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9609r-wild-thing-bra-candlelight-yellow",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9609R_06645_b2_s1_a1_m190.jpg?v=1766050813&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -8879,44 +8939,14 @@
      "c": "Tops"
     },
     {
-     "title": "Alosoft Ribbed Revelation Tank - Ballet Pink",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-ballet-pink",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05602_b1_s1_a3_dSP26_m18.jpg?v=1771612363&width=400",
+     "title": "Airlift Line Up Bra - Celestial Blue",
+     "pct": 20,
+     "price": 78.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/w9533r-airlift-line-up-bra-celestial-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9681R_05816_b1_s1_a1_1_m18.jpg?v=1728748920&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "Suit Up Trouser (Regular) - Green Olive",
-     "pct": 20,
-     "price": 118.0,
-     "compare": 148.0,
-     "url": "https://www.aloyoga.com/products/w51432r-suit-up-trouser-regular-green-olive",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51432R_06464_b1_s1_a2_m240.jpg?v=1762556472&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Mesh Mirage Trouser - White",
-     "pct": 20,
-     "price": 118.0,
-     "compare": 148.0,
-     "url": "https://www.aloyoga.com/products/w54222r-mesh-mirage-trouser-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54222R_00_b2_s1_a1_m18.jpg?v=1742790740&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Sherpa Edge Bomber - Brownstone",
-     "pct": 20,
-     "price": 182.0,
-     "compare": 228.0,
-     "url": "https://www.aloyoga.com/products/w4530r-sherpa-edge-bomber-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4530R_06659_b1_s1_a3_m261.jpg?v=1762152627&width=400",
-     "g": "W",
-     "c": "Outerwear"
     },
     {
      "title": "Domain Rib Knit Sweatpant - Gravel",
@@ -12030,7 +12060,7 @@
    "domain": "www.aimeleondore.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1115,
+   "checked": 1133,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -12101,10 +12131,20 @@
    "max_pct": 0,
    "median_pct": 0,
    "top": []
+  },
+  {
+   "brand": "Awake NY",
+   "domain": "awakenyclothing.com",
+   "cat": "street",
+   "currency": "USD",
+   "checked": 244,
+   "on_sale": 0,
+   "max_pct": 0,
+   "median_pct": 0,
+   "top": []
   }
  ],
  "failed": [
-  "awakenyclothing.com",
   "www.abercrombie.com"
  ]
 }
