@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T21:44:31+00:00",
+ "fetched_at": "2026-12-14T14:16:02+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -931,6 +931,618 @@
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/25a55306_590a.jpg?v=1769032805&width=400",
      "g": "M",
      "c": "Outerwear"
+    }
+   ]
+  },
+  {
+   "brand": "Faithfull the Brand",
+   "domain": "www.faithfullthebrand.com",
+   "cat": "american",
+   "currency": "USD",
+   "checked": 865,
+   "on_sale": 692,
+   "max_pct": 80,
+   "median_pct": 60,
+   "top": [
+    {
+     "title": "Sotto Maxi Dress Notte - Final Sale",
+     "pct": 80,
+     "price": 78.0,
+     "compare": 390.0,
+     "url": "https://www.faithfullthebrand.com/products/sotto-maxi-dress-notte",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S180-FF4828-NOT-25703-FaithfullTheBrand-D3-0835.jpg?v=1769067108&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Managua Shirt White - Final Sale",
+     "pct": 80,
+     "price": 35.0,
+     "compare": 179.0,
+     "url": "https://www.faithfullthebrand.com/products/managua-shirt-white",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S155-FF2730-WHT_-23401-FaithfullTheBrand-D4-0257.webp?v=1697188049&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Ola One Piece Salsa - Final Sale",
+     "pct": 80,
+     "price": 39.0,
+     "compare": 199.0,
+     "url": "https://www.faithfullthebrand.com/products/ola-one-piece-salsa",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S262-FFS419-SLS_-23401-FaithfullTheBrand-D2-0633.webp?v=1698790833&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Baja Bikini Top Black - Final Sale",
+     "pct": 80,
+     "price": 21.0,
+     "compare": 105.0,
+     "url": "https://www.faithfullthebrand.com/products/baja-bikini-top-black",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S231-FFS423-BLK_-23401-FaithfullTheBrand-D2-0161.webp?v=1697186962&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Pacific Bikini Bottoms Black - Final Sale",
+     "pct": 80,
+     "price": 19.0,
+     "compare": 95.0,
+     "url": "https://www.faithfullthebrand.com/products/pacific-bikini-bottoms-black",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S231-FFS423-BLK_-23401-FaithfullTheBrand-D2-0149_31fd48a2-bd4c-473a-a6f8-969f95351346.webp?v=1697187082&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Elea Bikini Top Terracotta Stripe - Final Sale",
+     "pct": 80,
+     "price": 18.0,
+     "compare": 90.0,
+     "url": "https://www.faithfullthebrand.com/products/elea-string-bikini-top-terracotta-multi-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S221-FFS490-TMS-23935-FaithfullTheBrand-D3-0015_24441399-70ad-403d-8a8a-726081aa5977.webp?v=1712299402&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Jean Swim Top Terracotta Stripe - Final Sale",
+     "pct": 80,
+     "price": 21.0,
+     "compare": 105.0,
+     "url": "https://www.faithfullthebrand.com/products/jean-swim-top-terracotta-multi-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S222-FFS495-TMS-23935-FaithfullTheBrand-D2-0492.webp?v=1712301442&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Freja Pant Wine Stripe - Final Sale",
+     "pct": 80,
+     "price": 34.0,
+     "compare": 170.0,
+     "url": "https://www.faithfullthebrand.com/products/freja-pant-wine-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S53-FF3160-WNS-24079-FaithfullTheBrand-D3-1526_63b041b3-b983-4fff-ae7c-399615fe472d.webp?v=1722211049&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Aleza Pant Black - Final Sale",
+     "pct": 80,
+     "price": 34.0,
+     "compare": 170.0,
+     "url": "https://www.faithfullthebrand.com/products/aleza-pant-black",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S139-FFS499-BLK-24536-FaithfullTheBrand-0249_fe1e0b11-bbfb-4aa7-bd08-79c36f7d4169.webp?v=1721967600&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Ilride Pant White - Final Sale",
+     "pct": 80,
+     "price": 48.0,
+     "compare": 240.0,
+     "url": "https://www.faithfullthebrand.com/products/ilride-pant-white",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S117-FF3342-WHT-24401-FaithfullTheBrand-D3-0500_2d24177a-b67c-4a7d-9a61-9dfeaea3b679.webp?v=1729831661&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Boda Midi Dress Poplar Sage - Final Sale",
+     "pct": 80,
+     "price": 44.0,
+     "compare": 220.0,
+     "url": "https://www.faithfullthebrand.com/products/boda-midi-dress-poplar-sage",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S93-FF3082-PSG-24536-FaithfullTheBrand-2962.webp?v=1724655195&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Lilou Mini Dress Clover Brown - Final Sale",
+     "pct": 80,
+     "price": 34.0,
+     "compare": 170.0,
+     "url": "https://www.faithfullthebrand.com/products/lilou-mini-dress-clover-brown",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S57-FF3075-CLB-24536-FaithfullTheBrand-3137.webp?v=1722213449&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Freja Playsuit Wine Stripe - Final Sale",
+     "pct": 80,
+     "price": 42.0,
+     "compare": 210.0,
+     "url": "https://www.faithfullthebrand.com/products/freja-playsuit-wine-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S55-FF3162-WNS-24079-FaithfullTheBrand-D1-0717.webp?v=1722211174&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Olivia Maxi Dress Amaryllis Floral Blue - Final Sale",
+     "pct": 80,
+     "price": 40.0,
+     "compare": 200.0,
+     "url": "https://www.faithfullthebrand.com/products/olivia-midi-dress-amaryllis-floral-blue",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S104-FF3081-ABW-24536-FaithfullTheBrand-1487.webp?v=1722214374&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Sanne Mini Dress Black - Final Sale",
+     "pct": 80,
+     "price": 44.0,
+     "compare": 220.0,
+     "url": "https://www.faithfullthebrand.com/products/sanne-mini-dress-black",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S51-FF3213-BLK-24536-FaithfullTheBrand-3418.webp?v=1721964319&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Margot Top Black - Final Sale",
+     "pct": 80,
+     "price": 28.0,
+     "compare": 140.0,
+     "url": "https://www.faithfullthebrand.com/products/margot-top-black",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S81-FF3172-BLK-24079-FaithfullTheBrand-D3-1163_dc12d61a-18d1-44a6-911d-9c0564362486.webp?v=1721955247&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Penne Mini Dress Leilani Red - Final Sale",
+     "pct": 80,
+     "price": 32.0,
+     "compare": 160.0,
+     "url": "https://www.faithfullthebrand.com/products/penne-mini-dress-leilani-print-red",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S98-FF2569-MCV-23935-FaithfullTheBrand-D3-1054.webp?v=1716871403&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Emalee Mini Dress Oliander Blush - Final Sale",
+     "pct": 80,
+     "price": 32.0,
+     "compare": 160.0,
+     "url": "https://www.faithfullthebrand.com/products/emalee-mini-dress-oliander-floral-white-blush",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S155-FF2930-OFW-23935-FaithfullTheBrand-D1-1114.webp?v=1719185633&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Manon Bikini Bottom Oliander Khaki - Final Sale",
+     "pct": 80,
+     "price": 18.0,
+     "compare": 90.0,
+     "url": "https://www.faithfullthebrand.com/products/manon-bikini-bottom-oliander-floral-white-khaki",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S232-FFS485-OWK-23935-FaithfullTheBrand-D3-0468.webp?v=1712303482&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Nadja Mini Dress Oak - Final Sale",
+     "pct": 80,
+     "price": 33.0,
+     "compare": 169.0,
+     "url": "https://www.faithfullthebrand.com/products/nadja-mini-dress-oak",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S133-FF2775-OAK-24536-FaithfullTheBrand-0702.webp?v=1726035085&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Vieu Relaxed Pant Blue Stripe - Final Sale",
+     "pct": 80,
+     "price": 44.0,
+     "compare": 220.0,
+     "url": "https://www.faithfullthebrand.com/products/vieu-relaxed-pant-blue-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S167-FF3461-BUS-24401-FaithfullTheBrand-D1-0879.webp?v=1728546309&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Poet Mini Dress Oatmeal - Final Sale",
+     "pct": 80,
+     "price": 44.0,
+     "compare": 220.0,
+     "url": "https://www.faithfullthebrand.com/products/poet-mini-dress-oatmeal",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S85-FF3292-OAT-24401-FaithfullTheBrand-D2-2707.webp?v=1728625068&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Henni Bikini Bottom Bistre - Final Sale",
+     "pct": 80,
+     "price": 18.0,
+     "compare": 90.0,
+     "url": "https://www.faithfullthebrand.com/products/henni-bikini-bottom-bistre",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S206-FFS501-BST-24401-FaithfullTheBrand-D1-0533_cccca488-f9b8-4b71-94c3-ee9dec789cf3.webp?v=1728549730&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "En Vau Shirt Pinstripe Garnet Blush - Final Sale",
+     "pct": 80,
+     "price": 44.0,
+     "compare": 220.0,
+     "url": "https://www.faithfullthebrand.com/products/en-vau-shirt-pinstripe-garnet-blush",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S161-FF3476-PGB-24401-FaithfullTheBrand-D1-1755.webp?v=1728545917&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Pau Mini Dress Peony Stamp Garnet - Final Sale",
+     "pct": 80,
+     "price": 34.0,
+     "compare": 170.0,
+     "url": "https://www.faithfullthebrand.com/products/pau-mini-dress-peony-stamp-garnet",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S43-FF3449-PSG-24401-FaithfullTheBrand-D2-1674.webp?v=1728617695&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Playa Mini Short Cila Stripe Navy - Final Sale",
+     "pct": 40,
+     "price": 108.0,
+     "compare": 180.0,
+     "url": "https://www.faithfullthebrand.com/products/playa-mini-short-cila-stripe-navy",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S166-FFK509-CSN-26065-FaithfullTheBrand-D1-1729.jpg?v=1783412276&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Valeria Capri Pant Chilli - Final Sale",
+     "pct": 40,
+     "price": 156.0,
+     "compare": 260.0,
+     "url": "https://www.faithfullthebrand.com/products/valeria-capri-pant-chilli",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S152-FF5164-CHI-25919-FaithfullTheBrand-D2-0913_60dd195d-50b3-4099-beb1-961f94c6d165.jpg?v=1781863120&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Luis Polo Top Ramona Stripe - Final Sale",
+     "pct": 40,
+     "price": 156.0,
+     "compare": 260.0,
+     "url": "https://www.faithfullthebrand.com/products/luis-polo-top-ramona-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S204-FFK467-RMO-25919-FaithfullTheBrand-D1-3192.jpg?v=1781863119&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Dinard One Piece Lola Polka Dot Black Cream - Final Sale",
+     "pct": 40,
+     "price": 126.0,
+     "compare": 210.0,
+     "url": "https://www.faithfullthebrand.com/products/dinard-one-piece-lola-polka-dot-black-cream",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S237-FFS532-LBC-25919-FaithfullTheBrand-D3-1617.jpg?v=1781863120&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "The Bandeau Top Milk - Final Sale",
+     "pct": 40,
+     "price": 126.0,
+     "compare": 210.0,
+     "url": "https://www.faithfullthebrand.com/products/the-bandeau-top-milk",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S182-26330-FaithfullTheBrand-D2-0987.jpg?v=1780636355&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "The Slip Dress Ginger - Final Sale",
+     "pct": 40,
+     "price": 186.0,
+     "compare": 310.0,
+     "url": "https://www.faithfullthebrand.com/products/the-slip-dress-ginger",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S178-26330-FaithfullTheBrand-D2-0836.jpg?v=1780640944&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Maya Bikini Top Cedar - Final Sale",
+     "pct": 40,
+     "price": 84.0,
+     "compare": 140.0,
+     "url": "https://www.faithfullthebrand.com/products/maya-bikini-top-cedar",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S214-FFS598-CDR-25919-FaithfullTheBrand-D3-1376.jpg?v=1777258146&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Isole Top Sofia Check - Final Sale",
+     "pct": 40,
+     "price": 132.0,
+     "compare": 220.0,
+     "url": "https://www.faithfullthebrand.com/products/isole-top-sofia-check",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S105-FF5204-SFC-25919-FaithfullTheBrand-D2-2703_36dd0395-5985-4f48-a903-9940f7db0f91.jpg?v=1777274951&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Blanca Maxi Dress Daffodil - Final Sale",
+     "pct": 40,
+     "price": 216.0,
+     "compare": 360.0,
+     "url": "https://www.faithfullthebrand.com/products/blanca-maxi-dress-daffodil",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S167-FF4907-DFL-25919-FaithfullTheBrand-D4-2011.jpg?v=1777260005&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Sierra Bikini Bottom Cedar - Final Sale",
+     "pct": 40,
+     "price": 84.0,
+     "compare": 140.0,
+     "url": "https://www.faithfullthebrand.com/products/sierra-bikini-bottom-cedar",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S214-FFS598-CDR-25919-FaithfullTheBrand-D3-1376_a59afe4e-4119-4aa8-a5b4-d7aa86da5d86.jpg?v=1777258165&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Pedro Maxi Dress Perla Stripe - Final Sale",
+     "pct": 40,
+     "price": 252.0,
+     "compare": 420.0,
+     "url": "https://www.faithfullthebrand.com/products/pedro-maxi-dress-perla-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S192-FFK490-PLS-25919-FaithfullTheBrand-D1-1924.jpg?v=1777271163&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Solmar Top White - Final Sale",
+     "pct": 40,
+     "price": 114.0,
+     "compare": 190.0,
+     "url": "https://www.faithfullthebrand.com/products/solmar-top-white",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S35-FF5113-WHT-25919-FaithfullTheBrand-D2-4075_fd234d5f-5efc-426e-a90b-0bb503817724.jpg?v=1776411354&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Capriolla Pant White - Final Sale",
+     "pct": 40,
+     "price": 156.0,
+     "compare": 260.0,
+     "url": "https://www.faithfullthebrand.com/products/capriolla-pant-white",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S35-FF5113-WHT-25919-FaithfullTheBrand-D2-4075.jpg?v=1776391956&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Serafina Mini Dress Handkerchief Broderie White - Final Sale",
+     "pct": 40,
+     "price": 144.0,
+     "compare": 240.0,
+     "url": "https://www.faithfullthebrand.com/products/serafina-mini-dress-handkerchief-broderie-white",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S49-FF5139-HBW-25919-FaithfullTheBrand-D2-1631.jpg?v=1776404366&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Azul Playsuit Cadaquès Stripe - Final Sale",
+     "pct": 40,
+     "price": 150.0,
+     "compare": 250.0,
+     "url": "https://www.faithfullthebrand.com/products/azul-playsuit-cadaques-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S206-FFK473-RMO-25919-FaithfullTheBrand-D2-2171.jpg?v=1776752756&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Leo Bikini Bottom Black - Final Sale",
+     "pct": 40,
+     "price": 66.0,
+     "compare": 110.0,
+     "url": "https://www.faithfullthebrand.com/products/leo-bikini-bottom-black",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S238-FFS477-BLK-25919-FaithfullTheBrand-D4-1236_50d02613-6676-477e-a9e7-63b8f62fba8d.jpg?v=1777151746&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Galvez Necklace - Final Sale",
+     "pct": 40,
+     "price": 96.0,
+     "compare": 160.0,
+     "url": "https://www.faithfullthebrand.com/products/galvez-necklace-yellow",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S06-necklace4-25861-FaithfullTheBrand-0045_489d3edc-7c5f-403c-9cb2-da4c130a2e3a.webp?v=1762923070&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Farro Anklet - Final Sale",
+     "pct": 40,
+     "price": 99.0,
+     "compare": 165.0,
+     "url": "https://www.faithfullthebrand.com/products/farro-anklet-multi",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S01-anklet1-25861-FaithfullTheBrand-0012_4ec9d2b3-ba49-499b-9e2c-0e9e72279499.webp?v=1765777336&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Torres Anklet - Final Sale",
+     "pct": 40,
+     "price": 90.0,
+     "compare": 150.0,
+     "url": "https://www.faithfullthebrand.com/products/torres-anklet-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S08-anklet2-25861-FaithfullTheBrand-0056.webp?v=1762923208&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Scallop Necklace - Final Sale",
+     "pct": 40,
+     "price": 108.0,
+     "compare": 180.0,
+     "url": "https://www.faithfullthebrand.com/products/scallop-necklace-brown",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S05-necklace3-25861-FaithfullTheBrand-0040.webp?v=1765777356&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Jalisco Phone Leash - Final Sale",
+     "pct": 40,
+     "price": 81.0,
+     "compare": 135.0,
+     "url": "https://www.faithfullthebrand.com/products/jalisco-leash-multi",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S02-phonestrap-25861-FaithfullTheBrand-0016.webp?v=1765777439&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Casa Estudio Wrap Necklace - Final Sale",
+     "pct": 40,
+     "price": 132.0,
+     "compare": 220.0,
+     "url": "https://www.faithfullthebrand.com/products/casa-studio-wrap-necklace-light-pink",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S07-necklace2-25861-FaithfullTheBrand-0051_fd10ac25-8845-4201-ada0-a9d5997af238.webp?v=1762923341&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Giraldi Necklace - Final Sale",
+     "pct": 40,
+     "price": 120.0,
+     "compare": 200.0,
+     "url": "https://www.faithfullthebrand.com/products/giraldi-necklace-multi",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S04-necklace1-25861-FaithfullTheBrand-0034.webp?v=1762923387&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Scallop Barragán Bag Charm - Final Sale",
+     "pct": 40,
+     "price": 120.0,
+     "compare": 200.0,
+     "url": "https://www.faithfullthebrand.com/products/scallop-barragan-charm-multi",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S03-bagcharm-25861-FaithfullTheBrand-0028.webp?v=1765777474&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Carolina Mini Dress Red - Final Sale",
+     "pct": 30,
+     "price": 175.0,
+     "compare": 250.0,
+     "url": "https://www.faithfullthebrand.com/products/carolina-mini-dress-red",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S121-FF5451-RED-26065-FaithfullTheBrand-D3-1465.jpg?v=1786934624&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Leceia Skirt Cantinho Gingham Black - Final Sale",
+     "pct": 20,
+     "price": 160.0,
+     "compare": 200.0,
+     "url": "https://www.faithfullthebrand.com/products/leceia-skirt-cantinho-gingham-black",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S47-FF5346-CGB-26065-FaithfullTheBrand-D3-1002.jpg?v=1787733774&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Jovita Top Red - Final Sale",
+     "pct": 20,
+     "price": 144.0,
+     "compare": 180.0,
+     "url": "https://www.faithfullthebrand.com/products/jovita-top-red",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S120-FF5449-RED-26065-FaithfullTheBrand-D3-1563.jpg?v=1787720960&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Leya Short Cantinho Gingham Black - Final Sale",
+     "pct": 20,
+     "price": 120.0,
+     "compare": 150.0,
+     "url": "https://www.faithfullthebrand.com/products/leya-short-cantinho-gingham-black",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S44-FF5383-CGB-26065-FaithfullTheBrand-D3-0981.jpg?v=1788492883&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Martuba Skirt Martinha Polka Dot - Final Sale",
+     "pct": 20,
+     "price": 192.0,
+     "compare": 240.0,
+     "url": "https://www.faithfullthebrand.com/products/martuba-skirt-martinha-polka-dot",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S131-FF5458-MPD-26065-FaithfullTheBrand-D1-1061.jpg?v=1788494022&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Gino Short Noir - Final Sale",
+     "pct": 20,
+     "price": 200.0,
+     "compare": 250.0,
+     "url": "https://www.faithfullthebrand.com/products/gino-short-noir",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S154-FF5454-NOR-26065-FaithfullTheBrand-D3-1324.jpg?v=1787640917&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Leya Top Cantinho Gingham Black - Final Sale",
+     "pct": 20,
+     "price": 128.0,
+     "compare": 160.0,
+     "url": "https://www.faithfullthebrand.com/products/leya-top-cantinho-gingham-black",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S44-FF5383-CGB-26065-FaithfullTheBrand-D3-0981.jpg?v=1788492883&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Orsa Blazer Noir - Final Sale",
+     "pct": 20,
+     "price": 280.0,
+     "compare": 350.0,
+     "url": "https://www.faithfullthebrand.com/products/orsa-blazer-noir",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S154-FF5454-NOR-26065-FaithfullTheBrand-D3-1324_12ff1953-5d14-464b-a8ad-42a19e53ea7a.jpg?v=1788494312&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Louna Midi Dress Port - Final Sale",
+     "pct": 20,
+     "price": 304.0,
+     "compare": 380.0,
+     "url": "https://www.faithfullthebrand.com/products/louna-midi-dress-port",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S84-FF5338-PRT-26065-FaithfullTheBrand-D1-0711.jpg?v=1788493158&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Dalila Top Fernanda Lace Antique White - Final Sale",
+     "pct": 20,
+     "price": 152.0,
+     "compare": 190.0,
+     "url": "https://www.faithfullthebrand.com/products/dalila-top-fernanda-lace-antique-white",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S135-FF5374-FLA-26065-FaithfullTheBrand-D1-0776.jpg?v=1785828697&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Gerta Midi Dress Ines Check Terra Rosso - Final Sale",
+     "pct": 20,
+     "price": 240.0,
+     "compare": 300.0,
+     "url": "https://www.faithfullthebrand.com/products/gerta-midi-dress-ines-check-terra-rosso",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S72-FF5265-ITR-26065-FaithfullTheBrand-D3-1104.jpg?v=1783326214&width=400",
+     "g": "W",
+     "c": "Dresses"
     }
    ]
   },
@@ -2847,768 +3459,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_PearlLSSilkBlouse_FA260214_NOIRMILLE-FLEUR_01_MAIN.jpg?v=1783522630&width=400",
      "g": "W",
      "c": "Tops"
-    }
-   ]
-  },
-  {
-   "brand": "Faithfull the Brand",
-   "domain": "www.faithfullthebrand.com",
-   "cat": "american",
-   "currency": "USD",
-   "checked": 865,
-   "on_sale": 639,
-   "max_pct": 80,
-   "median_pct": 50,
-   "top": [
-    {
-     "title": "Managua Shirt White - Final Sale",
-     "pct": 80,
-     "price": 35.0,
-     "compare": 179.0,
-     "url": "https://www.faithfullthebrand.com/products/managua-shirt-white",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S155-FF2730-WHT_-23401-FaithfullTheBrand-D4-0257.webp?v=1697188049&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Ola One Piece Salsa - Final Sale",
-     "pct": 80,
-     "price": 39.0,
-     "compare": 199.0,
-     "url": "https://www.faithfullthebrand.com/products/ola-one-piece-salsa",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S262-FFS419-SLS_-23401-FaithfullTheBrand-D2-0633.webp?v=1698790833&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Pacific Bikini Bottoms Black - Final Sale",
-     "pct": 80,
-     "price": 19.0,
-     "compare": 95.0,
-     "url": "https://www.faithfullthebrand.com/products/pacific-bikini-bottoms-black",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S231-FFS423-BLK_-23401-FaithfullTheBrand-D2-0149_31fd48a2-bd4c-473a-a6f8-969f95351346.webp?v=1697187082&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Jean Swim Top Terracotta Stripe - Final Sale",
-     "pct": 80,
-     "price": 21.0,
-     "compare": 105.0,
-     "url": "https://www.faithfullthebrand.com/products/jean-swim-top-terracotta-multi-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S222-FFS495-TMS-23935-FaithfullTheBrand-D2-0492.webp?v=1712301442&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Aleza Pant Black - Final Sale",
-     "pct": 80,
-     "price": 34.0,
-     "compare": 170.0,
-     "url": "https://www.faithfullthebrand.com/products/aleza-pant-black",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S139-FFS499-BLK-24536-FaithfullTheBrand-0249_fe1e0b11-bbfb-4aa7-bd08-79c36f7d4169.webp?v=1721967600&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Penne Mini Dress Leilani Red - Final Sale",
-     "pct": 80,
-     "price": 32.0,
-     "compare": 160.0,
-     "url": "https://www.faithfullthebrand.com/products/penne-mini-dress-leilani-print-red",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S98-FF2569-MCV-23935-FaithfullTheBrand-D3-1054.webp?v=1716871403&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Manon Bikini Bottom Oliander Khaki - Final Sale",
-     "pct": 80,
-     "price": 18.0,
-     "compare": 90.0,
-     "url": "https://www.faithfullthebrand.com/products/manon-bikini-bottom-oliander-floral-white-khaki",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S232-FFS485-OWK-23935-FaithfullTheBrand-D3-0468.webp?v=1712303482&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Nadja Mini Dress Oak - Final Sale",
-     "pct": 80,
-     "price": 33.0,
-     "compare": 169.0,
-     "url": "https://www.faithfullthebrand.com/products/nadja-mini-dress-oak",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S133-FF2775-OAK-24536-FaithfullTheBrand-0702.webp?v=1726035085&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Manon Bikini Top Oliander Khaki - Final Sale",
-     "pct": 80,
-     "price": 18.0,
-     "compare": 90.0,
-     "url": "https://www.faithfullthebrand.com/products/manon-bikini-top-oliander-floral-white-khaki",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S232-FFS485-OWK-23935-FaithfullTheBrand-D3-0468_b20fa47e-3213-4ff4-bb5b-8767aadc09e2.webp?v=1712303602&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Citara Maxi Dress Cocoa - Final Sale",
-     "pct": 80,
-     "price": 76.0,
-     "compare": 380.0,
-     "url": "https://www.faithfullthebrand.com/products/citara-long-sleeve-maxi-dress-cocoa",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S124-FFK267-COA-23935-FaithfullTheBrand-D4-0247.webp?v=1716528279&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Manon Bikini Top Taupe - Final Sale",
-     "pct": 80,
-     "price": 18.0,
-     "compare": 90.0,
-     "url": "https://www.faithfullthebrand.com/products/manon-bikini-top-taupe",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S208-FFS485-TAU-23935-FaithfullTheBrand-D2-0035_d0d3b25e-d5ff-48c2-be02-d83dbe0af198.webp?v=1714368329&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Manon Bikini Bottom Taupe - Final Sale",
-     "pct": 80,
-     "price": 18.0,
-     "compare": 90.0,
-     "url": "https://www.faithfullthebrand.com/products/manon-bikini-bottom-taupe",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S208-FFS485-TAU-23935-FaithfullTheBrand-D2-0035.webp?v=1714368332&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Ola One Piece Black - Final Sale",
-     "pct": 80,
-     "price": 39.0,
-     "compare": 199.0,
-     "url": "https://www.faithfullthebrand.com/products/ola-one-piece-black",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S230-FFS419-BLK_-23401-FaithfullTheBrand-D2-0112.webp?v=1697186750&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Sol Bikini Top Black - Final Sale",
-     "pct": 80,
-     "price": 21.0,
-     "compare": 105.0,
-     "url": "https://www.faithfullthebrand.com/products/sol-bikini-top-black-2",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S251-FFS338-BLK-24956-FaithfullTheBrand-D2-0274_908df9a4-72bf-45a5-9a15-5ed85864b558.webp?v=1781923795&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Ostano Top Black - Final Sale",
-     "pct": 80,
-     "price": 28.0,
-     "compare": 140.0,
-     "url": "https://www.faithfullthebrand.com/products/ostano-top-black",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S27-FF3380-BLK-24401-FaithfullTheBrand-D3-2542.webp?v=1729148719&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Henni Bikini Bottom Black - Final Sale",
-     "pct": 80,
-     "price": 18.0,
-     "compare": 90.0,
-     "url": "https://www.faithfullthebrand.com/products/henni-bikini-bottom-black",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S195-FFS501-BLK-24401-FaithfullTheBrand-D1-0031_a1f2d160-6538-4e95-9476-f4204d1c4b6f.webp?v=1728549038&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Estelle Fitted Shirt Striped Floral Wine - Final Sale",
-     "pct": 80,
-     "price": 38.0,
-     "compare": 190.0,
-     "url": "https://www.faithfullthebrand.com/products/estelle-fitted-shirt-striped-floral-wine",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S17-FF3045-SFW-24079-FaithfullTheBrand-D3-0485.webp?v=1722212454&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Jilliane Top Wine Stripe - Final Sale",
-     "pct": 80,
-     "price": 28.0,
-     "compare": 140.0,
-     "url": "https://www.faithfullthebrand.com/products/jilliane-top-wine-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S53-FF3160-WNS-24079-FaithfullTheBrand-D3-1526.webp?v=1722210980&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Sol Bikini Top Vermillion - Final Sale",
-     "pct": 80,
-     "price": 21.0,
-     "compare": 105.0,
-     "url": "https://www.faithfullthebrand.com/products/sol-bikini-top-vermillion",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S269-FFS338-VML-23935-FaithfullTheBrand-D3-0087_aa905556-bc36-4abb-9bac-942ff65c27cb.webp?v=1712305880&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Reyes Bikini Bottom Taupe - Final Sale",
-     "pct": 80,
-     "price": 21.0,
-     "compare": 105.0,
-     "url": "https://www.faithfullthebrand.com/products/reyes-bikini-bottom-taupe",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S212-FFS494-FTM-23935-FaithfullTheBrand-D2-0122_ed0456be-7980-48bb-b4c7-8c2463738fd5.webp?v=1714368338&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Reyes Bikini Bottoms Alessia Paisley - Final Sale",
-     "pct": 80,
-     "price": 21.0,
-     "compare": 105.0,
-     "url": "https://www.faithfullthebrand.com/products/reyes-bikini-bottoms-alessia-paisley",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S46-FFS474-APY-24024-FaithfullTheBrand-0070.webp?v=1711441151&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Dinard One Piece Butter - Final Sale",
-     "pct": 80,
-     "price": 40.0,
-     "compare": 200.0,
-     "url": "https://www.faithfullthebrand.com/products/dinard-one-piece-butter",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S262-FFS532-BUR-24691-FaithfullTheBrand-D1-0430.webp?v=1736756896&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Nazarit Mini Dress Cornflower Blue - Final Sale",
-     "pct": 80,
-     "price": 42.0,
-     "compare": 210.0,
-     "url": "https://www.faithfullthebrand.com/products/nazarit-mini-dress-cornflower-blue",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S22-FF3579-CFB-24834-FaithfullTheBrand-1079.webp?v=1738717859&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Reyes Bikini Bottom Black - Final Sale",
-     "pct": 80,
-     "price": 21.0,
-     "compare": 105.0,
-     "url": "https://www.faithfullthebrand.com/products/reyes-bikini-bottom-black",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S61-FFS503-BLK-24834-FaithfullTheBrand-1150.webp?v=1729828181&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Pereira Top Creme - Final Sale",
-     "pct": 80,
-     "price": 43.0,
-     "compare": 219.0,
-     "url": "https://www.faithfullthebrand.com/products/pereira-top-creme",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S6-FF2680-CEM-23459-FaithfullTheBrand-1062.webp?v=1685700509&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Enna Long Sleeve Blazer Charcoal",
-     "pct": 40,
-     "price": 276.0,
-     "compare": 460.0,
-     "url": "https://www.faithfullthebrand.com/products/enna-long-sleeve-blazer-charcoal",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S143-FF3470-CHR-24401-FaithfullTheBrand-D2-2994.webp?v=1728628084&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Margot Top Gingham Black - Final Sale",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://www.faithfullthebrand.com/products/margot-top-gingham-black",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S135-FF3773-GGB-24691-FaithfullTheBrand-D2-0991.webp?v=1736748264&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Dalene Pant Espresso Geo - Final Sale",
-     "pct": 40,
-     "price": 108.0,
-     "compare": 180.0,
-     "url": "https://www.faithfullthebrand.com/products/dalene-pant-espresso-geo",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S93-FF3700-EPG-24691-FaithfullTheBrand-D2-24911.webp?v=1734507631&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Lucia Midi Skirt Black Textured Gingham - Final Sale",
-     "pct": 40,
-     "price": 126.0,
-     "compare": 210.0,
-     "url": "https://www.faithfullthebrand.com/products/lucia-midi-skirt-black-textured-gingham",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S98-FF4788-BGH-25703-Faithfull_The_Brand-D2-2869.jpg?v=1785726241&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Vera Maxi Dress Carmen Stripe Sand Cedar",
-     "pct": 40,
-     "price": 174.0,
-     "compare": 290.0,
-     "url": "https://www.faithfullthebrand.com/products/vera-maxi-dress-carmen-stripe-sand-cedar",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S79-FF4040-CSC-25919-FaithfullTheBrand-D1-0718.jpg?v=1781863125&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Uma Mini Dress Chilli",
-     "pct": 40,
-     "price": 144.0,
-     "compare": 240.0,
-     "url": "https://www.faithfullthebrand.com/products/uma-mini-dress-chilli",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S153-FF4305-CHI-25919-FaithfullTheBrand-D2-3655.jpg?v=1781863127&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Sorra Mini Dress Carmen Stripe Sand Cedar",
-     "pct": 40,
-     "price": 114.0,
-     "compare": 190.0,
-     "url": "https://www.faithfullthebrand.com/products/sorra-mini-dress-carmen-stripe-sand-cedar",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S144-FF5110-CSC-25919-FaithfullTheBrand-D3-1823.jpg?v=1781863123&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Lucy Maxi Dress Juan Stripe",
-     "pct": 40,
-     "price": 216.0,
-     "compare": 360.0,
-     "url": "https://www.faithfullthebrand.com/products/lucy-maxi-dress-juan-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S185-FFK457-JNS-25919-FaithfullTheBrand-D1-1960.jpg?v=1781863118&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "La Cala Midi Dress Chilli",
-     "pct": 40,
-     "price": 222.0,
-     "compare": 370.0,
-     "url": "https://www.faithfullthebrand.com/products/la-cala-midi-dress-chilli",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S15-FF4960-CHI-25919-FaithfullTheBrand-D4-0617.jpg?v=1781863124&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Cora Shirt Elena Stripe",
-     "pct": 40,
-     "price": 174.0,
-     "compare": 290.0,
-     "url": "https://www.faithfullthebrand.com/products/cora-shirt-elena-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S12-FF5091-ELS-25919-FaithfullTheBrand-D1-3448.jpg?v=1781863115&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Aurelia Top Daffodil",
-     "pct": 40,
-     "price": 108.0,
-     "compare": 180.0,
-     "url": "https://www.faithfullthebrand.com/products/aurelia-top-daffodil",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S116-FF5124-DFL-25919-FaithfullTheBrand-D2-3718_e241d3ef-a60f-48b9-ba3c-87b0a79dd349.jpg?v=1781921690&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Lenna Polo Top Pointelle Lace Vintage White - Final Sale",
-     "pct": 40,
-     "price": 144.0,
-     "compare": 240.0,
-     "url": "https://www.faithfullthebrand.com/products/lenna-polo-top-pointelle-lace-vintage-white",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S240-FFK450-PLV-25703-FaithfullTheBrand-D2-1104.jpg?v=1771818751&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Laia Maxi Dress White - Final Sale",
-     "pct": 40,
-     "price": 174.0,
-     "compare": 290.0,
-     "url": "https://www.faithfullthebrand.com/products/laia-maxi-dress-white",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S178-26325-FaithfullTheBrand-D1-0480.jpg?v=1779766716&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "The Knit Vest Wheat",
-     "pct": 40,
-     "price": 126.0,
-     "compare": 210.0,
-     "url": "https://www.faithfullthebrand.com/products/the-knit-vest-wheat",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S174-26330-FaithfullTheBrand-D2-0671.jpg?v=1780639242&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Micah Skirt Prune",
-     "pct": 40,
-     "price": 150.0,
-     "compare": 250.0,
-     "url": "https://www.faithfullthebrand.com/products/micah-skirt-prune",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S171-26330-FaithfullTheBrand-D2-0516.jpg?v=1780636149&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Micah Top Prune",
-     "pct": 40,
-     "price": 108.0,
-     "compare": 180.0,
-     "url": "https://www.faithfullthebrand.com/products/micah-top-prune",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S171-26330-FaithfullTheBrand-D2-0516.jpg?v=1780636149&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "The Tunic Top White",
-     "pct": 40,
-     "price": 138.0,
-     "compare": 230.0,
-     "url": "https://www.faithfullthebrand.com/products/the-tunic-top-white",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S176-26330-FaithfullTheBrand-D2-0770_21d30a0f-ed62-4929-b64e-2aedf048afbb.jpg?v=1780641277&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "The Stripe Shirt Straw Stripe",
-     "pct": 40,
-     "price": 120.0,
-     "compare": 200.0,
-     "url": "https://www.faithfullthebrand.com/products/the-stripe-shirt-straw-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S187-26330-FaithfullTheBrand-D2-1216.jpg?v=1780641165&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Mirra Pareo White Black Dot",
-     "pct": 40,
-     "price": 78.0,
-     "compare": 130.0,
-     "url": "https://www.faithfullthebrand.com/products/mirra-pareo-white-black-dot",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S171-26325-FaithfullTheBrand-D1-0032.jpg?v=1781247618&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Oana Polo Shirt Vintage Navy",
-     "pct": 40,
-     "price": 156.0,
-     "compare": 260.0,
-     "url": "https://www.faithfullthebrand.com/products/oana-polo-shirt-vintage-navy",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S173-26325-FaithfullTheBrand-D1-0150.jpg?v=1781247332&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Jensen Pant Juanita Swirl Indigo - Final Sale",
-     "pct": 40,
-     "price": 150.0,
-     "compare": 250.0,
-     "url": "https://www.faithfullthebrand.com/products/jensen-pant-juanita-swirl-indigo",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S154-FF4614-JSI-25413-FaithfullTheBrand-D1-2148_313862ec-6c51-4ff1-ae2e-6ff3c1beabad.webp?v=1758610987&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Santiago Polo Dress Ombre Stripe Macro Carob - Final Sale",
-     "pct": 40,
-     "price": 228.0,
-     "compare": 380.0,
-     "url": "https://www.faithfullthebrand.com/products/santiago-polo-dress-ombre-stripe-macro-carob",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S170-FFK398-OMC-25413-FaithfullTheBrand-D2-1733.webp?v=1765430394&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Lido Maxi Dress Paloma Check Light Blue White - Final Sale",
-     "pct": 40,
-     "price": 174.0,
-     "compare": 290.0,
-     "url": "https://www.faithfullthebrand.com/products/lido-maxi-dress-paloma-check-light-blue-white",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S180-26325-FaithfullTheBrand-D1-0623_e6e7e6f9-b8eb-4b55-a8f4-909cff274b27.jpg?v=1779772567&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Heidi Mini Dress Carmen Stripe Peony White - Final Sale",
-     "pct": 40,
-     "price": 120.0,
-     "compare": 200.0,
-     "url": "https://www.faithfullthebrand.com/products/heidi-mini-dress-carmen-stripe-peony-white",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S179-26325-FaithfullTheBrand-D1-0529.jpg?v=1779766693&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Raya Short Light Blue Chevron - Final Sale",
-     "pct": 40,
-     "price": 114.0,
-     "compare": 190.0,
-     "url": "https://www.faithfullthebrand.com/products/raya-short-light-blue-chevron",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S177-26325-FaithfullTheBrand-D1-0440.jpg?v=1781921959&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cales Skirt Ines Check Terra Rosso",
-     "pct": 20,
-     "price": 160.0,
-     "compare": 200.0,
-     "url": "https://www.faithfullthebrand.com/products/cales-skirt-ines-check-terra-rosso",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S71-FF5408-ITR-26065-FaithfullTheBrand-D3-0580.jpg?v=1783324839&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Belinha Mini Dress Cantinho Gingham Black",
-     "pct": 20,
-     "price": 160.0,
-     "compare": 200.0,
-     "url": "https://www.faithfullthebrand.com/products/belinha-mini-dress-cantinho-gingham-black",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S48-FF5386-CGB-26065-FaithfullTheBrand-D3-1040.jpg?v=1786931780&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Raya Short Lais Stripe",
-     "pct": 20,
-     "price": 152.0,
-     "compare": 190.0,
-     "url": "https://www.faithfullthebrand.com/products/raya-short-lais-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S173-FFK488-LAS-26065-FaithfullTheBrand-D2-0861.jpg?v=1785832873&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Raya Polo Top Lais Stripe",
-     "pct": 20,
-     "price": 200.0,
-     "compare": 250.0,
-     "url": "https://www.faithfullthebrand.com/products/raya-polo-top-lais-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S173-FFK488-LAS-26065-FaithfullTheBrand-D2-0861.jpg?v=1785832873&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Phylis Mini Dress Sintra Stripe",
-     "pct": 20,
-     "price": 184.0,
-     "compare": 230.0,
-     "url": "https://www.faithfullthebrand.com/products/phylis-mini-dress-sintra-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S115-FF5444-SNS-26065-FaithfullTheBrand-D2-1783.jpg?v=1785832536&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Naia Maxi Dress Lais Stripe",
-     "pct": 20,
-     "price": 312.0,
-     "compare": 390.0,
-     "url": "https://www.faithfullthebrand.com/products/naia-maxi-dress-lais-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S175-FFK523-LAS-26065-FaithfullTheBrand-D3-1639.jpg?v=1785832393&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Jensen Pant Sintra Stripe",
-     "pct": 20,
-     "price": 208.0,
-     "compare": 260.0,
-     "url": "https://www.faithfullthebrand.com/products/jensen-pant-sintra-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S115-FF5444-SNS-26065-FaithfullTheBrand-D2-1802.jpg?v=1785832536&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Dalila Top Fernanda Lace Antique White",
-     "pct": 20,
-     "price": 152.0,
-     "compare": 190.0,
-     "url": "https://www.faithfullthebrand.com/products/dalila-top-fernanda-lace-antique-white",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S135-FF5374-FLA-26065-FaithfullTheBrand-D1-0776.jpg?v=1785828697&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Camila Mini Dress Rita Stripe Port",
-     "pct": 20,
-     "price": 160.0,
-     "compare": 200.0,
-     "url": "https://www.faithfullthebrand.com/products/camila-mini-dress-rita-stripe-port",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S108-FF5443-RSP-26065-FaithfullTheBrand-D3-0684.jpg?v=1785823793&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Leandra Capri Pant Navy",
-     "pct": 20,
-     "price": 192.0,
-     "compare": 240.0,
-     "url": "https://www.faithfullthebrand.com/products/leandra-capri-pant-navy",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S164-FFK513-CSN-26065-FaithfullTheBrand-D2-0904.jpg?v=1783409455&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Gerta Midi Dress Ines Check Terra Rosso",
-     "pct": 20,
-     "price": 240.0,
-     "compare": 300.0,
-     "url": "https://www.faithfullthebrand.com/products/gerta-midi-dress-ines-check-terra-rosso",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S72-FF5265-ITR-26065-FaithfullTheBrand-D3-1104.jpg?v=1783326214&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Doris Cardigan Cila Stripe Navy",
-     "pct": 20,
-     "price": 192.0,
-     "compare": 240.0,
-     "url": "https://www.faithfullthebrand.com/products/doris-cardigan-cila-stripe-navy",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S164-FFK513-CSN-26065-FaithfullTheBrand-D2-0904_59150f53-dd21-4991-a8c1-49ac5fa3e782.jpg?v=1784707701&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Adalee Midi Dress Navy",
-     "pct": 20,
-     "price": 304.0,
-     "compare": 380.0,
-     "url": "https://www.faithfullthebrand.com/products/adalee-midi-dress-navy",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S27-FF4961-NAV-26065-FaithfullTheBrand-D1-0508.jpg?v=1783324653&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Valeria Capri Pant Chilli",
-     "pct": 20,
-     "price": 208.0,
-     "compare": 260.0,
-     "url": "https://www.faithfullthebrand.com/products/valeria-capri-pant-chilli",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S152-FF5164-CHI-25919-FaithfullTheBrand-D2-0913_60dd195d-50b3-4099-beb1-961f94c6d165.jpg?v=1781863120&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Sol Bikini Top Sapphire",
-     "pct": 20,
-     "price": 104.0,
-     "compare": 130.0,
-     "url": "https://www.faithfullthebrand.com/products/sol-bikini-top-sapphire",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S229-FFS338-SPH-25919-FaithfullTheBrand-D2-0480_56338f65-cd91-43d0-aedd-6623775f6eac.jpg?v=1781863118&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Sete Bikini Top Lola Polka Dot Black Cream",
-     "pct": 20,
-     "price": 96.0,
-     "compare": 120.0,
-     "url": "https://www.faithfullthebrand.com/products/sete-bikini-top-lola-polka-dot-black-cream",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S233-FFS477-LBC-25919-FaithfullTheBrand-D2-0334_dbca85b9-cdbe-49bf-8792-f5cd7c7417d1.jpg?v=1781863121&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Natalia Midi Dress Cacao",
-     "pct": 20,
-     "price": 296.0,
-     "compare": 370.0,
-     "url": "https://www.faithfullthebrand.com/products/natalia-midi-dress-cacao",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S18-FF5093-CAO-25919-FaithfullTheBrand-D3-1934.jpg?v=1781863117&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Luis Short Ramona Stripe",
-     "pct": 20,
-     "price": 168.0,
-     "compare": 210.0,
-     "url": "https://www.faithfullthebrand.com/products/luis-short-ramona-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S204-FFK467-RMO-25919-FaithfullTheBrand-D1-3192_4c5df07b-de70-4a70-81da-a9e3264700b5.jpg?v=1781863119&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Luis Polo Top Ramona Stripe",
-     "pct": 20,
-     "price": 208.0,
-     "compare": 260.0,
-     "url": "https://www.faithfullthebrand.com/products/luis-polo-top-ramona-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S204-FFK467-RMO-25919-FaithfullTheBrand-D1-3192.jpg?v=1781863119&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Harlow Oversized Polo Juan Stripe",
-     "pct": 20,
-     "price": 208.0,
-     "compare": 260.0,
-     "url": "https://www.faithfullthebrand.com/products/harlow-oversized-polo-juan-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S182-FFK380-JNS-25919-FaithfullTheBrand-D4-1788.jpg?v=1781863126&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Dinard One Piece Lola Polka Dot Black Cream",
-     "pct": 20,
-     "price": 168.0,
-     "compare": 210.0,
-     "url": "https://www.faithfullthebrand.com/products/dinard-one-piece-lola-polka-dot-black-cream",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S237-FFS532-LBC-25919-FaithfullTheBrand-D3-1617.jpg?v=1781863120&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Camila Top Milk",
-     "pct": 20,
-     "price": 128.0,
-     "compare": 160.0,
-     "url": "https://www.faithfullthebrand.com/products/camila-top-milk",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S125-FF5243-MLK-25919-FaithfullTheBrand-D4-1925.jpg?v=1781863124&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Andez Bikini Bottom Sapphire",
-     "pct": 20,
-     "price": 88.0,
-     "compare": 110.0,
-     "url": "https://www.faithfullthebrand.com/products/andez-bikini-bottom-sapphire",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S229-FFS338-SPH-25919-FaithfullTheBrand-D2-0521.jpg?v=1781863124&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "The Knee Skirt Teal",
-     "pct": 20,
-     "price": 112.0,
-     "compare": 140.0,
-     "url": "https://www.faithfullthebrand.com/products/the-knee-skirt-teal",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S179-26330-FaithfullTheBrand-D2-0881.jpg?v=1780638782&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "The Knee Skirt Milk",
-     "pct": 20,
-     "price": 112.0,
-     "compare": 140.0,
-     "url": "https://www.faithfullthebrand.com/products/the-knee-skirt-milk",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S173-26330-FaithfullTheBrand-D2-0638.jpg?v=1780638689&width=400",
-     "g": "W",
-     "c": "Bottoms"
     }
    ]
   },
@@ -6486,7 +6336,7 @@
    "cat": "designer",
    "currency": "USD",
    "checked": 1055,
-   "on_sale": 264,
+   "on_sale": 265,
    "max_pct": 60,
    "median_pct": 40,
    "top": [
@@ -8363,21 +8213,11 @@
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 718,
-   "on_sale": 137,
+   "checked": 713,
+   "on_sale": 130,
    "max_pct": 41,
    "median_pct": 30,
    "top": [
-    {
-     "title": "All Day Tank - Pink Summer Crush",
-     "pct": 41,
-     "price": 34.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/w2730r-all-day-tank-pink-summer-crush",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2730R_05443_b1_s1_a3_1_m192.jpg?v=1714164973&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
     {
      "title": "Alosoft Ribbed Revelation Tank - Steel Grey",
      "pct": 41,
@@ -8387,36 +8227,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05541_b1_s1_a1_1_m76.jpg?v=1734054623&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "MVP Jacket - Black",
-     "pct": 40,
-     "price": 106.0,
-     "compare": 178.0,
-     "url": "https://www.aloyoga.com/products/w4507r-mvp-jacket-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4507R_01_b1_s1_a1_1_m89.jpg?v=1701287295&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "7/8 High-Waist Airlift Legging - Lilac Blue",
-     "pct": 40,
-     "price": 80.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-lilac-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5766R_05135_b1_s1_a1_1_m18.jpg?v=1708648352&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Performance Conquer Headband - Steel Grey",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0518u-performance-conquer-headband-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0518U_05541_b1_s1_a1.jpg?v=1734054781&width=400",
-     "g": "U",
-     "c": "Accessories"
     },
     {
      "title": "Micro Plisse Oversize Scrunchie - Oat Milk",
@@ -8439,16 +8249,6 @@
      "c": "Accessories"
     },
     {
-     "title": "Sheer Glow Bra - Seashell Blue",
-     "pct": 32,
-     "price": 30.0,
-     "compare": 44.0,
-     "url": "https://www.aloyoga.com/products/w9760r-sheer-glow-bra-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9760R_05442_b2_s1_a1_m18.jpg?v=1749541900&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "Bead It Oversized Scrunchie - Spearmint",
      "pct": 32,
      "price": 26.0,
@@ -8457,6 +8257,76 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_06326_b1_s1_a2_m.jpg?v=1747803185&width=400",
      "g": "W",
      "c": "Accessories"
+    },
+    {
+     "title": "7/8 High-Waist Airlift Legging - Steel Grey",
+     "pct": 31,
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-steel-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_05541_b1_s1_a1_1_m191.jpg?v=1734373383&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Chill Short - Burgundy Truffle",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6122r-chill-short-burgundy-truffle-womens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_05815_b1_s1_a2_1_m230.jpg?v=1734455460&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Chill Short - Burgundy Truffle",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6122r-chill-short-burgundy-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_05815_b1_s1_a1_1_m221.jpg?v=1734707454&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airlift High-Waist 7/8 Line Up Legging - Eclipse Blue",
+     "pct": 31,
+     "price": 100.0,
+     "compare": 144.0,
+     "url": "https://www.aloyoga.com/products/w51154r-airlift-high-waist-7-8-line-up-legging-eclipse-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51318R_05600_b1_s1_a1_1_m191.jpg?v=1734054680&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Coastal Terry Button Up - Black",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/m1235r-coastal-terry-button-up-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1235R_01_b1_s1_a1_1_m221.jpg?v=1759331491&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Unisex Half-Crew Understated Sock - Bold Red",
+     "pct": 31,
+     "price": 22.0,
+     "compare": 32.0,
+     "url": "https://www.aloyoga.com/products/a0649u-unisex-half-crew-understated-sock-bold-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0649U_06243_b1_s1_a1_1.jpg?v=1733509042&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Seamless Winter Warm Plush Delight Bra - Celestial Blue",
+     "pct": 31,
+     "price": 51.0,
+     "compare": 74.0,
+     "url": "https://www.aloyoga.com/products/w9805r-seamless-winter-warm-plush-delight-bra-celestial-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9805R_05816_b1_s1_a1_1_m18.jpg?v=1729225250&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "Alosoft Crop Finesse Long Sleeve - Bold Red",
@@ -8477,36 +8347,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9802R_06023_b1_s1_a1_1_m174.jpg?v=1739242082&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "Airlift Solar Visor - Neon Bubblegum",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-neon-bubblegum",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/a0684u_06279_b1_s1_a3.jpg?v=1751442936&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "3\" Alosoft High-Waist Carefree Short - Spearmint Heather",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w6399r-alosoft-high-waist-carefree-short-spearmint-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6399R_06337_b1_s1_a1_m91.jpg?v=1747813833&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Match Point Tennis Skirt - Celestial Blue",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6240r-match-point-tennis-skirt-celestial-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6240R_05816_b1_s1_a5_m206_76682c0a-a2ce-4edb-82cc-73cca48e87e3.jpg?v=1730314092&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "Seamless Winter Warm Plush Tank - Black",
@@ -8536,16 +8376,6 @@
      "url": "https://www.aloyoga.com/products/w54172r-alosoft-high-waist-heart-throb-legging-seashell-blue-heather-white",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54172R_05442_b2_s1_a1_m196.jpg?v=1749544324&width=400",
      "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Coastal Terry Button Up - Black",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/m1235r-coastal-terry-button-up-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1235R_01_b1_s1_a1_1_m221.jpg?v=1759331491&width=400",
-     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -8629,6 +8459,16 @@
      "c": "Bottoms"
     },
     {
+     "title": "Airlift Intrigue Bra - Steel Grey",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-steel-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9679R_05541_b1_s1_a1_1_m191.jpg?v=1734376544&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
      "title": "Chill Crew Neck Pullover - Mushroom",
      "pct": 31,
      "price": 75.0,
@@ -8649,6 +8489,16 @@
      "c": "Bottoms"
     },
     {
+     "title": "Conquer Revitalize Pant - Black",
+     "pct": 30,
+     "price": 89.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/m5070r-revitalize-pant-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_01_b1_s1_a3_1_m198.jpg?v=1734054724&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
      "title": "Takeaway Track Pant - Limestone",
      "pct": 30,
      "price": 103.0,
@@ -8657,16 +8507,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5172R_04457_b1_s1_a1_m214.jpg?v=1746504008&width=400",
      "g": "M",
      "c": "Bottoms"
-    },
-    {
-     "title": "Vantage Nylon Ripstop Track Jacket - Mushroom",
-     "pct": 30,
-     "price": 96.0,
-     "compare": 138.0,
-     "url": "https://www.aloyoga.com/products/m4166r-vantage-nylon-ripstop-track-jacket-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4166R_05498_b1_s1_a1_1_m214.jpg?v=1739238754&width=400",
-     "g": "M",
-     "c": "Outerwear"
     },
     {
      "title": "Game Time Ripstop Jacket - Limestone",
@@ -8719,34 +8559,14 @@
      "c": "Accessories"
     },
     {
-     "title": "Airlift Headband - Plum Kiss",
-     "pct": 21,
-     "price": 30.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0054u-airlift-headband-plum-kiss",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0054U_0965_b1_s1_a1_dSP26.jpg?v=1769058850&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Alosoft Back For More Tee - Candlelight Yellow",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-candlelight-yellow",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06645_b2_s1_a1_m191.jpg?v=1766048744&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Solar Visor - Bright Red",
+     "title": "ALO Softsculpt Precision Short Sleeve Top - Pink Wild Rose",
      "pct": 21,
      "price": 62.0,
      "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0684U_06662_b1_s1_a3_e1aecc22-65f5-43dc-802e-9a2c3d2d628e.jpg?v=1764974910&width=400",
+     "url": "https://www.aloyoga.com/products/w1479r-alo-softsculpt-precision-short-sleeve-top-pink-wild-rose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1479R_06463_b2_s1_a2_m165_2cd02255-c1a4-422c-9c3f-c874e78b7846.jpg?v=1753979764&width=400",
      "g": "W",
-     "c": "Accessories"
+     "c": "Bottoms"
     },
     {
      "title": "Alosoft Back For More Tee - Bright Red",
@@ -8939,6 +8759,36 @@
      "c": "Tops"
     },
     {
+     "title": "Sway Full Zip Hoodie - Plum Kiss",
+     "pct": 20,
+     "price": 102.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/w3980r-sway-full-zip-hoodie-plum-kiss",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3980R_0965_b1_s1_a1_dSP26_m241.jpg?v=1769114687&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Double Take Short Sleeve - Green Olive",
+     "pct": 20,
+     "price": 70.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-green-olive-womens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_06464_b1_s1_a2_m241_62d4e6e1-680c-4972-9791-efae801d914c.jpg?v=1756376170&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Double Take Short Sleeve - Green Olive",
+     "pct": 20,
+     "price": 70.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_06464_b2_s1_a6_m180.jpg?v=1757355864&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
      "title": "Domain Rib Knit Sweatpant - Gravel",
      "pct": 20,
      "price": 134.0,
@@ -8955,35 +8805,15 @@
    "domain": "pleasuresnow.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 234,
-   "on_sale": 106,
-   "max_pct": 72,
-   "median_pct": 57,
+   "checked": 231,
+   "on_sale": 109,
+   "max_pct": 83,
+   "median_pct": 67,
    "top": [
     {
-     "title": "OFTV JERSEY",
-     "pct": 72,
-     "price": 25.0,
-     "compare": 90.0,
-     "url": "https://pleasuresnow.com/products/pleasures-oftv-jersey-blue-summer26smu-of",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/OFTV.JERSEY.01.jpg?v=1785277727&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "KENNEDYS LAYERED HOODIE",
-     "pct": 72,
-     "price": 50.0,
-     "compare": 180.0,
-     "url": "https://pleasuresnow.com/products/pleasures-kennedys-layered-hoodie-black-dk26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Kennedys-Layered-Hoodie-Black-01.jpg?v=1787287487&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
      "title": "CRASH HEAVYWEIGHT SHIRT",
-     "pct": 71,
-     "price": 20.0,
+     "pct": 83,
+     "price": 12.0,
      "compare": 70.0,
      "url": "https://pleasuresnow.com/products/pleasures-crash-heavyweight-shirt-multi-su26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/CRASH-HEAVYWEIGHT-SHIRT-MULTI-01.jpg?v=1781048502&width=400",
@@ -8991,19 +8821,29 @@
      "c": "Tops"
     },
     {
-     "title": "CUP HEAVYWEIGHT SHIRT",
-     "pct": 71,
+     "title": "ONYX T-SHIRT",
+     "pct": 78,
+     "price": 10.0,
+     "compare": 46.0,
+     "url": "https://pleasuresnow.com/products/onyx-t-shirt-forest-blackfriday-bf26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ONYX.SHIRT.FOREST.01.jpg?v=1794437529&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "OFTV JERSEY",
+     "pct": 78,
      "price": 20.0,
-     "compare": 70.0,
-     "url": "https://pleasuresnow.com/products/pleasures-cup-heavyweight-shirt-ash-grey-wc26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/CUP-HEAVYWEIGHT-SHIRT-ASH-GREY-01.jpg?v=1781048632&width=400",
+     "compare": 90.0,
+     "url": "https://pleasuresnow.com/products/pleasures-oftv-jersey-blue-summer26smu-of",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/OFTV.JERSEY.01.jpg?v=1785277727&width=400",
      "g": "M",
      "c": "Tops"
     },
     {
      "title": "ANTI-POP BUTTON UP",
-     "pct": 68,
-     "price": 35.0,
+     "pct": 77,
+     "price": 25.0,
      "compare": 110.0,
      "url": "https://pleasuresnow.com/products/pleasures-anti-pop-button-up-multi-su26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ANTIPOPBUTTON.01.jpg?v=1781646534&width=400",
@@ -9011,49 +8851,19 @@
      "c": "Tops"
     },
     {
-     "title": "DEGREE T-SHIRT",
-     "pct": 67,
-     "price": 15.0,
-     "compare": 46.0,
-     "url": "https://pleasuresnow.com/products/pleasures-degree-t-shirt-white-su26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/DEGREE-TSHIRT-WHITE-01.jpg?v=1781645873&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "SENSATION CAMO SHIRT",
-     "pct": 64,
-     "price": 25.0,
+     "title": "CUP HEAVYWEIGHT SHIRT",
+     "pct": 77,
+     "price": 16.0,
      "compare": 70.0,
-     "url": "https://pleasuresnow.com/products/pleasures-sensation-camo-shirt-orange-sp26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Sensation-Camo-Shirt-01.jpg?v=1770882257&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "TROPHY RAGLAN SHIRT",
-     "pct": 64,
-     "price": 25.0,
-     "compare": 70.0,
-     "url": "https://pleasuresnow.com/products/pleasures-trophy-raglan-shirt-black-wc26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/TROPHY-RAGLAN-SHIRT-BLACK-01.jpg?v=1781048734&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "FLAGS JERSEY",
-     "pct": 62,
-     "price": 30.0,
-     "compare": 80.0,
-     "url": "https://pleasuresnow.com/products/pleasures-flags-jersey-multi-wc26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/FLAGS-JERSEY-01.jpg?v=1781048558&width=400",
+     "url": "https://pleasuresnow.com/products/pleasures-cup-heavyweight-shirt-ash-grey-wc26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/CUP-HEAVYWEIGHT-SHIRT-ASH-GREY-01.jpg?v=1781048632&width=400",
      "g": "M",
      "c": "Tops"
     },
     {
      "title": "MONA SINGLE BREASTED COAT",
-     "pct": 62,
-     "price": 60.0,
+     "pct": 75,
+     "price": 40.0,
      "compare": 160.0,
      "url": "https://pleasuresnow.com/products/pleasures-mona-single-breasted-coat-beige-sp26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Mona-Single-Breasted-Coat-01.jpg?v=1770882145&width=400",
@@ -9061,19 +8871,9 @@
      "c": "Outerwear"
     },
     {
-     "title": "INDOORS HOODIE",
-     "pct": 62,
-     "price": 40.0,
-     "compare": 106.0,
-     "url": "https://pleasuresnow.com/products/pleasures-indoors-hoodie-blue-su26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/INDOOR.FRONT.01.jpg?v=1782473810&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
      "title": "OJ JERSEY",
-     "pct": 62,
-     "price": 30.0,
+     "pct": 75,
+     "price": 20.0,
      "compare": 80.0,
      "url": "https://pleasuresnow.com/products/pleasures-oj-jersey-multi-wc26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/OJ-JERSEY-MULTI-01.jpg?v=1781048599&width=400",
@@ -9081,39 +8881,9 @@
      "c": "Tops"
     },
     {
-     "title": "ANGEL HOODIE",
-     "pct": 62,
-     "price": 40.0,
-     "compare": 106.0,
-     "url": "https://pleasuresnow.com/products/angel-hoodie-ash-blackfriday-bf26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ANGEL.HOODIE.GREY.01.jpg?v=1794443076&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "GARGOYLE HOODIE",
-     "pct": 62,
-     "price": 40.0,
-     "compare": 106.0,
-     "url": "https://pleasuresnow.com/products/gargoyle-hoodie-black-blackfriday-bf26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/GARGOYLE.HOODIE.01.jpg?v=1794441054&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "TELEPORT WIDE SHORTS",
-     "pct": 61,
-     "price": 32.0,
-     "compare": 82.0,
-     "url": "https://pleasuresnow.com/products/pleasures-teleport-wide-shorts-brown-su26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/TELEPORT-WIDE-SHORTS-BROWN-01.jpg?v=1781048230&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
      "title": "SPRAY FORMULA BAGGY JEANS",
-     "pct": 61,
-     "price": 55.0,
+     "pct": 75,
+     "price": 35.0,
      "compare": 140.0,
      "url": "https://pleasuresnow.com/products/pleasures-spray-formula-baggy-jeans-blue-f26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Spray-Formula-Baggy-Jeans-Blue-01.jpg?v=1790012847&width=400",
@@ -9122,8 +8892,8 @@
     },
     {
      "title": "SPRAY BOOTCUT JEANS",
-     "pct": 61,
-     "price": 55.0,
+     "pct": 75,
+     "price": 35.0,
      "compare": 140.0,
      "url": "https://pleasuresnow.com/products/pleasures-spray-jamming-bootcut-jeans-brown-f26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Spray-Bootcut-Jeans-Brown-01.jpg?v=1790012755&width=400",
@@ -9132,8 +8902,148 @@
     },
     {
      "title": "WORDMARK T-SHIRT",
-     "pct": 60,
+     "pct": 74,
+     "price": 12.0,
+     "compare": 46.0,
+     "url": "https://pleasuresnow.com/products/pleasures-wordmark-t-shirt-white-sp26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Wordmark-T-Shirt-White-01.jpg?v=1776191764&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "NATURE T-SHIRT",
+     "pct": 74,
+     "price": 12.0,
+     "compare": 46.0,
+     "url": "https://pleasuresnow.com/products/nature-t-shirt-natural-blackfriday-bf26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/NATURE.SHIRT.NATURAL.01.jpg?v=1794437458&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "NATURE T-SHIRT",
+     "pct": 74,
+     "price": 12.0,
+     "compare": 46.0,
+     "url": "https://pleasuresnow.com/products/nature-t-shirt-black-blackfriday-bf26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/NATURE.SHIRT.BLACK.01.jpg?v=1794437441&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "SOCIAL RUGBY POLO",
+     "pct": 72,
+     "price": 26.0,
+     "compare": 94.0,
+     "url": "https://pleasuresnow.com/products/pleasures-social-rugby-polo-black-su26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/SOCIAL-RUGBY-POLO-01.jpg?v=1778795555&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "PUPPIES HOODIE",
+     "pct": 72,
+     "price": 30.0,
+     "compare": 106.0,
+     "url": "https://pleasuresnow.com/products/puppies-hoodie-black-blackfriday-bf26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/PUPPIES.HOODIE.BLACK.02.jpg?v=1794439320&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "PUPPIES T-SHIRT",
+     "pct": 72,
+     "price": 13.0,
+     "compare": 46.0,
+     "url": "https://pleasuresnow.com/products/puppies-t-shirt-white-blackfriday-bf26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/PUPPIES.SHIRT.WHITE.02.jpg?v=1794437368&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "ANGEL HOODIE",
+     "pct": 72,
+     "price": 30.0,
+     "compare": 106.0,
+     "url": "https://pleasuresnow.com/products/angel-hoodie-ash-blackfriday-bf26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ANGEL.HOODIE.GREY.01.jpg?v=1794443076&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "ANGEL HOODIE",
+     "pct": 72,
+     "price": 30.0,
+     "compare": 106.0,
+     "url": "https://pleasuresnow.com/products/angel-hoodie-black-blackfriday-bf26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ANGEL.HOODIE.BLACK.01.jpg?v=1794441940&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "GARGOYLE HOODIE",
+     "pct": 72,
+     "price": 30.0,
+     "compare": 106.0,
+     "url": "https://pleasuresnow.com/products/gargoyle-hoodie-black-blackfriday-bf26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/GARGOYLE.HOODIE.01.jpg?v=1794441054&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "SENSATION CAMO SHIRT",
+     "pct": 71,
      "price": 20.0,
+     "compare": 70.0,
+     "url": "https://pleasuresnow.com/products/pleasures-sensation-camo-shirt-orange-sp26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Sensation-Camo-Shirt-01.jpg?v=1770882257&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "FOREVER TRACK JACKET",
+     "pct": 71,
+     "price": 40.0,
+     "compare": 140.0,
+     "url": "https://pleasuresnow.com/products/forever-track-jacket-powder-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Forever-Track-Jacket-PowderedBlue-01.jpg?v=1772586058&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "MONA SPORT SHIRT",
+     "pct": 71,
+     "price": 25.0,
+     "compare": 86.0,
+     "url": "https://pleasuresnow.com/products/pleasures-mona-sport-shirt-yellow-su26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/MONA-SPORT-SHIRT-YELLOW-01.jpg?v=1781048422&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "FORTUNATE ACTIVE SHORTS",
+     "pct": 71,
+     "price": 20.0,
+     "compare": 70.0,
+     "url": "https://pleasuresnow.com/products/pleasures-fortunate-active-shorts-black-su26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/FORTUNATE-ACTIVE-SHORTS-BLACK-01.jpg?v=1778795265&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "TROPHY RAGLAN SHIRT",
+     "pct": 71,
+     "price": 20.0,
+     "compare": 70.0,
+     "url": "https://pleasuresnow.com/products/pleasures-trophy-raglan-shirt-black-wc26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/TROPHY-RAGLAN-SHIRT-BLACK-01.jpg?v=1781048734&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "WORDMARK T-SHIRT",
+     "pct": 70,
+     "price": 15.0,
      "compare": 50.0,
      "url": "https://pleasuresnow.com/products/pleasures-wordmark-t-shirt-woodland-sp26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Wordmark-T-Shirt-Camo-02.jpg?v=1770973437&width=400",
@@ -9142,8 +9052,8 @@
     },
     {
      "title": "WORDMARK ZIP HOODIE",
-     "pct": 60,
-     "price": 40.0,
+     "pct": 70,
+     "price": 30.0,
      "compare": 100.0,
      "url": "https://pleasuresnow.com/products/pleasures-woodmark-zip-hoodie-black-sp26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Wordmark-Zip-Hoodie-02.jpg?v=1770973581&width=400",
@@ -9151,152 +9061,52 @@
      "c": "Knitwear"
     },
     {
-     "title": "SUPERSONIC COACH JACKET",
-     "pct": 60,
-     "price": 60.0,
-     "compare": 150.0,
-     "url": "https://pleasuresnow.com/products/supersonic-coach-jacket",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Supersonic-Coach-Jacket-01.jpg?v=1772585501&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "QUESTION MARK T-SHIRT",
-     "pct": 60,
-     "price": 20.0,
-     "compare": 50.0,
-     "url": "https://pleasuresnow.com/products/question-mark-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Question-Mark-Tshirt-01.jpg?v=1772585455&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "NORDIQUE T-SHIRT",
-     "pct": 60,
-     "price": 20.0,
-     "compare": 50.0,
-     "url": "https://pleasuresnow.com/products/nordique-t-shirt-faded-black",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Nordique-Tshirt-Faded-Black-01.jpg?v=1772585440&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "ALL ACCESS T-SHIRT",
-     "pct": 60,
-     "price": 20.0,
-     "compare": 50.0,
-     "url": "https://pleasuresnow.com/products/all-access-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Access-All-Areas-Black-01.jpg?v=1772585318&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "EXPERIMENT JORTS",
-     "pct": 60,
-     "price": 40.0,
-     "compare": 100.0,
-     "url": "https://pleasuresnow.com/products/pleasures-experiment-jorts-indigo-su26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/EXPERIMENT-JORTS-01.jpg?v=1781047409&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "REVERSIBLE BUCKET HAT",
-     "pct": 60,
-     "price": 20.0,
-     "compare": 50.0,
-     "url": "https://pleasuresnow.com/products/pleasures-reversible-bucket-hat-navy-u26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/UMBRO.BUCKETHAT.06_aa11bfe2-6224-45c7-8570-a805bacfd3ed.jpg?v=1786396103&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "DOUBLE SKULL HOODIE",
+     "title": "FORMULA FAUX LEATHER PANTS",
      "pct": 48,
-     "price": 55.0,
-     "compare": 106.0,
-     "url": "https://pleasuresnow.com/products/double-skull-hoodie-black-blackfriday-bf26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/DOUBLESKULL.HOODIE.BLACK.01.jpg?v=1794442591&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "ONYX T-SHIRT",
-     "pct": 46,
-     "price": 25.0,
-     "compare": 46.0,
-     "url": "https://pleasuresnow.com/products/onyx-t-shirt-black-black-blackfriday-bf26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ONYX.SHIRT.BLACK.01_87e96835-46ad-420c-a23a-1e8c75e44d80.jpg?v=1794509118&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "GIRL IS A GUN T-SHIRT",
-     "pct": 46,
-     "price": 25.0,
-     "compare": 46.0,
-     "url": "https://pleasuresnow.com/products/girl-is-a-gun-t-shirt-black-black-blackfriday-bf26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/GIAG.BLACK.01.jpg?v=1794437503&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "MENTAL LAXATIVE T-SHIRT",
-     "pct": 46,
-     "price": 25.0,
-     "compare": 46.0,
-     "url": "https://pleasuresnow.com/products/mental-laxative-t-shirt-white-blackfriday-bf26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/LAXATIVESHIRT.WHITE.01.jpg?v=1794436737&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "STARS HOODIE",
-     "pct": 46,
-     "price": 65.0,
-     "compare": 120.0,
-     "url": "https://pleasuresnow.com/products/pleasures-stars-hoodie-black-famous-cc26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/STARS.HOODIE.BLACK.01.jpg?v=1792538088&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "FREAK SWEATPANTS",
-     "pct": 44,
-     "price": 50.0,
-     "compare": 90.0,
-     "url": "https://pleasuresnow.com/products/pleasures-freak-sweatpants-black-famous-cc26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/FREAK.SWEATPANTS.01.jpg?v=1792538106&width=400",
+     "price": 80.0,
+     "compare": 155.0,
+     "url": "https://pleasuresnow.com/products/pleasures-formula-pants-black-h26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Formula-Pants-Black-01.jpg?v=1793295284&width=400",
      "g": "M",
      "c": "Bottoms"
     },
     {
-     "title": "SLIP HEAVYWEIGHT POCKET SHIRT",
-     "pct": 43,
-     "price": 40.0,
-     "compare": 70.0,
-     "url": "https://pleasuresnow.com/products/pleasures-slip-heavyweight-pocket-shirt-white-f26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Slip-Heavyweight-Pocket-Tshirt-White-01.jpg?v=1786685022&width=400",
+     "title": "FREAK T-SHIRT",
+     "pct": 46,
+     "price": 25.0,
+     "compare": 46.0,
+     "url": "https://pleasuresnow.com/products/pleasures-freak-t-shirt-black-famous-cc26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/FREAK.TEE.BLACKGLITTER.01_911a8aed-7737-40d2-9a24-9c5f590ecf3d.jpg?v=1792538041&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "STATUE T-SHIRT",
+     "pct": 45,
+     "price": 30.0,
+     "compare": 55.0,
+     "url": "https://pleasuresnow.com/products/pleasures-statue-t-shirt-black-apollo-red-cc26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ApolloRedStatueTeeFront.jpg?v=1791164863&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "BAT T-SHIRT",
+     "pct": 45,
+     "price": 30.0,
+     "compare": 55.0,
+     "url": "https://pleasuresnow.com/products/pleasures-bat-t-shirt-washed-black-apollo-red-cc26",
+     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ApolloRedBatTeePigmentDye.jpg?v=1791164675&width=400",
      "g": "M",
      "c": "Tops"
     },
     {
      "title": "DEATH T-SHIRT",
-     "pct": 36,
-     "price": 32.0,
+     "pct": 44,
+     "price": 28.0,
      "compare": 50.0,
      "url": "https://pleasuresnow.com/products/pleasures-death-t-shirt-black-oil-wash-famous-cc26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/DEATH.TEE.CHARCOAL.01.jpg?v=1792538059&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "FREAK T-SHIRT",
-     "pct": 35,
-     "price": 30.0,
-     "compare": 46.0,
-     "url": "https://pleasuresnow.com/products/pleasures-freak-t-shirt-black-famous-cc26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/FREAK.TEE.BLACKGLITTER.01_911a8aed-7737-40d2-9a24-9c5f590ecf3d.jpg?v=1792538041&width=400",
      "g": "M",
      "c": "Tops"
     }
@@ -11817,7 +11627,7 @@
    "domain": "www.stinegoya.com",
    "cat": "scandi",
    "currency": "DKK",
-   "checked": 284,
+   "checked": 283,
    "on_sale": 9,
    "max_pct": 50,
    "median_pct": 50,
@@ -11959,22 +11769,33 @@
    ]
   },
   {
-   "brand": "A.P.C. Paris",
-   "domain": "www.apc.fr",
-   "cat": "french",
-   "currency": "EUR",
-   "checked": 1064,
-   "on_sale": 0,
-   "max_pct": 0,
-   "median_pct": 0,
-   "top": []
-  },
-  {
    "brand": "Rouje",
    "domain": "www.rouje.com",
    "cat": "french",
    "currency": "EUR",
    "checked": 645,
+   "on_sale": 1,
+   "max_pct": 20,
+   "median_pct": 20,
+   "top": [
+    {
+     "title": "Serviettes OLIVIA",
+     "pct": 20,
+     "price": 16.0,
+     "compare": 20.0,
+     "url": "https://www.rouje.com/products/olivia-towel-set",
+     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/NOELAH24_HOM_14996copie.jpg?v=1722245405&width=400",
+     "g": "W",
+     "c": "Other"
+    }
+   ]
+  },
+  {
+   "brand": "A.P.C. Paris",
+   "domain": "www.apc.fr",
+   "cat": "french",
+   "currency": "EUR",
+   "checked": 1070,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -12018,7 +11839,7 @@
    "domain": "www.toteme.com",
    "cat": "scandi",
    "currency": "SEK",
-   "checked": 1957,
+   "checked": 1958,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -12029,7 +11850,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1001,
+   "checked": 999,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,

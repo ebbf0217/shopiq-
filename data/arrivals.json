@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T21:44:31+00:00",
+ "fetched_at": "2026-12-14T14:16:02+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -10,114 +10,214 @@
    "collection": "https://www.aloyoga.com/collections/new-arrivals",
    "items": [
     {
-     "title": "Suit Up Trouser (Short) - Rich Bordeaux",
-     "price": 148.0,
+     "title": "Oversized Sherpa Trench - Chai Latte",
+     "price": 298.0,
      "compare": null,
-     "type": "Women:Bottoms:Pants",
-     "url": "https://www.aloyoga.com/products/w54428r-suit-up-trouser-short-rich-bordeaux",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54187R_06547_b1_s1_a2_dFA26_m18_1.jpg?v=1791269348&width=400",
-     "g": "W",
-     "c": "Bottoms"
+     "type": "Men:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/u4012r-sherpa-trench-chai-latte-mens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U4012R_06660_b1_s1_a1_m198.jpg?v=1762150626&width=400",
+     "g": "U",
+     "c": "Outerwear"
     },
     {
-     "title": "Sherpa Edge Bomber - Java Brown",
-     "price": 228.0,
+     "title": "Oversized Sherpa Trench - Chai Latte",
+     "price": 298.0,
      "compare": null,
      "type": "Women:Outerwear:Jackets",
-     "url": "https://www.aloyoga.com/products/w4530r-sherpa-edge-bomber-java-brown",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4530R_08194_b2_s1_a1_dFA26_m18_1.jpg?v=1791353713&width=400",
+     "url": "https://www.aloyoga.com/products/u4012r-sherpa-trench-chai-latte",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U4012R_06660_b1_s1_a2_m242.jpg?v=1775148303&width=400",
      "g": "W",
      "c": "Outerwear"
     },
     {
-     "title": "Double Take Short Sleeve - Rich Bordeaux",
-     "price": 88.0,
+     "title": "First-Class Blazer - Steel Grey",
+     "price": 173.0,
+     "compare": 248.0,
+     "type": "Women:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/w4603r-first-class-blazer-steel-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4603R_05541_b1_s1_a1_1_m177.jpg?v=1739422860&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Match Point Tennis Skirt - Dune Grass",
+     "price": 78.0,
+     "compare": null,
+     "type": "Women:Bottoms:Skirts",
+     "url": "https://www.aloyoga.com/products/w6240r-match-point-tennis-skirt-dune-grass",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6240R_07947_b2_s1_a2_dSU26_m18.jpg?v=1784743970&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Sway Bootcut Sweatpant - Summer Romance Red",
+     "price": 128.0,
+     "compare": null,
+     "type": "Women:Bottoms:Sweatpants",
+     "url": "https://www.aloyoga.com/products/w51304r-sway-bootcut-sweatpant-summer-romance-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51304R_07952_b2_s1_a1_dSU26_m270.png?v=1779862504&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Conquer Reform Crewneck Short Sleeve - Blue Breeze",
+     "price": 78.0,
      "compare": null,
      "type": "Men:Tops:Short Sleeves",
-     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-rich-bordeaux",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_06547_b2_s1_a1_dFA26_m243.jpg?v=1791360483&width=400",
+     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-blue-breeze",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_07948_b2_s1_a1_dSU26_m275.jpg?v=1779204911&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Soho Pullover - Ivory",
+     "price": 98.0,
+     "compare": null,
+     "type": "Women:Outerwear:Coverups:Pullovers",
+     "url": "https://www.aloyoga.com/products/w3295r-soho-pullover-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3295R_03299_b1_s1_a1_1_m91.jpg?v=1734054830&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Cropped Micro Plisse Jacket - White",
+     "price": 103.0,
+     "compare": 148.0,
+     "type": "Women:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/w4602r-cropped-micro-plisse-jacket-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4602R_00_b1_s1_a1_1_m196.jpg?v=1722383592&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Sway Full Zip Hoodie - Plum Kiss",
+     "price": 102.0,
+     "compare": 128.0,
+     "type": "Women:Outerwear:Coverups:Hoodies",
+     "url": "https://www.aloyoga.com/products/w3980r-sway-full-zip-hoodie-plum-kiss",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3980R_0965_b1_s1_a1_dSP26_m241.jpg?v=1769114687&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Hazy Mock Neck Pullover - Anthracite",
+     "price": 138.0,
+     "compare": null,
+     "type": "Women:Outerwear:Coverups:Pullovers",
+     "url": "https://www.aloyoga.com/products/w3845r-hazy-mock-neck-pullover-anthracite",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3845R_02125_b1_s1_a4_m261.jpg?v=1774029654&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Scholar Crew Neck Sweater - Ivory",
+     "price": 198.0,
+     "compare": null,
+     "type": "Women:Outerwear:Coverups:Sweaters",
+     "url": "https://www.aloyoga.com/products/m3224r-scholar-crew-neck-sweater-ivory-womens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3224R_03299_b1_s1_a1_1_m174.jpg?v=1705086169&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Scholar Crew Neck Sweater - Ivory",
+     "price": 198.0,
+     "compare": null,
+     "type": "Men:Outerwear:Coverups:Sweaters",
+     "url": "https://www.aloyoga.com/products/m3224r-scholar-crew-neck-sweater-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3224R_03299_b1_s3_a1_1_m93.jpg?v=1705086152&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "ALO Softsculpt Define Legging - Rich Bordeaux",
+     "price": 134.0,
+     "compare": null,
+     "type": "Women:Bottoms:Leggings",
+     "url": "https://www.aloyoga.com/products/w54598r-alo-softsculpt-define-legging-rich-bordeaux",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54598R_06547_b1_s1_a5_dFA26_m207_1.jpg?v=1791270200&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Alosoft Mid-Rise Finesse Wide Leg Sweatpant - Black",
+     "price": 108.0,
+     "compare": null,
+     "type": "Women:Bottoms:Sweatpants",
+     "url": "https://www.aloyoga.com/products/w54413r-alosoft-mid-rise-finesse-wide-leg-sweatpant-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54413R_01_b1_s1_a2_dFA26_m161.jpg?v=1784876493&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Double Take Short Sleeve - Green Olive",
+     "price": 70.0,
+     "compare": 88.0,
+     "type": "Women:Tops:Short Sleeves",
+     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-green-olive-womens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_06464_b1_s1_a2_m241_62d4e6e1-680c-4972-9791-efae801d914c.jpg?v=1756376170&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Double Take Short Sleeve - Green Olive",
+     "price": 70.0,
+     "compare": 88.0,
+     "type": "Men:Tops:Short Sleeves",
+     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_06464_b2_s1_a6_m180.jpg?v=1757355864&width=400",
      "g": "M",
      "c": "Bottoms"
     },
     {
-     "title": "Accolade Crew Neck Pullover - Burgundy",
-     "price": 138.0,
-     "compare": null,
-     "type": "Men:Outerwear:Coverups:Pullovers",
-     "url": "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-burgundy-mens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3031RG_06465_b1_s1_a4_m243.jpg?v=1757417354&width=400",
-     "g": "U",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Accolade Crew Neck Pullover - Burgundy",
-     "price": 138.0,
-     "compare": null,
-     "type": "Women:Outerwear:Coverups:Pullovers",
-     "url": "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3031RG_06465_b2_s1_a1_m54.jpg?v=1757322065&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Cashmere Wool Harmony Cardigan - Rich Bordeaux",
-     "price": 288.0,
-     "compare": null,
-     "type": "Women:Outerwear:Coverups:Sweaters",
-     "url": "https://www.aloyoga.com/products/w31093r-cashmere-wool-harmony-cardigan-rich-bordeaux",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W31093R_06547_b1_s1_a3_dFA26_m241_1.jpg?v=1791268188&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Ribbed Sea Coast Long Sleeve - Black",
-     "price": 74.0,
-     "compare": null,
-     "type": "Women:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/w3781r-ribbed-sea-coast-long-sleeve-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3781R_01_b1_s1_a1_dSU26_m54_d2d9f108-efaa-4292-a9db-d84c9bd4e60a.jpg?v=1772063194&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Serenity Wide Leg Sweatpant - Oatmeal Heather",
-     "price": 128.0,
-     "compare": null,
-     "type": "Women:Bottoms:Sweatpants",
-     "url": "https://www.aloyoga.com/products/w54162r-serenity-wide-leg-sweatpant-oatmeal-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54162R_04357_b2_s1_a1_dSP26_m54.jpg?v=1772526507&width=400",
-     "g": "W",
+     "title": "Conquer Revitalize Pant - Black",
+     "price": 89.0,
+     "compare": 128.0,
+     "type": "Men:Bottoms:Pants",
+     "url": "https://www.aloyoga.com/products/m5070r-revitalize-pant-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_01_b1_s1_a3_1_m198.jpg?v=1734054724&width=400",
+     "g": "M",
      "c": "Bottoms"
     },
     {
-     "title": "Performance Conquer Headband - Steel Grey",
-     "price": 23.0,
-     "compare": 34.0,
-     "type": "Women:Accessories:Hair Management:Headbands",
-     "url": "https://www.aloyoga.com/products/a0518u-performance-conquer-headband-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0518U_05541_b1_s1_a1.jpg?v=1734054781&width=400",
+     "title": "Scholar Cardigan Sweater - Black",
+     "price": 138.0,
+     "compare": 198.0,
+     "type": "Women:Outerwear:Coverups:Sweaters",
+     "url": "https://www.aloyoga.com/products/m3227r-scholar-cardigan-sweater-black-womens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3227R_01_b1_s1_a1_1_m54.jpg?v=1705981846&width=400",
      "g": "U",
-     "c": "Accessories"
+     "c": "Outerwear"
     },
     {
-     "title": "Alosoft Crop Finesse Long Sleeve - Bold Red",
-     "price": 54.0,
-     "compare": 78.0,
-     "type": "Women:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/w3601r-alosoft-crop-finesse-long-sleeve-bold-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3601R_05814_b1_s1_a1_1_m215.jpg?v=1733506794&width=400",
-     "g": "W",
-     "c": "Tops"
+     "title": "Scholar Cardigan Sweater - Black",
+     "price": 138.0,
+     "compare": 198.0,
+     "type": "Men:Outerwear:Coverups:Sweaters",
+     "url": "https://www.aloyoga.com/products/m3227r-scholar-cardigan-sweater-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3227R_01_b1_s3_a1_1_m93.jpg?v=1705085726&width=400",
+     "g": "U",
+     "c": "Outerwear"
     },
     {
-     "title": "All Day Tank - Pink Summer Crush",
-     "price": 34.0,
-     "compare": 58.0,
-     "type": "Women:Tops:Tanks",
-     "url": "https://www.aloyoga.com/products/w2730r-all-day-tank-pink-summer-crush",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2730R_05443_b1_s1_a3_1_m192.jpg?v=1714164973&width=400",
-     "g": "W",
-     "c": "Tops"
+     "title": "Oversized Sherpa Trench - Espresso",
+     "price": 298.0,
+     "compare": null,
+     "type": "Men:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/u4012r-sherpa-trench-espresso-mens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U4012R_04064_b1_s1_a1_1_m93.jpg?v=1695784652&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Oversized Sherpa Trench - Espresso",
+     "price": 298.0,
+     "compare": null,
+     "type": "Women:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/u4012r-sherpa-trench-espresso",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U4012R_04064_b1_s1_a1_1_m206.jpg?v=1731521173&width=400",
+     "g": "U",
+     "c": "Outerwear"
     },
     {
      "title": "Lettuce Edge Grip Sock - Espresso",
@@ -130,124 +230,24 @@
      "c": "Accessories"
     },
     {
-     "title": "Sweet Escape Zip Up Hoodie - Oatmeal Heather",
-     "price": 118.0,
+     "title": "Semi-Sheer Oasis Boxy Long Sleeve - Black",
+     "price": 78.0,
      "compare": null,
-     "type": "Women:Outerwear:Coverups:Hoodies",
-     "url": "https://www.aloyoga.com/products/w3859r-sweet-escape-zip-up-hoodie-oatmeal-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3859R_04357_b2_s1_a1_1_m122.jpg?v=1723051997&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Ribbed Sea Coast Cropped Short Sleeve Tee - Black",
-     "price": 58.0,
-     "compare": null,
-     "type": "Women:Tops:Short Sleeves",
-     "url": "https://www.aloyoga.com/products/w1445r-ribbed-sea-coast-cropped-short-sleeve-tee-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1445R_01_b1_s1_a1_1_m76_fcae1aaf-10ff-4b8a-b440-07e444884756.jpg?v=1732136794&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Women's Plush Lush Sock - Ivory",
-     "price": 32.0,
-     "compare": null,
-     "type": "Women:Accessories:Socks",
-     "url": "https://www.aloyoga.com/products/a0429w-plush-lush-sock-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0429W_032991_b1_a1_413e7c8e-a423-426e-abdb-b733d0fd486a.jpg?v=1777696244&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Sway Full Zip Hoodie - Navy",
-     "price": 128.0,
-     "compare": null,
-     "type": "Women:Outerwear:Coverups:Hoodies",
-     "url": "https://www.aloyoga.com/products/w3980r-sway-full-zip-hoodie-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3980R_03842_b2_s1_a1_dSU26_m143.png?v=1778757257&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Airlift Headband - Plum Kiss",
-     "price": 30.0,
-     "compare": 38.0,
-     "type": "Women:Accessories:Hair Management:Headbands",
-     "url": "https://www.aloyoga.com/products/a0054u-airlift-headband-plum-kiss",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0054U_0965_b1_s1_a1_dSP26.jpg?v=1769058850&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Ripstop Electric Jacket - White",
-     "price": 188.0,
-     "compare": null,
-     "type": "Women:Outerwear:Jackets",
-     "url": "https://www.aloyoga.com/products/w4746r-ripstop-electric-jacket-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4746R_05594_b2_s1_a1_dSP26_m0.jpg?v=1775109760&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Alosoft Level Up Full Zip Tank - White",
-     "price": 88.0,
-     "compare": null,
-     "type": "Women:Tops:Tanks",
-     "url": "https://www.aloyoga.com/products/w2830r-alosoft-level-up-full-zip-tank-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2830R_05594_b2_s1_a12_dSU26_m241.jpg?v=1785182515&width=400",
+     "type": "Women:Tops:Long Sleeves",
+     "url": "https://www.aloyoga.com/products/w31252r-semi-sheer-oasis-boxy-long-sleeve-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W31252R_01_b1_s1_a4_dFA26_m18.jpg?v=1788989393&width=400",
      "g": "W",
      "c": "Tops"
     },
     {
-     "title": "ALO Vapor Crewneck Short Sleeve - Desert Sage",
-     "price": 68.0,
+     "title": "Washed Accolade Straight Leg Sweatpant - Grey Sky Wash",
+     "price": 148.0,
      "compare": null,
-     "type": "Men:Tops:Short Sleeves",
-     "url": "https://www.aloyoga.com/products/m1228r-alo-vapor-crewneck-short-sleeve-desert-sage",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1228R_08172_b2_s1_a1_dSP26_m257_463fdd27-05da-4444-bcc2-f6b4b3c72c71.jpg?v=1773167195&width=400",
+     "type": "Men:Bottoms:Sweatpants",
+     "url": "https://www.aloyoga.com/products/u5019rg-washed-accolade-straight-leg-sweatpant-grey-sky-wash-mens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U5019RG_06024_b1_s1_a1_dSU25_m243.jpg?v=1785384576&width=400",
      "g": "U",
      "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft Back For More Tee - Candlelight Yellow",
-     "price": 54.0,
-     "compare": 68.0,
-     "type": "Women:Tops:Short Sleeves",
-     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-candlelight-yellow",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06645_b2_s1_a1_m191.jpg?v=1766048744&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cropped AloBreezy Full-Zip Hoodie - Black",
-     "price": 89.0,
-     "compare": 128.0,
-     "type": "Women:Outerwear:Coverups:Hoodies",
-     "url": "https://www.aloyoga.com/products/w3923r-cropped-breezy-full-zip-hoodie-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3923R_01_b1_s1_a1_1_m54.jpg?v=1739241232&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Gold Rush Puffer - Winter Frost",
-     "price": 198.0,
-     "compare": null,
-     "type": "Women:Outerwear:Jackets",
-     "url": "https://www.aloyoga.com/products/w4380r-gold-rush-puffer-winter-frost",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4380R_06646_b1_s1_a2_m209_b7f50b95-e786-4494-953b-25184b1efe57.jpg?v=1776709034&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Captivate Puffer - Black",
-     "price": 248.0,
-     "compare": null,
-     "type": "Women:Outerwear:Jackets",
-     "url": "https://www.aloyoga.com/products/w4701r-captivate-puffer-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4701R_01_b1_s1_a1_m191_1276497d-48cf-4dd4-80a2-d660007848bf.jpg?v=1759281680&width=400",
-     "g": "W",
-     "c": "Outerwear"
     },
     {
      "title": "Faux Suede Downtime Short Sleeve - Bone",
@@ -470,22 +470,22 @@
      "c": "Bottoms"
     },
     {
+     "title": "Waffle Lounge Long Sleeve Crew - Anthracite",
+     "price": 138.0,
+     "compare": null,
+     "type": "Men:Tops:Long Sleeves",
+     "url": "https://www.aloyoga.com/products/m3322r-waffle-lounge-long-sleeve-crew-anthracite",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3322R_02125_b1_s1_a4_dFA26_m245.jpg?v=1792428518&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
      "title": "Textured Knit Long Sleeve Polo - Black",
      "price": 148.0,
      "compare": null,
      "type": "Men:Tops:Long Sleeves",
      "url": "https://www.aloyoga.com/products/m3310r-textured-knit-long-sleeve-polo-black",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3310R_01_b1_s1_a10_m198.jpg?v=1790637309&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Textured Knit Long Sleeve Polo - Ivory",
-     "price": 148.0,
-     "compare": null,
-     "type": "Men:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/m3310r-textured-knit-long-sleeve-polo-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3310R_03299_b2_s1_a3_dFA26_m245.jpg?v=1790637011&width=400",
      "g": "M",
      "c": "Tops"
     }
@@ -2752,6 +2752,16 @@
    "collection": "https://www.toteme.com/collections/new-in",
    "items": [
     {
+     "title": "Shearling winter hat tan",
+     "price": 3500.0,
+     "compare": null,
+     "type": "Hats",
+     "url": "https://www.toteme.com/products/plush-shearling-winter-hat-tan",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS_FW25__HAT_SEASONAL_254-WSH878-LE0169-105_SHEARLING_WINTER_HAT_TAN_front_GB.jpg?v=1750768227&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
      "title": "Classic stripe shirt ice/azure",
      "price": 2900.0,
      "compare": null,
@@ -2978,16 +2988,6 @@
      "type": "Hats",
      "url": "https://www.toteme.com/products/rib-knit-beanie-navy",
      "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS_PS27_HATS_271-WSH0051-001-016_RIB_KNIT_BEANIE_NAVY_front_GB.jpg?v=1790679183&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Rib knit beanie ecru",
-     "price": 1800.0,
-     "compare": null,
-     "type": "Hats",
-     "url": "https://www.toteme.com/products/rib-knit-beanie-ecru",
-     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS_PS27_HATS_271-WSH0051-001-116_RIB_KNIT_BEANIE_ECRU_front_GB.jpg?v=1790679141&width=400",
      "g": "W",
      "c": "Accessories"
     }
@@ -3778,14 +3778,14 @@
      "c": "Shoes"
     },
     {
-     "title": "Sue Serif Logo Socks - White/Army Green/Saffron",
-     "price": 35.0,
+     "title": "Nora Sporting Club Bottle - Faded Black",
+     "price": 65.0,
      "compare": null,
-     "type": "Ivy Socks",
-     "url": "https://www.sportyandrich.com/products/sue-serif-logo-socks-white-army-green-saffron-fw26-90s-streetwear",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/SERIFLOGOSOCKSWHITE_ARMYGREEN_SAFFRON-1.jpg?v=1795039156&width=400",
+     "type": "Large bottle",
+     "url": "https://www.sportyandrich.com/products/nora-sporting-club-bottle-faded-black-fw26-90s-streetwear",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/SPORTINGCLUBBOTTLEFADEDBLACK_WHITE-1.jpg?v=1795031544&width=400",
      "g": "U",
-     "c": "Accessories"
+     "c": "Bottoms"
     },
     {
      "title": "Dayan Bold Logo Lite Jacket - Chalk/White",
@@ -7659,7 +7659,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-curved-hem-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11007.101DNY_SS_CURVED_HEM_PIMA_DRESS_NAVY_3495.jpg?v=1714080748&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11007.101_PIMA_CURVED_HEM_TEE_DUSTY_OLIVE_54727_1.jpg?v=1790403913&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7679,7 +7679,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/vintage-thermal-surplus-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11025.283CBW_-Vintage-Thermal-Surplus-Tee_CBW_2000_R2.jpg?v=1759338683&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11025.283_VINTAGE-THERMAL-SURPLUS-TEE_BLACK_56315_1.jpg?v=1787863115&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7699,7 +7699,7 @@
      "compare": null,
      "type": "Coats",
      "url": "https://www.buckmason.com/products/felted-chore-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/featherstone_2.jpg?v=1787963346&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16003.403_FELTEDCHORECOAT_MARLEDINK_80047_1.jpg?v=1790188258&width=400",
      "g": "M",
      "c": "Outerwear"
     },
@@ -7729,7 +7729,7 @@
      "compare": null,
      "type": "Shirts",
      "url": "https://www.buckmason.com/products/pacific-twill-flannel-one-pocket-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM13366.1771_PACIFIC_TWILL_FLANNEL_BD_SHIRT_RUST_BROWN_GUN_CLUB_84615_1.jpg?v=1790807013&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM13366.1786_PACIFICTWILLFLANNELBDSHIRT_OATMEALNAILHEAD_876881_1.jpg?v=1796837753&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -10085,16 +10085,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Hidji D&D Football Shirt",
-     "price": 155.0,
-     "compare": null,
-     "type": "Jerseys",
-     "url": "https://bbcicecream.com/products/hidji-d_d-football-shirt-bbchm-w02-gray",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY2_BBCHM-W02_LAY-FRONT_1.png?v=1796167223&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
      "title": "Hidji Team IC Running Dog Basketball Shorts",
      "price": 120.0,
      "compare": null,
@@ -10103,6 +10093,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY2_BBCHM-W05_LAY-FRONT_1.png?v=1796168900&width=400",
      "g": "M",
      "c": "Bottoms"
+    },
+    {
+     "title": "Hidji D&D Football Shirt",
+     "price": 155.0,
+     "compare": null,
+     "type": "Jerseys",
+     "url": "https://bbcicecream.com/products/hidji-d_d-football-shirt-bbchm-w02-gray",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY2_BBCHM-W02_LAY-FRONT_1.png?v=1796167223&width=400",
+     "g": "M",
+     "c": "Tops"
     },
     {
      "title": "Hidji Script Chaser Baby Tee",
@@ -10195,7 +10195,7 @@
     },
     {
      "title": "GIRL IS A GUN HOODIE",
-     "price": 45.0,
+     "price": 40.0,
      "compare": 106.0,
      "type": "HOODY",
      "url": "https://pleasuresnow.com/products/girl-is-a-gun-hoodie-black-blackfriday-bf26",
@@ -10205,7 +10205,7 @@
     },
     {
      "title": "GARGOYLE HOODIE",
-     "price": 40.0,
+     "price": 30.0,
      "compare": 106.0,
      "type": "HOODY",
      "url": "https://pleasuresnow.com/products/gargoyle-hoodie-black-blackfriday-bf26",
@@ -10215,7 +10215,7 @@
     },
     {
      "title": "DOUBLE SKULL HOODIE",
-     "price": 55.0,
+     "price": 40.0,
      "compare": 106.0,
      "type": "HOODY",
      "url": "https://pleasuresnow.com/products/double-skull-hoodie-black-blackfriday-bf26",
@@ -10225,7 +10225,7 @@
     },
     {
      "title": "ANGEL HOODIE",
-     "price": 45.0,
+     "price": 30.0,
      "compare": 106.0,
      "type": "HOODY",
      "url": "https://pleasuresnow.com/products/angel-hoodie-black-blackfriday-bf26",
@@ -10235,8 +10235,8 @@
     },
     {
      "title": "STATUE T-SHIRT",
-     "price": 55.0,
-     "compare": null,
+     "price": 30.0,
+     "compare": 55.0,
      "type": "T-SHIRT",
      "url": "https://pleasuresnow.com/products/pleasures-statue-t-shirt-black-apollo-red-cc26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ApolloRedStatueTeeFront.jpg?v=1791164863&width=400",
@@ -10245,7 +10245,7 @@
     },
     {
      "title": "ANGEL T-SHIRT",
-     "price": 20.0,
+     "price": 17.0,
      "compare": 46.0,
      "type": "T-SHIRT",
      "url": "https://pleasuresnow.com/products/angel-t-shirt-black-blackfriday-bf26",
@@ -10255,7 +10255,7 @@
     },
     {
      "title": "INCOGNITO T-SHIRT",
-     "price": 20.0,
+     "price": 15.0,
      "compare": 46.0,
      "type": "T-SHIRT",
      "url": "https://pleasuresnow.com/products/incognito-t-shirt-white-blackfriday-bf26",
@@ -10265,7 +10265,7 @@
     },
     {
      "title": "GIRL IS A GUN T-SHIRT",
-     "price": 25.0,
+     "price": 20.0,
      "compare": 46.0,
      "type": "T-SHIRT",
      "url": "https://pleasuresnow.com/products/girl-is-a-gun-t-shirt-black-black-blackfriday-bf26",
@@ -10275,7 +10275,7 @@
     },
     {
      "title": "SANDBLAST HOODIE",
-     "price": 50.0,
+     "price": 40.0,
      "compare": 106.0,
      "type": "HOODY",
      "url": "https://pleasuresnow.com/products/sandblast-hoodie-black-blackfriday-bf26",
@@ -10285,7 +10285,7 @@
     },
     {
      "title": "ANGEL HOODIE",
-     "price": 40.0,
+     "price": 30.0,
      "compare": 106.0,
      "type": "HOODY",
      "url": "https://pleasuresnow.com/products/angel-hoodie-ash-blackfriday-bf26",
@@ -10295,7 +10295,7 @@
     },
     {
      "title": "PUPPIES HOODIE",
-     "price": 45.0,
+     "price": 30.0,
      "compare": 106.0,
      "type": "HOODY",
      "url": "https://pleasuresnow.com/products/puppies-hoodie-black-blackfriday-bf26",
@@ -10305,7 +10305,7 @@
     },
     {
      "title": "PUPPIES T-SHIRT",
-     "price": 20.0,
+     "price": 17.0,
      "compare": 46.0,
      "type": "T-SHIRT",
      "url": "https://pleasuresnow.com/products/puppies-t-shirt-black-blackfriday-bf26",
@@ -10315,7 +10315,7 @@
     },
     {
      "title": "PUPPIES HOODIE",
-     "price": 45.0,
+     "price": 35.0,
      "compare": 106.0,
      "type": "HOODY",
      "url": "https://pleasuresnow.com/products/puppies-hoodie-red-blackfriday-bf26",
@@ -10325,7 +10325,7 @@
     },
     {
      "title": "NATURE T-SHIRT",
-     "price": 20.0,
+     "price": 12.0,
      "compare": 46.0,
      "type": "T-SHIRT",
      "url": "https://pleasuresnow.com/products/nature-t-shirt-black-blackfriday-bf26",
@@ -10345,7 +10345,7 @@
     },
     {
      "title": "GARGOYLE T-SHIRT",
-     "price": 20.0,
+     "price": 15.0,
      "compare": 46.0,
      "type": "T-SHIRT",
      "url": "https://pleasuresnow.com/products/gargoyle-t-shirt-black-blackfriday-bf26",
@@ -10355,7 +10355,7 @@
     },
     {
      "title": "NATURE T-SHIRT",
-     "price": 20.0,
+     "price": 12.0,
      "compare": 46.0,
      "type": "T-SHIRT",
      "url": "https://pleasuresnow.com/products/nature-t-shirt-natural-blackfriday-bf26",
@@ -10365,7 +10365,7 @@
     },
     {
      "title": "MENTAL LAXATIVE T-SHIRT",
-     "price": 20.0,
+     "price": 17.0,
      "compare": 46.0,
      "type": "T-SHIRT",
      "url": "https://pleasuresnow.com/products/mental-laxative-t-shirt-black-blackfriday-bf26",
@@ -10375,7 +10375,7 @@
     },
     {
      "title": "ANGEL T-SHIRT",
-     "price": 20.0,
+     "price": 17.0,
      "compare": 46.0,
      "type": "T-SHIRT",
      "url": "https://pleasuresnow.com/products/angel-t-shirt-white-blackfriday-bf26",
@@ -10385,7 +10385,7 @@
     },
     {
      "title": "MENTAL LAXATIVE T-SHIRT",
-     "price": 25.0,
+     "price": 20.0,
      "compare": 46.0,
      "type": "T-SHIRT",
      "url": "https://pleasuresnow.com/products/mental-laxative-t-shirt-white-blackfriday-bf26",
@@ -10395,7 +10395,7 @@
     },
     {
      "title": "PUPPIES T-SHIRT",
-     "price": 20.0,
+     "price": 13.0,
      "compare": 46.0,
      "type": "T-SHIRT",
      "url": "https://pleasuresnow.com/products/puppies-t-shirt-white-blackfriday-bf26",
