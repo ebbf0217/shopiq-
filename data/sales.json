@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T14:16:02+00:00",
+ "fetched_at": "2026-12-15T12:02:16+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8,9 +8,9 @@
    "cat": "american",
    "currency": "USD",
    "checked": 4998,
-   "on_sale": 4184,
+   "on_sale": 4236,
    "max_pct": 85,
-   "median_pct": 60,
+   "median_pct": 55,
    "top": [
     {
      "title": "The Ribbed Scoopneck Dress | Black",
@@ -263,26 +263,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Cropped Luxe Fleece Hoodie | Cashmere Blue",
-     "pct": 49,
-     "price": 43.0,
-     "compare": 85.0,
-     "url": "https://www.everlane.com/products/f-swts-frc-crhd-ls-blu",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-10-25_F-SWTS-FRC-CRHD-LS-BLU_01.jpg?v=1791238125&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "RetroSoft Cotton One-Shoulder Tank | Mayfly",
-     "pct": 49,
-     "price": 18.0,
-     "compare": 35.0,
-     "url": "https://www.everlane.com/products/womens-retrosoft-cotton-oneshoulder-tank-mayfly",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2fe72642_429e.jpg?v=1775689205&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
      "title": "RetroSoft Cotton One-Shoulder Tank | Aleutian",
      "pct": 49,
      "price": 18.0,
@@ -299,46 +279,6 @@
      "compare": 35.0,
      "url": "https://www.everlane.com/products/womens-scoop-neck-tank-in-pointelle-deep-navy",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/14d7be36_ad05.jpg?v=1772006418&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Cropped Luxe Fleece Hoodie | Navy",
-     "pct": 49,
-     "price": 43.0,
-     "compare": 85.0,
-     "url": "https://www.everlane.com/products/womens-cropped-luxe-fleece-hoodie-navy",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/a4d025bf_e5ed.jpg?v=1757439208&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Cropped Luxe Fleece Hoodie | Dark Chocolate",
-     "pct": 49,
-     "price": 43.0,
-     "compare": 85.0,
-     "url": "https://www.everlane.com/products/womens-cropped-luxe-fleece-hoodie-dark-chocolate",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/3afc4b2c_1acc.jpg?v=1757439209&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Cropped Luxe Fleece Hoodie | Bone",
-     "pct": 49,
-     "price": 43.0,
-     "compare": 85.0,
-     "url": "https://www.everlane.com/products/womens-cropped-luxe-fleece-hoodie-bone",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/78de46b8_f04c.jpg?v=1757439208&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Cropped Luxe Fleece Hoodie | Black",
-     "pct": 49,
-     "price": 43.0,
-     "compare": 85.0,
-     "url": "https://www.everlane.com/products/womens-cropped-luxe-fleece-hoodie-black",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2192f1bd_f58f.jpg?v=1757439207&width=400",
      "g": "W",
      "c": "Knitwear"
     },
@@ -423,26 +363,6 @@
      "c": "Knitwear"
     },
     {
-     "title": "The 100% Human® Crew | Black",
-     "pct": 49,
-     "price": 18.0,
-     "compare": 35.0,
-     "url": "https://www.everlane.com/products/unisex-human-crew-sprint-black",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/f4b47a84_54dd.jpg?v=1753411399&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "The 100% Human® Crew | White",
-     "pct": 49,
-     "price": 18.0,
-     "compare": 35.0,
-     "url": "https://www.everlane.com/products/unisex-human-crew-sprint-white",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/6a9f7e29_1c70.jpg?v=1753411399&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
      "title": "The Ribbed Mockneck Tank | White",
      "pct": 49,
      "price": 18.0,
@@ -513,6 +433,66 @@
      "c": "Other"
     },
     {
+     "title": "The Cotton High-Rise Hipster | Dark Sage",
+     "pct": 47,
+     "price": 8.0,
+     "compare": 15.0,
+     "url": "https://www.everlane.com/products/womens-high-rise-hipster-dark-sage",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2bd979ee_ac80.jpg?v=1750093744&width=400",
+     "g": "W",
+     "c": "Other"
+    },
+    {
+     "title": "The Cotton High-Rise Bikini | Dark Sage",
+     "pct": 47,
+     "price": 8.0,
+     "compare": 15.0,
+     "url": "https://www.everlane.com/products/womens-high-rise-bikini-dark-sage",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/be0f5d99_9c95.jpg?v=1750093744&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "The Cotton Bikini | Dark Sage",
+     "pct": 47,
+     "price": 8.0,
+     "compare": 15.0,
+     "url": "https://www.everlane.com/products/womens-bikini-dark-sage",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/cd799ee2_754f.jpg?v=1750093743&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "The Off-Duty Terry Crew | Navy",
+     "pct": 46,
+     "price": 37.0,
+     "compare": 68.0,
+     "url": "https://www.everlane.com/products/womens-french-terry-relaxed-crewneck-navy",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/a77ac39c_ca2f.jpg?v=1753411688&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "The Off-Duty Long-Sleeve Tee | Pale Heather Grey",
+     "pct": 46,
+     "price": 37.0,
+     "compare": 68.0,
+     "url": "https://www.everlane.com/products/womens-premium-weight-jersey-top-pale-heather-grey",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/841d87fc_904c.jpg?v=1753411677&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "The Mariner Oversized Tee | Navy / Bone",
+     "pct": 46,
+     "price": 37.0,
+     "compare": 68.0,
+     "url": "https://www.everlane.com/products/womens-mariner-oversized-tee-navy-bone",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/b8002eea_0194.jpg?v=1753411935&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
      "title": "The Essential Organic Long-Sleeve Tee | Graphite",
      "pct": 46,
      "price": 26.0,
@@ -520,6 +500,16 @@
      "url": "https://www.everlane.com/products/mens-essential-organic-ls-tee-uniform-graphite2",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/4373413c_ec08.jpg?v=1753411934&width=400",
      "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "The Air Tee | Blush Pink",
+     "pct": 46,
+     "price": 26.0,
+     "compare": 48.0,
+     "url": "https://www.everlane.com/products/womens-air-oversized-crew-tee-blush-pink",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/05fa641e_1895.jpg?v=1753411627&width=400",
+     "g": "W",
      "c": "Knitwear"
     },
     {
@@ -581,6 +571,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/99c9b6fb_4305.jpg?v=1753411553&width=400",
      "g": "M",
      "c": "Bottoms"
+    },
+    {
+     "title": "Luxe Fleece Raglan Crewneck | Merlot",
+     "pct": 29,
+     "price": 60.0,
+     "compare": 85.0,
+     "url": "https://www.everlane.com/products/womens-fleece-raglan-crewneck-merlot",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/a32a3dbe_2ecc.jpg?v=1757611987&width=400",
+     "g": "W",
+     "c": "Knitwear"
     },
     {
      "title": "The Box-Cut Tee in Cotton Linen | Deep Taupe",
@@ -823,16 +823,6 @@
      "c": "Knitwear"
     },
     {
-     "title": "Tie-Back Tee in Organic Cotton | Black",
-     "pct": 29,
-     "price": 34.0,
-     "compare": 48.0,
-     "url": "https://www.everlane.com/products/womens-tie-back-tee-in-organic-cotton-black",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/Reshoot_2026-07-05_F-T-TCJ-TIE-SS-BLK_03.jpg?v=1783359643&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
      "title": "Textured Knit Tank | Bone",
      "pct": 29,
      "price": 55.0,
@@ -939,8 +929,8 @@
    "domain": "www.faithfullthebrand.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 865,
-   "on_sale": 692,
+   "checked": 862,
+   "on_sale": 689,
    "max_pct": 80,
    "median_pct": 60,
    "top": [
@@ -1551,7 +1541,7 @@
    "domain": "www.loveshackfancy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1740,
+   "checked": 1741,
    "on_sale": 667,
    "max_pct": 86,
    "median_pct": 30,
@@ -2333,7 +2323,7 @@
    "domain": "www.staud.clothing",
    "cat": "american",
    "currency": "USD",
-   "checked": 1919,
+   "checked": 1926,
    "on_sale": 654,
    "max_pct": 75,
    "median_pct": 30,
@@ -2955,8 +2945,8 @@
    "domain": "www.ullajohnson.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1312,
-   "on_sale": 651,
+   "checked": 1303,
+   "on_sale": 642,
    "max_pct": 60,
    "median_pct": 50,
    "top": [
@@ -3031,16 +3021,6 @@
      "c": "Dresses"
     },
     {
-     "title": "Gallina Corded Lace Skirt - Chalk",
-     "pct": 60,
-     "price": 720.0,
-     "compare": 1800.0,
-     "url": "https://www.ullajohnson.com/products/gallina-white-high-waisted-corded-lace-midi-skirt",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_GallinaCordedLaceSkirt_CHALK_SP260300_01_MAIN0.jpg?v=1789522092&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "Virginie Silk Skirt - Chartreuse",
      "pct": 60,
      "price": 236.0,
@@ -3069,16 +3049,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_OttoJacketwithEmbroidery_DRIFTWOOD_SP260510_01_MAIN_78aa53ca-f3c1-4503-bc3d-5676d13eebd5.jpg?v=1789522066&width=400",
      "g": "W",
      "c": "Outerwear"
-    },
-    {
-     "title": "Kasia Silk Dress - Violet",
-     "pct": 60,
-     "price": 356.0,
-     "compare": 890.0,
-     "url": "https://www.ullajohnson.com/products/kasia-floral-satin-sleeveless-midi-dress",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_KasiaSLSilkDress_VIOLET_SP260160_01_MAIN.jpg?v=1789521381&width=400",
-     "g": "W",
-     "c": "Dresses"
     },
     {
      "title": "Bijou Studded High Heel - Noir",
@@ -3207,6 +3177,26 @@
      "compare": 990.0,
      "url": "https://www.ullajohnson.com/products/zehra-draped-jacket-cinder",
      "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_ZehraTwillJacket_CINDER_PS260515_01_MAIN_f9deab88-454e-4a5b-b38b-49dcfe53eac1.jpg?v=1789521755&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "The Serge Short Sleeve Jacket - Noir",
+     "pct": 60,
+     "price": 220.0,
+     "compare": 550.0,
+     "url": "https://www.ullajohnson.com/products/the-serge-db-ss-jacket-noir",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/UJ9905053_SergeJacket_Noir_a_web.jpg?v=1789522086&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Fleur Belted Trench Coat - Inner Nature",
+     "pct": 60,
+     "price": 1440.0,
+     "compare": 3600.0,
+     "url": "https://www.ullajohnson.com/products/fleur-belted-trench-coat-inner-nature",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/UJ_PS26_1500x2250_4_41901877-3565-439e-ae8e-fff04fe6533b.jpg?v=1789522085&width=400",
      "g": "W",
      "c": "Outerwear"
     },
@@ -4921,11 +4911,51 @@
    "domain": "www.khaite.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1256,
-   "on_sale": 377,
+   "checked": 1254,
+   "on_sale": 375,
    "max_pct": 50,
    "median_pct": 40,
    "top": [
+    {
+     "title": "Ivanna Dress in Black",
+     "pct": 50,
+     "price": 890.0,
+     "compare": 1780.0,
+     "url": "https://www.khaite.com/products/ivanna-dress-in-black",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/IVANNA-DRESS_BLACK_5643385-200_GHOST.jpg?v=1777989935&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Nara Jacket in Black",
+     "pct": 50,
+     "price": 1100.0,
+     "compare": 2200.0,
+     "url": "https://www.khaite.com/products/nara-jacket-in-black-wool",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/NARA-JACKET_BLACK-WOOL_6215527-200_GHOST_jpg.jpg?v=1759343847&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Clover Pant in Camel",
+     "pct": 50,
+     "price": 990.0,
+     "compare": 1980.0,
+     "url": "https://www.khaite.com/products/clover-pant-in-camel",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/CLOVER_WOOL_CAMEL_GHOST.jpg?v=1747936760&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Leta Sweater in Biscotti",
+     "pct": 50,
+     "price": 590.0,
+     "compare": 1180.0,
+     "url": "https://www.khaite.com/products/leta-sweater-in-biscotti",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/LETA_BISCOTTI_CASHMERE_GHOST.jpg?v=1746663008&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
     {
      "title": "Candita Dress in Cornflower Blue",
      "pct": 50,
@@ -5117,16 +5147,6 @@
      "c": "Shoes"
     },
     {
-     "title": "Empire Belt in Black Leather with Gold",
-     "pct": 50,
-     "price": 345.0,
-     "compare": 690.0,
-     "url": "https://www.khaite.com/products/empire-belt-antique-gold-15mm-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/EMPIRE-BELT_ANTIQUE-GOLD-15MM_BLACK_10125-763-200_A_jpg.jpg?v=1759328439&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
      "title": "Delina Jean in Carlyle",
      "pct": 50,
      "price": 310.0,
@@ -5143,36 +5163,6 @@
      "compare": 2200.0,
      "url": "https://www.khaite.com/products/bella-knee-high-boot-100-in-black",
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/BELLA-KNEE-HIGH-BOOT-100_BLACK_F1117-992-200_A_jpg.jpg?v=1757969644&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Mia Pump in Black Patent Leather",
-     "pct": 50,
-     "price": 490.0,
-     "compare": 980.0,
-     "url": "https://www.khaite.com/products/mia-pump-45-in-black-patent-leather",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/MIA-PUMP-45_BLACK_F3085-938-200_A_jpg.jpg?v=1757969561&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Liria Ankle Strap Sandal in Black Glazed Leather",
-     "pct": 50,
-     "price": 540.0,
-     "compare": 1080.0,
-     "url": "https://www.khaite.com/products/liria-ankle-strap-sandal-75-in-black-leather",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/LIRIA-ANKLE-STRAP-SANDAL-75_BLACK_F3100-943-200_A_jpg.jpg?v=1757969776&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Miles Loafer in Vintage Brown Leather",
-     "pct": 50,
-     "price": 540.0,
-     "compare": 1080.0,
-     "url": "https://www.khaite.com/products/miles-loafer-35-in-vintage-brown-leather",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/MILES-LOAFER-35_VINTAGE-BROWN_F4060-992-646_A_jpg.jpg?v=1757969860&width=400",
      "g": "W",
      "c": "Shoes"
     },
@@ -5227,6 +5217,86 @@
      "c": "Outerwear"
     },
     {
+     "title": "Alexa Top in Dusty Rose",
+     "pct": 40,
+     "price": 1368.0,
+     "compare": 2280.0,
+     "url": "https://www.khaite.com/products/alexa-top-in-dusty-rose",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/ALEXA-TOP_DUSTY-ROSE_18286331-666_GHOST.jpg?v=1777559339&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Auggie Short in Dark Olive",
+     "pct": 40,
+     "price": 1008.0,
+     "compare": 1680.0,
+     "url": "https://www.khaite.com/products/auggie-short-in-dark-olive",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/AUGGIE-SHORT_DARK-OLIVE_3205582-429_GHOST_8ac93654-e217-41c0-bc01-685a761d94f9.jpg?v=1786727621&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Argo Top in Black with Floral Embroidery",
+     "pct": 40,
+     "price": 1788.0,
+     "compare": 2980.0,
+     "url": "https://www.khaite.com/products/argo-top-w-floral-emb-in-black",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/ARGO-TOP_BLACK_2477385-200_GHOST.jpg?v=1768486196&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Argo Top in Tea Stain with Floral Bouquet Embroidery",
+     "pct": 40,
+     "price": 1788.0,
+     "compare": 2980.0,
+     "url": "https://www.khaite.com/products/argo-top-w-floral-emb-in-tea-stain-bouquet-organza",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/ARGO-TOP_TEA-STAIN-BOUQUET_2477343-682_GHOST.jpg?v=1768486168&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Rohe Short in Absinthe",
+     "pct": 40,
+     "price": 828.0,
+     "compare": 1380.0,
+     "url": "https://www.khaite.com/products/rohe-short-in-absinthe",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/ROHE-SHORT_ABSINTHE_31994225-200_GHOST.jpg?v=1769385816&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Rohen Pant in Black Satin",
+     "pct": 40,
+     "price": 1008.0,
+     "compare": 1680.0,
+     "url": "https://www.khaite.com/products/rohen-pant-in-black-satin",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/ROHEN-PANT_BLACK-SATIN_31934225-200_GHOST_d8a86e53-ecfe-4da8-b545-8c92e7919fdc.jpg?v=1772214575&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Borden Pant in Black",
+     "pct": 40,
+     "price": 828.0,
+     "compare": 1380.0,
+     "url": "https://www.khaite.com/products/borden-pant-in-black",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/BORDEN-PANT_BLACK-WOOL_3198735-200_GHOST.jpg?v=1768486457&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Andra Top in Black",
+     "pct": 40,
+     "price": 1068.0,
+     "compare": 1780.0,
+     "url": "https://www.khaite.com/products/andra-top-in-black",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/ANDRA_BLACK_GHOST.jpg?v=1737150481&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
      "title": "Jane Flat in Dusty Pink Suede",
      "pct": 40,
      "price": 504.0,
@@ -5237,46 +5307,6 @@
      "c": "Shoes"
     },
     {
-     "title": "Daria Jean in Carlyle",
-     "pct": 40,
-     "price": 372.0,
-     "compare": 620.0,
-     "url": "https://www.khaite.com/products/daria-jean-in-carlyle",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/DARIA-JEAN_CARLYLE_1048902078-078_GHOST.jpg?v=1768486552&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Emmylou T-Shirt in Petal",
-     "pct": 40,
-     "price": 192.0,
-     "compare": 320.0,
-     "url": "https://www.khaite.com/products/emmylou-tee-shirt-in-petal",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/EMMYLOU-T-SHIRT_PETAL_2266138-579_GHOST.jpg?v=1768486733&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Garret Jacket in Camel",
-     "pct": 40,
-     "price": 1740.0,
-     "compare": 2900.0,
-     "url": "https://www.khaite.com/products/garret-jacket-in-camel",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/GARRET_CAMEL_GHOST.jpg?v=1747936880&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Somera Pant in Ivory Glow",
-     "pct": 40,
-     "price": 1128.0,
-     "compare": 1880.0,
-     "url": "https://www.khaite.com/products/somera-pant-in-ivory-glow",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/SOMERA-PANT_IVORY-GLOW_3190582-658_GHOST.jpg?v=1777560179&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "Marlene Low Pump in Pale Yellow",
      "pct": 40,
      "price": 648.0,
@@ -5285,16 +5315,6 @@
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/MARLENE-PUMP-50_PALE-YELLOW_F2055-1027-615_A_Alt.jpg?v=1777501338&width=400",
      "g": "W",
      "c": "Shoes"
-    },
-    {
-     "title": "Somera Pant in Black",
-     "pct": 40,
-     "price": 1128.0,
-     "compare": 1880.0,
-     "url": "https://www.khaite.com/products/somera-pant-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/SOMERA-PANT_BLACK_3190582-200_GHOST.jpg?v=1777560164&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "Loxley Skirt in Mud Leather",
@@ -5335,16 +5355,6 @@
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/YASMINA-TOP_BLACK-CREPE_24914114-200_GHOST.jpg?v=1777560093&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "Finley Jean in Dumas",
-     "pct": 40,
-     "price": 408.0,
-     "compare": 680.0,
-     "url": "https://www.khaite.com/products/finley-jean-in-dumas",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/FINLEY-JEAN_DUMAS_1186926068-068_GHOST.jpg?v=1777558723&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "Anden Skirt in Black Leather",
@@ -5403,26 +5413,6 @@
      "compare": 1280.0,
      "url": "https://www.khaite.com/products/wyatt-jacket-in-dumas",
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/WYATT-JACKET_DUMAS_1192926068-068_GHOST.jpg?v=1777558761&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Harmon Coat in Black Washed Leather",
-     "pct": 40,
-     "price": 4140.0,
-     "compare": 6900.0,
-     "url": "https://www.khaite.com/products/harmon-jacket-in-black-washed-leather",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/HARMON-JACKET_BLACK-LEATHER_62281007-200_GHOST_75ab0286-5433-4000-8a86-8564e708bf9e.jpg?v=1769104245&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Raelle Short in Black",
-     "pct": 40,
-     "price": 1320.0,
-     "compare": 2200.0,
-     "url": "https://www.khaite.com/products/raelle-short-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/RAELLE-SHORT_BLACK_3200582-200_GHOST.jpg?v=1768488560&width=400",
      "g": "W",
      "c": "Bottoms"
     }
@@ -6336,7 +6326,7 @@
    "cat": "designer",
    "currency": "USD",
    "checked": 1055,
-   "on_sale": 265,
+   "on_sale": 266,
    "max_pct": 60,
    "median_pct": 40,
    "top": [
@@ -7209,8 +7199,8 @@
    "domain": "www.allbirds.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 308,
-   "on_sale": 173,
+   "checked": 302,
+   "on_sale": 171,
    "max_pct": 60,
    "median_pct": 30,
    "top": [
@@ -8213,8 +8203,8 @@
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 713,
-   "on_sale": 130,
+   "checked": 730,
+   "on_sale": 136,
    "max_pct": 41,
    "median_pct": 30,
    "top": [
@@ -8259,6 +8249,86 @@
      "c": "Accessories"
     },
     {
+     "title": "Unisex Half-Crew Understated Sock - Bold Red",
+     "pct": 31,
+     "price": 22.0,
+     "compare": 32.0,
+     "url": "https://www.aloyoga.com/products/a0649u-unisex-half-crew-understated-sock-bold-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0649U_06243_b1_s1_a1_1.jpg?v=1733509042&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Goddess Ribbed Go-To Tank - Smoky Quartz",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2737r-goddess-ribbed-go-to-tank-smoky-quartz",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2737R_02512_b1_s1_a1_m207.jpg?v=1741882195&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Soho Sweatpant - Toasted Almond",
+     "pct": 31,
+     "price": 75.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/w5912r-soho-sweatpant-toasted-almond",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5912R_05131_b1_s1_a1_1_m91.jpg?v=1734054810&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airlift Solar Visor - Neon Bubblegum",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-neon-bubblegum",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/a0684u_06279_b1_s1_a3.jpg?v=1751442936&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Micro Plisse Game On Bra - Spruce Green",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9802r-micro-plisse-game-on-bra-spruce-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9802R_06023_b1_s1_a1_1_m174.jpg?v=1739242082&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airlift Line Up Bra - Winter Ivy",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/w9533r-airlift-line-up-bra-winter-ivy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9681R_05819_b1_s1_a1_1_m191.jpg?v=1732300782&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airlift Sleek Bra Tank - Black",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9829r-airlift-sleek-bra-tank-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9829R_01_b1_s1_a1_1_m174.jpg?v=1739910611&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Ribbed En Pointe Tank - Mushroom Heather",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9777r-ribbed-en-pointe-tank-mushroom-heather",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9777R_06049_b1_s1_a1_1_m231.jpg?v=1738614422&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
      "title": "7/8 High-Waist Airlift Legging - Steel Grey",
      "pct": 31,
      "price": 93.0,
@@ -8289,12 +8359,12 @@
      "c": "Bottoms"
     },
     {
-     "title": "Airlift High-Waist 7/8 Line Up Legging - Eclipse Blue",
+     "title": "Motivate Track Short - Spruce Green/White",
      "pct": 31,
-     "price": 100.0,
-     "compare": 144.0,
-     "url": "https://www.aloyoga.com/products/w51154r-airlift-high-waist-7-8-line-up-legging-eclipse-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51318R_05600_b1_s1_a1_1_m191.jpg?v=1734054680&width=400",
+     "price": 61.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/w6438r-motivate-track-short-spruce-green-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6438R_06045_b1_s1_a1_1_m54.jpg?v=1739240504&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -8309,16 +8379,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Unisex Half-Crew Understated Sock - Bold Red",
-     "pct": 31,
-     "price": 22.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0649u-unisex-half-crew-understated-sock-bold-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0649U_06243_b1_s1_a1_1.jpg?v=1733509042&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
      "title": "Seamless Winter Warm Plush Delight Bra - Celestial Blue",
      "pct": 31,
      "price": 51.0,
@@ -8327,56 +8387,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9805R_05816_b1_s1_a1_1_m18.jpg?v=1729225250&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "Alosoft Crop Finesse Long Sleeve - Bold Red",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w3601r-alosoft-crop-finesse-long-sleeve-bold-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3601R_05814_b1_s1_a1_1_m215.jpg?v=1733506794&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Micro Plisse Game On Bra - Spruce Green",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9802r-micro-plisse-game-on-bra-spruce-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9802R_06023_b1_s1_a1_1_m174.jpg?v=1739242082&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Seamless Winter Warm Plush Tank - Black",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w2782r-seamless-winter-warm-plush-tank-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2782R_01_b1_s1_a3_1_m18.jpg?v=1746471835&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "5\" Airbrush High-Waist Biker Short - Spearmint",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6311r-5-airbrush-high-waist-biker-short-spearmint",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6311R_06326_b1_s1_a4_m91.jpg?v=1747850687&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft High-Waist Heart Throb Legging - Seashell Blue Heather/White",
-     "pct": 31,
-     "price": 93.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w54172r-alosoft-high-waist-heart-throb-legging-seashell-blue-heather-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54172R_05442_b2_s1_a1_m196.jpg?v=1749544324&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "Airlift Solar Visor - Spearmint",
@@ -8439,16 +8449,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Alosoft Serve It Up Skirt - Seashell Blue",
-     "pct": 31,
-     "price": 61.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/w6484r-alosoft-serve-it-up-skirt-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6484R_05442_b1_s1_a1_m218.jpg?v=1749467823&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "Cargo Ripstop Trouser - Espresso",
      "pct": 31,
      "price": 82.0,
@@ -8457,26 +8457,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_04064_b1_s1_a2_m180.jpg?v=1760118365&width=400",
      "g": "M",
      "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Intrigue Bra - Steel Grey",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9679R_05541_b1_s1_a1_1_m191.jpg?v=1734376544&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Chill Crew Neck Pullover - Mushroom",
-     "pct": 31,
-     "price": 75.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/m3207r-chill-crew-pullover-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3207R_05498_b1_s1_a1_1_m214_05ab9333-742e-46b9-9890-cc7a69e265e9.jpg?v=1740090748&width=400",
-     "g": "M",
-     "c": "Outerwear"
     },
     {
      "title": "7\" Repetition Short - Winter Ivy",
@@ -8489,22 +8469,12 @@
      "c": "Bottoms"
     },
     {
-     "title": "Conquer Revitalize Pant - Black",
+     "title": "Scholar Straight Leg Sweatpant - Celestial Blue Heather",
      "pct": 30,
-     "price": 89.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/m5070r-revitalize-pant-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_01_b1_s1_a3_1_m198.jpg?v=1734054724&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Takeaway Track Pant - Limestone",
-     "pct": 30,
-     "price": 103.0,
-     "compare": 148.0,
-     "url": "https://www.aloyoga.com/products/m5172r-takeaway-track-pant-limestone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5172R_04457_b1_s1_a1_m214.jpg?v=1746504008&width=400",
+     "price": 131.0,
+     "compare": 188.0,
+     "url": "https://www.aloyoga.com/products/m5171r-scholar-straight-leg-sweatpant-celestial-blue-heather",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5171R_05829_b1_s1_a1_1_m180.jpg?v=1731963189&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -8515,16 +8485,6 @@
      "compare": 168.0,
      "url": "https://www.aloyoga.com/products/m4198r-game-time-ripstop-jacket-limestone",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4198R_04457_b1_s1_a1_m221.jpg?v=1747108047&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Performance On-The-Go Jacket - Marathon Blue",
-     "pct": 30,
-     "price": 138.0,
-     "compare": 198.0,
-     "url": "https://www.aloyoga.com/products/m4187r-performance-on-the-go-jacket-marathon-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4187R_06037_b1_s1_a005_1_m214.jpg?v=1744466148&width=400",
      "g": "M",
      "c": "Outerwear"
     },
@@ -8559,14 +8519,34 @@
      "c": "Accessories"
     },
     {
-     "title": "ALO Softsculpt Precision Short Sleeve Top - Pink Wild Rose",
+     "title": "Aspire Tank - Pink Wild Rose/White",
      "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w1479r-alo-softsculpt-precision-short-sleeve-top-pink-wild-rose",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1479R_06463_b2_s1_a2_m165_2cd02255-c1a4-422c-9c3f-c874e78b7846.jpg?v=1753979764&width=400",
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-pink-wild-rose-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_06515_b1_s1_a3_m177_d0cbbd12-04bb-4c18-aee7-8c2684bb03eb.jpg?v=1753982380&width=400",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Tops"
+    },
+    {
+     "title": "Aspire Tank - Bright Red/White",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-bright-red-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_0930_b1_s1_a3_m261.jpg?v=1763642268&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Splendor Bra - Candlelight Yellow/White",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9351rg-splendor-bra-candlelight-yellow-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9351RG_0997_b2_s1_a1_m177.jpg?v=1766050677&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "Alosoft Back For More Tee - Bright Red",
@@ -8719,16 +8699,6 @@
      "c": "Tops"
     },
     {
-     "title": "Aspire Tank - Pink Wild Rose/White",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-pink-wild-rose-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_06515_b1_s1_a3_m177_d0cbbd12-04bb-4c18-aee7-8c2684bb03eb.jpg?v=1753982380&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "7\" Conquer React Performance Short - Burgundy",
      "pct": 21,
      "price": 54.0,
@@ -8759,34 +8729,24 @@
      "c": "Tops"
     },
     {
-     "title": "Sway Full Zip Hoodie - Plum Kiss",
+     "title": "Sway Bootcut Sweatpant - Brownstone",
      "pct": 20,
      "price": 102.0,
      "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/w3980r-sway-full-zip-hoodie-plum-kiss",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3980R_0965_b1_s1_a1_dSP26_m241.jpg?v=1769114687&width=400",
+     "url": "https://www.aloyoga.com/products/w51304r-sway-boot-cut-sweatpant-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51304R_06659_b1_s1_a2_m125.jpg?v=1775149898&width=400",
      "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Double Take Short Sleeve - Green Olive",
-     "pct": 20,
-     "price": 70.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-green-olive-womens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_06464_b1_s1_a2_m241_62d4e6e1-680c-4972-9791-efae801d914c.jpg?v=1756376170&width=400",
-     "g": "U",
      "c": "Bottoms"
     },
     {
-     "title": "Double Take Short Sleeve - Green Olive",
+     "title": "Chill Crew Neck Pullover - Clover Green",
      "pct": 20,
-     "price": 70.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-green-olive",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_06464_b2_s1_a6_m180.jpg?v=1757355864&width=400",
+     "price": 86.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/m3207r-chill-crew-pullover-clover-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3207R_06663_b2_s1_a1_m214.jpg?v=1763968489&width=400",
      "g": "M",
-     "c": "Bottoms"
+     "c": "Outerwear"
     },
     {
      "title": "Domain Rib Knit Sweatpant - Gravel",
@@ -10127,508 +10087,6 @@
    ]
   },
   {
-   "brand": "Hellstar",
-   "domain": "hellstar.com",
-   "cat": "street",
-   "currency": "USD",
-   "checked": 274,
-   "on_sale": 65,
-   "max_pct": 70,
-   "median_pct": 41,
-   "top": [
-    {
-     "title": "P2P Sports Sweatpants",
-     "pct": 70,
-     "price": 90.0,
-     "compare": 300.0,
-     "url": "https://hellstar.com/products/hssp1sw01-blk-black-marathon-sweatpants",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/Artboard6copy3.jpg?v=1796069183&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "HStar Sweatshorts",
-     "pct": 68,
-     "price": 80.0,
-     "compare": 250.0,
-     "url": "https://hellstar.com/products/hs11sho4-gry-grey-h-star-wing-3-4-short",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/Artboard2copy5_1bba4b15-51c4-4abe-8b56-d6aa231cc76a.jpg?v=1796069425&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "HStar Sweatshorts",
-     "pct": 68,
-     "price": 80.0,
-     "compare": 250.0,
-     "url": "https://hellstar.com/products/hs11sho4-wht-white-h-star-wing-3-4-short",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/Artboard5copy5.jpg?v=1796069458&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hellstar No Guts No Glory! Hoodie",
-     "pct": 67,
-     "price": 100.0,
-     "compare": 300.0,
-     "url": "https://hellstar.com/products/77a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52616_99f3936d-148d-4f01-9878-6a0d89209e63.jpg?v=1796068904&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Hellstar Sports Future Flame Hoodie",
-     "pct": 64,
-     "price": 100.0,
-     "compare": 275.0,
-     "url": "https://hellstar.com/products/65a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52641_c3bb77ab-d5de-44dd-a715-b1fd007d6f47.jpg?v=1796068857&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "No Guts No Glory! Sweatpants",
-     "pct": 64,
-     "price": 90.0,
-     "compare": 250.0,
-     "url": "https://hellstar.com/products/hsspswe01-blk-black-no-guts-no-glory-sweatpants",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2025.02.26.Hellstar76168.jpg?v=1796069005&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "HS Gothic Sweatpants",
-     "pct": 64,
-     "price": 90.0,
-     "compare": 250.0,
-     "url": "https://hellstar.com/products/hssp1sw02-blk-black-hs-gothic-sweatpants",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/BLKSWEATSFRT.jpg?v=1796069129&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hellstar Nylon Pants w/ Flame",
-     "pct": 60,
-     "price": 100.0,
-     "compare": 250.0,
-     "url": "https://hellstar.com/products/58a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52723_02939eb8-b5cc-4fc4-b9bc-d4d6bcf0a935.jpg?v=1796069384&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "If You Dont Like Us Beat Us Sweatpants",
-     "pct": 55,
-     "price": 90.0,
-     "compare": 200.0,
-     "url": "https://hellstar.com/products/71a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52700_ef888a08-4999-49f3-a24c-d6c447c87590.jpg?v=1796069065&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "No Guts No Glory! Hoodie",
-     "pct": 55,
-     "price": 100.0,
-     "compare": 220.0,
-     "url": "https://hellstar.com/products/hssp1ho1-blk-black-no-guts-no-glory-hoodie",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/Artboard1_363b32a3-b07b-470a-b97d-7350fc5eec0e.jpg?v=1756511434&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Skull Cap",
-     "pct": 54,
-     "price": 30.0,
-     "compare": 65.0,
-     "url": "https://hellstar.com/products/hsspcap01-gry-grey-hs-cursive-skull-cap-grey",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.02.10.Hellstar-147_copy.png?v=1774719744&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Skull Cap",
-     "pct": 54,
-     "price": 30.0,
-     "compare": 65.0,
-     "url": "https://hellstar.com/products/hsspcap01-wht-white-hs-cursive-skull-cap-white",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.02.10.Hellstar-156_copy.png?v=1774719661&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Hellstar Sports Gel Sweatpants",
-     "pct": 49,
-     "price": 90.0,
-     "compare": 175.0,
-     "url": "https://hellstar.com/products/47a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/BLUESWEATS2_f834ebae-7738-4bbd-8eb5-b0ecbf0de4db.jpg?v=1796069309&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hellstar Sports Sweatpants w/ Flame",
-     "pct": 49,
-     "price": 90.0,
-     "compare": 175.0,
-     "url": "https://hellstar.com/products/70a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52681_ff639f59-7bf7-4168-a29d-538adbf83a72.jpg?v=1796069219&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hellstar Sports Double Hit Logo Sweatpant",
-     "pct": 49,
-     "price": 90.0,
-     "compare": 175.0,
-     "url": "https://hellstar.com/products/67a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52695_c0e184c8-5b67-4b43-bc86-e0f07b8d6fd9.jpg?v=1796068972&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hellstar No Guts No Glory! Sweatpants",
-     "pct": 49,
-     "price": 90.0,
-     "compare": 175.0,
-     "url": "https://hellstar.com/products/76a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2024.03.05.Hellstar52685_aeea8af9-3c45-4f31-9e7d-6e99dcb8040c.jpg?v=1796069035&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hellstar Sports Sweatpants w/ Flame",
-     "pct": 49,
-     "price": 90.0,
-     "compare": 175.0,
-     "url": "https://hellstar.com/products/75a",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/BLUESWEATS1_06833787-c708-4eb4-9c34-efab570f3093.jpg?v=1796069252&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "No Guts No Glory T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/no-guts-no-glory-t-shirt-red",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_1f4d5269-4056-4e2f-a4bd-1c8148d3d684.png?v=1795655016&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Hellstar Sports 96' T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hellstar-sports-96-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_4bfc3aff-07b3-4df7-ac89-4a167569b94f.png?v=1795655033&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Hellstar Sports Pop-out T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hellstar-sports-pop-out-t-shirt-black-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_093458b3-cfb2-437b-920c-f8c6ad568900.png?v=1795655034&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Flame Tribal Motion T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/flame-tribal-motion-t-shirt-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_44fb33dc-13e0-4f7e-bb32-ded0f1a28245.png?v=1795655016&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "No Guts No Glory T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/no-guts-no-glory-t-shirt-white",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_8432310d-1594-4904-b902-b34046d22a51.png?v=1795655016&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Flame Tribal Motion T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/flame-tribal-motion-t-shirt-black-yellow",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_7ecb8c4d-2294-4f23-b8d5-fe1327c3495c.png?v=1795655033&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Flame Tribal Motion T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/flame-tribal-motion-t-shirt-black-green",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_2ebffb32-0682-4c4a-8145-5b7ed1bc7701.png?v=1795655034&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Hellstar Sports Pop-out T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hellstar-sports-pop-out-t-shirt-black-white",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_2212877e-756e-4632-bda3-d42656146cd5.png?v=1795655034&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Hellstar Sports Pop-out T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hellstar-sports-pop-out-t-shirt-black-red",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_d9ce4f30-e029-40b5-930b-be39acdc6c56.png?v=1795655016&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Hellstar Sports Logo T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte19-blk-black-hellstar-sports-logo-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-530.png?v=1784070995&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Hellstar Sports Logo T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte17-wht-white-hellstar-sports-logo-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.06.23.Hellstar-527.png?v=1784071029&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Beat Us! T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte20-wht-white-beat-us-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/WhiteHellStarBeatUsTee1copy.png?v=1785886015&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "NY Tribal Sports T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte17-blk-black-ny-tribal-sports-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.05.14.Hellstar-600.png?v=1780599506&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "LA Tribal Sports T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte19-wht-white-la-tribal-sports-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.05.14.Hellstar-603.png?v=1780599573&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Hellstar Sports Logo T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte16-wht-white-hellstar-sports-logo-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.05.14.Hellstar-615.png?v=1780599398&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Hellstar XXL Atheltics T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte10-blk-black-hs-xxl-athletics-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.19.Hellstar-127.png?v=1774721657&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Flame Tribal Motion T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte1-blk-black-flame-tribal-and-stripes-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6210.png?v=1774653691&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Marathon T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte4-blk-black-wings-runners-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6000.png?v=1774653371&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Flame Tribal Motion T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte5-wht-white-flame-tribal-and-stripes-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6330.png?v=1774653814&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Marathon T-Shirt",
-     "pct": 41,
-     "price": 50.0,
-     "compare": 85.0,
-     "url": "https://hellstar.com/products/hsspte12-wht-white-hs-marathon-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6300.png?v=1774653775&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "HStar Dot Hoodie",
-     "pct": 29,
-     "price": 100.0,
-     "compare": 140.0,
-     "url": "https://hellstar.com/products/hstar-hoodie",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_2fce0a80-deaf-491b-b8ec-40ddb544ae52.png?v=1795655049&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Run to the Light Hoodie",
-     "pct": 29,
-     "price": 100.0,
-     "compare": 140.0,
-     "url": "https://hellstar.com/products/marathon-hoodie-black-white",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_de428dd0-c322-4079-9222-c7775f0affec.png?v=1795655049&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Marathon Hoodie",
-     "pct": 29,
-     "price": 100.0,
-     "compare": 140.0,
-     "url": "https://hellstar.com/products/marathon-hoodie-black-red",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/download_7880cd49-b9a7-4906-bd91-13f3e1c76b4a.png?v=1795655049&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "P2P Hype Flight Hoodie",
-     "pct": 29,
-     "price": 100.0,
-     "compare": 140.0,
-     "url": "https://hellstar.com/products/hsspho2-blk-black-hs-tech-hoodie",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-654.png?v=1774713845&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Marathon Hoodie",
-     "pct": 29,
-     "price": 100.0,
-     "compare": 140.0,
-     "url": "https://hellstar.com/products/hssp01ho2-wht-white-hs-marathon-hoodie",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-6510.png?v=1774653994&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "P2P Hype Flight Hoodie",
-     "pct": 29,
-     "price": 100.0,
-     "compare": 140.0,
-     "url": "https://hellstar.com/products/hssp01ho1-wht-white-p2p-hype-flight-hoodie",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-657.png?v=1774713765&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Skin and Bones T-Shirt",
-     "pct": 25,
-     "price": 90.0,
-     "compare": 120.0,
-     "url": "https://hellstar.com/products/hshw26te1-wht-white-halloween-zipper-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/1.png?v=1792186571&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Halloween Masks T-Shirt",
-     "pct": 25,
-     "price": 90.0,
-     "compare": 120.0,
-     "url": "https://hellstar.com/products/hshw26te1-blk-black-halloween-26-t-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/4.png?v=1792186504&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "No Guts No Glory! Sweatpants",
-     "pct": 25,
-     "price": 90.0,
-     "compare": 120.0,
-     "url": "https://hellstar.com/products/hssp01sw1-gry-grey-no-guts-no-glory-sweatpant",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.03.23.Hellstar-512.png?v=1774652631&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Mockneck Compression T-Shirt",
-     "pct": 25,
-     "price": 30.0,
-     "compare": 40.0,
-     "url": "https://hellstar.com/products/hsspco01-wht-white-mockneck-compression-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.02.10.Hellstar-106copy.png?v=1774721851&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Gradient Flame Sweatpants",
-     "pct": 25,
-     "price": 90.0,
-     "compare": 120.0,
-     "url": "https://hellstar.com/products/hssp01sw2-gry-grey-tribal-splash-sweatpants",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/S3f.png?v=1774656151&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hype Flight 3/4 Shorts - Black",
-     "pct": 20,
-     "price": 80.0,
-     "compare": 100.0,
-     "url": "https://hellstar.com/products/hsspsh04-blk-black-3-4-shorts-arrow",
-     "img": "https://cdn.shopify.com/s/files/1/0519/5100/9956/files/2026.05.14.Hellstar-527.png?v=1780598415&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    }
-   ]
-  },
-  {
    "brand": "BY FAR",
    "domain": "www.byfar.com",
    "cat": "designer",
@@ -11155,7 +10613,7 @@
    "domain": "kingspider.co",
    "cat": "street",
    "currency": "USD",
-   "checked": 921,
+   "checked": 922,
    "on_sale": 57,
    "max_pct": 59,
    "median_pct": 50,
@@ -11627,7 +11085,7 @@
    "domain": "www.stinegoya.com",
    "cat": "scandi",
    "currency": "DKK",
-   "checked": 283,
+   "checked": 285,
    "on_sale": 9,
    "max_pct": 50,
    "median_pct": 50,
@@ -11795,7 +11253,7 @@
    "domain": "www.apc.fr",
    "cat": "french",
    "currency": "EUR",
-   "checked": 1070,
+   "checked": 1079,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -11806,7 +11264,7 @@
    "domain": "www.agolde.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 632,
+   "checked": 634,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -11883,7 +11341,7 @@
    "domain": "www.stussy.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 967,
+   "checked": 941,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -11912,6 +11370,17 @@
    "top": []
   },
   {
+   "brand": "Hellstar",
+   "domain": "hellstar.com",
+   "cat": "street",
+   "currency": "USD",
+   "checked": 27,
+   "on_sale": 0,
+   "max_pct": 0,
+   "median_pct": 0,
+   "top": []
+  },
+  {
    "brand": "Gallery Dept",
    "domain": "gallerydept.com",
    "cat": "street",
@@ -11927,7 +11396,7 @@
    "domain": "ericemanuel.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 854,
+   "checked": 846,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
