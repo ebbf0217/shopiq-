@@ -1,11 +1,50 @@
 {
- "fetched_at": "2026-12-15T12:02:16+00:00",
+ "fetched_at": "2026-12-16T05:58:29+00:00",
  "tracking_since": "2026-11-24T07:03:45+00:00",
- "runs_compared": 64,
- "products_tracked": 39519,
- "new_this_run": 104,
- "total": 1604,
+ "runs_compared": 65,
+ "products_tracked": 39721,
+ "new_this_run": 3,
+ "total": 1501,
  "items": [
+  {
+   "title": "Gustav Dress | Fawn",
+   "brand": "STAUD",
+   "g": "W",
+   "c": "Dresses",
+   "currency": "USD",
+   "url": "https://www.staud.clothing/products/gustav-dress-fawn",
+   "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/gustav-dress-fawn_crop_2d59e834-7a93-4559-8354-eecc1e679174.jpg?v=1785785109&width=400",
+   "old": 695.0,
+   "new": 487.0,
+   "pct": 30,
+   "detected_at": "2026-12-16T05:58:29+00:00"
+  },
+  {
+   "title": "California Cashmere Polo",
+   "brand": "Buck Mason",
+   "g": "M",
+   "c": "Tops",
+   "currency": "USD",
+   "url": "https://www.buckmason.com/products/california-cashmere-polo",
+   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/CACashmere_Sandlewood.jpg?v=1791845890&width=400",
+   "old": 298.0,
+   "new": 268.0,
+   "pct": 10,
+   "detected_at": "2026-12-16T05:58:29+00:00"
+  },
+  {
+   "title": "Herdsman Shawl Cardigan",
+   "brand": "Buck Mason",
+   "g": "W",
+   "c": "Knitwear",
+   "currency": "USD",
+   "url": "https://www.buckmason.com/products/herdsman-shawl-cardigan",
+   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/fw26-lookbook-pdp_0018_S06_AvD_BM_FLB26_032.jpg?v=1790886663&width=400",
+   "old": 298.0,
+   "new": 268.0,
+   "pct": 10,
+   "detected_at": "2026-12-16T05:58:29+00:00"
+  },
   {
    "title": "The Box-Cut Tee in Essential Cotton | Rose Violet | No Pocket",
    "brand": "Everlane",
@@ -10342,19 +10381,6 @@
    "detected_at": "2026-12-14T14:16:02+00:00"
   },
   {
-   "title": "California Cashmere Polo",
-   "brand": "Buck Mason",
-   "g": "M",
-   "c": "Tops",
-   "currency": "USD",
-   "url": "https://www.buckmason.com/products/california-cashmere-polo",
-   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/CACashmere_Sandlewood.jpg?v=1791845890&width=400",
-   "old": 298.0,
-   "new": 268.0,
-   "pct": 10,
-   "detected_at": "2026-12-14T14:16:02+00:00"
-  },
-  {
    "title": "NEURAL HEAVYWEIGHT SHIRT",
    "brand": "Pleasures",
    "g": "M",
@@ -10391,19 +10417,6 @@
    "old": 795.0,
    "new": 318.0,
    "pct": 60,
-   "detected_at": "2026-12-13T21:44:31+00:00"
-  },
-  {
-   "title": "Herdsman Shawl Cardigan",
-   "brand": "Buck Mason",
-   "g": "W",
-   "c": "Knitwear",
-   "currency": "USD",
-   "url": "https://www.buckmason.com/products/herdsman-shawl-cardigan",
-   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/fw26-lookbook-pdp_0018_S06_AvD_BM_FLB26_032.jpg?v=1790886663&width=400",
-   "old": 298.0,
-   "new": 268.0,
-   "pct": 10,
    "detected_at": "2026-12-13T21:44:31+00:00"
   },
   {
@@ -19490,19 +19503,6 @@
    "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8651709481133_sade-silk-top-black_2cd4a3fa-4566-43cf-bbe0-7cd6cb71dc44.jpg?v=1790031199&width=400",
    "old": 172.0,
    "new": 147.0,
-   "pct": 15,
-   "detected_at": "2026-12-10T09:43:38+00:00"
-  },
-  {
-   "title": "Blair Top | Black",
-   "brand": "STAUD",
-   "g": "W",
-   "c": "Tops",
-   "currency": "USD",
-   "url": "https://www.staud.clothing/products/blair-top-black",
-   "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8651717247149_blair-top-black_c292eaea-34c7-4b44-b7fd-0327d6d5abc5.jpg?v=1790031385&width=400",
-   "old": 193.0,
-   "new": 165.0,
    "pct": 15,
    "detected_at": "2026-12-10T09:43:38+00:00"
   }
