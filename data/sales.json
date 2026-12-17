@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T17:18:31+00:00",
+ "fetched_at": "2026-12-17T00:09:57+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8,7 +8,7 @@
    "cat": "american",
    "currency": "USD",
    "checked": 4998,
-   "on_sale": 4233,
+   "on_sale": 4204,
    "max_pct": 85,
    "median_pct": 55,
    "top": [
@@ -929,8 +929,8 @@
    "domain": "www.faithfullthebrand.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 856,
-   "on_sale": 683,
+   "checked": 849,
+   "on_sale": 676,
    "max_pct": 80,
    "median_pct": 60,
    "top": [
@@ -1045,16 +1045,6 @@
      "c": "Dresses"
     },
     {
-     "title": "Lilou Mini Dress Clover Brown - Final Sale",
-     "pct": 80,
-     "price": 34.0,
-     "compare": 170.0,
-     "url": "https://www.faithfullthebrand.com/products/lilou-mini-dress-clover-brown",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S57-FF3075-CLB-24536-FaithfullTheBrand-3137.webp?v=1722213449&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
      "title": "Freja Playsuit Wine Stripe - Final Sale",
      "pct": 80,
      "price": 42.0,
@@ -1071,16 +1061,6 @@
      "compare": 200.0,
      "url": "https://www.faithfullthebrand.com/products/olivia-midi-dress-amaryllis-floral-blue",
      "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S104-FF3081-ABW-24536-FaithfullTheBrand-1487.webp?v=1722214374&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Sanne Mini Dress Black - Final Sale",
-     "pct": 80,
-     "price": 44.0,
-     "compare": 220.0,
-     "url": "https://www.faithfullthebrand.com/products/sanne-mini-dress-black",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S51-FF3213-BLK-24536-FaithfullTheBrand-3418.webp?v=1721964319&width=400",
      "g": "W",
      "c": "Dresses"
     },
@@ -1181,6 +1161,26 @@
      "compare": 170.0,
      "url": "https://www.faithfullthebrand.com/products/pau-mini-dress-peony-stamp-garnet",
      "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S43-FF3449-PSG-24401-FaithfullTheBrand-D2-1674.webp?v=1728617695&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Lulea Pant Wine - Final Sale",
+     "pct": 80,
+     "price": 48.0,
+     "compare": 240.0,
+     "url": "https://www.faithfullthebrand.com/products/lulea-pant-wine",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S3-FF3069-WNE-24536-FaithfullTheBrand-2664_87f36630-1388-47fe-a8ff-68e6ecb68681.webp?v=1721962879&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Boda Midi Dress Amaryllis Floral Black - Final Sale",
+     "pct": 80,
+     "price": 44.0,
+     "compare": 220.0,
+     "url": "https://www.faithfullthebrand.com/products/boda-midi-dress-amaryllis-floral-black",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S131-FF3082-ABK-24079-FaithfullTheBrand-D2-1227_a5a05ffa-ff6d-4961-b6e2-1bd43b0afd27.webp?v=1721889467&width=400",
      "g": "W",
      "c": "Dresses"
     },
@@ -1541,7 +1541,7 @@
    "domain": "www.loveshackfancy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1741,
+   "checked": 1739,
    "on_sale": 664,
    "max_pct": 86,
    "median_pct": 30,
@@ -3457,7 +3457,7 @@
    "domain": "bbcicecream.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 1933,
+   "checked": 1937,
    "on_sale": 599,
    "max_pct": 70,
    "median_pct": 50,
@@ -4330,7 +4330,7 @@
    "cat": "american",
    "currency": "USD",
    "checked": 683,
-   "on_sale": 411,
+   "on_sale": 410,
    "max_pct": 70,
    "median_pct": 40,
    "top": [
@@ -4911,8 +4911,8 @@
    "domain": "www.khaite.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1251,
-   "on_sale": 374,
+   "checked": 1249,
+   "on_sale": 371,
    "max_pct": 50,
    "median_pct": 40,
    "top": [
@@ -5057,16 +5057,6 @@
      "c": "Shoes"
     },
     {
-     "title": "Miles Loafer in Black Leather",
-     "pct": 50,
-     "price": 540.0,
-     "compare": 1080.0,
-     "url": "https://www.khaite.com/products/miles-loafer-35-in-black-leather",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/MILES-LOAFER-35_BLACK_F4060-965-200_A_jpg.jpg?v=1752850631&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
      "title": "Aimee Top in Black",
      "pct": 50,
      "price": 840.0,
@@ -5167,6 +5157,16 @@
      "c": "Shoes"
     },
     {
+     "title": "Liria Ankle Strap Sandal in Black Glazed Leather",
+     "pct": 50,
+     "price": 540.0,
+     "compare": 1080.0,
+     "url": "https://www.khaite.com/products/liria-ankle-strap-sandal-75-in-black-leather",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/LIRIA-ANKLE-STRAP-SANDAL-75_BLACK_F3100-943-200_A_jpg.jpg?v=1757969776&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
      "title": "Shellar Jacket in Classic Brown Leather",
      "pct": 47,
      "price": 2375.0,
@@ -5215,6 +5215,26 @@
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/SHELLAR_BLACK.jpg?v=1747741037&width=400",
      "g": "W",
      "c": "Outerwear"
+    },
+    {
+     "title": "Finley Jean in Dumas",
+     "pct": 40,
+     "price": 408.0,
+     "compare": 680.0,
+     "url": "https://www.khaite.com/products/finley-jean-in-dumas",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/FINLEY-JEAN_DUMAS_1186926068-068_GHOST.jpg?v=1777558723&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Fritz Top in Dahlia",
+     "pct": 40,
+     "price": 834.0,
+     "compare": 1390.0,
+     "url": "https://www.khaite.com/products/fritz-top-in-dahlia",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/FRITZ-TOP_DAHLIA_2464343-587_GHOST.jpg?v=1768486897&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "Bella Low Pump in Natural Python-Embossed Leather",
@@ -5307,16 +5327,6 @@
      "c": "Tops"
     },
     {
-     "title": "Jane Flat in Dusty Pink Suede",
-     "pct": 40,
-     "price": 504.0,
-     "compare": 840.0,
-     "url": "https://www.khaite.com/products/jane-flat-in-dusty-pink-suede",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/JANE-FLAT_DUSTY-PINK_F4058-964-541_A.jpg?v=1769622934&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
      "title": "Marlene Low Pump in Pale Yellow",
      "pct": 40,
      "price": 648.0,
@@ -5405,16 +5415,6 @@
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/MARLOW-MULE-55_BLACK_F3108-1027-200_A.jpg?v=1768488198&width=400",
      "g": "W",
      "c": "Shoes"
-    },
-    {
-     "title": "Zelda Top in Black",
-     "pct": 40,
-     "price": 888.0,
-     "compare": 1480.0,
-     "url": "https://www.khaite.com/products/zelda-top-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/ZELDA-TOP_BLACK-CLOUD-SILK_24923031-200_GHOST.jpg?v=1777560109&width=400",
-     "g": "W",
-     "c": "Tops"
     }
    ]
   },
@@ -5424,7 +5424,7 @@
    "cat": "active",
    "currency": "USD",
    "checked": 445,
-   "on_sale": 325,
+   "on_sale": 326,
    "max_pct": 83,
    "median_pct": 42,
    "top": [
@@ -6326,7 +6326,7 @@
    "cat": "designer",
    "currency": "USD",
    "checked": 1055,
-   "on_sale": 266,
+   "on_sale": 282,
    "max_pct": 60,
    "median_pct": 40,
    "top": [
@@ -6359,6 +6359,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/EVERETT-DEN-BLACK_2619.jpg?v=1755016120&width=400",
      "g": "W",
      "c": "Bottoms"
+    },
+    {
+     "title": "Odile Ballet Pump",
+     "pct": 60,
+     "price": 118.0,
+     "compare": 295.0,
+     "url": "https://www.loefflerrandall.com/products/odile-ballet-pump",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/ODILE-GLCF-BLACK_058.jpg?v=1738089796&width=400",
+     "g": "W",
+     "c": "Shoes"
     },
     {
      "title": "Winona Black/Crystal Denim Pant",
@@ -6609,6 +6619,648 @@
      "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/lela-yellow-navy-red-crochet-skirt_1.jpg?v=1781705101&width=400",
      "g": "W",
      "c": "Bottoms"
+    }
+   ]
+  },
+  {
+   "brand": "Allbirds",
+   "domain": "www.allbirds.com",
+   "cat": "american",
+   "currency": "USD",
+   "checked": 291,
+   "on_sale": 177,
+   "max_pct": 60,
+   "median_pct": 30,
+   "top": [
+    {
+     "title": "Women's Varsity Strap - Multi (Natural White Sole)",
+     "pct": 60,
+     "price": 46.0,
+     "compare": 115.0,
+     "url": "https://www.allbirds.com/products/womens-varsity-strap",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12590_26Q2_Womens-Varsity-Strap-Multi-Natural-White-Sole_PDP_LEFT.png?v=1766771238&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Varsity Airy - Blizzard (Blizzard Sole)",
+     "pct": 60,
+     "price": 48.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/womens-varsity-airy-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12444_26Q2_Womens-Varsity-Airy-Blizzard-Blizzard-Sole_PDP_LEFT.png?v=1770677960&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Cruiser Canvas - Auburn (Warm White Sole)",
+     "pct": 60,
+     "price": 30.0,
+     "compare": 75.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-auburn",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12438_26Q1_Cruiser-Canvas-Auburn-Warm-White_PDP_LEFT_cceb74e2-4e2c-42cb-91b4-4b23348c9baa.png?v=1768946300&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Breezer - Jet Black (Black Sole)",
+     "pct": 60,
+     "price": 42.0,
+     "compare": 105.0,
+     "url": "https://www.allbirds.com/products/womens-tree-breezers-jet-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TB1WJBK_SHOE_LEFT_GLOBAL_WOMENS_TREE_BREEZER_JET_BLACK_BLACK.png?v=1751060487&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Canvas Cruiser - Dusty Pink (Warm White Sole)",
+     "pct": 60,
+     "price": 30.0,
+     "compare": 75.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-dusty-pink",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12511_26Q1_Cruiser-Canvas-Dusty-Pink-Warm-White_PDP_LEFT_b68bd20a-0ad7-4406-9579-d8f852b91e0f.png?v=1774476314&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Canvas Cruiser Slip On - Blizzard (Blizzard Sole)",
+     "pct": 60,
+     "price": 30.0,
+     "compare": 75.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-canvas-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12697_26Q1_Cruiser-Slip-On-Canvas-Blizzard-Blizzard_PDP_LEFT.png?v=1768946765&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Cruiser Terralux™ - Light Grey (Light Gum Sole)",
+     "pct": 60,
+     "price": 54.0,
+     "compare": 135.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-terralux-light-grey",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12527_26Q1_Cruiser-Terralux-Light-Grey-Light-Gum-Sole_PDP_LEFT_e200bbf7-14f7-45c4-acb1-231e419b3048.png?v=1768947806&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Cruiser Slip On Terry - Warm White (Warm White Sole)",
+     "pct": 60,
+     "price": 44.0,
+     "compare": 110.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-terry",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12372_26Q1_Cruiser-Slip-On-Terry-Warm-White-Warm-White_PDP_LEFT.png?v=1774566113&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Varsity Strap - Mushroom (Blizzard Sole)",
+     "pct": 60,
+     "price": 46.0,
+     "compare": 115.0,
+     "url": "https://www.allbirds.com/products/womens-varsity-strap-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12584_26Q2_Womens-Varsity-Strap-Mushroom-Blizzard-Sole_PDP_LEFT.png?v=1766771105&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Varsity Strap - Blizzard (Blizzard Sole)",
+     "pct": 60,
+     "price": 46.0,
+     "compare": 115.0,
+     "url": "https://www.allbirds.com/products/womens-varsity-strap-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12441_26Q2_Womens-Varsity-Strap-Blizzard-Blizzard-Sole_PDP_LEFT.png?v=1766770213&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Allbirds Slide Terry - Ochre/Warm White (Ochre Sole)",
+     "pct": 50,
+     "price": 30.0,
+     "compare": 60.0,
+     "url": "https://www.allbirds.com/products/womens-allbirds-slide-terry-ochre-warm-white",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12668_26Q2_Allbirds-Slide-Terry-Ochre-Warm-White-Ochre-Sole_PDP_LEFT.png?v=1774474916&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Allbirds Slide Terry - Warm White",
+     "pct": 50,
+     "price": 30.0,
+     "compare": 60.0,
+     "url": "https://www.allbirds.com/products/womens-allbirds-slide-terry",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12675_26Q2_Allbirds-Slide-Terry-Warm-White_PDP_LEFT.png?v=1774475042&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Slide - Verdant Green",
+     "pct": 45,
+     "price": 30.0,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-slide-verdant-green",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12659_26Q1_Allbirds-Slide-Verdant-Green_PDP_LEFT.png?v=1769463080&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Slide - Spice",
+     "pct": 45,
+     "price": 30.0,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-slide",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12655_26Q1_Allbirds-Slide-Spice_PDP_LEFT.png?v=1769463077&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Slide - Anthracite",
+     "pct": 45,
+     "price": 30.0,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-slide-anthracite",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12411_26Q1_Allbirds-Slide-Anthracite_PDP_LEFT_24dca340-50d5-49fb-8f78-4b8ccb83cfcd.png?v=1769735331&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Slide - Natural Black",
+     "pct": 45,
+     "price": 30.0,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-slide-natural-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12650_26Q1_Allbirds-Slide-Natural-Black_PDP_LEFT.png?v=1769463077&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Slide - Mushroom",
+     "pct": 45,
+     "price": 30.0,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-slide-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12589_26Q1_Allbirds-Slide-Mushroom_PDP_LEFT.png?v=1769463080&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Allbirds Slide - Natural Black",
+     "pct": 45,
+     "price": 30.0,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/womens-allbirds-slide-natural-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12650_26Q1_Allbirds-Slide-Natural-Black_PDP_LEFT_3ec961d2-c588-4a68-8a4a-b93aa44ecb42.png?v=1769463781&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Allbirds Slide - Mushroom",
+     "pct": 45,
+     "price": 30.0,
+     "compare": 55.0,
+     "url": "https://www.allbirds.com/products/womens-allbirds-slide-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12589_26Q1_Allbirds-Slide-Mushroom_PDP_LEFT_7c5fc76e-d7a3-45ac-bf42-c44de7032dd9.png?v=1769463783&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Allbirds Wool Slipper - Light Tan",
+     "pct": 42,
+     "price": 30.0,
+     "compare": 52.0,
+     "url": "https://www.allbirds.com/products/allbirds-slipper",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12022_25Q4_Wool-Slipper-Light-Tan-Light-Tan-Sole_PDP_LEFT.png?v=1759335798&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Cruiser Jersey - True Navy (Blizzard Sole)",
+     "pct": 40,
+     "price": 72.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-jersey-true-navy-blizzard-sole",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12866W090-TRUENAVY_SIDE_TRANSPARENT.png?v=1793746148&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Cruiser Jersey - Weathered White (Blizzard Sole)",
+     "pct": 40,
+     "price": 72.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-jersey-weathered-white-blizzard-sole",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12873W090-WEATHERED_WHITE_SIDE_TRANSPARENT.png?v=1793740265&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Cruiser Terry - Warm White (Warm White Sole)",
+     "pct": 40,
+     "price": 69.0,
+     "compare": 115.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-terry",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12370_26Q1_Cruiser-Terry-Warm-White-Warm-White_PDP_LEFT_f79ee143-f5b7-419a-8cfe-68557b63b868.png?v=1774566144&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Varsity - Parchment (Blizzard Sole)",
+     "pct": 40,
+     "price": 72.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/mens-varsity",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12270_26Q1_Mens-Varsity-Parchment-Blizzard-Sole_PDP_LEFT.png?v=1765307399&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Varsity Airy - Mushroom (Natural White Sole)",
+     "pct": 40,
+     "price": 72.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/womens-varsity-airy-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12611_26Q2_Womens-Varsity-Airy-Mushroom-Natural-White_PDP_LEFT.png?v=1770677960&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Glider - Natural White/Beige (Blizzard Sole)",
+     "pct": 40,
+     "price": 84.0,
+     "compare": 140.0,
+     "url": "https://www.allbirds.com/products/womens-tree-gliders",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11070_24Q2_Tree-Glider-Natural-White-Blizzard_PDP_LEFT__1_12d49ca8-3cd6-4455-923e-1d1cc7ca72ae.png?v=1756486808&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Runner - Jet Black (Black Sole)",
+     "pct": 40,
+     "price": 60.0,
+     "compare": 100.0,
+     "url": "https://www.allbirds.com/products/womens-tree-runners-jet-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TR3MJBK080_SHOE_LEFT_GLOBAL_MENS_TREE_RUNNER_JET_BLACK_BLACK_0cbecca6-6282-4afe-9a47-4b0c20cf91e6.png?v=1751165441&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Varsity - Light Burnt Olive (Natural White Sole)",
+     "pct": 40,
+     "price": 72.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/womens-varsity-light-burnt-olive",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12515_26Q2_Womens-Varsity-Light-Burnt-Olive-Natural-White-Sole_PDP_LEFT.png?v=1766770826&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Flip Flop - Natural Black",
+     "pct": 40,
+     "price": 30.0,
+     "compare": 50.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-flip-flop-natural-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12629_26Q1_Allbirds-Flip-Flop-Natural-Black_PDP_LEFT.png?v=1769462015&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Cruiser Canvas - Blizzard (Blizzard Sole)",
+     "pct": 40,
+     "price": 45.0,
+     "compare": 75.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12442_26Q1_Cruiser-Canvas-Blizzard-Blizzard_PDP_LEFT.png?v=1768946330&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Allbirds Flip Flop - Mid Yellow",
+     "pct": 40,
+     "price": 30.0,
+     "compare": 50.0,
+     "url": "https://www.allbirds.com/products/mens-allbirds-flip-flop-mid-yellow",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12597_26Q1_Allbirds-Flip-Flop-Mid-Yellow_PDP_LEFT.png?v=1769462015&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Wool Runner NZ Mid Waterproof - Natural Black (Natural Black Sole)",
+     "pct": 40,
+     "price": 96.0,
+     "compare": 160.0,
+     "url": "https://www.allbirds.com/products/womens-wool-runner-nz-mid-waterproof-natural-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12032_25Q3_Wool-Runner-NZ-Mid-Waterproof-Natural-Black-Natural-Black-Sole_PDP_LEFT.png?v=1757724109&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Wool Runner NZ Waterproof - Dark Grey (Light Grey Sole)",
+     "pct": 40,
+     "price": 90.0,
+     "compare": 150.0,
+     "url": "https://www.allbirds.com/products/womens-wool-runner-nz-waterproof",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12007_25Q3_Wool-Runner-NZ-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_LEFT_661497d5-dfd4-4daf-9e6f-919d7f36207d.png?v=1757524569&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Wool Runner NZ Waterproof - Natural Black (Natural Black Sole)",
+     "pct": 40,
+     "price": 90.0,
+     "compare": 150.0,
+     "url": "https://www.allbirds.com/products/womens-wool-runner-nz-waterproof-natural-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12019_25Q3_Wool-Runner-NZ-Waterproof-Natural-Black-Natural-Black-Sole_PDP_LEFT_c8ea63c3-de51-42aa-b782-44d01cdd024c.png?v=1757524534&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Wool Cruiser - Light Tan (Natural White Sole)",
+     "pct": 40,
+     "price": 63.0,
+     "compare": 105.0,
+     "url": "https://www.allbirds.com/products/womens-wool-cruiser",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11703_25Q3_Wool-Cruiser-Light-Tan-Natural-White-Sole_PDP_LEFT__1.png?v=1756337203&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Strider - Blizzard (Blizzard Sole)",
+     "pct": 40,
+     "price": 78.0,
+     "compare": 130.0,
+     "url": "https://www.allbirds.com/products/womens-strider",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11646_25Q3_Strider-Blizzard-Blizzard-Sole_PDP_LEFT__1_2a49ed4e-da52-4e17-8154-7781e5764ad7.png?v=1754950959&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Runner - Navy Night (White Sole)",
+     "pct": 40,
+     "price": 60.0,
+     "compare": 100.0,
+     "url": "https://www.allbirds.com/products/womens-tree-runners-navy-night",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TR3MNNW080_SHOE_LEFT_GLOBAL_MENS_TREE_RUNNER_NAVY_NIGHT_WHITE_v2_1997bb94-52da-461d-b337-47f3599f37b3.png?v=1751166686&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Cruiser Canvas Slip On - Sea Spray (Natural White Sole)",
+     "pct": 30,
+     "price": 77.0,
+     "compare": 110.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-canvas-slip-on-sea-spray-natural-white-sole",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/All-birds_0005_43458c4f-246f-41b5-8016-db9cca7dae6d.png?v=1793829121&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Wool Cruiser Waterproof - Dark Grey (Light Grey Sole)",
+     "pct": 20,
+     "price": 112.0,
+     "compare": 140.0,
+     "url": "https://www.allbirds.com/products/mens-wool-cruiser-waterproof-dark-grey",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11660_25Q3_Wool-Cruiser-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_LEFT.png?v=1757024728&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Cruiser Slip On - Natural Black (Blizzard Sole)",
+     "pct": 20,
+     "price": 80.0,
+     "compare": 100.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-natural-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12649_26Q1_Cruiser-Slip-On-Natural-Black-Blizzard-Sole_PDP_LEFT.png?v=1768947275&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Dasher NZ - Anthracite (Dark Anthracite Sole)",
+     "pct": 20,
+     "price": 112.0,
+     "compare": 140.0,
+     "url": "https://www.allbirds.com/products/mens-dasher-nz-anthracite",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768948005&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Breezer - Warm Camel (Dark Anthracite Sole)",
+     "pct": 20,
+     "price": 84.0,
+     "compare": 105.0,
+     "url": "https://www.allbirds.com/products/womens-tree-breezer-warm-camel-dark",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12336_26Q1_Tree-Breezer-Warm-Caramel-Dark-Anthracite_PDP_LEFT.png?v=1765244451&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Glider - Warm White/Multi (Natural White Sole)",
+     "pct": 20,
+     "price": 112.0,
+     "compare": 140.0,
+     "url": "https://www.allbirds.com/products/womens-tree-glider-warm-white-burnt-olive",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12366_26Q1_Tree-Glider-Warm-White-Multi-Natural-White_PDP_LEFT.png?v=1765305013&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Cruiser Canvas - Natural White, Washed Camel (Natural White Sole)",
+     "pct": 20,
+     "price": 64.0,
+     "compare": 80.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-natural-white-washed-camel-natural-white-sole",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12842W-NATURALWHITE_WASHEDCAMEL_SIDE_TRANSPARENT.png?v=1793832504&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Runner NZ - Blizzard, Soft Eucalyptus (Blizzard Sole)",
+     "pct": 20,
+     "price": 96.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/womens-tree-runner-nz-blizzard-soft-eucalyptus-blizzard-sole",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12766W-BLIZZARD_SOFTEUCALYPTUS_SIDE_TRANSPARENT.png?v=1793826164&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Cruiser Jersey - Weathered White (Blizzard Sole)",
+     "pct": 20,
+     "price": 96.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-jersey-weathered-white-blizzard-sole",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12874M090-WEATHEREDWHITE_SIDE_TRANSPARENT.png?v=1793744393&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Cruiser Jersey - True Navy (Blizzard Sole)",
+     "pct": 20,
+     "price": 96.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-jersey-true-navy-blizzard-sole",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12868M090-TRUENAVY_SIDE_TRANSPARENT.png?v=1793741891&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Cruiser - Buoy Yellow (Natural White Sole)",
+     "pct": 20,
+     "price": 96.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-buoy-yellow-natural-white-sole",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12825M090-BUOY_YELLOW_SIDE_TRANSPARENT.png?v=1793735209&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Canvas Runner NZ - Deep Navy Stripes (Blizzard Sole)",
+     "pct": 20,
+     "price": 80.0,
+     "compare": 100.0,
+     "url": "https://www.allbirds.com/products/mens-canvas-runner-nz",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12500_26Q1_Runner-NZ-Canvas-Stripes-Deep-Navy-Blizzard-Sole_PDP_LEFT.png?v=1774550585&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Cruiser Canvas - Anthracite (Natural White Sole)",
+     "pct": 20,
+     "price": 60.0,
+     "compare": 75.0,
+     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-anthracite",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12405_26Q1_Cruiser-Canvas-Anthracite-Natural-White_PDP_LEFT.png?v=1768946272&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Pipers - Natural White/True Navy (Blizzard Sole)",
+     "pct": 20,
+     "price": 84.0,
+     "compare": 105.0,
+     "url": "https://www.allbirds.com/products/womens-tree-pipers-natural-white-true-navy",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A10586M090_Tree_Piper_LEFT_Global_Mens_Tree_Natural_White_True_Navy_Blizzard-1200x1200.png?v=1725047251&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Runner NZ Slip On - Light Grey (Light Grey Sole)",
+     "pct": 20,
+     "price": 84.0,
+     "compare": 105.0,
+     "url": "https://www.allbirds.com/products/womens-runner-nz-slip-on-light-grey",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12558_26Q1_Runner-NZ-Slip-On-Light-Grey-Light-Grey_PDP_LEFT_ac2914e0-07bf-4d18-9478-e4b51d81d340.png?v=1768951468&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's SuperLight Wool Runners - Natural Black (Blizzard Sole)",
+     "pct": 20,
+     "price": 96.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/womens-superlight-wool-runners-natural-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A10561M080_Natural_Black_Blizzard_LEFT_7e4d4cf2-e0b4-4017-8f48-939a37865595.png?v=1781889545&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Cruiser Canvas - Anthracite (Natural White Sole)",
+     "pct": 20,
+     "price": 60.0,
+     "compare": 75.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-canvas",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12405_26Q1_Cruiser-Canvas-Anthracite-Natural-White_PDP_LEFT_df58554d-c598-43ea-8ec2-e1f1c0155ccf.png?v=1768955521&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Varsity Airy - Anthracite (Blizzard Sole)",
+     "pct": 20,
+     "price": 96.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/mens-varsity-airy",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12395_26Q1_Mens-Varsity-Airy-Anthracite-Blizzard-Sole_PDP_LEFT.png?v=1770677122&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Tree Runner NZ - Natural Black (Blizzard Sole)",
+     "pct": 20,
+     "price": 80.0,
+     "compare": 100.0,
+     "url": "https://www.allbirds.com/products/womens-tree-runner-nz-natural-black-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11923_25Q3_Tree_Runner_NZ_Natural_Black_Blizzard_Sole_PDP_LEFT-2000x2000_63ddbf32-741d-4dea-b902-2afc7b2c88cb.png?v=1751899188&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Wool Cruiser Waterproof - Natural Black (Natural Black Sole)",
+     "pct": 20,
+     "price": 112.0,
+     "compare": 140.0,
+     "url": "https://www.allbirds.com/products/womens-wool-cruiser-waterproof",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11788_25Q3_Wool-Cruiser-Waterproof-Natural-Black-Natural-Black-Sole_PDP_LEFT_9708be25-17ba-4ffe-9e69-02e3ab54a78d.png?v=1757025356&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Dasher NZ - Anthracite (Dark Anthracite Sole)",
+     "pct": 20,
+     "price": 112.0,
+     "compare": 140.0,
+     "url": "https://www.allbirds.com/products/womens-dasher-nz-anthracite",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_LEFT_16272c09-65c4-4695-b504-ec9418d3faf9.png?v=1768948646&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Kiwi Clog - Dark Camel (Stony Cream Sole)",
+     "pct": 20,
+     "price": 88.0,
+     "compare": 110.0,
+     "url": "https://www.allbirds.com/products/mens-kiwi-clog",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12147_25Q4_Kiwi-Clog-Dark-Camel-Stony-Cream-Sole_PDP_LEFT.png?v=1761687788&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Wool Runner NZ - Natural White (Natural White Sole)",
+     "pct": 20,
+     "price": 88.0,
+     "compare": 110.0,
+     "url": "https://www.allbirds.com/products/womens-wool-runner-nz-natural-white",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12035_25Q3_Wool_Runner_NZ_Natural_White_Natural_White_Sole_PDP_LEFT_7b11b9eb-8dc9-49ac-b83a-b264a86a7d7c.png?v=1753734151&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Wool Cruiser Slip On - Rugged Beige (Stony Cream Sole)",
+     "pct": 20,
+     "price": 80.0,
+     "compare": 100.0,
+     "url": "https://www.allbirds.com/products/womens-wool-cruiser-slip-on-rugged-beige",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11845_25Q3_Wool_Cruiser_Slip_On_Rugged_Beige_Stony_Cream_Sole_PDP_LEFT_085d5695-f1d9-4ff4-95f2-e01a8e76ca5b.png?v=1753742151&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Runner NZ Terralux™ - Toasted Coconut (Natural White Sole)",
+     "pct": 20,
+     "price": 108.0,
+     "compare": 135.0,
+     "url": "https://www.allbirds.com/products/mens-runner-nz-terralux-toasted-coconut",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12312_26Q1_Runner-NZ-Terralux-Toasted-Coconut-Natural-White_PDP_LEFT.png?v=1768955118&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Runner NZ Terralux™ - Anthracite (Dark Anthracite Sole)",
+     "pct": 20,
+     "price": 108.0,
+     "compare": 135.0,
+     "url": "https://www.allbirds.com/products/mens-runner-nz-terralux",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12422_26Q1_Runner-NZ-Terralux-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768955022&width=400",
+     "g": "M",
+     "c": "Shoes"
     }
    ]
   },
@@ -7105,648 +7757,6 @@
    ]
   },
   {
-   "brand": "Allbirds",
-   "domain": "www.allbirds.com",
-   "cat": "american",
-   "currency": "USD",
-   "checked": 300,
-   "on_sale": 170,
-   "max_pct": 60,
-   "median_pct": 30,
-   "top": [
-    {
-     "title": "Women's Varsity Strap - Multi (Natural White Sole)",
-     "pct": 60,
-     "price": 46.0,
-     "compare": 115.0,
-     "url": "https://www.allbirds.com/products/womens-varsity-strap",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12590_26Q2_Womens-Varsity-Strap-Multi-Natural-White-Sole_PDP_LEFT.png?v=1766771238&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Varsity Airy - Blizzard (Blizzard Sole)",
-     "pct": 60,
-     "price": 48.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/womens-varsity-airy-blizzard",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12444_26Q2_Womens-Varsity-Airy-Blizzard-Blizzard-Sole_PDP_LEFT.png?v=1770677960&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Cruiser Canvas - Auburn (Warm White Sole)",
-     "pct": 60,
-     "price": 30.0,
-     "compare": 75.0,
-     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-auburn",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12438_26Q1_Cruiser-Canvas-Auburn-Warm-White_PDP_LEFT_cceb74e2-4e2c-42cb-91b4-4b23348c9baa.png?v=1768946300&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Tree Breezer - Jet Black (Black Sole)",
-     "pct": 60,
-     "price": 42.0,
-     "compare": 105.0,
-     "url": "https://www.allbirds.com/products/womens-tree-breezers-jet-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TB1WJBK_SHOE_LEFT_GLOBAL_WOMENS_TREE_BREEZER_JET_BLACK_BLACK.png?v=1751060487&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Canvas Cruiser - Dusty Pink (Warm White Sole)",
-     "pct": 60,
-     "price": 30.0,
-     "compare": 75.0,
-     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-dusty-pink",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12511_26Q1_Cruiser-Canvas-Dusty-Pink-Warm-White_PDP_LEFT_b68bd20a-0ad7-4406-9579-d8f852b91e0f.png?v=1774476314&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Canvas Cruiser Slip On - Blizzard (Blizzard Sole)",
-     "pct": 60,
-     "price": 30.0,
-     "compare": 75.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-canvas-blizzard",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12697_26Q1_Cruiser-Slip-On-Canvas-Blizzard-Blizzard_PDP_LEFT.png?v=1768946765&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Cruiser Terralux™ - Light Grey (Light Gum Sole)",
-     "pct": 60,
-     "price": 54.0,
-     "compare": 135.0,
-     "url": "https://www.allbirds.com/products/womens-cruiser-terralux-light-grey",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12527_26Q1_Cruiser-Terralux-Light-Grey-Light-Gum-Sole_PDP_LEFT_e200bbf7-14f7-45c4-acb1-231e419b3048.png?v=1768947806&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Cruiser Slip On Terry - Warm White (Warm White Sole)",
-     "pct": 60,
-     "price": 44.0,
-     "compare": 110.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-slip-on-terry",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12372_26Q1_Cruiser-Slip-On-Terry-Warm-White-Warm-White_PDP_LEFT.png?v=1774566113&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Varsity Strap - Mushroom (Blizzard Sole)",
-     "pct": 60,
-     "price": 46.0,
-     "compare": 115.0,
-     "url": "https://www.allbirds.com/products/womens-varsity-strap-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12584_26Q2_Womens-Varsity-Strap-Mushroom-Blizzard-Sole_PDP_LEFT.png?v=1766771105&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Varsity Strap - Blizzard (Blizzard Sole)",
-     "pct": 60,
-     "price": 46.0,
-     "compare": 115.0,
-     "url": "https://www.allbirds.com/products/womens-varsity-strap-blizzard",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12441_26Q2_Womens-Varsity-Strap-Blizzard-Blizzard-Sole_PDP_LEFT.png?v=1766770213&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Allbirds Slide Terry - Ochre/Warm White (Ochre Sole)",
-     "pct": 50,
-     "price": 30.0,
-     "compare": 60.0,
-     "url": "https://www.allbirds.com/products/womens-allbirds-slide-terry-ochre-warm-white",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12668_26Q2_Allbirds-Slide-Terry-Ochre-Warm-White-Ochre-Sole_PDP_LEFT.png?v=1774474916&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Allbirds Slide Terry - Warm White",
-     "pct": 50,
-     "price": 30.0,
-     "compare": 60.0,
-     "url": "https://www.allbirds.com/products/womens-allbirds-slide-terry",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12675_26Q2_Allbirds-Slide-Terry-Warm-White_PDP_LEFT.png?v=1774475042&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Allbirds Slide - Verdant Green",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/mens-allbirds-slide-verdant-green",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12659_26Q1_Allbirds-Slide-Verdant-Green_PDP_LEFT.png?v=1769463080&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Allbirds Slide - Spice",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/mens-allbirds-slide",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12655_26Q1_Allbirds-Slide-Spice_PDP_LEFT.png?v=1769463077&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Allbirds Slide - Anthracite",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/mens-allbirds-slide-anthracite",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12411_26Q1_Allbirds-Slide-Anthracite_PDP_LEFT_24dca340-50d5-49fb-8f78-4b8ccb83cfcd.png?v=1769735331&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Allbirds Slide - Natural Black",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/mens-allbirds-slide-natural-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12650_26Q1_Allbirds-Slide-Natural-Black_PDP_LEFT.png?v=1769463077&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Allbirds Slide - Mushroom",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/mens-allbirds-slide-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12589_26Q1_Allbirds-Slide-Mushroom_PDP_LEFT.png?v=1769463080&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Allbirds Slide - Natural Black",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/womens-allbirds-slide-natural-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12650_26Q1_Allbirds-Slide-Natural-Black_PDP_LEFT_3ec961d2-c588-4a68-8a4a-b93aa44ecb42.png?v=1769463781&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Allbirds Slide - Mushroom",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/womens-allbirds-slide-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12589_26Q1_Allbirds-Slide-Mushroom_PDP_LEFT_7c5fc76e-d7a3-45ac-bf42-c44de7032dd9.png?v=1769463783&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Allbirds Wool Slipper - Light Tan",
-     "pct": 42,
-     "price": 30.0,
-     "compare": 52.0,
-     "url": "https://www.allbirds.com/products/allbirds-slipper",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12022_25Q4_Wool-Slipper-Light-Tan-Light-Tan-Sole_PDP_LEFT.png?v=1759335798&width=400",
-     "g": "U",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Cruiser Jersey - True Navy (Blizzard Sole)",
-     "pct": 40,
-     "price": 72.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/womens-cruiser-jersey-true-navy-blizzard-sole",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12866W090-TRUENAVY_SIDE_TRANSPARENT.png?v=1793746148&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Cruiser Jersey - Weathered White (Blizzard Sole)",
-     "pct": 40,
-     "price": 72.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/womens-cruiser-jersey-weathered-white-blizzard-sole",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12873W090-WEATHERED_WHITE_SIDE_TRANSPARENT.png?v=1793740265&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Cruiser Terry - Warm White (Warm White Sole)",
-     "pct": 40,
-     "price": 69.0,
-     "compare": 115.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-terry",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12370_26Q1_Cruiser-Terry-Warm-White-Warm-White_PDP_LEFT_f79ee143-f5b7-419a-8cfe-68557b63b868.png?v=1774566144&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Varsity - Parchment (Blizzard Sole)",
-     "pct": 40,
-     "price": 72.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/mens-varsity",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12270_26Q1_Mens-Varsity-Parchment-Blizzard-Sole_PDP_LEFT.png?v=1765307399&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Varsity Airy - Mushroom (Natural White Sole)",
-     "pct": 40,
-     "price": 72.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/womens-varsity-airy-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12611_26Q2_Womens-Varsity-Airy-Mushroom-Natural-White_PDP_LEFT.png?v=1770677960&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Tree Glider - Natural White/Beige (Blizzard Sole)",
-     "pct": 40,
-     "price": 84.0,
-     "compare": 140.0,
-     "url": "https://www.allbirds.com/products/womens-tree-gliders",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11070_24Q2_Tree-Glider-Natural-White-Blizzard_PDP_LEFT__1_12d49ca8-3cd6-4455-923e-1d1cc7ca72ae.png?v=1756486808&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Tree Runner - Jet Black (Black Sole)",
-     "pct": 40,
-     "price": 60.0,
-     "compare": 100.0,
-     "url": "https://www.allbirds.com/products/womens-tree-runners-jet-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TR3MJBK080_SHOE_LEFT_GLOBAL_MENS_TREE_RUNNER_JET_BLACK_BLACK_0cbecca6-6282-4afe-9a47-4b0c20cf91e6.png?v=1751165441&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Varsity - Light Burnt Olive (Natural White Sole)",
-     "pct": 40,
-     "price": 72.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/womens-varsity-light-burnt-olive",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12515_26Q2_Womens-Varsity-Light-Burnt-Olive-Natural-White-Sole_PDP_LEFT.png?v=1766770826&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Allbirds Flip Flop - Natural Black",
-     "pct": 40,
-     "price": 30.0,
-     "compare": 50.0,
-     "url": "https://www.allbirds.com/products/mens-allbirds-flip-flop-natural-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12629_26Q1_Allbirds-Flip-Flop-Natural-Black_PDP_LEFT.png?v=1769462015&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Cruiser Canvas - Blizzard (Blizzard Sole)",
-     "pct": 40,
-     "price": 45.0,
-     "compare": 75.0,
-     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-blizzard",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12442_26Q1_Cruiser-Canvas-Blizzard-Blizzard_PDP_LEFT.png?v=1768946330&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Allbirds Flip Flop - Mid Yellow",
-     "pct": 40,
-     "price": 30.0,
-     "compare": 50.0,
-     "url": "https://www.allbirds.com/products/mens-allbirds-flip-flop-mid-yellow",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12597_26Q1_Allbirds-Flip-Flop-Mid-Yellow_PDP_LEFT.png?v=1769462015&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Wool Runner NZ Mid Waterproof - Natural Black (Natural Black Sole)",
-     "pct": 40,
-     "price": 96.0,
-     "compare": 160.0,
-     "url": "https://www.allbirds.com/products/womens-wool-runner-nz-mid-waterproof-natural-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12032_25Q3_Wool-Runner-NZ-Mid-Waterproof-Natural-Black-Natural-Black-Sole_PDP_LEFT.png?v=1757724109&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Wool Runner NZ Waterproof - Dark Grey (Light Grey Sole)",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://www.allbirds.com/products/womens-wool-runner-nz-waterproof",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12007_25Q3_Wool-Runner-NZ-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_LEFT_661497d5-dfd4-4daf-9e6f-919d7f36207d.png?v=1757524569&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Wool Runner NZ Waterproof - Natural Black (Natural Black Sole)",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://www.allbirds.com/products/womens-wool-runner-nz-waterproof-natural-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12019_25Q3_Wool-Runner-NZ-Waterproof-Natural-Black-Natural-Black-Sole_PDP_LEFT_c8ea63c3-de51-42aa-b782-44d01cdd024c.png?v=1757524534&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Wool Cruiser - Light Tan (Natural White Sole)",
-     "pct": 40,
-     "price": 63.0,
-     "compare": 105.0,
-     "url": "https://www.allbirds.com/products/womens-wool-cruiser",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11703_25Q3_Wool-Cruiser-Light-Tan-Natural-White-Sole_PDP_LEFT__1.png?v=1756337203&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Strider - Blizzard (Blizzard Sole)",
-     "pct": 40,
-     "price": 78.0,
-     "compare": 130.0,
-     "url": "https://www.allbirds.com/products/womens-strider",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11646_25Q3_Strider-Blizzard-Blizzard-Sole_PDP_LEFT__1_2a49ed4e-da52-4e17-8154-7781e5764ad7.png?v=1754950959&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Tree Runner - Navy Night (White Sole)",
-     "pct": 40,
-     "price": 60.0,
-     "compare": 100.0,
-     "url": "https://www.allbirds.com/products/womens-tree-runners-navy-night",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TR3MNNW080_SHOE_LEFT_GLOBAL_MENS_TREE_RUNNER_NAVY_NIGHT_WHITE_v2_1997bb94-52da-461d-b337-47f3599f37b3.png?v=1751166686&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Cruiser Canvas Slip On - Sea Spray (Natural White Sole)",
-     "pct": 30,
-     "price": 77.0,
-     "compare": 110.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-canvas-slip-on-sea-spray-natural-white-sole",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/All-birds_0005_43458c4f-246f-41b5-8016-db9cca7dae6d.png?v=1793829121&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Tree Breezer - Warm Camel (Dark Anthracite Sole)",
-     "pct": 20,
-     "price": 84.0,
-     "compare": 105.0,
-     "url": "https://www.allbirds.com/products/womens-tree-breezer-warm-camel-dark",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12336_26Q1_Tree-Breezer-Warm-Caramel-Dark-Anthracite_PDP_LEFT.png?v=1765244451&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Tree Glider - Warm White/Multi (Natural White Sole)",
-     "pct": 20,
-     "price": 112.0,
-     "compare": 140.0,
-     "url": "https://www.allbirds.com/products/womens-tree-glider-warm-white-burnt-olive",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12366_26Q1_Tree-Glider-Warm-White-Multi-Natural-White_PDP_LEFT.png?v=1765305013&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Cruiser Canvas - Natural White, Washed Camel (Natural White Sole)",
-     "pct": 20,
-     "price": 64.0,
-     "compare": 80.0,
-     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-natural-white-washed-camel-natural-white-sole",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12842W-NATURALWHITE_WASHEDCAMEL_SIDE_TRANSPARENT.png?v=1793832504&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Tree Runner NZ - Blizzard, Soft Eucalyptus (Blizzard Sole)",
-     "pct": 20,
-     "price": 96.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/womens-tree-runner-nz-blizzard-soft-eucalyptus-blizzard-sole",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12766W-BLIZZARD_SOFTEUCALYPTUS_SIDE_TRANSPARENT.png?v=1793826164&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Cruiser Jersey - Weathered White (Blizzard Sole)",
-     "pct": 20,
-     "price": 96.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-jersey-weathered-white-blizzard-sole",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12874M090-WEATHEREDWHITE_SIDE_TRANSPARENT.png?v=1793744393&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Cruiser Jersey - True Navy (Blizzard Sole)",
-     "pct": 20,
-     "price": 96.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-jersey-true-navy-blizzard-sole",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12868M090-TRUENAVY_SIDE_TRANSPARENT.png?v=1793741891&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Cruiser - Buoy Yellow (Natural White Sole)",
-     "pct": 20,
-     "price": 96.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-buoy-yellow-natural-white-sole",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12825M090-BUOY_YELLOW_SIDE_TRANSPARENT.png?v=1793735209&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Canvas Runner NZ - Deep Navy Stripes (Blizzard Sole)",
-     "pct": 20,
-     "price": 80.0,
-     "compare": 100.0,
-     "url": "https://www.allbirds.com/products/mens-canvas-runner-nz",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12500_26Q1_Runner-NZ-Canvas-Stripes-Deep-Navy-Blizzard-Sole_PDP_LEFT.png?v=1774550585&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Cruiser Canvas - Anthracite (Natural White Sole)",
-     "pct": 20,
-     "price": 60.0,
-     "compare": 75.0,
-     "url": "https://www.allbirds.com/products/womens-cruiser-canvas-anthracite",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12405_26Q1_Cruiser-Canvas-Anthracite-Natural-White_PDP_LEFT.png?v=1768946272&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Tree Pipers - Natural White/True Navy (Blizzard Sole)",
-     "pct": 20,
-     "price": 84.0,
-     "compare": 105.0,
-     "url": "https://www.allbirds.com/products/womens-tree-pipers-natural-white-true-navy",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A10586M090_Tree_Piper_LEFT_Global_Mens_Tree_Natural_White_True_Navy_Blizzard-1200x1200.png?v=1725047251&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Runner NZ Slip On - Light Grey (Light Grey Sole)",
-     "pct": 20,
-     "price": 84.0,
-     "compare": 105.0,
-     "url": "https://www.allbirds.com/products/womens-runner-nz-slip-on-light-grey",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12558_26Q1_Runner-NZ-Slip-On-Light-Grey-Light-Grey_PDP_LEFT_ac2914e0-07bf-4d18-9478-e4b51d81d340.png?v=1768951468&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's SuperLight Wool Runners - Natural Black (Blizzard Sole)",
-     "pct": 20,
-     "price": 96.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/womens-superlight-wool-runners-natural-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A10561M080_Natural_Black_Blizzard_LEFT_7e4d4cf2-e0b4-4017-8f48-939a37865595.png?v=1781889545&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Cruiser Canvas - Anthracite (Natural White Sole)",
-     "pct": 20,
-     "price": 60.0,
-     "compare": 75.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-canvas",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12405_26Q1_Cruiser-Canvas-Anthracite-Natural-White_PDP_LEFT_df58554d-c598-43ea-8ec2-e1f1c0155ccf.png?v=1768955521&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Varsity Airy - Anthracite (Blizzard Sole)",
-     "pct": 20,
-     "price": 96.0,
-     "compare": 120.0,
-     "url": "https://www.allbirds.com/products/mens-varsity-airy",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12395_26Q1_Mens-Varsity-Airy-Anthracite-Blizzard-Sole_PDP_LEFT.png?v=1770677122&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Wool Cruiser Waterproof - Natural Black (Natural Black Sole)",
-     "pct": 20,
-     "price": 112.0,
-     "compare": 140.0,
-     "url": "https://www.allbirds.com/products/womens-wool-cruiser-waterproof",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11788_25Q3_Wool-Cruiser-Waterproof-Natural-Black-Natural-Black-Sole_PDP_LEFT_9708be25-17ba-4ffe-9e69-02e3ab54a78d.png?v=1757025356&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Dasher NZ - Anthracite (Dark Anthracite Sole)",
-     "pct": 20,
-     "price": 112.0,
-     "compare": 140.0,
-     "url": "https://www.allbirds.com/products/womens-dasher-nz-anthracite",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_LEFT_16272c09-65c4-4695-b504-ec9418d3faf9.png?v=1768948646&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Kiwi Clog - Dark Camel (Stony Cream Sole)",
-     "pct": 20,
-     "price": 88.0,
-     "compare": 110.0,
-     "url": "https://www.allbirds.com/products/mens-kiwi-clog",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12147_25Q4_Kiwi-Clog-Dark-Camel-Stony-Cream-Sole_PDP_LEFT.png?v=1761687788&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Wool Runner NZ - Natural White (Natural White Sole)",
-     "pct": 20,
-     "price": 88.0,
-     "compare": 110.0,
-     "url": "https://www.allbirds.com/products/womens-wool-runner-nz-natural-white",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12035_25Q3_Wool_Runner_NZ_Natural_White_Natural_White_Sole_PDP_LEFT_7b11b9eb-8dc9-49ac-b83a-b264a86a7d7c.png?v=1753734151&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Runner NZ Terralux™ - Toasted Coconut (Natural White Sole)",
-     "pct": 20,
-     "price": 108.0,
-     "compare": 135.0,
-     "url": "https://www.allbirds.com/products/mens-runner-nz-terralux-toasted-coconut",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12312_26Q1_Runner-NZ-Terralux-Toasted-Coconut-Natural-White_PDP_LEFT.png?v=1768955118&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Runner NZ Terralux™ - Anthracite (Dark Anthracite Sole)",
-     "pct": 20,
-     "price": 108.0,
-     "compare": 135.0,
-     "url": "https://www.allbirds.com/products/mens-runner-nz-terralux",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12422_26Q1_Runner-NZ-Terralux-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768955022&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Varsity Terralux™ - Anthracite (Dark Anthracite Sole)",
-     "pct": 20,
-     "price": 116.0,
-     "compare": 145.0,
-     "url": "https://www.allbirds.com/products/mens-varsity-terralux",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12419_26Q3_Varsity-Terralux-Anthracite-Dark-Anthracite-Sole_PDP_LEFT.png?v=1768955197&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Runner NZ Jersey - Light Grey/Anthracite (Blizzard Sole)",
-     "pct": 20,
-     "price": 88.0,
-     "compare": 110.0,
-     "url": "https://www.allbirds.com/products/mens-runner-nz-jersey",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12561_26Q1_Runner-NZ-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT.png?v=1774551567&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Cruiser Jersey - Light Grey/Anthracite (Blizzard Sole)",
-     "pct": 20,
-     "price": 92.0,
-     "compare": 115.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-jersey",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12559_26Q1_Cruiser-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT_af3b952e-f5dc-4727-8fbc-d46edc97563d.png?v=1774561545&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Varsity Jersey - Light Grey/Anthracite (Blizzard Sole)",
-     "pct": 20,
-     "price": 104.0,
-     "compare": 130.0,
-     "url": "https://www.allbirds.com/products/mens-varsity-jersey",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12544_26Q1_Mens-Varsity-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT.png?v=1774545286&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Breezer Mary Jane - Dusty Pink (Dusty Pink Sole)",
-     "pct": 20,
-     "price": 92.0,
-     "compare": 115.0,
-     "url": "https://www.allbirds.com/products/womens-breezer-mary-jane-dusty-pink",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12378_26Q2_Breezer-Mary-Jane-Dusty-Pink-Dusty-Pink-Sole_PDP_LEFT.png?v=1774475317&width=400",
-     "g": "W",
-     "c": "Shoes"
-    }
-   ]
-  },
-  {
    "brand": "Fear of God",
    "domain": "fearofgod.com",
    "cat": "street",
@@ -8114,7 +8124,7 @@
    "cat": "active",
    "currency": "USD",
    "checked": 707,
-   "on_sale": 116,
+   "on_sale": 118,
    "max_pct": 41,
    "median_pct": 30,
    "top": [
@@ -8149,12 +8159,12 @@
      "c": "Tops"
     },
     {
-     "title": "Sheer Glow Bra - Seashell Blue",
-     "pct": 32,
-     "price": 30.0,
-     "compare": 44.0,
-     "url": "https://www.aloyoga.com/products/w9760r-sheer-glow-bra-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9760R_05442_b2_s1_a1_m18.jpg?v=1749541900&width=400",
+     "title": "Alosoft Ribbed Revelation Tank - Botanical Green",
+     "pct": 41,
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-botanical-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05444_b1_s1_a4_1_m54.jpg?v=1724278313&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -8169,16 +8179,6 @@
      "c": "Accessories"
     },
     {
-     "title": "Micro Plisse Oversize Scrunchie - Burgundy Truffle",
-     "pct": 32,
-     "price": 26.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0742u-micro-plisse-oversize-scrunchie-burgundy-truffle",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0742U_05815_b1_s1_a2.jpg?v=1731555566&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
      "title": "Bead It Oversized Scrunchie - Spearmint",
      "pct": 32,
      "price": 26.0,
@@ -8186,6 +8186,26 @@
      "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-spearmint",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_06326_b1_s1_a2_m.jpg?v=1747803185&width=400",
      "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Bead It Oversized Scrunchie - Neon Bubblegum",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-neon-bubblegum",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/a0494u_06279_b1_s1_a2.jpg?v=1751442448&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Unisex Washed Scrunch Sock - Hazy Grey Wash",
+     "pct": 31,
+     "price": 22.0,
+     "compare": 32.0,
+     "url": "https://www.aloyoga.com/products/a0770u-unisex-washed-scrunch-sock-hazy-grey-wash",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0770U_06505_b1_s1_a1.jpg?v=1740662479&width=400",
+     "g": "U",
      "c": "Accessories"
     },
     {
@@ -8197,16 +8217,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9835R_05442_b1_s1_a1_m218_6d84ccf5-548c-42b5-9570-7556057602fd.jpg?v=1749507086&width=400",
      "g": "W",
      "c": "Bottoms"
-    },
-    {
-     "title": "Satin Off-Duty Cap - Smoky Quartz",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/a0637u-satin-off-duty-cap-smoky-quartz",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0637U_02512_b1_s1_a1.jpg?v=1741679278&width=400",
-     "g": "U",
-     "c": "Accessories"
     },
     {
      "title": "Doubles Only Bra Tank - Black",
@@ -8237,26 +8247,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9557R_06023_b1_s1_a1_1_m54.jpg?v=1739241567&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "7/8 High-Waist Airlift Legging - Steel Grey",
-     "pct": 31,
-     "price": 93.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_05541_b1_s1_a1_1_m191.jpg?v=1734373383&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "7/8 High-Waist Airlift Legging - Burgundy Truffle",
-     "pct": 31,
-     "price": 93.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-burgundy-truffle",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5766R_05815_b1_s1_a2_m191.jpg?v=1730950921&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "Coastal Terry Button Up - Black",
@@ -8369,22 +8359,32 @@
      "c": "Tops"
     },
     {
+     "title": "Alosoft Serve It Up Bra - Seashell Blue",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9835r-alosoft-serve-it-up-bra-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9835R_05442_b1_s1_a1_m218.jpg?v=1749467031&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Dreamscape Tennis Skirt - Macadamia",
+     "pct": 31,
+     "price": 61.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/w6509r-dreamscape-tennis-skirt-macadamia",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6509R_04831_b2_s1_a1_m18.jpg?v=1747040659&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
      "title": "7\" Repetition Short - Winter Ivy",
      "pct": 31,
      "price": 54.0,
      "compare": 78.0,
      "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-winter-ivy",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6128R_05819_b1_s1_a1_1_m214.jpg?v=1732566851&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Elevate Waffle Straight Leg Pant - Gravel",
-     "pct": 30,
-     "price": 96.0,
-     "compare": 138.0,
-     "url": "https://www.aloyoga.com/products/m5213r-elevate-waffle-straight-leg-pant-gravel",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5213R_05438_b1_s3_a1_m225.jpg?v=1731972086&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -8429,6 +8429,26 @@
      "c": "Accessories"
     },
     {
+     "title": "Fresh Mini Scrunchie 3-Pack - Brownstone/White/Clover Green",
+     "pct": 21,
+     "price": 27.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0290u-fresh-mini-scrunchie-3-pack-brownstone-white-clover-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0290U_07914_b1_s1_a2.jpg?v=1762149799&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "ALO Vapor Crewneck Short Sleeve - Clover Green",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/m1228r-alo-vapor-crewneck-short-sleeve-clover-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1228R_06663_b1_s1_a6_m214_37c61d3d-5881-4c48-b95c-4bc797d04559.jpg?v=1764004793&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
      "title": "Wild Thing Bra - Candlelight Yellow",
      "pct": 21,
      "price": 62.0,
@@ -8437,16 +8457,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9609R_06645_b2_s1_a1_m190.jpg?v=1766050813&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "Alosoft Back For More Tee - Bright Red",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06662_b2_s1_a1_m190.jpg?v=1763958013&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "7\" Repetition Short - Bluestone",
@@ -8619,34 +8629,24 @@
      "c": "Tops"
     },
     {
-     "title": "Cropped Pinstripe Main Character Full Zip Jacket - Lunar Grey/White",
-     "pct": 20,
-     "price": 190.0,
-     "compare": 238.0,
-     "url": "https://www.aloyoga.com/products/w4706r-cropped-pinstripe-main-character-lunar-grey-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4706R_06513_b1_s1_a2_m125.jpg?v=1755125706&width=400",
+     "title": "ALO Softsculpt Precision Bra - Bluestone",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9858r-alo-softsculpt-precision-bra-bluestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9858R_04352_b1_s1_a2_m191_db9de20d-0cde-4757-971b-ba8a77c09b23.jpg?v=1760134039&width=400",
      "g": "W",
-     "c": "Outerwear"
+     "c": "Tops"
     },
     {
-     "title": "Mid-Rise Dreamlight Straight Pant - Candlelight Yellow",
-     "pct": 20,
-     "price": 102.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/w54302r-mid-rise-dreamlight-straight-pant-candlelight-yellow",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54302R_06645_b2_s1_a1_m177.jpg?v=1766052971&width=400",
+     "title": "Airlift Intrigue Bra - Green Olive",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9557R_06464_b1_s1_a1_m18.jpg?v=1755865786&width=400",
      "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "7/8 High-Waist Airlift Legging - Bluestone",
-     "pct": 20,
-     "price": 107.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-bluestone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5766R_04352_b1_s1_a5_m207.jpg?v=1760031896&width=400",
-     "g": "W",
-     "c": "Bottoms"
+     "c": "Tops"
     },
     {
      "title": "Domain Rib Knit Sweatpant - Gravel",
@@ -8657,6 +8657,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5210R_05438_b1_s3_a1_m180.jpg?v=1731968375&width=400",
      "g": "M",
      "c": "Bottoms"
+    },
+    {
+     "title": "Cotton Canvas Coaches Jacket - Burgundy",
+     "pct": 20,
+     "price": 182.0,
+     "compare": 228.0,
+     "url": "https://www.aloyoga.com/products/m4201r-cotton-canvas-coaches-jacket-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4201R_06465_b1_s1_a2_m243.jpg?v=1757968582&width=400",
+     "g": "M",
+     "c": "Outerwear"
     }
    ]
   },
@@ -9399,7 +9409,7 @@
    "domain": "noahny.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 427,
+   "checked": 428,
    "on_sale": 70,
    "max_pct": 63,
    "median_pct": 34,
@@ -9991,7 +10001,7 @@
    "domain": "www.byfar.com",
    "cat": "designer",
    "currency": "EUR",
-   "checked": 185,
+   "checked": 186,
    "on_sale": 58,
    "max_pct": 50,
    "median_pct": 30,
@@ -11215,7 +11225,7 @@
    "domain": "www.r13denim.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 802,
+   "checked": 796,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -11226,7 +11236,7 @@
    "domain": "www.citizensofhumanity.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 917,
+   "checked": 930,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -11248,7 +11258,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 988,
+   "checked": 979,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -11281,7 +11291,7 @@
    "domain": "www.stussy.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 965,
+   "checked": 846,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -11292,7 +11302,7 @@
    "domain": "www.buckmason.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 421,
+   "checked": 419,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -11336,7 +11346,7 @@
    "domain": "ericemanuel.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 844,
+   "checked": 837,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
