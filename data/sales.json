@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T05:57:25+00:00",
+ "fetched_at": "2026-12-17T13:13:39+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8,9 +8,9 @@
    "cat": "american",
    "currency": "USD",
    "checked": 4998,
-   "on_sale": 4204,
+   "on_sale": 4066,
    "max_pct": 85,
-   "median_pct": 55,
+   "median_pct": 60,
    "top": [
     {
      "title": "The Ribbed Scoopneck Dress | Black",
@@ -603,6 +603,116 @@
      "c": "Knitwear"
     },
     {
+     "title": "The Box-Cut Tee in Essential Cotton | Rose Violet | No Pocket",
+     "pct": 29,
+     "price": 24.0,
+     "compare": 34.0,
+     "url": "https://www.everlane.com/products/womens-organic-cotton-box-cut-tee-rose-violet",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/Reshoot_2026-07-05_F-T-CTN-ORGN-BOX-VIOL_01.jpg?v=1783986247&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Luxe Rib Boxer Short | Deep Taupe",
+     "pct": 29,
+     "price": 41.0,
+     "compare": 58.0,
+     "url": "https://www.everlane.com/products/f-btm-prb-bxr-shrt-choc",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_F-BTM-PRB-BXR-SHRT-CHOC_01.jpg?v=1795026535&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Luxe Rib Boxer Short | Black",
+     "pct": 29,
+     "price": 41.0,
+     "compare": 58.0,
+     "url": "https://www.everlane.com/products/f-btm-prb-bxr-shrt-blk",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_F-BTM-PRB-BXR-SHRT-BLK_01.jpg?v=1795023833&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Luxe Rib Boxer Short | Cashmere Blue",
+     "pct": 29,
+     "price": 41.0,
+     "compare": 58.0,
+     "url": "https://www.everlane.com/products/f-btm-prb-bxr-shrt-cblu",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/Image3A.png?v=1796321063&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Luxe Rib Boxer Short | Heathered Oat",
+     "pct": 29,
+     "price": 41.0,
+     "compare": 58.0,
+     "url": "https://www.everlane.com/products/f-btm-prb-bxr-shrt-oat",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/Image1C.png?v=1796321152&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Luxe Rib Cami | Deep Taupe",
+     "pct": 29,
+     "price": 25.0,
+     "compare": 35.0,
+     "url": "https://www.everlane.com/products/f-t-prb-scoop-cami-tpe",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/Image3C.png?v=1796321085&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Luxe Rib Cami Mini Dress | Deep Taupe",
+     "pct": 29,
+     "price": 55.0,
+     "compare": 78.0,
+     "url": "https://www.everlane.com/products/f-drs-prb-cami-mini-choc",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_F-DRS-PRB-CAMI-MINI-CHOC_01.jpg?v=1795200199&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Luxe Rib Cami Mini Dress | Black",
+     "pct": 29,
+     "price": 55.0,
+     "compare": 78.0,
+     "url": "https://www.everlane.com/products/f-drs-prb-cami-mini-blk",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_F-DRS-PRB-CAMI-MINI-BLK_01.jpg?v=1795026719&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Luxe Rib Cami | Cashmere Blue",
+     "pct": 29,
+     "price": 25.0,
+     "compare": 35.0,
+     "url": "https://www.everlane.com/products/f-t-prb-scoop-cami-blu",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/Reshoot_2026-11-22_F-T-PRB-SCOOP-CAMI-BLU_01.jpg?v=1795028042&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Pointelle Rib Cardigan | Ponderosa Pine",
+     "pct": 29,
+     "price": 55.0,
+     "compare": 78.0,
+     "url": "https://www.everlane.com/products/f-t-czr-cardi-ls-pine",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/Reshoot_2026-10-11_F-T-CZR-CARDI-LS-PINE_01.jpg?v=1794371267&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Drapey Jersey Keyhole Top | Coffee Bean",
+     "pct": 29,
+     "price": 55.0,
+     "compare": 78.0,
+     "url": "https://www.everlane.com/products/f-t-fdj-key-ls-cffe",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/Reshoot_2026-11-01_F-T-FDJ-KEY-LS-CFFE_01.jpg?v=1795206587&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
      "title": "Luxe Rib Boatneck Top |  Black",
      "pct": 29,
      "price": 41.0,
@@ -673,6 +783,16 @@
      "c": "Bottoms"
     },
     {
+     "title": "Drapey Jersey Keyhole Top | Coffee Bean",
+     "pct": 29,
+     "price": 48.0,
+     "compare": 68.0,
+     "url": "https://www.everlane.com/products/f-t-fdj-twst-ls-cffe",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/Reshoot_2026-11-01_F-T-FDJ-KEY-LS-CFFE_01_1684781b-c7b1-4b8e-993f-cc8f9278e943.jpg?v=1795301267&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
      "title": "The Luxe Rib Crew | Coffee Bean",
      "pct": 29,
      "price": 27.0,
@@ -703,123 +823,53 @@
      "c": "Knitwear"
     },
     {
-     "title": "Oversized Boxy Crew in Essential Cotton | White",
-     "pct": 29,
-     "price": 55.0,
-     "compare": 78.0,
-     "url": "https://www.everlane.com/products/womens-oversized-crew-essential-cotton-white",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/a9cc73b7_efe4.jpg?v=1766023204&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "The Luxe Rib Henley | Classic Heather Grey",
-     "pct": 29,
-     "price": 41.0,
-     "compare": 58.0,
-     "url": "https://www.everlane.com/products/womens-luxe-rib-henley-classic-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/bf5a26bc_f145.jpg?v=1762190940&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Luxe Fleece Raglan Crewneck | Dark Chocolate",
-     "pct": 29,
-     "price": 60.0,
-     "compare": 85.0,
-     "url": "https://www.everlane.com/products/womens-fleece-raglan-crewneck-dark-chocolate",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/26c54943_18a6.jpg?v=1757611985&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "The Box-Cut Tee in Essential Cotton | Heather Rose | No Pocket",
-     "pct": 29,
-     "price": 24.0,
-     "compare": 34.0,
-     "url": "https://www.everlane.com/products/womens-organic-cotton-box-cut-tee-heather-rose",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/21ec84aa_4b8a.jpg?v=1773957612&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "The Air Cami | Peyote",
+     "title": "Archive Standard-Fit Cotton Crew | Taupe Grey",
      "pct": 29,
      "price": 27.0,
      "compare": 38.0,
-     "url": "https://www.everlane.com/products/womens-air-cami-peyote",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/f6a28999_55a0.jpg?v=1773961207&width=400",
-     "g": "W",
+     "url": "https://www.everlane.com/products/m-t-fvj-crew-tee-gry",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-T-FVJ-CREW-TEE-GRY_M1.jpg?v=1795028175&width=400",
+     "g": "M",
      "c": "Knitwear"
     },
     {
-     "title": "Luxe Rib Deep U-Neck Top | Estate Blue",
+     "title": "Archive Standard-Fit Cotton Crew | Deep Navy",
      "pct": 29,
      "price": 27.0,
      "compare": 38.0,
-     "url": "https://www.everlane.com/products/womens-luxe-rib-deep-u-neck-top-estate-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/21468280_b6cb.jpg?v=1770073220&width=400",
-     "g": "W",
+     "url": "https://www.everlane.com/products/m-t-fvj-crew-tee-blu",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-T-FVJ-CREW-TEE-BLU_M1.jpg?v=1795208379&width=400",
+     "g": "M",
      "c": "Knitwear"
     },
     {
-     "title": "Pique Boxy Polo | Navy",
+     "title": "Archive Standard-Fit Cotton Crew | Birch/Ecru",
      "pct": 29,
-     "price": 55.0,
-     "compare": 78.0,
-     "url": "https://www.everlane.com/products/womens-pique-boxy-polo-navy",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/79e35851_8cd9.jpg?v=1769565609&width=400",
-     "g": "W",
+     "price": 27.0,
+     "compare": 38.0,
+     "url": "https://www.everlane.com/products/m-t-fvj-crew-tee-hudstpe",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-T-FVJ-CREW-TEE-HUDSTPE_M1.jpg?v=1795028203&width=400",
+     "g": "M",
      "c": "Knitwear"
     },
     {
-     "title": "Button-Up Shirt in Essential Cotton | White",
+     "title": "Archive Standard-Fit Cotton Crew | Midnight Sail",
      "pct": 29,
-     "price": 55.0,
-     "compare": 78.0,
-     "url": "https://www.everlane.com/products/womens-button-up-shirt-essential-cotton-white",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/60540437_08c1.jpg?v=1755830713&width=400",
-     "g": "W",
+     "price": 27.0,
+     "compare": 38.0,
+     "url": "https://www.everlane.com/products/m-t-fvj-crew-tee-ocnstpe",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-22_M-T-FVJ-CREW-TEE-OCNSTPE_M1.jpg?v=1795028228&width=400",
+     "g": "M",
      "c": "Knitwear"
     },
     {
-     "title": "The Air Tee | Vintage Red",
-     "pct": 29,
-     "price": 34.0,
-     "compare": 48.0,
-     "url": "https://www.everlane.com/products/womens-air-oversized-crew-tee-vintage-red",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/e1b7e97a_869c.jpg?v=1753411876&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "The Box-Cut Tee in Essential Cotton | Heathered Sea | No Pocket",
+     "title": "The Essential Organic Crew | Taupe Grey",
      "pct": 29,
      "price": 24.0,
      "compare": 34.0,
-     "url": "https://www.everlane.com/products/womens-organic-cotton-box-cut-tee-heathered-sea",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/8e8ef69f_2903.jpg?v=1771981209&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "The Box-Cut Tee in Essential Cotton | Double Cream | No Pocket",
-     "pct": 29,
-     "price": 24.0,
-     "compare": 34.0,
-     "url": "https://www.everlane.com/products/womens-organic-cotton-box-cut-tee-double-cream",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/15debcb3_25ae.jpg?v=1771981205&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Tie-Back Tee in Organic Cotton | Cabernet",
-     "pct": 29,
-     "price": 34.0,
-     "compare": 48.0,
-     "url": "https://www.everlane.com/products/womens-tie-back-tee-in-organic-cotton-cabernet",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/Reshoot_2026-07-05_F-T-TCJ-TIE-SS-CAB_03.jpg?v=1783359709&width=400",
-     "g": "W",
+     "url": "https://www.everlane.com/products/m-t-ctn-orgn-cr-2-grystpe",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-15_M-T-CTN-ORGN-CR.2-GRYSTPE_M1.jpg?v=1794372192&width=400",
+     "g": "M",
      "c": "Knitwear"
     },
     {
@@ -843,6 +893,16 @@
      "c": "Knitwear"
     },
     {
+     "title": "Linen Easy Short | Cornstalk Chambray",
+     "pct": 29,
+     "price": 55.0,
+     "compare": 78.0,
+     "url": "https://www.everlane.com/products/mens-linen-easy-short-cornstalk-chambray",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/b6338c9e_d6b0.jpg?v=1781031608&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
      "title": "Archive Standard-Fit Cotton Crew | Aleutian",
      "pct": 29,
      "price": 27.0,
@@ -853,74 +913,526 @@
      "c": "Knitwear"
     },
     {
-     "title": "Archive Relaxed-Fit Cotton Crew | Agave Green",
+     "title": "Everyday Chino Short 7” | Olive Night",
      "pct": 29,
-     "price": 27.0,
-     "compare": 38.0,
-     "url": "https://www.everlane.com/products/mens-archive-cotton-relaxed-fit-crew-agave-green",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/0fdc58e2_ae73.jpg?v=1774378815&width=400",
+     "price": 55.0,
+     "compare": 78.0,
+     "url": "https://www.everlane.com/products/mens-everyday-chino-short-7-olive-night",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/0cb8c18a_ca77.jpg?v=1774382414&width=400",
      "g": "M",
-     "c": "Knitwear"
+     "c": "Bottoms"
+    }
+   ]
+  },
+  {
+   "brand": "TOTEME",
+   "domain": "www.toteme.com",
+   "cat": "scandi",
+   "currency": "SEK",
+   "checked": 1960,
+   "on_sale": 865,
+   "max_pct": 70,
+   "median_pct": 40,
+   "top": [
+    {
+     "title": "Zipped teddy shearling coat cream",
+     "pct": 70,
+     "price": 7800.0,
+     "compare": 26000.0,
+     "url": "https://www.toteme.com/products/zipped-teddy-shearling-coat-cream",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_SEASONAL_PS25_OUTERWEAR_251-WRO0176-LE0048_ZIPPED_TEDDY_SHEARLING_COAT_CREAM_00_Aimage.jpg?v=1729087802&width=400",
+     "g": "W",
+     "c": "Outerwear"
     },
     {
-     "title": "Archive Standard-Fit Cotton Crew | Agave Green",
-     "pct": 29,
-     "price": 27.0,
-     "compare": 38.0,
-     "url": "https://www.everlane.com/products/mens-archive-standard-fit-cotton-crew-agave-green",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/7c4bfa31_45ca.jpg?v=1774375215&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Classic Piqué Polo | Heathered Open Air",
-     "pct": 29,
-     "price": 48.0,
-     "compare": 68.0,
-     "url": "https://www.everlane.com/products/mens-classic-pique-polo-heathered-open-air",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/31918894_05dd.jpg?v=1769644817&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Everlane x Peace & Quiet Cashmere Socks | Wine",
-     "pct": 29,
-     "price": 41.0,
-     "compare": 58.0,
-     "url": "https://www.everlane.com/products/mens-peace-and-quiet-cashmere-socks-wine",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/f1970f6b_f46d.jpg?v=1762882094&width=400",
-     "g": "M",
+     "title": "Shearling winter hat tan",
+     "pct": 70,
+     "price": 1050.0,
+     "compare": 3500.0,
+     "url": "https://www.toteme.com/products/plush-shearling-winter-hat-tan",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS_FW25__HAT_SEASONAL_254-WSH878-LE0169-105_SHEARLING_WINTER_HAT_TAN_front_GB.jpg?v=1750768227&width=400",
+     "g": "W",
      "c": "Accessories"
     },
     {
-     "title": "Vintage Rugby Pullover | Overdye Olive Night",
-     "pct": 25,
-     "price": 89.0,
-     "compare": 118.0,
-     "url": "https://www.everlane.com/products/mens-vintage-rugby-pullover-overdye-olive-night",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/d408a459_2d58.jpg?v=1770066007&width=400",
-     "g": "M",
-     "c": "Knitwear"
+     "title": "Cashmere headband poppy",
+     "pct": 70,
+     "price": 360.0,
+     "compare": 1200.0,
+     "url": "https://www.toteme.com/products/cashmere-headband-poppy",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS__PS26_SEASONAL_SOFT_ACCS_261-WSH0041-YA0235-344_CASHMERE_HEADBAND_POPPY_front_GB.jpg?v=1759233371&width=400",
+     "g": "W",
+     "c": "Accessories"
     },
     {
-     "title": "Vintage Rugby Pullover | Navy / Black",
-     "pct": 25,
-     "price": 89.0,
-     "compare": 118.0,
-     "url": "https://www.everlane.com/products/mens-vintage-rugby-pullover-overdye-navy",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/ad3dcbaa_96f6.jpg?v=1769548861&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Relaxed Barn Jacket | Olive Night",
-     "pct": 25,
-     "price": 111.0,
-     "compare": 148.0,
-     "url": "https://www.everlane.com/products/mens-relaxed-barn-jacket-olive-night",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/25a55306_590a.jpg?v=1769032805&width=400",
-     "g": "M",
+     "title": "Stracciatella shearling coat black/white",
+     "pct": 70,
+     "price": 9000.0,
+     "compare": 30000.0,
+     "url": "https://www.toteme.com/products/stracciatella-shearling-coat-black-white",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_FW25__COAT_SEASONAL_254-WRO0259-LE0168_STRACCIATELLA_SHEARLING_COAT_BLACK_WHITE__1774_A.jpg?v=1750934537&width=400",
+     "g": "W",
      "c": "Outerwear"
+    },
+    {
+     "title": "Draped shearling coat tan",
+     "pct": 70,
+     "price": 8400.0,
+     "compare": 28000.0,
+     "url": "https://www.toteme.com/products/draped-shearling-coat-tan",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_FW25__COAT_SEASONAL_254-WRO0260-LE0169_DRAPED_SHEARLING_COAT_TAN__1294_A.jpg?v=1750927925&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Guipure lace tuxedo scarf black",
+     "pct": 70,
+     "price": 540.0,
+     "compare": 1800.0,
+     "url": "https://www.toteme.com/products/guipure-lace-tuxedo-scarf-black",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS_FW25__SCARF_SEASONAL_254-WSC0124-FB0020_GUIPURE_LACE_TUXEDO_SCARF_BLACK_front_extra_GB.jpg?v=1750768861&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Downtown shearling knee-high boots black/beige",
+     "pct": 70,
+     "price": 2550.0,
+     "compare": 8500.0,
+     "url": "https://www.toteme.com/products/downtown-shearling-knee-high-boots-black-beige",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS__PS26_SEASONAL_SHOES_261-WAS0289-LE0210-357_DOWNTOWN_SHEARLING_KNEE-HIGH_BOOTS_BLACK_BEIGE_side_GB.jpg?v=1759476626&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Twill suit skirt charcoal",
+     "pct": 70,
+     "price": 1500.0,
+     "compare": 5000.0,
+     "url": "https://www.toteme.com/products/twill-suit-skirt-charcoal",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS26_SEASONAL_SKIRTS_261-WRB0379-FB0562-019_TWILL_SUIT_SKIRT_CHARCOAL_MELANGE__3076_A.jpg?v=1759321748&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Grained-leather straight skirt black",
+     "pct": 70,
+     "price": 4200.0,
+     "compare": 14000.0,
+     "url": "https://www.toteme.com/products/grained-leather-straight-skirt-black",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS26_SEASONAL_SKIRTS_261-WRB4288-LE0007-001_GRAINED-LEATHER_STRAIGHT_SKIRT_BLACK__3196_A.jpg?v=1759312205&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Twinflower tee dress black",
+     "pct": 70,
+     "price": 2070.0,
+     "compare": 6900.0,
+     "url": "https://www.toteme.com/products/twinflower-tee-dress-black",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS26_SEASONAL_DRESSES_261-WRD0279-FB0567-001_TWINFLOWER_TEE_DRESS_BLACK__3511_A.jpg?v=1759321792&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Long satin dress latte",
+     "pct": 70,
+     "price": 1650.0,
+     "compare": 5500.0,
+     "url": "https://www.toteme.com/products/long-satin-dress-latte",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS26_SEASONAL_DRESSES_261-WRD0275-FB0546-088_LONG_SATIN_DRESS_LATTE__3178_A.jpg?v=1759312819&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Shearling riding boots black/beige",
+     "pct": 70,
+     "price": 3000.0,
+     "compare": 10000.0,
+     "url": "https://www.toteme.com/products/shearling-riding-boots-black-beige",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS__PS26_ASPEN_EXCLUSIVE_SHOES_261-WAS0302-LE0091_SHEARLING_RIDING_BOOTS_BLACK_BEIGE_side_GB.jpg?v=1759479209&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Long satin dress black",
+     "pct": 70,
+     "price": 1650.0,
+     "compare": 5500.0,
+     "url": "https://www.toteme.com/products/long-satin-dress-black",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS26_SEASONAL_DRESSES_261-WRD0275-FB0546-001_LONG_SATIN_DRESS_BLACK__1704_A.jpg?v=1759312770&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Shearling appliqué dress black",
+     "pct": 70,
+     "price": 4500.0,
+     "compare": 15000.0,
+     "url": "https://www.toteme.com/products/shearling-applique-dress-black",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS26_ASPEN_EXCLUSIVE_DRESSES_261-WRD0161_SHEARLING_APPLIQUE_DRESS_BLACK__2320_A.jpg?v=1765796659&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Long twist dress black",
+     "pct": 70,
+     "price": 1800.0,
+     "compare": 6000.0,
+     "url": "https://www.toteme.com/products/long-twist-dress-black",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS26_SEASONAL_DRESSES_261-WRD0311-FB0558-001_LONG_TWIST_DRESS_BLACK__3656_A.jpg?v=1759312970&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Crew satin dress black",
+     "pct": 70,
+     "price": 1650.0,
+     "compare": 5500.0,
+     "url": "https://www.toteme.com/products/crew-satin-dress-black",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS26_SEASONAL_DRESSES_261-WRD0310-FB0546-001_CREW_SATIN_DRESS_BLACK__2807_A.jpg?v=1759310047&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Collarless floral coat white/black",
+     "pct": 70,
+     "price": 5700.0,
+     "compare": 19000.0,
+     "url": "https://www.toteme.com/products/collarless-floral-coat-white-black",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS26_SEASONAL_OUTERWEAR_261-WRO0213-FB0588-200_COLLARLESS_FLORAL_COAT_WHITE_BLACK__3792_A.jpg?v=1759253197&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Floral slouch blazer white/black",
+     "pct": 70,
+     "price": 4500.0,
+     "compare": 15000.0,
+     "url": "https://www.toteme.com/products/floral-slouch-blazer-white-black",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS26_SEASONAL_BLAZERS_261-WRZ0064-FB0588-200_FLORAL_SLOUCH_BLAZER_WHITE_BLACK__2275_A.jpg?v=1759311270&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Fuzzy scarf off-white",
+     "pct": 70,
+     "price": 1050.0,
+     "compare": 3500.0,
+     "url": "https://www.toteme.com/products/fuzzy-scarf-off-white",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS__PS26_SEASONAL_SOFT_ACCS_261-WSC0148-FB0629-059_FUZZY_SCARF_OFF-WHITE_front_GB.jpg?v=1759232307&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Monogram jacquard scarf ecru/white",
+     "pct": 70,
+     "price": 870.0,
+     "compare": 2900.0,
+     "url": "https://www.toteme.com/products/monogram-jacquard-scarf-ecru-white",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS__PS26_SEASONAL_SOFT_ACCS_261-WSC908-FB0630-348_MONOGRAM_JACQUARD_SCARF_ECRU_WHITE_front_GB.jpg?v=1759478145&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Long satin dress latte",
+     "pct": 70,
+     "price": 1650.0,
+     "compare": 5500.0,
+     "url": "https://www.toteme.com/products/long-satin-dress-latte-1",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS26_SEASONAL_DRESSES_261-WRD0275-FB0546-088_LONG_SATIN_DRESS_LATTE__3178_A_96f101af-0726-4ef7-aba7-76fe19bcc249.jpg?v=1759312815&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Long satin dress black",
+     "pct": 70,
+     "price": 1650.0,
+     "compare": 5500.0,
+     "url": "https://www.toteme.com/products/long-satin-dress-black-1",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS26_SEASONAL_DRESSES_261-WRD0275-FB0546-001_LONG_SATIN_DRESS_BLACK__1704_A_aaa8adcd-8736-4de0-b0eb-2517cb280c0e.jpg?v=1759312777&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Long twist dress black",
+     "pct": 70,
+     "price": 1800.0,
+     "compare": 6000.0,
+     "url": "https://www.toteme.com/products/long-twist-dress-black-1",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS26_SEASONAL_DRESSES_261-WRD0311-FB0558-001_LONG_TWIST_DRESS_BLACK__3656_A_3c7970a3-6cec-45f7-885c-62e6d61cc349.jpg?v=1761209268&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Turtleneck dress red",
+     "pct": 70,
+     "price": 1410.0,
+     "compare": 4700.0,
+     "url": "https://www.toteme.com/products/turtleneck-dress-red",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_SS26_CNY_DRESSES_254-WRD0263-YA0087-015__WINTER_TURTLENECK_DRESS_RED__1589_A.jpg?v=1765448715&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Pleated wrap skirt champagne petite",
+     "pct": 70,
+     "price": 1380.0,
+     "compare": 4600.0,
+     "url": "https://www.toteme.com/products/pleated-wrap-skirt-champagne-1",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_SS26_CNY_SKIRTS_261-WRB1012-FB0475-312__PLEATED_WRAP_SKIRT_CHAMPAGNE__1488_A_028a8413-e683-4533-9142-a71870091f1c.jpg?v=1765448588&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Oversized striped shirt ink/pink petite",
+     "pct": 40,
+     "price": 2340.0,
+     "compare": 3900.0,
+     "url": "https://www.toteme.com/products/oversized-striped-shirt-ink-pink-1",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_EXCLUSIVES_TOPS_PF26_263-WRT0621-FB0686-P390_OVERSIZED_STRIPED_SHIRT_INK_PINK__558_A_d75b3a52-c9e4-49be-9d3e-785090b44c8c.jpg?v=1775660391&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Monogram silk pj shorts laurel",
+     "pct": 40,
+     "price": 2100.0,
+     "compare": 3500.0,
+     "url": "https://www.toteme.com/products/monogram-silk-pj-shorts-laurel",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PF24_TROUSERS___SHORTS_241-WRB1141-FB0089_MONOGRAM_SILK_PJ_SHORTS_LAUREL_016_Aimage.jpg?v=1713542286&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Soft tunic top off-white petite",
+     "pct": 40,
+     "price": 2100.0,
+     "compare": 3500.0,
+     "url": "https://www.toteme.com/products/soft-tunic-top-off-white-1",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_EXCLUSIVES_TOPS_PF26_263-WRT0864-FB0199-059_SOFT_TUNIC_TOP_OFF-WHITE__2341_A_7c57037a-c378-447e-884c-6412bb50b28f.jpg?v=1775723604&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Soft tunic top sky petite",
+     "pct": 40,
+     "price": 2100.0,
+     "compare": 3500.0,
+     "url": "https://www.toteme.com/products/soft-tunic-top-sky-1",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_EXCLUSIVES_TOPS_PF26_263-WRT0864-FB0199-206_SOFT_TUNIC_TOP_SKY__0114_de6ab69f-64c2-45b8-a5e2-6d576ce7e3ea.jpg?v=1778699507&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Straight fluid tee talc petite",
+     "pct": 40,
+     "price": 1920.0,
+     "compare": 3200.0,
+     "url": "https://www.toteme.com/products/straight-fluid-tee-talc-1",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_EXCLUSIVES_TOPS_PF26_263-WRT0629-FB0159-187_STRAIGHT_FLUID_TEE_TALC__2099_A_581c7c41-e9ab-4596-b46d-1f907806f723.jpg?v=1775723899&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Cropped trousers white petite",
+     "pct": 40,
+     "price": 2040.0,
+     "compare": 3400.0,
+     "url": "https://www.toteme.com/products/cropped-trousers-white-1",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_NAP_TROUSERS_PF26_262-WRB0474-FB0699-047_CAPRI_TROUSER_WHITE__0092_ec24d366-3f32-4045-b136-de79527bd396.jpg?v=1778697738&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "T-lock leather cardholder fawn",
+     "pct": 40,
+     "price": 1740.0,
+     "compare": 2900.0,
+     "url": "https://www.toteme.com/products/t-lock-leather-cardholder-fawn",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS_SEASONAL_PS25_SLG_251-WAM0042-LE0025_T-LOCK_LEATHER_CARDHOLDER_FAWN_front_GB_99182792-7f74-419b-a7de-7290ce538cb8.jpg?v=1729069089&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Wide leg denim vibrant blue",
+     "pct": 40,
+     "price": 1560.0,
+     "compare": 2600.0,
+     "url": "https://www.toteme.com/products/wide-leg-denim-vibrant-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_FW24_DENIM_242-WRB2426-FB0045_WIDE_LEG_DENIM_VIBRANT_BLUE_011.jpg?v=1723112014&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Slim nappa ankle boots cherry",
+     "pct": 40,
+     "price": 3420.0,
+     "compare": 5700.0,
+     "url": "https://www.toteme.com/products/slim-nappa-ankle-boots-cherry",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS_FW26_264-WAS931-LE0210-442_SHOES_SLIM_NAPPA_ANKLE_BOOTS_CHERRY_side_GB.jpg?v=1781704642&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Crinkled cotton tank black",
+     "pct": 40,
+     "price": 2340.0,
+     "compare": 3900.0,
+     "url": "https://www.toteme.com/products/crinkled-cotton-tank-black",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_SS26_SEASONAL_SHIRTS___BLOUSES_262-WRT0712-FB0609-001_CRINKLED_COTTON_TANK_BLACK__924_A.jpg?v=1766131024&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Parachute skirt bloom petite",
+     "pct": 40,
+     "price": 2280.0,
+     "compare": 3800.0,
+     "url": "https://www.toteme.com/products/parachute-skirt-bloom-3",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_SS26_SEASONAL_SKIRTS_252-WRB0275-FB0368-358_PARACHUTE_SKIRT_BLOOM__2792_A_a290df1a-2a7a-4fcd-94c3-291842ba2d37.jpg?v=1766138576&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Cocoon skirt white",
+     "pct": 40,
+     "price": 2340.0,
+     "compare": 3900.0,
+     "url": "https://www.toteme.com/products/cocoon-skirt-white",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_SEASONAL_BOTTOMS_PF26_253-WRB0306-FB0430-047_COCOON_SKIRT_WHITE__1565_A.jpg?v=1778151164&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Puffed cardigan black",
+     "pct": 40,
+     "price": 3120.0,
+     "compare": 5200.0,
+     "url": "https://www.toteme.com/products/puffed-cardigan-black",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_SEASONAL_SS25_KNITWEAR_252-WRT0465-YA0160_PUFFED_CARDIGAN_BLACK_030_AIMAGE.jpg?v=1736365459&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Mid-rise bikini bottoms black",
+     "pct": 40,
+     "price": 660.0,
+     "compare": 1100.0,
+     "url": "https://www.toteme.com/products/mid-rise-bikini-bottoms-black",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PF24_SWIM_243-WRW3269-FB0097_MID-RISE_BIKINI_BOTTOMS_BLACK_010_Aimage.jpg?v=1713539548&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Monogram silk pj bottoms laurel",
+     "pct": 40,
+     "price": 2880.0,
+     "compare": 4800.0,
+     "url": "https://www.toteme.com/products/monogram-silk-pj-bottoms-laurel",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PF25_CARRY_OVER_TROUSERS_241-WRB1092-FB0089_MONOGRAM_SILK_PJ_BOTTOMS_LAUREL_016_A.jpg?v=1745853491&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Monogram silk pj top laurel",
+     "pct": 40,
+     "price": 3000.0,
+     "compare": 5000.0,
+     "url": "https://www.toteme.com/products/monogram-silk-pj-top-laurel",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PF25_CARRY_OVER_BLOUSE_241-WRT976-FB0089__MONOGRAM_SILK_PJ_TOP_LAUREL_A.jpg?v=1745850484&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Classic sunglasses umber",
+     "pct": 40,
+     "price": 1500.0,
+     "compare": 2500.0,
+     "url": "https://www.toteme.com/products/the-classics-sunglasses-umber",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_PS24_SUNGLASSES__THE_CLASSIC_SUNGLASSES_UMBER_front_GB.jpg?v=1703165552&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Quilted jacket wet sand",
+     "pct": 40,
+     "price": 2880.0,
+     "compare": 4800.0,
+     "url": "https://www.toteme.com/products/quilted-jacket-wet-sand",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/products/TOTEME_SS23_OUTERWEAR_232-1042-240_QUILTED_JACKET_WET_SAND_008_a5d9a335-7ef5-4518-91e4-bbcf9899b771.jpg?v=1703170502&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Monogram embroidery knit bone",
+     "pct": 40,
+     "price": 2580.0,
+     "compare": 4300.0,
+     "url": "https://www.toteme.com/products/monogram-embroidery-knit-bone",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/products/53_TOTEME_PF22_KNITS_222-571-753_MONOGRAM_EMBROIDERY_KNIT_BONE_007.jpg?v=1650463547&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Lumio trousers beige",
+     "pct": 40,
+     "price": 1260.0,
+     "compare": 2100.0,
+     "url": "https://www.toteme.com/products/lumio-trousers-beige",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/products/16_Lumio_Beige_204-225-730_007.jpg?v=1605659176&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Barzio dress off-white",
+     "pct": 40,
+     "price": 1320.0,
+     "compare": 2200.0,
+     "url": "https://www.toteme.com/products/barzio-dress-off-white",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/products/16_TOTEME_MODEL_SS20_Dresses_Barzio_Off_white_200124_054-2.jpg?v=1605657278&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Alaior trousers beige melange",
+     "pct": 40,
+     "price": 1920.0,
+     "compare": 3200.0,
+     "url": "https://www.toteme.com/products/alaior-trousers-beige-melange-1",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/products/02_TOTEME_MODEL_PF20_Drop_1_Trouser_Alaior_Beige_201103_218_adfcd5b3-6990-4238-9343-2fcf9fb3cbd0.jpg?v=1605656739&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "T-lock croco-embossed top handle black",
+     "pct": 40,
+     "price": 6540.0,
+     "compare": 10900.0,
+     "url": "https://www.toteme.com/products/t-lock-top-handle-black-croco",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS_PF24_BAGS_243-WAL961-LE0076_T-LOCK_TOP_HANDLE_BLACK_CROCO_front_GB.jpg?v=1713530585&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Belted Naplack bucket bag black",
+     "pct": 40,
+     "price": 5520.0,
+     "compare": 9200.0,
+     "url": "https://www.toteme.com/products/belted-naplack-leather-bucket-bag-black",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS_FW24_BAGS_244-WAL0053-LE0046_CINCHED_TOTE_BLACK_NAPLAK_front_GB.jpg?v=1721047278&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Mini T-flap naplack bag black",
+     "pct": 40,
+     "price": 4500.0,
+     "compare": 7500.0,
+     "url": "https://www.toteme.com/products/mini-t-flap-naplack-leather-bag-black",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS_FW24_BAGS_244-WAL0049-LE0046_MINI_T-FLAP_BAG_BLACK_NAPLAK_front_GB.jpg?v=1721047142&width=400",
+     "g": "W",
+     "c": "Bags"
     }
    ]
   },
@@ -929,7 +1441,7 @@
    "domain": "www.faithfullthebrand.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 849,
+   "checked": 883,
    "on_sale": 676,
    "max_pct": 80,
    "median_pct": 60,
@@ -8123,21 +8635,11 @@
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 725,
-   "on_sale": 134,
+   "checked": 709,
+   "on_sale": 112,
    "max_pct": 41,
    "median_pct": 30,
    "top": [
-    {
-     "title": "Alolux High-Waist Me Time Short - Black",
-     "pct": 41,
-     "price": 38.0,
-     "compare": 64.0,
-     "url": "https://www.aloyoga.com/products/w6368r-alolux-high-waist-me-time-short-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6368R_01_b1_s1_a1_1_m177.jpg?v=1699390103&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
     {
      "title": "Block Pant - Espresso",
      "pct": 41,
@@ -8169,26 +8671,6 @@
      "c": "Tops"
     },
     {
-     "title": "7/8 High-Waist Airlift Legging - Pink Summer Crush",
-     "pct": 40,
-     "price": 80.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-pink-summer-crush",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5766R_05443_b1_s1_a1_1_m54_53581d6b-bf03-4cf0-916b-994602d3d62d.jpg?v=1723765106&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Sherpa Stage Puffer - Black",
-     "pct": 40,
-     "price": 136.0,
-     "compare": 228.0,
-     "url": "https://www.aloyoga.com/products/m4140r-sherpa-stage-puffer-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4140R_01_b1_s1_a1_1_m214.jpg?v=1736369458&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
      "title": "Micro Plisse Oversize Scrunchie - Oat Milk",
      "pct": 32,
      "price": 26.0,
@@ -8209,42 +8691,32 @@
      "c": "Accessories"
     },
     {
-     "title": "Trackie Bra - Black",
+     "title": "Alosoft Heart Throb Bra - Pink Quartz Heather/White",
      "pct": 31,
-     "price": 50.0,
-     "compare": 72.0,
-     "url": "https://www.aloyoga.com/products/w9223r-trackie-bra-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W9223R_01_1_4bb0fb70-8328-4d41-a3d0-97b7b48d2a94.jpg?v=1593475242&width=400",
+     "price": 61.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/w9811r-alosoft-heart-throb-bra-pink-quartz-heather-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9811R_06164_b1_s1_a5_m189.jpg?v=1744131033&width=400",
      "g": "W",
      "c": "Tops"
     },
     {
-     "title": "Match Point Short - Macadamia",
+     "title": "Airlift Advantage Racerback Bra - Pink Quartz",
      "pct": 31,
      "price": 54.0,
      "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6334r-match-point-short-macadamia",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_04831_b2_s1_a1_m239_8c976eee-4fb3-4621-80c0-d97f1538cb6b.jpg?v=1747074876&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Divine Bra - Smoky Quartz",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9845r-airlift-divine-bra-smoky-quartz",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9845R_02512_b1_s1_a1_m76.jpg?v=1742339609&width=400",
+     "url": "https://www.aloyoga.com/products/w9555r-airlift-advantage-racerback-bra-pink-quartz",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9678R_06027_b1_s1_a6_m76.jpg?v=1744848577&width=400",
      "g": "W",
      "c": "Tops"
     },
     {
-     "title": "Airlift Mesh Divine Long Sleeve Bra - Black",
+     "title": "Aspire Tank - Crystal Clear Blue/White",
      "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/w9830r-airlift-mesh-divine-long-sleeve-bra-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9830R_01_b1_s1_a1_1_m207.jpg?v=1743436932&width=400",
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-crystal-clear-blue-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_06047_b1_s1_a5_m189_f83b6295-2247-473d-82d8-6a921dda17db.jpg?v=1743713639&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -8257,36 +8729,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9557R_06023_b1_s1_a1_1_m54.jpg?v=1739241567&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "Airlift Winter Warm High-Waist Legging - Steel Grey",
-     "pct": 31,
-     "price": 100.0,
-     "compare": 144.0,
-     "url": "https://www.aloyoga.com/products/w51220r-airlift-winter-warm-high-waist-legging-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51220R_05541_b1_s1_a1_1_m54.jpg?v=1734400422&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Doubles Only Bra Tank - Ivory",
-     "pct": 31,
-     "price": 58.0,
-     "compare": 84.0,
-     "url": "https://www.aloyoga.com/products/w9768r-doubles-only-bra-tank-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9768R_03299_b1_s1_a1_1_m18.jpg?v=1717801350&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Varsity Tennis Skirt - Buttercup",
-     "pct": 31,
-     "price": 51.0,
-     "compare": 74.0,
-     "url": "https://www.aloyoga.com/products/w6241r-varsity-tennis-skirt-buttercup",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W6241R_03930_b1_s1_a1_m49_06b0b7e9-3340-47f5-bfc6-13b0ecad9c5a.jpg?v=1625006412&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "Airlift Suit Up Bra - Spruce Green/White",
@@ -8379,6 +8821,56 @@
      "c": "Tops"
     },
     {
+     "title": "Airlift Solar Visor - Spearmint",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-spearmint",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0648U_06326_b1_s1_a1.jpg?v=1747805622&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Tennis Club Sweater Knit Bra - White/Spruce Green",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9808r-tennis-club-sweater-knit-bra-white-spruce-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9808R_06054_b1_s1_a1_1_m54.jpg?v=1747163411&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Airlift Solar Visor - Seashell Blue",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0684U_05442_b1_s1_a6_a52e84b0-dadf-40a2-bdb7-19dbc2de5969.jpg?v=1750959752&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Ribbed Sea Coast Long Sleeve Dress - Sweet Pink",
+     "pct": 31,
+     "price": 82.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/w8287r-ribbed-sea-coast-long-sleeve-dress-sweet-pink",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8287R_05817_b2_s1_a1_1_m176.jpg?v=1736210628&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "High-Waist Airlift Legging - Sweet Pink",
+     "pct": 31,
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-sweet-pink",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51312R_05817_b1_s1_a1_1_m191.jpg?v=1764220007&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
      "title": "Cargo Ripstop Trouser - Espresso",
      "pct": 31,
      "price": 82.0,
@@ -8387,6 +8879,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_04064_b1_s1_a2_m180.jpg?v=1760118365&width=400",
      "g": "M",
      "c": "Bottoms"
+    },
+    {
+     "title": "Airlift Intrigue Bra - Steel Grey",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-steel-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9679R_05541_b1_s1_a1_1_m191.jpg?v=1734376544&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "7\" Repetition Short - Winter Ivy",
@@ -8407,16 +8909,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4198R_04457_b1_s1_a1_m221.jpg?v=1747108047&width=400",
      "g": "M",
      "c": "Outerwear"
-    },
-    {
-     "title": "Women's Lettuce Edge Sock - Candlelight Yellow",
-     "pct": 22,
-     "price": 25.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0660w-womens-lettuce-edge-sock-candlelight-yellow",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0660W_06645_b1_s1_a1.jpg?v=1765864501&width=400",
-     "g": "W",
-     "c": "Accessories"
     },
     {
      "title": "Women's Plush Lush Sock - Burgundy",
@@ -8449,44 +8941,14 @@
      "c": "Accessories"
     },
     {
-     "title": "Conquer Reform Crewneck Short Sleeve - Clover Green",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-clover-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_06663_b1_s1_a2_m198.jpg?v=1775153832&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Women's Strappy Siren Grip Sock - Burgundy",
-     "pct": 21,
-     "price": 38.0,
-     "compare": 48.0,
-     "url": "https://www.aloyoga.com/products/a0411w-womens-strpy-siren-grip-sock-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0411W_06465_b1_s1_a1.jpg?v=1757416385&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Dreamy Crop Short Sleeve - Ivory",
-     "pct": 21,
-     "price": 46.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/w1403r-dreamy-crop-short-sleeve-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W1403R_03299_b1_s1_a1_1_m19.jpg?v=1619566463&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "ALO Vapor Crewneck Short Sleeve - Clover Green",
+     "title": "Aspire Tank - Bright Red/White",
      "pct": 21,
      "price": 54.0,
      "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m1228r-alo-vapor-crewneck-short-sleeve-clover-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1228R_06663_b1_s1_a6_m214_37c61d3d-5881-4c48-b95c-4bc797d04559.jpg?v=1764004793&width=400",
-     "g": "U",
-     "c": "Bottoms"
+     "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-bright-red-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_0930_b1_s1_a3_m261.jpg?v=1763642268&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "Triumph Raglan Tee - Lunar Grey",
@@ -8649,24 +9111,54 @@
      "c": "Tops"
     },
     {
-     "title": "ALO Softsculpt High-Waist Legging - Plum Kiss",
+     "title": "Supernatural Sweater Cardigan - Burgundy",
+     "pct": 20,
+     "price": 118.0,
+     "compare": 148.0,
+     "url": "https://www.aloyoga.com/products/w3934r-supernatural-sweater-cardigan-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3934R_06465_b1_s1_a2_m240.jpg?v=1757418486&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Ribbed Mesmerize Long Sleeve - Black",
+     "pct": 20,
+     "price": 70.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/w3869r-ribbed-mesmerize-long-sleeve-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3869R_01_b1_s1_a1_m54.jpg?v=1731040042&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Sway Full Zip Hoodie - Plum Kiss",
+     "pct": 20,
+     "price": 102.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/w3980r-sway-full-zip-hoodie-plum-kiss",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3980R_0965_b1_s1_a1_dSP26_m241.jpg?v=1769114687&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Sway Full Zip Hoodie - Brownstone",
+     "pct": 20,
+     "price": 102.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/w3980r-sway-full-zip-hoodie-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3980R_06659_b2_s1_a1_m191.jpg?v=1762166289&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "High-Waist Airlift Legging - Clover Green",
      "pct": 20,
      "price": 107.0,
      "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w54234r-alo-softsculpt-high-waist-legging-plum-kiss",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54234R_0965_b2_s1_a1_dSP26_m210.jpg?v=1769091578&width=400",
+     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-clover-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5561R_06663_b1_s1_a2_m261.jpg?v=1762899359&width=400",
      "g": "W",
      "c": "Bottoms"
-    },
-    {
-     "title": "Domain Rib Knit Crew Sweater - Gravel",
-     "pct": 20,
-     "price": 150.0,
-     "compare": 188.0,
-     "url": "https://www.aloyoga.com/products/m3271r-domain-rib-knit-crew-sweater-gravel",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3271R_05438_b1_s3_a1_m180.jpg?v=1731968669&width=400",
-     "g": "M",
-     "c": "Outerwear"
     },
     {
      "title": "Domain Rib Knit Sweatpant - Gravel",
@@ -11005,7 +11497,7 @@
    "domain": "www.stinegoya.com",
    "cat": "scandi",
    "currency": "DKK",
-   "checked": 285,
+   "checked": 284,
    "on_sale": 9,
    "max_pct": 50,
    "median_pct": 50,
@@ -11253,22 +11745,11 @@
    "top": []
   },
   {
-   "brand": "TOTEME",
-   "domain": "www.toteme.com",
-   "cat": "scandi",
-   "currency": "SEK",
-   "checked": 1960,
-   "on_sale": 0,
-   "max_pct": 0,
-   "median_pct": 0,
-   "top": []
-  },
-  {
    "brand": "Sporty & Rich",
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 979,
+   "checked": 980,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -11312,7 +11793,7 @@
    "domain": "www.buckmason.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 418,
+   "checked": 419,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
