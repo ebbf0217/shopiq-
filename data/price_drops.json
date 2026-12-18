@@ -1,11 +1,37 @@
 {
- "fetched_at": "2026-12-18T17:43:51+00:00",
+ "fetched_at": "2026-12-18T22:03:14+00:00",
  "tracking_since": "2026-11-24T07:03:45+00:00",
- "runs_compared": 73,
- "products_tracked": 39452,
- "new_this_run": 136,
- "total": 1636,
+ "runs_compared": 74,
+ "products_tracked": 39456,
+ "new_this_run": 2,
+ "total": 1500,
  "items": [
+  {
+   "title": "California Cashmere Polo",
+   "brand": "Buck Mason",
+   "g": "M",
+   "c": "Tops",
+   "currency": "USD",
+   "url": "https://www.buckmason.com/products/california-cashmere-polo",
+   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/CACashmere_Sandlewood.jpg?v=1791845890&width=400",
+   "old": 298.0,
+   "new": 268.0,
+   "pct": 10,
+   "detected_at": "2026-12-18T22:03:14+00:00"
+  },
+  {
+   "title": "Field-Spec Rugby Polo",
+   "brand": "Buck Mason",
+   "g": "W",
+   "c": "Tops",
+   "currency": "USD",
+   "url": "https://www.buckmason.com/products/field-spec-rugby-polo",
+   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11406.1492_VINTAGEGREEN-NAVYSTRIPE_FIELD-SPECRUGBYPOLO_67800_6.jpg?v=1791921600&width=400",
+   "old": 118.0,
+   "new": 108.0,
+   "pct": 8,
+   "detected_at": "2026-12-18T22:03:14+00:00"
+  },
   {
    "title": "Gais Knit Skirt with Fringe - Sunweave",
    "brand": "Ulla Johnson",
@@ -14099,19 +14125,6 @@
    "detected_at": "2026-12-17T00:09:57+00:00"
   },
   {
-   "title": "Field-Spec Rugby Polo",
-   "brand": "Buck Mason",
-   "g": "W",
-   "c": "Tops",
-   "currency": "USD",
-   "url": "https://www.buckmason.com/products/field-spec-rugby-polo",
-   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11406.1492_VINTAGEGREEN-NAVYSTRIPE_FIELD-SPECRUGBYPOLO_67800_6.jpg?v=1791921600&width=400",
-   "old": 118.0,
-   "new": 108.0,
-   "pct": 8,
-   "detected_at": "2026-12-17T00:09:57+00:00"
-  },
-  {
    "title": "Holly Organza Button Down Navy",
    "brand": "Rowing Blazers",
    "g": "U",
@@ -14720,19 +14733,6 @@
    "old": 695.0,
    "new": 487.0,
    "pct": 30,
-   "detected_at": "2026-12-16T05:58:29+00:00"
-  },
-  {
-   "title": "California Cashmere Polo",
-   "brand": "Buck Mason",
-   "g": "M",
-   "c": "Tops",
-   "currency": "USD",
-   "url": "https://www.buckmason.com/products/california-cashmere-polo",
-   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/CACashmere_Sandlewood.jpg?v=1791845890&width=400",
-   "old": 298.0,
-   "new": 268.0,
-   "pct": 10,
    "detected_at": "2026-12-16T05:58:29+00:00"
   },
   {
