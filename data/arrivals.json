@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T09:42:11+00:00",
+ "fetched_at": "2026-12-18T17:43:51+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -10,24 +10,164 @@
    "collection": "https://www.aloyoga.com/collections/new-arrivals",
    "items": [
     {
-     "title": "ALO Softsculpt Define Legging - Rich Bordeaux",
-     "price": 134.0,
+     "title": "ALO Recovery Mode Sneaker (Unisex) - Pink Wild Rose",
+     "price": 195.0,
      "compare": null,
-     "type": "Women:Bottoms:Leggings",
-     "url": "https://www.aloyoga.com/products/w54598r-alo-softsculpt-define-legging-rich-bordeaux",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54598R_06547_b1_s1_a5_dFA26_m207_1.jpg?v=1791270200&width=400",
+     "type": "Accessories:Shoes:Sneakers",
+     "url": "https://www.aloyoga.com/products/a0685u-alo-recovery-mode-pink-wild-rose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0685U_06463_b1_s1_a4_128007c2-5fd1-454f-ab2b-ba5ac089d791.jpg?v=1753892636&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "Cropped In The Air Short Sleeve Hoodie - Ivory",
+     "price": 61.0,
+     "compare": 88.0,
+     "type": "Women:Outerwear:Coverups:Hoodies",
+     "url": "https://www.aloyoga.com/products/w3912r-cropped-in-the-air-short-sleeve-hoodie-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3912R_03299_b1_s1_a1_1_m196.jpg?v=1722373051&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Match Point Short - Azure Blue",
+     "price": 78.0,
+     "compare": null,
+     "type": "Women:Bottoms:Shorts",
+     "url": "https://www.aloyoga.com/products/w6334r-match-point-short-azure-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_04830_b2_s1_a1_dSU26_m241.png?v=1781006900&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Cropped Accolade Crewneck - Light Provence Blue",
-     "price": 128.0,
+     "title": "Oversized Sherpa Trench - Camel",
+     "price": 298.0,
+     "compare": null,
+     "type": "Women:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/w4401r-sherpa-trench-camel",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U4012R_01660_b1_s1_a1_1_m206.jpg?v=1731612483&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Triumph Restore Sweatpant - Black",
+     "price": 108.0,
+     "compare": null,
+     "type": "Men:Bottoms:Sweatpants",
+     "url": "https://www.aloyoga.com/products/m5203r-triumph-restore-sweatpant-black-1",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5203R_01_b1_s1_a1_dFA26_m245.jpg?v=1789602368&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Triumph Restore Sweatpant - Black",
+     "price": 108.0,
+     "compare": null,
+     "type": "Women:Bottoms:Sweatpants",
+     "url": "https://www.aloyoga.com/products/m5203r-triumph-restore-sweatpant-black-womens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5203R_01_b1_s1_a1_1_m78_86047e66-ab52-4ac9-aa99-75a606bb094f.jpg?v=1734049601&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Accolade Crew Neck Pullover - Vintage Pink",
+     "price": 138.0,
+     "compare": null,
+     "type": "Men:Outerwear:Coverups:Pullovers",
+     "url": "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-vintage-pink-mens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3031RG_05818_b1_s1_a4_dSP26_m243.jpg?v=1770884400&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Accolade Crew Neck Pullover - Vintage Pink",
+     "price": 138.0,
      "compare": null,
      "type": "Women:Outerwear:Coverups:Pullovers",
-     "url": "https://www.aloyoga.com/products/w3924rg-cropped-accolade-crewneck-light-provence-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3924RG_0968_b2_s1_a4_dSP26_m0.jpg?v=1775108700&width=400",
+     "url": "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-vintage-pink",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3031RG_05818_b2_s1_a1_dSP26_m272.jpg?v=1772728884&width=400",
      "g": "W",
      "c": "Outerwear"
+    },
+    {
+     "title": "Ribbed Mesh Secret Dress - Crystal Clear Blue",
+     "price": 75.0,
+     "compare": 108.0,
+     "type": "Women:One Piece:Dresses",
+     "url": "https://www.aloyoga.com/products/w8303r-ribbed-mesh-secret-dress-crystal-clear-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8303R_06030_b1_s1_a1_m191.jpg?v=1743063171&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Airlift Ribbed Jump Start V-Neck Bra - Black",
+     "price": 47.0,
+     "compare": 68.0,
+     "type": "Women:Bras",
+     "url": "https://www.aloyoga.com/products/w9601r-airlift-ribbed-jump-start-v-neck-bra-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9601R_01_b1_s1_a1_1_m18.jpg?v=1714602559&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Unisex Scrunch Sock - Seashell Blue",
+     "price": 22.0,
+     "compare": 32.0,
+     "type": "Accessories:Socks",
+     "url": "https://www.aloyoga.com/products/a0690u-unisex-scrunch-sock-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0690U_05442_b1_s1_a4.jpg?v=1749763831&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "On Point Moto Jacket - Black",
+     "price": 168.0,
+     "compare": null,
+     "type": "Women:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/w4520r-on-point-moto-jacket-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4520R_01_b1_s1_a1_1_m18.jpg?v=1699569961&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Airlift Polka Dot Splendor Bra - Navy/White",
+     "price": 78.0,
+     "compare": null,
+     "type": "Women:Bras",
+     "url": "https://www.aloyoga.com/products/w91107r-airlift-polka-dot-splendor-bra-navy-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W91107R_04893_b1_s1_a2_dFA26_m91.jpg?v=1786959001&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Bead It Oversized Scrunchie - Black",
+     "price": 38.0,
+     "compare": null,
+     "type": "Women:Accessories:Hair Management:Hair Ties",
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_01_b1_a1.jpg?v=1691773501&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Alosoft Back For More Tee - Bright Red",
+     "price": 54.0,
+     "compare": 68.0,
+     "type": "Women:Tops:Short Sleeves",
+     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06662_b2_s1_a1_m190.jpg?v=1763958013&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Cropped Unmatched Long Sleeve - Black",
+     "price": 128.0,
+     "compare": null,
+     "type": "Women:Tops:Long Sleeves",
+     "url": "https://www.aloyoga.com/products/w3962r-cropped-unmatched-long-sleeve-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3962R_01_b1_s1_a1_dSP26_m191.jpg?v=1775052076&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "Airbrush Streamlined Dress - Navy/Ivory",
@@ -40,186 +180,6 @@
      "c": "Swim"
     },
     {
-     "title": "Mini Cable Sweater Cardigan - Navy",
-     "price": 148.0,
-     "compare": null,
-     "type": "Women:Outerwear:Coverups:Sweaters",
-     "url": "https://www.aloyoga.com/products/w31091r-mini-cable-sweater-cardigan-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W31091R_03842_b1_s1_a4_dFA26_m241.jpg?v=1785918476&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Polar Fleece Retreat Cover Up - Rich Bordeaux",
-     "price": 168.0,
-     "compare": null,
-     "type": "Women:Outerwear:Coverups:Pullovers",
-     "url": "https://www.aloyoga.com/products/w31007r-polar-fleece-retreat-cover-up-rich-bordeaux",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W31007R_06547_b2_s1_a1_dFA26_m210.jpg?v=1791351561&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Sway Full Zip Hoodie - Navy",
-     "price": 128.0,
-     "compare": null,
-     "type": "Women:Outerwear:Coverups:Hoodies",
-     "url": "https://www.aloyoga.com/products/w3980r-sway-full-zip-hoodie-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3980R_03842_b2_s1_a1_dSU26_m143.png?v=1778757257&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Sweater Sunlit Cardigan - Ivory",
-     "price": 138.0,
-     "compare": null,
-     "type": "Women:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/w31068r-sweater-sunlit-cardigan-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W31068R_03299_b1_s1_a3_dSU26_m191_7e8c9c69-6f6b-4ee3-8147-068c5a341187.jpg?v=1780608456&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "ALO Softsculpt Precision Short Sleeve Top - Paradise Pink",
-     "price": 78.0,
-     "compare": null,
-     "type": "Women:Tops:Short Sleeves",
-     "url": "https://www.aloyoga.com/products/w1479r-alo-softsculpt-precision-short-sleeve-top-paradise-pink",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1479R_04828_b2_s1_a1_dSU26_m143.png?v=1778042532&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Match Point Tennis Skirt - Light Provence Blue",
-     "price": 78.0,
-     "compare": null,
-     "type": "Women:Bottoms:Skirts",
-     "url": "https://www.aloyoga.com/products/w6240r-match-point-tennis-skirt-light-provence-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6240R_0968_b1_s1_a2_dSP26_m191.jpg?v=1775104201&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Match Point Tennis Skirt - Gravel",
-     "price": 78.0,
-     "compare": null,
-     "type": "Women:Bottoms:Skirts",
-     "url": "https://www.aloyoga.com/products/w6240r-match-point-tennis-skirt-gravel",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6240R_05438_b2_s1_a1_dSP26_m54.jpg?v=1772526956&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Suit Up Trouser (Long) - Olive Tree",
-     "price": 148.0,
-     "compare": null,
-     "type": "Women:Bottoms:Pants",
-     "url": "https://www.aloyoga.com/products/w54187r-suit-up-trouser-long-olive-tree",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54187R_05279_b1_s1_a2_dSP26_m125.jpg?v=1770927600&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Accolade Crew Neck Pullover - Brownstone",
-     "price": 138.0,
-     "compare": null,
-     "type": "Men:Outerwear:Coverups:Pullovers",
-     "url": "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-brownstone-mens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3031RG_06659_b1_s1_a2_m198.jpg?v=1762150484&width=400",
-     "g": "U",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Accolade Crew Neck Pullover - Brownstone",
-     "price": 138.0,
-     "compare": null,
-     "type": "Women:Outerwear:Coverups:Pullovers",
-     "url": "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3031RG_06659_b1_s1_a2_m125.jpg?v=1762365322&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Sherpa Edge Bomber - Brownstone",
-     "price": 182.0,
-     "compare": 228.0,
-     "type": "Women:Outerwear:Jackets",
-     "url": "https://www.aloyoga.com/products/w4530r-sherpa-edge-bomber-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4530R_06659_b1_s1_a3_m261.jpg?v=1762152627&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Ribbed Velour Cropped Mountain Side Jacket - Navy",
-     "price": 198.0,
-     "compare": null,
-     "type": "Women:Outerwear:Jackets",
-     "url": "https://www.aloyoga.com/products/w4735r-ribbed-velour-cropped-mountain-side-jacket-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4735R_03842_b1_s1_a2_m261_49ef7a0e-95c3-4d7b-a63b-f32dc887d4b3.jpg?v=1775148957&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Sway Bootcut Sweatpant - Navy",
-     "price": 128.0,
-     "compare": null,
-     "type": "Women:Bottoms:Sweatpants",
-     "url": "https://www.aloyoga.com/products/w51304r-sway-boot-cut-sweatpant-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51304R_03842_b2_s1_a1_dSU26_m143.png?v=1779722387&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Accolade Crew Neck Pullover - Oatmeal Heather",
-     "price": 138.0,
-     "compare": null,
-     "type": "Men:Outerwear:Coverups:Pullovers",
-     "url": "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-oatmeal-heather-mens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3031RG_04357_b1_s1_a2_dSP26_m257.jpg?v=1772448248&width=400",
-     "g": "U",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Accolade Crew Neck Pullover - Oatmeal Heather",
-     "price": 138.0,
-     "compare": null,
-     "type": "Women:Outerwear:Coverups:Pullovers",
-     "url": "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-oatmeal-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3031RG_04357_b2_s1_a1_dSP26_m54.jpg?v=1772527376&width=400",
-     "g": "U",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Accolade Crew Neck Pullover - Azure Blue",
-     "price": 138.0,
-     "compare": null,
-     "type": "Men:Outerwear:Coverups:Pullovers",
-     "url": "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-azure-blue-mens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3031RG_04830_b1_s1_a1_dSU26_m214.jpg?v=1780653411&width=400",
-     "g": "U",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Accolade Crew Neck Pullover - Azure Blue",
-     "price": 138.0,
-     "compare": null,
-     "type": "Women:Outerwear:Coverups:Pullovers",
-     "url": "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-azure-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3031RG_04830_b2_s1_a1_dSU26_m269.png?v=1781007239&width=400",
-     "g": "U",
-     "c": "Outerwear"
-    },
-    {
-     "title": "ALO Softsculpt Amp It Up Short Sleeve Bra - Summer Romance Red",
-     "price": 98.0,
-     "compare": null,
-     "type": "Women:Bras",
-     "url": "https://www.aloyoga.com/products/w9972r-alo-softsculpt-amp-it-up-short-sleeve-bra-summer-romance-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9972R_07952_b2_s1_a1_dSU26_m143.png?v=1779861679&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "Serenity Wide Leg Sweatpant - Bluestone",
      "price": 102.0,
      "compare": 128.0,
@@ -230,16 +190,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "ALO Softsculpt Entice Bra Tank - Rich Bordeaux",
-     "price": 88.0,
-     "compare": null,
-     "type": "Women:Tops:Tanks",
-     "url": "https://www.aloyoga.com/products/w91006r-alo-softsculpt-entice-bra-tank-rich-bordeaux",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W91006R_06547_b2_s1_a1_dFA26_m269.jpg?v=1791352847&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "Gold Rush Puffer - Rich Bordeaux",
      "price": 198.0,
      "compare": null,
@@ -248,6 +198,56 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4380R_06547_b2_s1_a1_dFA26_m210.jpg?v=1791351860&width=400",
      "g": "W",
      "c": "Outerwear"
+    },
+    {
+     "title": "Acrylic Illusion Claw Clip - Dune Grass/Chrome",
+     "price": 44.0,
+     "compare": null,
+     "type": "Women:Accessories:Hair Management:Hair Ties",
+     "url": "https://www.aloyoga.com/products/a0657u-acrylic-illusion-claw-clip-dune-grass-chrome",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0657U_08074_b1_s1_a3_dSU26_1.jpg?v=1784541440&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Gold Rush Puffer - Winter Frost",
+     "price": 198.0,
+     "compare": null,
+     "type": "Women:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/w4380r-gold-rush-puffer-winter-frost",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4380R_06646_b1_s1_a2_m209_b7f50b95-e786-4494-953b-25184b1efe57.jpg?v=1776709034&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Airbrush Better Together Bra - Spearmint/White",
+     "price": 61.0,
+     "compare": 88.0,
+     "type": "Women:Bras",
+     "url": "https://www.aloyoga.com/products/w9918r-airbrush-better-together-bra-spearmint-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9918R_06332_b2_s1_a1_m191.jpg?v=1747885542&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "ALO Runner (Unisex) - Burgundy",
+     "price": 156.0,
+     "compare": 195.0,
+     "type": "Accessories:Shoes:Sneakers",
+     "url": "https://www.aloyoga.com/products/a0590u-alo-runner-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0590U_06465_b1_s1_a4.jpg?v=1765847092&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "Dreamscape Tennis Skirt - Macadamia",
+     "price": 61.0,
+     "compare": 88.0,
+     "type": "Women:Bottoms:Skirts",
+     "url": "https://www.aloyoga.com/products/w6509r-dreamscape-tennis-skirt-macadamia",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6509R_04831_b2_s1_a1_m18.jpg?v=1747040659&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
      "title": "Faux Suede Downtime Short Sleeve - Bone",
@@ -478,6 +478,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3310R_01_b1_s1_a1_dFA26_m243_bdaedfba-f433-421b-a82a-6e976009ee52.jpg?v=1797284189&width=400",
      "g": "M",
      "c": "Tops"
+    },
+    {
+     "title": "Textured Knit Long Sleeve Polo - Ivory",
+     "price": 148.0,
+     "compare": null,
+     "type": "Men:Tops:Long Sleeves",
+     "url": "https://www.aloyoga.com/products/m3310r-textured-knit-long-sleeve-polo-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3310R_03299_b2_s1_a3_dFA26_m245.jpg?v=1790637011&width=400",
+     "g": "M",
+     "c": "Tops"
     }
    ]
   },
@@ -488,6 +498,16 @@
    "currency": "USD",
    "collection": "https://www.khaite.com/collections/new-arrivals",
    "items": [
+    {
+     "title": "Rocco Jacket in Natural Shearling",
+     "price": 12000.0,
+     "compare": null,
+     "type": "Outerwear & Coats",
+     "url": "https://www.khaite.com/products/rocco-jacket-in-natural",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/ROCCO-JACKET_NATURAL_62651082-121_GHOST.jpg?v=1797605589&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
     {
      "title": "Audrey Clutch in Mud Suede",
      "price": 2300.0,
@@ -717,16 +737,6 @@
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/BORDEN-PANT_BLACK-WOOL_3198735-200_GHOST.jpg?v=1768486457&width=400",
      "g": "W",
      "c": "Bottoms"
-    },
-    {
-     "title": "Andra Top in Black",
-     "price": 1068.0,
-     "compare": 1780.0,
-     "type": "Shirts & Tops",
-     "url": "https://www.khaite.com/products/andra-top-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/ANDRA_BLACK_GHOST.jpg?v=1737150481&width=400",
-     "g": "W",
-     "c": "Tops"
     }
    ]
   },
@@ -2204,14 +2214,64 @@
    "collection": "https://www.r13denim.com/collections/new-arrivals",
    "items": [
     {
-     "title": "Kurt High Top Sneaker - Pink With Graffiti",
-     "price": 795.0,
+     "title": "Curved Seam Shorts - Green Plaid",
+     "price": 995.0,
      "compare": null,
-     "type": "SHOES-WOMENS",
-     "url": "https://www.r13denim.com/products/kurt-high-top-sneaker-15",
-     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-kurt-high-top-sneaker-pink-with-graffiti-1273094122.jpg?v=1797541148&width=400",
+     "type": "RTW-WOMENS",
+     "url": "https://www.r13denim.com/products/curved-seam-shorts",
+     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-curved-seam-shorts-green-plaid-1272638341.jpg?v=1797542618&width=400",
      "g": "W",
-     "c": "Shoes"
+     "c": "Bottoms"
+    },
+    {
+     "title": "Oversized Cut-Off Hoodie With Shirt Sleeves - Black",
+     "price": 695.0,
+     "compare": null,
+     "type": "RTW-WOMENS",
+     "url": "https://www.r13denim.com/products/oversized-cut-off-hoodie-with-shirt-sleeves",
+     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-oversized-cut-off-hoodie-with-shirt-sleeves-black-1272853632.jpg?v=1797540578&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Pieced Bias Tank Dress - Red Plaid",
+     "price": 1495.0,
+     "compare": null,
+     "type": "RTW-WOMENS",
+     "url": "https://www.r13denim.com/products/pieced-bias-tank-dress",
+     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-pieced-bias-tank-dress-red-plaid-1272878463.jpg?v=1797550538&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "X-Boyfriend Jean - Tartan Indigo Combo",
+     "price": 995.0,
+     "compare": null,
+     "type": "DENIM-WOMENS",
+     "url": "https://www.r13denim.com/products/x-boyfriend-jean-tartan-indigo-combo",
+     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-x-boyfriend-jean-tartan-indigo-combo-1272853630.jpg?v=1797540635&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Pieced Sweat Short - Red Black Cream",
+     "price": 845.0,
+     "compare": null,
+     "type": "RTW-WOMENS",
+     "url": "https://www.r13denim.com/products/pieced-sweatshort",
+     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-pieced-sweat-short-red-black-cream-1272888786.jpg?v=1797549817&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Exaggerated Shoulder Zip-Up Hoodie - Blue",
+     "price": 745.0,
+     "compare": null,
+     "type": "RTW-WOMENS",
+     "url": "https://www.r13denim.com/products/exaggerated-shoulder-zip-up-hoodie-1",
+     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-exaggerated-shoulder-zip-up-hoodie-blue-1272888779.jpg?v=1797550271&width=400",
+     "g": "W",
+     "c": "Knitwear"
     },
     {
      "title": "Pieced Sweatpant - Blue Black Cream",
@@ -2224,14 +2284,34 @@
      "c": "Bottoms"
     },
     {
-     "title": "Cropped Darted Hoodie - Black",
-     "price": 645.0,
+     "title": "Extra Drop Neck Shirt - Light Blue Multi Stripe",
+     "price": 695.0,
      "compare": null,
      "type": "RTW-WOMENS",
-     "url": "https://www.r13denim.com/products/cropped-darted-hoodie",
-     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-cropped-darted-hoodie-black-1272553300.jpg?v=1797540672&width=400",
+     "url": "https://www.r13denim.com/products/extra-drop-neck-shirt-2",
+     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-extra-drop-neck-shirt-light-blue-multi-stripe-1272630679.jpg?v=1797543097&width=400",
      "g": "W",
-     "c": "Knitwear"
+     "c": "Tops"
+    },
+    {
+     "title": "Chunky Racing Boots - Ecru, Black & Red Color Block",
+     "price": 1095.0,
+     "compare": null,
+     "type": "SHOES-WOMENS",
+     "url": "https://www.r13denim.com/products/chunky-racing-boots-ecru-black-red-color-block",
+     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-chunky-racing-boots-ecru-black-red-color-block-1273099482.jpg?v=1797541088&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "One-of-a-Kind Racing Jacket - Yellow With Black",
+     "price": 3395.0,
+     "compare": null,
+     "type": "RTW-WOMENS",
+     "url": "https://www.r13denim.com/products/oversized-racing-jacket",
+     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-limited-edition-oversized-racing-jacket-yellow-with-black-1273137197.jpg?v=1797540516&width=400",
+     "g": "W",
+     "c": "Outerwear"
     },
     {
      "title": "Oversized Cut-Off Crewneck With Shirt Sleeves - Heather Grey",
@@ -2264,114 +2344,34 @@
      "c": "Bottoms"
     },
     {
-     "title": "X-Boyfriend Jean - Tartan Indigo Combo",
-     "price": 995.0,
-     "compare": null,
-     "type": "DENIM-WOMENS",
-     "url": "https://www.r13denim.com/products/x-boyfriend-jean-tartan-indigo-combo",
-     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-x-boyfriend-jean-tartan-indigo-combo-1272853630.jpg?v=1797540635&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "High Boy Skinny With Drop Belt - Bias Yellow Tartan",
-     "price": 795.0,
-     "compare": null,
-     "type": "DENIM-WOMENS",
-     "url": "https://www.r13denim.com/products/high-boy-skinny-with-drop-belt",
-     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-high-boy-skinny-with-drop-belt-bias-yellow-tartan-1272878472.jpg?v=1797551198&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Mid Boy - Bias Red Tartan",
-     "price": 795.0,
-     "compare": null,
-     "type": "DENIM-WOMENS",
-     "url": "https://www.r13denim.com/products/mid-boy",
-     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-mid-boy-bias-red-tartan-1272888775.jpg?v=1797542557&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Sheer Tee Dress - Light Blue Check",
-     "price": 1195.0,
+     "title": "Oversized Ragged Blazer - Black And White Houndstooth",
+     "price": 1895.0,
      "compare": null,
      "type": "RTW-WOMENS",
-     "url": "https://www.r13denim.com/products/sheer-tee-dress",
-     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-sheer-tee-dress-light-blue-check-1270428919.jpg?v=1797544897&width=400",
+     "url": "https://www.r13denim.com/products/oversized-ragged-blazer-15",
+     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-oversized-ragged-blazer-black-and-white-houndstooth-1272553299.jpg?v=1797540731&width=400",
      "g": "W",
-     "c": "Dresses"
+     "c": "Outerwear"
     },
     {
-     "title": "Chunky Racing Boots - Ecru, Black & Red Color Block",
-     "price": 1095.0,
-     "compare": null,
-     "type": "SHOES-WOMENS",
-     "url": "https://www.r13denim.com/products/chunky-racing-boots-ecru-black-red-color-block",
-     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-chunky-racing-boots-ecru-black-red-color-block-1273099482.jpg?v=1797541088&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Sheer Slip Dress - Red Plaid",
-     "price": 1095.0,
-     "compare": null,
-     "type": "RTW-WOMENS",
-     "url": "https://www.r13denim.com/products/sheer-slip-dress",
-     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-sheer-slip-dress-red-plaid-1272878471.jpg?v=1797551170&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Chunky Racing Boot - Ecru White With Graffiti",
-     "price": 1095.0,
-     "compare": null,
-     "type": "SHOES-WOMENS",
-     "url": "https://www.r13denim.com/products/chunky-racing-boot",
-     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-chunky-racing-boot-ecru-white-with-graffiti-1273099478.jpg?v=1797548530&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "High Boy Skinny With Drop Belt - Stretch Purple",
-     "price": 595.0,
-     "compare": null,
-     "type": "DENIM-WOMENS",
-     "url": "https://www.r13denim.com/products/high-boy-skinny-with-drop-belt-1",
-     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-high-boy-skinny-with-drop-belt-stretch-purple-1272888785.jpg?v=1797542531&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "X-Boyfriend With Zippers - Black",
+     "title": "Boy Straight Racing Pant - Blue Red Black Cream",
      "price": 995.0,
      "compare": null,
      "type": "RTW-WOMENS",
-     "url": "https://www.r13denim.com/products/x-bf-with-zippers",
-     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-x-boyfriend-with-zippers-black-1272888776.jpg?v=1797542498&width=400",
+     "url": "https://www.r13denim.com/products/boy-straight-racing-pant",
+     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-boy-straight-racing-pant-blue-red-black-cream-1272888799.jpg?v=1797542437&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Tobi Boy - Stretch Purple",
-     "price": 595.0,
-     "compare": null,
-     "type": "DENIM-WOMENS",
-     "url": "https://www.r13denim.com/products/tobi-boy",
-     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-tobi-boy-stretch-purple-1272853631.jpg?v=1797540549&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Seamed Harem Sweat Short - Black",
-     "price": 595.0,
+     "title": "Shredded Drop Neck Shirt - Multi Red Plaid",
+     "price": 795.0,
      "compare": null,
      "type": "RTW-WOMENS",
-     "url": "https://www.r13denim.com/products/seamed-harem-sweatshort",
-     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-seamed-harem-sweat-short-black-1272888780.jpg?v=1797542469&width=400",
+     "url": "https://www.r13denim.com/products/shredded-drop-neck-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-shredded-drop-neck-shirt-multi-red-plaid-1272878466.jpg?v=1797550597&width=400",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Tops"
     },
     {
      "title": "Mid Boy Biker Pant - Blue With White Stripe",
@@ -2394,24 +2394,14 @@
      "c": "Outerwear"
     },
     {
-     "title": "No Hablo Bullshit Boy T - Dark Acid Grey",
-     "price": 345.0,
+     "title": "One-of-a-Kind Motocross Jacket - Red With Black",
+     "price": 3395.0,
      "compare": null,
      "type": "RTW-WOMENS",
-     "url": "https://www.r13denim.com/products/no-hablo-bullshit-boy-t",
-     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-no-hablo-bullshit-boy-t-dark-acid-grey-1272905814.jpg?v=1797541837&width=400",
+     "url": "https://www.r13denim.com/products/oversized-motocross-jacket",
+     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-one-of-a-kind-motocross-jacket-red-with-black-1273137201.jpg?v=1797548258&width=400",
      "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Boy Straight Racing Pant - Blue Red Black Cream",
-     "price": 995.0,
-     "compare": null,
-     "type": "RTW-WOMENS",
-     "url": "https://www.r13denim.com/products/boy-straight-racing-pant",
-     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-boy-straight-racing-pant-blue-red-black-cream-1272888799.jpg?v=1797542437&width=400",
-     "g": "W",
-     "c": "Bottoms"
+     "c": "Outerwear"
     },
     {
      "title": "Extra Drop Neck Shirt - Yellow Plaid With Bleach",
@@ -2424,24 +2414,44 @@
      "c": "Tops"
     },
     {
-     "title": "Leather High Boy Skinny With Drop Belt - Black",
-     "price": 2795.0,
-     "compare": null,
-     "type": "RTW-WOMENS",
-     "url": "https://www.r13denim.com/products/leather-high-boy-skinny-with-drop-belt",
-     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-leather-high-boy-skinny-with-drop-belt-black-1272888769.jpg?v=1797542409&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Boy Straight - Stretch Red Tartan Splice",
+     "title": "Mid Boy - Bias Red Tartan",
      "price": 795.0,
      "compare": null,
      "type": "DENIM-WOMENS",
-     "url": "https://www.r13denim.com/products/boy-straight-27",
-     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-boy-straight-stretch-red-tartan-splice-1272853634.jpg?v=1797551257&width=400",
+     "url": "https://www.r13denim.com/products/mid-boy",
+     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-mid-boy-bias-red-tartan-1272888775.jpg?v=1797542557&width=400",
      "g": "W",
      "c": "Bottoms"
+    },
+    {
+     "title": "Extra Drop Neck Shirt - Red Tartan Plaid",
+     "price": 645.0,
+     "compare": null,
+     "type": "RTW-WOMENS",
+     "url": "https://www.r13denim.com/products/extra-drop-neck-shirt-3",
+     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-extra-drop-neck-shirt-red-tartan-plaid-1273030661.jpg?v=1797549491&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Sheer Tee Dress - Light Blue Check",
+     "price": 1195.0,
+     "compare": null,
+     "type": "RTW-WOMENS",
+     "url": "https://www.r13denim.com/products/sheer-tee-dress",
+     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-sheer-tee-dress-light-blue-check-1273218639.jpg?v=1797606309&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Sheer Slip Dress - Red Plaid",
+     "price": 1095.0,
+     "compare": null,
+     "type": "RTW-WOMENS",
+     "url": "https://www.r13denim.com/products/sheer-slip-dress",
+     "img": "https://cdn.shopify.com/s/files/1/0237/2693/files/r13-sheer-slip-dress-red-plaid-1272878471.jpg?v=1797551170&width=400",
+     "g": "W",
+     "c": "Dresses"
     }
    ]
   },
@@ -2618,7 +2628,7 @@
      "compare": null,
      "type": "Pants",
      "url": "https://www.citizensofhumanity.com/products/petite-ayla-baggy-dynasty",
-     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/2053B-769_AYLA_BAGGY_DYNASTY_0479.jpg?v=1788221362&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0252/1042/1345/files/2053B-769_AYLA_BAGGY_DYNASTY_0103.jpg?v=1797615148&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -2942,6 +2952,16 @@
    "collection": "https://www.toteme.com/collections/new-in",
    "items": [
     {
+     "title": "Boxy alpaca knit black",
+     "price": 2700.0,
+     "compare": 4500.0,
+     "type": "Knitwear",
+     "url": "https://www.toteme.com/products/boxy-alpaca-knit-black-2",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_FW25__KNITWEAR_CARRY_OVER_211-574-757_BOXY_ALPACA_KNIT_BLACK_200__2582_A.jpg?v=1755873328&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
      "title": "Mini T-lock paisley clutch rye/black",
      "price": 4130.0,
      "compare": 5900.0,
@@ -3020,16 +3040,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS26_SEASONAL_SHIRTS___BLOUSES_261-WRT0629-FB0546-047_SATIN_TEE_WHITE__3356_A.jpg?v=1759318752&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "Compact cotton top black",
-     "price": 2800.0,
-     "compare": null,
-     "type": "Knitwear",
-     "url": "https://www.toteme.com/products/compact-cotton-top-black-1",
-     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_SS25_GARDEROB_KNITWEAR_COMPACT_COTTON_TOP_252-WRT0491-YA0172_BLACK_069_AIMAGE.jpg?v=1733927897&width=400",
-     "g": "W",
-     "c": "Knitwear"
     },
     {
      "title": "Broad coat charcoal",
@@ -3585,7 +3595,7 @@
      "compare": null,
      "type": "FOOTWEAR",
      "url": "https://www.byfar.com/products/prudence-honey-mahogany-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/RGG403213.jpg?v=1786370431&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/PrudenceHoneyMahogany_1_8ab53932-c49f-4309-8734-0349ecfff5a1.png?v=1797597494&width=400",
      "g": "W",
      "c": "Shoes"
     },
@@ -3665,7 +3675,7 @@
      "compare": null,
      "type": "FOOTWEAR",
      "url": "https://www.byfar.com/products/stevie-42-cheetah-pony-hair-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/RGG6396.jpg?v=1770644110&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Stevie42CheetahPonyHairLeather_1.jpg?v=1769681580&width=400",
      "g": "W",
      "c": "Shoes"
     },
@@ -3689,6 +3699,236 @@
    "collection": "https://madhappy.com/collections/new-arrivals",
    "items": [
     {
+     "title": "Fleece Applique Straight Sweatpant",
+     "price": 185.0,
+     "compare": null,
+     "type": "Sweatpant",
+     "url": "https://madhappy.com/products/winter-fleece-straight-sweatpant-campus",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/MADHAP_3_c286628e-453b-42a5-910b-dce9ad601d42.jpg?v=1797451861&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Radial Sun Heavyweight Tee",
+     "price": 85.0,
+     "compare": null,
+     "type": "T-Shirt",
+     "url": "https://madhappy.com/products/radial-sun-heavyweight-tee-garden",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Winter-Outdoors-Radial-Sun-Heavy-Weight-Tee-Garden-01.jpg?v=1797451725&width=400",
+     "g": "U",
+     "c": "Tops"
+    },
+    {
+     "title": "Campsite Fleece Hoodie",
+     "price": 185.0,
+     "compare": null,
+     "type": "Hoodie",
+     "url": "https://madhappy.com/products/campsite-heavyweight-fleece-hoodie-noir",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Winter-Outdoors-Campsite-Hoodie-Heavyweight-Fleece-Noir-01.jpg?v=1797451174&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Fleece Applique Zip Up",
+     "price": 225.0,
+     "compare": null,
+     "type": "Zip Up Hoodie",
+     "url": "https://madhappy.com/products/raglan-heavyweight-fleece-zip-up-heather-gray",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Winter-Outdoors-Raglan-Full-Zip-Hoodie-Heavy-Weight-Fleece-Heather-Grey-01.jpg?v=1797534945&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Campsite Fleece Hoodie",
+     "price": 185.0,
+     "compare": null,
+     "type": "Hoodie",
+     "url": "https://madhappy.com/products/campsite-heavyweight-fleece-hoodie-snowflake",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Winter-Outdoors-Campsite-Hoodie-Heavyweight-Fleece-Snowflake-01.jpg?v=1797451263&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Fur Lined Fleece Zip Up",
+     "price": 235.0,
+     "compare": null,
+     "type": "Zip Up Hoodie",
+     "url": "https://madhappy.com/products/fur-lined-fleece-zip-up-gray-brown",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Winter-Outdoors-Fur-Lined-Hood-Fleece-FZ-Gray-Brown-01.jpg?v=1797451449&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Suede Moon Boot",
+     "price": 420.0,
+     "compare": null,
+     "type": "Shoes",
+     "url": "https://madhappy.com/products/suede-moon-boot-coffee-bean",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Moon-Boot-Flat-Coffee-Bean-01.jpg?v=1797460832&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "Spyder Cheetah Skully",
+     "price": 90.0,
+     "compare": null,
+     "type": "Hat",
+     "url": "https://madhappy.com/products/skully-beanie-cheetah",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spyder-Skully-Flat-Cheetah-01.jpg?v=1797463608&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Spyder Wave Skully",
+     "price": 90.0,
+     "compare": null,
+     "type": "Hat",
+     "url": "https://madhappy.com/products/skully-beanie-lagoon-multi",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spyder-Skully-Flat-Lagoon-Multi-01.jpg?v=1797463564&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Capita Cheetah Snowboard",
+     "price": 595.0,
+     "compare": null,
+     "type": "Snowboard",
+     "url": "https://madhappy.com/products/capita-snowboard-cheetah",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Capita-Snowboard-Flat-01_da3149e3-3fa0-4c87-be5c-a6738cc2f866.jpg?v=1797463044&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Spyder Star Quilted Puffer Jacket",
+     "price": 385.0,
+     "compare": null,
+     "type": "Jacket",
+     "url": "https://madhappy.com/products/quilted-puffer-jacket-lilac-mist",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spyder-Unisex-Puffer-with-Quilting-Flat-Lilac-Mist-01.jpg?v=1797464577&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Spyder Star Quilted Puffer Jacket",
+     "price": 385.0,
+     "compare": null,
+     "type": "Jacket",
+     "url": "https://madhappy.com/products/quilted-puffer-jacket-cloud",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spyder-Unisex-Puffer-with-Quilting-Flat-Cloud-01.jpg?v=1797465465&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Spyder Snowboard Cargo Pant",
+     "price": 300.0,
+     "compare": null,
+     "type": "Pant",
+     "url": "https://madhappy.com/products/snowboard-cargo-pant-night-sea",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spyder-Snowboard-Cargo-Pant-Flat-Night-Sea-01.jpg?v=1797465209&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Spyder Snowboard Cargo Pant",
+     "price": 300.0,
+     "compare": null,
+     "type": "Pant",
+     "url": "https://madhappy.com/products/snowboard-cargo-pant-dune",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spyder-Snowboard-Cargo-Pant-Flat-Dune-01.jpg?v=1797465094&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Spyder Polar Fleece Hooded Zip Up",
+     "price": 285.0,
+     "compare": null,
+     "type": "Zip Up Hoodie",
+     "url": "https://madhappy.com/products/polar-fleece-zip-up-heather-gray",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spyder-Polar-Fleece-Full-Zip-Flat-Heather-Grey-01.jpg?v=1797465627&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Spyder Softshell Riding Zip Up",
+     "price": 250.0,
+     "compare": null,
+     "type": "Zip Up Hoodie",
+     "url": "https://madhappy.com/products/softshell-riding-zip-up-lilac-mist",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spyder-Softshell-Riding-FZ-Flat-Lilac-Mist-01.jpg?v=1797465558&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Spyder Softshell Riding Zip Up",
+     "price": 250.0,
+     "compare": null,
+     "type": "Zip Up Hoodie",
+     "url": "https://madhappy.com/products/softshell-riding-zip-up-night-sea",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spyder-Softshell-Riding-FZ-Flat-Night-Sea-01.jpg?v=1797468486&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Spyder Polar Fleece Full Zip",
+     "price": 285.0,
+     "compare": null,
+     "type": "Jacket",
+     "url": "https://madhappy.com/products/sherpa-full-zip-up-lilac-mist",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spyder-Sherpa-Full-Zip-Flat-Lilac-Mist-01.jpg?v=1797464194&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Spyder Polar Fleece Full Zip",
+     "price": 285.0,
+     "compare": null,
+     "type": "Jacket",
+     "url": "https://madhappy.com/products/sherpa-full-zip-up-cheetah",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spyder-Sherpa-Full-Zip-Flat-Cheetah-01.jpg?v=1797464146&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Spyder Down Bomber Jacket",
+     "price": 450.0,
+     "compare": null,
+     "type": "Jacket",
+     "url": "https://madhappy.com/products/puffer-jacket-icy-plaid",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spyder-Women_s-Puffer-Flat-Icy-Plaid-01.jpg?v=1797464056&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Spyder Down Bomber Jacket",
+     "price": 450.0,
+     "compare": null,
+     "type": "Jacket",
+     "url": "https://madhappy.com/products/puffer-jacket-black",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spyder-Women_s-Puffer-Flat-Black-01.jpg?v=1797463950&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Spyder On Mountain Jacket",
+     "price": 550.0,
+     "compare": null,
+     "type": "Jacket",
+     "url": "https://madhappy.com/products/on-mountain-jacket-night-sea",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spyder-On-Moutain-Jacket-Flat-Night-Sea-01.jpg?v=1797463814&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Spyder On Mountain Jacket",
+     "price": 550.0,
+     "compare": null,
+     "type": "Jacket",
+     "url": "https://madhappy.com/products/on-mountain-jacket-dune",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spyder-On-Moutain-Jacket-Flat-Dune-01.jpg?v=1797463682&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
      "title": "California Arch Fleece Sweatpant",
      "price": 175.0,
      "compare": null,
@@ -3697,236 +3937,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-California-City-Arch-Fleece-Classic-Sweatpant-Flat-Ash-Heather-01.jpg?v=1797051863&width=400",
      "g": "U",
      "c": "Bottoms"
-    },
-    {
-     "title": "California Arch Fleece Zip Up",
-     "price": 195.0,
-     "compare": null,
-     "type": "Zip Up Hoodie",
-     "url": "https://madhappy.com/products/california-city-arch-fleece-zip-up-ash",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-California-City-Arch-Fleece-Zip-Up-Flat-Ash-Heather-01.jpg?v=1797050332&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Rib Knit Beanie",
-     "price": 65.0,
-     "compare": null,
-     "type": "Hat",
-     "url": "https://madhappy.com/products/rib-knit-beanie-heather-gray",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Classics-Beanie-Flat-Grey-01.jpg?v=1796709697&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Rib Knit Beanie",
-     "price": 65.0,
-     "compare": null,
-     "type": "Hat",
-     "url": "https://madhappy.com/products/rib-knit-beanie-black",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Classics-Beanie-Flat-Black-01_dbe172b9-6e85-457c-a979-234211ab3b9d.jpg?v=1796709792&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Rib Knit Beanie",
-     "price": 65.0,
-     "compare": null,
-     "type": "Hat",
-     "url": "https://madhappy.com/products/rib-knit-beanie-vanilla",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Classics-Beanie-Flat-White-01.jpg?v=1796709838&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Rib Knit Beanie",
-     "price": 65.0,
-     "compare": null,
-     "type": "Hat",
-     "url": "https://madhappy.com/products/rib-knit-beanie-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Classics-Beanie-Flat-Navy-01_41f95392-1508-450a-82a2-55b10f6ce1ae.jpg?v=1796709891&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Peanuts Group Fleece Hoodie",
-     "price": 195.0,
-     "compare": null,
-     "type": "Hoodie",
-     "url": "https://madhappy.com/products/peanuts-group-fleece-hoodie-iceloom",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Peanuts-Peanuts-Group-Hoodie-Flat-Iceloom-01.jpg?v=1796330336&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Secret of Life Fleece Straight Sweatpant",
-     "price": 185.0,
-     "compare": null,
-     "type": "Sweatpant",
-     "url": "https://madhappy.com/products/secret-of-life-fleece-straight-sweatpant-galaxy",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Peanuts-Secret-of-Life-Straight-Sweatpant-Flat-Galaxy-01.jpg?v=1796330092&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Snoopy Peanuts Heavyweight Tee",
-     "price": 90.0,
-     "compare": null,
-     "type": "T-Shirt",
-     "url": "https://madhappy.com/products/snoopy-peanuts-heavyweight-tee-rosemary",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Peanuts-Snoopy-Heavy-Weight-Tee-Flat-Rosemary-01.jpg?v=1796330947&width=400",
-     "g": "U",
-     "c": "Tops"
-    },
-    {
-     "title": "Charlie Brown Shrunken Tee",
-     "price": 80.0,
-     "compare": null,
-     "type": "T-Shirt",
-     "url": "https://madhappy.com/products/charlie-brown-shrunken-tee-fudge",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Peanuts-Charlie-Brown-Shrunken-Tee-Flat-Fudge-01.jpg?v=1796330269&width=400",
-     "g": "U",
-     "c": "Tops"
-    },
-    {
-     "title": "Snoopy Fair Isle Zip Up",
-     "price": 295.0,
-     "compare": null,
-     "type": "Sweater",
-     "url": "https://madhappy.com/products/snoopy-full-zip-sweater-snoopy-fairisle",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Peanuts-Snoopy-Full-Zip-Sweater-Flat-Snoopy-Fairisle-01.jpg?v=1796330730&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Snoopy Plaid Fleece Zip Up",
-     "price": 215.0,
-     "compare": null,
-     "type": "Zip Up Hoodie",
-     "url": "https://madhappy.com/products/snoopy-plaid-fleece-zip-up-whitecap",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Peanuts-Snoopy-Peanuts-Zip-Up-Flat-Whitecap-01.jpg?v=1796331075&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Secret of Life Fleece Zip Up",
-     "price": 205.0,
-     "compare": null,
-     "type": "Zip Up Hoodie",
-     "url": "https://madhappy.com/products/secret-of-life-fleece-zip-up-galaxy",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Peanuts-Secret-of-Life-Zip-Up-Flat-Galaxy-01.jpg?v=1796330585&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Snoopy Plaid Fleece Straight Sweatpant",
-     "price": 185.0,
-     "compare": null,
-     "type": "Sweatpant",
-     "url": "https://madhappy.com/products/snoopy-plaid-fleece-straight-sweatpant-whitecap",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Peanuts-Snoopy-Straight-Sweatpants-Flat-Whitecap-01.jpg?v=1796331010&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Snoopy Hug Raglan Crewneck",
-     "price": 185.0,
-     "compare": null,
-     "type": "Crewneck",
-     "url": "https://madhappy.com/products/snoopy-hug-raglan-crewneck-cabernet",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Peanuts-Snoopy-Hug-Raglan-Crewneck-Flat-Cabernet-01.jpg?v=1796330813&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Charlie Brown Fleece Hoodie",
-     "price": 195.0,
-     "compare": null,
-     "type": "Hoodie",
-     "url": "https://madhappy.com/products/charlie-brown-fleece-hoodie-ash",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Peanuts-Charlie-Brown-Hoodie-Flat-Ash-01.jpg?v=1796330190&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Snoopy Snow Fleece Zip Up",
-     "price": 215.0,
-     "compare": null,
-     "type": "Zip Up Hoodie",
-     "url": "https://madhappy.com/products/snoopy-snow-fleece-zip-up-fudge",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Peanuts-Snoopy-Snow-Zip-Up-Flat-Fudge-01.jpg?v=1796331290&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Snoopy Hug Raglan Crewneck",
-     "price": 185.0,
-     "compare": null,
-     "type": "Crewneck",
-     "url": "https://madhappy.com/products/snoopy-hug-raglan-crewneck-tidal",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Peanuts-Snoopy-Hug-Raglan-Crewneck-Flat-Tidal-01.jpg?v=1796330868&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Peanuts Wildflower iPhone Case",
-     "price": 35.0,
-     "compare": null,
-     "type": "Phone Case",
-     "url": "https://madhappy.com/products/peanuts-wildflower-iphone-case",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Peanuts-Phone-Case-17-Flat-Winter-Snoopy-01.jpg?v=1796330389&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Snoopy Fair Isle Scarf",
-     "price": 225.0,
-     "compare": null,
-     "type": "Accessories",
-     "url": "https://madhappy.com/products/snoopy-scarf-snoopy-check",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Peanuts-Snoopy-Scarf-Flat-Snoopy-Check-01.jpg?v=1796331146&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Terry Checkered Pouch",
-     "price": 29.0,
-     "compare": null,
-     "type": "Accessories",
-     "url": "https://madhappy.com/products/terry-checkered-pouch-checker-multi",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Parachute-Terry-Pouch-Flat-Checker-Multi-01.jpg?v=1796239176&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Shearling Pouch",
-     "price": 39.0,
-     "compare": null,
-     "type": "Accessories",
-     "url": "https://madhappy.com/products/shearling-pouch-soft-sol-shearling",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Parachute-Sherling-Pouch-Flat-Soft-Sol-01.jpg?v=1796239289&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Shearling Wool Clog",
-     "price": 109.0,
-     "compare": null,
-     "type": "Shoes",
-     "url": "https://madhappy.com/products/shearling-wool-clog-soft-sol-shearling",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Parachute-Sherling-Wool-Clog-Flat-Soft-Sol-01.jpg?v=1796239342&width=400",
-     "g": "U",
-     "c": "Shoes"
-    },
-    {
-     "title": "Terry Checkered Slipper",
-     "price": 89.0,
-     "compare": null,
-     "type": "Shoes",
-     "url": "https://madhappy.com/products/terry-checkered-slipper-checker-multi",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Parachute-Terry-Check-Slipper-Flat-Checker-Multi-01.jpg?v=1796239454&width=400",
-     "g": "U",
-     "c": "Shoes"
     }
    ]
   },
@@ -4187,184 +4197,24 @@
    "collection": "https://www.aimeleondore.com/collections/new-arrivals",
    "items": [
     {
-     "title": "ALD / New Balance    860v2",
-     "price": 150.0,
+     "title": "Aimé Leon Dore",
+     "price": 140.0,
      "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-860v2-11",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore687536ee7c7a26687536ee7cafc.36737247687536ee7cafc.jpg?v=1752512880&width=400",
-     "g": "U",
-     "c": "Shoes"
-    },
-    {
-     "title": "ALD / New Balance    860v2",
-     "price": 150.0,
-     "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-860v2-10",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore687536ee722436687536ee725dd.07213835687536ee725dd.jpg?v=1752512872&width=400",
-     "g": "U",
-     "c": "Shoes"
-    },
-    {
-     "title": "ALD / New Balance    860v2",
-     "price": 150.0,
-     "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-860v2-9",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore687536ee921853687536ee9328f.95690493687536ee9328f.jpg?v=1752512863&width=400",
-     "g": "U",
-     "c": "Shoes"
-    },
-    {
-     "title": "ALD / New Balance  993",
-     "price": 220.0,
-     "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-994",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6761d38ed762a16761d38ed7955.839542786761d38ed7955.jpg?v=1734539403&width=400",
+     "type": "Lifestyle",
+     "url": "https://www.aimeleondore.com/products/aime-leon-dore",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6b11d7037082a16b11d70370a34.600532386b11d70370a34.jpg?v=1796331581&width=400",
      "g": "M",
-     "c": "Shoes"
+     "c": "Accessories"
     },
     {
-     "title": "ALD / New Balance 997 OG Mismatch",
-     "price": 220.0,
+     "title": "Shearling Lined Leather Parka",
+     "price": 2000.0,
      "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-made-in-usa-997",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/FW24_NB997OG_NB24FS006_9272_1x1_5905360a-bf97-4dd6-a5a7-c791a0a457c1.jpg?v=1732719397&width=400",
+     "type": "Outerwear",
+     "url": "https://www.aimeleondore.com/products/shearling-lined-leather-parka",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/FW26WJ019_HolidayLeatherParka_JETBLACK_2_1-rev2.jpg?v=1796670665&width=400",
      "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "ALD / New Balance 860v2",
-     "price": 150.0,
-     "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-860v2-8",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore669026e2e44849669026e2e46a6.49871049669026e2e46a6.jpg?v=1720723487&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "ALD / New Balance 860v2",
-     "price": 150.0,
-     "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-860v2-7",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore669026e2c53e56669026e2c5647.47418931669026e2c5647.jpg?v=1720723482&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "ALD / New Balance 860v2",
-     "price": 150.0,
-     "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-860v2-6",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore669026e2918062669026e291a6e.65984650669026e291a6e.jpg?v=1720723477&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "ALD / New Balance 1000",
-     "price": 165.0,
-     "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-1002",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/1x1_SS24_NB1000_ACC_NB24S002_WHITE_3098.jpg?v=1717433516&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "ALD / New Balance 1000",
-     "price": 165.0,
-     "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-1001",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/1x1_SS24_NB1000_ACC_NB24S002_GREY_3088.jpg?v=1717433484&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "ALD / New Balance 1000",
-     "price": 165.0,
-     "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-1000",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/1x1_SS24_NB1000_ACC_NB24S002_BLACK_3120.jpg?v=1717433438&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "ALD / New Balance T500 Tennis Oxfords",
-     "price": 130.0,
-     "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-t500-2",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/SQUARE_SHOES_0002_SEASALT2.jpg?v=1694620260&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "ALD / New Balance T500 Tennis Oxfords",
-     "price": 130.0,
-     "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-t500-1",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/SQUARE_SHOES_0006_SEASALT2.jpg?v=1694619963&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "ALD / New Balance T500 Tennis Oxfords",
-     "price": 130.0,
-     "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-t500",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/SQUARE_SHOES_0010_SEASALT2.jpg?v=1694619679&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "ALD / New Balance  860v2",
-     "price": 150.0,
-     "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-860v2-2",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/products/AimeLeonDore642313a1b06ac6642313a1b0879.58855040642313a1b0879.jpg?v=1680020493&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "ALD / New Balance  860v2",
-     "price": 150.0,
-     "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-860v2-1",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/products/SQUARE_SHOES_0018_Aime_SS23_NB860v2_Accessories_06.jpg?v=1680295365&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "ALD / New Balance  860v2",
-     "price": 150.0,
-     "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-860v2",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/products/AimeLeonDore642313a192e773642313a193049.67771368642313a193049.jpg?v=1680020487&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "ALD / New Balance Furon 7+ Pro FG",
-     "price": 250.0,
-     "compare": null,
-     "type": "Footwear",
-     "url": "https://www.aimeleondore.com/products/ald-new-balance-furon-pro-fg-7",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore66689a19aa214266689a19aa3e9.3006934566689a19aa3e9_7d2f1e2b-005a-4a75-8dbf-98854199d5a4.jpg?v=1718294654&width=400",
-     "g": "M",
-     "c": "Shoes"
+     "c": "Outerwear"
     },
     {
      "title": "ALD / New Balance Horween Leather 993",
@@ -4407,16 +4257,6 @@
      "c": "Knitwear"
     },
     {
-     "title": "Shearling Lined Leather Parka",
-     "price": 2000.0,
-     "compare": null,
-     "type": "Outerwear",
-     "url": "https://www.aimeleondore.com/products/shearling-lined-leather-parka",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/FW26WJ019_HolidayLeatherParka_JETBLACK_2_1-rev2.jpg?v=1796670665&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
      "title": "Long-Sleeve Knit Pocket Polo",
      "price": 375.0,
      "compare": null,
@@ -4425,6 +4265,106 @@
      "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6b071ed828e8586b071ed829051.074342776b071ed829051.jpg?v=1795633238&width=400",
      "g": "M",
      "c": "Knitwear"
+    },
+    {
+     "title": "Long-Sleeve Knit Pocket Polo",
+     "price": 375.0,
+     "compare": null,
+     "type": "Sweaters",
+     "url": "https://www.aimeleondore.com/products/long-sleeve-knit-pocket-polo-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6b071ed83666686b071ed8367f3.672729946b071ed8367f3.jpg?v=1795633245&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Long-Sleeve Knit Pocket Polo",
+     "price": 375.0,
+     "compare": null,
+     "type": "Sweaters",
+     "url": "https://www.aimeleondore.com/products/long-sleeve-knit-pocket-polo-2",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6b071ed84447896b071ed84464d.317530956b071ed84464d.jpg?v=1795633254&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Diamond Jacquard Merino Cardigan",
+     "price": 450.0,
+     "compare": null,
+     "type": "Sweaters",
+     "url": "https://www.aimeleondore.com/products/diamond-jacquard-merino-cardigan",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6b071f05a869826b071f05a884d.646970506b071f05a884d.jpg?v=1795633297&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Diamond Jacquard Merino Cardigan",
+     "price": 450.0,
+     "compare": null,
+     "type": "Sweaters",
+     "url": "https://www.aimeleondore.com/products/diamond-jacquard-merino-cardigan-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6b071f05ba8d966b071f05baa68.014239976b071f05baa68.jpg?v=1795633304&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Wool Officer Pant",
+     "price": 350.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.aimeleondore.com/products/wool-officer-pant-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6b071f557e46f26b071f557e625.012899406b071f557e625.jpg?v=1795633396&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Wool Officer Pant",
+     "price": 350.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.aimeleondore.com/products/wool-officer-pant",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6b071f5573c7456b071f5573f00.874090456b071f5573f00.jpg?v=1795633388&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Double Breasted Parquet Weave Suit Jacket",
+     "price": 1500.0,
+     "compare": null,
+     "type": "Suiting",
+     "url": "https://www.aimeleondore.com/products/double-breasted-parquet-weave-suit-jacket",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6b071f38de06706b071f38de21f.595615526b071f38de21f.jpg?v=1795633363&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Parquet Weave Suit Trouser",
+     "price": 595.0,
+     "compare": null,
+     "type": "Suiting",
+     "url": "https://www.aimeleondore.com/products/parquet-weave-suit-trouser",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6b071f670edd686b071f670ef61.131708826b071f670ef61.jpg?v=1795633338&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Donegal Wool Beanie",
+     "price": 120.0,
+     "compare": null,
+     "type": "Hats",
+     "url": "https://www.aimeleondore.com/products/donegal-wool-beanie",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6b071eaf504e486b071eaf506fc.485936526b071eaf506fc.jpg?v=1795633479&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Donegal Wool Beanie",
+     "price": 120.0,
+     "compare": null,
+     "type": "Hats",
+     "url": "https://www.aimeleondore.com/products/donegal-wool-beanie-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6b071eaf5eb6016b071eaf5ee3f.297028586b071eaf5ee3f.jpg?v=1795633486&width=400",
+     "g": "M",
+     "c": "Accessories"
     }
    ]
   },
@@ -6250,6 +6190,116 @@
    "collection": "https://www.loefflerrandall.com/collections/new-arrivals",
    "items": [
     {
+     "title": "Junia Flat",
+     "price": 350.0,
+     "compare": null,
+     "type": "Combined Listing",
+     "url": "https://www.loefflerrandall.com/products/junia-flat-1",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/junia-silver-mary-jane-flat_1.jpg?v=1785358893&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Franco Boat Shoe - MD",
+     "price": 195.0,
+     "compare": 325.0,
+     "type": "Combined Listing",
+     "url": "https://www.loefflerrandall.com/products/franco-boat-shoe-md",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/franco-black-leather-boat-shoe_1.jpg?v=1784838729&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Emery Flat - MD",
+     "price": 210.0,
+     "compare": 350.0,
+     "type": "Combined Listing",
+     "url": "https://www.loefflerrandall.com/products/emery-flat-md",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/emery-natural-crochet-ballet-flat_1.jpg?v=1781107065&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Siya Boot - MD",
+     "price": 270.0,
+     "compare": 450.0,
+     "type": "Combined Listing",
+     "url": "https://www.loefflerrandall.com/products/siya-boot-md",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/siya-moss-suede-ankle-boot_6.jpg?v=1789409688&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Rylee Tank Top",
+     "price": 75.0,
+     "compare": null,
+     "type": "Combined Listing",
+     "url": "https://www.loefflerrandall.com/products/rylee-tank-top-1",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/RYLEE-PNTL-CREAM_010.jpg?v=1737041689&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Pauline Top - MD",
+     "price": 150.0,
+     "compare": 250.0,
+     "type": "Combined Listing",
+     "url": "https://www.loefflerrandall.com/products/pauline-top-md",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/pauline-light-brown-embroidered-lace-blouse_1.jpg?v=1786043591&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Lolo Tee - MD",
+     "price": 57.0,
+     "compare": 95.0,
+     "type": "Combined Listing",
+     "url": "https://www.loefflerrandall.com/products/lolo-tee-md",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/LOLO-PNTL-GREY_118.jpg?v=1737471168&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Vega Top - MD",
+     "price": 117.0,
+     "compare": 195.0,
+     "type": "Combined Listing",
+     "url": "https://www.loefflerrandall.com/products/vega-top-md",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/VEGA-CTN-BCPLK_032_66931ec6-d78a-4db1-9c40-e6da283e5035.jpg?v=1770324813&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Emlyn Skirt - MD",
+     "price": 177.0,
+     "compare": 295.0,
+     "type": "Combined Listing",
+     "url": "https://www.loefflerrandall.com/products/emlyn-skirt-md",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/emlyn-maroon-lilac-plaid-midi-skirt_1.jpg?v=1786035375&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Sol Brown/White Crochet Beach Tote",
+     "price": 177.0,
+     "compare": 295.0,
+     "type": "Tote",
+     "url": "https://www.loefflerrandall.com/products/sol-brown-white-striped-crochet-beach-tote",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/sol-green-brown-striped-crochet-beach-tote_1.jpg?v=1777667595&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Sol Blue Striped Crochet Beach Tote",
+     "price": 295.0,
+     "compare": null,
+     "type": "Totes",
+     "url": "https://www.loefflerrandall.com/products/sol-blue-striped-crochet-beach-tote",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/sol-blue-striped-crochet-beach-tote_1.jpg?v=1777667549&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
      "title": "Landon Jewel Suede Ballet Flat",
      "price": 275.0,
      "compare": null,
@@ -6291,9 +6341,9 @@
     },
     {
      "title": "Mona Crocodile Leather Gathered Clutch",
-     "price": 325.0,
-     "compare": null,
-     "type": "Clutches",
+     "price": 195.0,
+     "compare": 325.0,
+     "type": "Clutch",
      "url": "https://www.loefflerrandall.com/products/mona-crocodile-leather-gathered-clutch",
      "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/MONA-CRL-EBONY_1.jpg?v=1793125698&width=400",
      "g": "W",
@@ -6301,9 +6351,9 @@
     },
     {
      "title": "Mayella Dress",
-     "price": 495.0,
-     "compare": null,
-     "type": "Dresses",
+     "price": 297.0,
+     "compare": 495.0,
+     "type": "Dress",
      "url": "https://www.loefflerrandall.com/products/mayella-black-dress",
      "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/MAYELLA-ORGA-BLACK_6be0e951-f2c1-461e-8ab6-68778c16be19.jpg?v=1793125837&width=400",
      "g": "W",
@@ -6321,9 +6371,9 @@
     },
     {
      "title": "Isabella Black/Floral Platform Sandal",
-     "price": 495.0,
-     "compare": null,
-     "type": "Heeled Sandals",
+     "price": 297.0,
+     "compare": 495.0,
+     "type": "Heeled Sandal",
      "url": "https://www.loefflerrandall.com/products/isabella-black-floral-platform-sandal",
      "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/ISABELLA-MO-BLGRD_2.jpg?v=1793125931&width=400",
      "g": "W",
@@ -6341,9 +6391,9 @@
     },
     {
      "title": "Mona Green/Maroon Striped Clutch",
-     "price": 325.0,
-     "compare": null,
-     "type": "Clutches",
+     "price": 195.0,
+     "compare": 325.0,
+     "type": "Clutch",
      "url": "https://www.loefflerrandall.com/products/mona-green-maroon-striped-clutch",
      "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/MONA-PLFA-GMBKS_1.jpg?v=1793125721&width=400",
      "g": "W",
@@ -6376,116 +6426,6 @@
      "type": "Clutches",
      "url": "https://www.loefflerrandall.com/products/mona-gold-pleated-clutch",
      "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/MONA-PLA-GOLD_1.jpg?v=1793125716&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Davina Chocolate Moiré Lattice Heeled Sandal",
-     "price": 395.0,
-     "compare": null,
-     "type": "Heeled Sandals",
-     "url": "https://www.loefflerrandall.com/products/davina-chocolate-moire-lattice-heeled-sandal",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/DAVINA-MO-CHOCO_2.jpg?v=1793125901&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Dina Brown/Red Floral Travel Tote",
-     "price": 195.0,
-     "compare": null,
-     "type": "Nylon Totes",
-     "url": "https://www.loefflerrandall.com/products/dina-brown-red-floral-travel-tote",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/DINA-NYLO-BRMDF_1.jpg?v=1793125671&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Willy Mini Dress",
-     "price": 395.0,
-     "compare": null,
-     "type": "Dresses",
-     "url": "https://www.loefflerrandall.com/products/willy-cornflower-blue-mini-dress",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/WILLY-MO-CORBL_018.jpg?v=1792517870&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Della Pajama Top",
-     "price": 125.0,
-     "compare": null,
-     "type": "Tops",
-     "url": "https://www.loefflerrandall.com/products/della-blue-gingham-pajama-top",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/DELLATOP-CTN-BLCRG_2.jpg?v=1793125725&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Clark Sweater",
-     "price": 350.0,
-     "compare": null,
-     "type": "Sweaters & Knits",
-     "url": "https://www.loefflerrandall.com/products/clark-blue-cream-floral-sweater",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/CLARK-WO-BLCRF_1.jpg?v=1791996830&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Rowen Cardigan",
-     "price": 350.0,
-     "compare": null,
-     "type": "Sweaters & Knits",
-     "url": "https://www.loefflerrandall.com/products/rowen-brown-cream-gingham-cardigan",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/ROWEN-WOI-BRCRG_1_1.jpg?v=1796664443&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Della Pajama Pant",
-     "price": 95.0,
-     "compare": null,
-     "type": "Bottoms",
-     "url": "https://www.loefflerrandall.com/products/della-blue-gingham-pajama-pant",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/DELLAPANT-CTN-BLCRG.jpg?v=1793125724&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Suri Crocodile Leather Lug Boot",
-     "price": 395.0,
-     "compare": null,
-     "type": "Ankle Boots",
-     "url": "https://www.loefflerrandall.com/products/suri-crocodile-leather-lug-boot",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/SURI-SEC-EBONY_2.jpg?v=1792008862&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Faris Brown/Red Floral Laptop Sleeve",
-     "price": 125.0,
-     "compare": null,
-     "type": "Soft Accessories",
-     "url": "https://www.loefflerrandall.com/products/faris-brown-red-floral-laptop-sleeve",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/FARIS-NYLO-BRMDF_1.jpg?v=1793125610&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Dione Brown Leather Ballet Pump",
-     "price": 350.0,
-     "compare": null,
-     "type": "Pumps",
-     "url": "https://www.loefflerrandall.com/products/dione-brown-leather-ballet-pump",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/DIONE-SHN-BROWN_1.jpg?v=1793125905&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Mira Brown/Red Floral Everyday Tote",
-     "price": 175.0,
-     "compare": null,
-     "type": "Nylon Totes",
-     "url": "https://www.loefflerrandall.com/products/mira-brown-red-floral-everyday-tote",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/MIRA-NYLO-BRMDF_1.jpg?v=1793125698&width=400",
      "g": "W",
      "c": "Bags"
     }
@@ -7749,7 +7689,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-curved-hem-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11007.578HOA_PIMA-CURVED-HEM-TEE_HEATHER-OAT_3558.jpg?v=1764201621&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11007.101WHT_Pima-Curved-Hem-Tee_WHITE_4652.jpg?v=1765851702&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7769,7 +7709,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/vintage-thermal-surplus-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11025.283_VINTAGETHERMALSURPLUSTEENATURAL_1.jpg?v=1788998982&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11025.1741_VINTAGETHERMALSURPLUSTEE_HEATHEROAT_78590_1.jpg?v=1789671313&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7779,7 +7719,7 @@
      "compare": null,
      "type": "Jeans",
      "url": "https://www.buckmason.com/products/japanese-denim-ford-standard-jean",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12125.105_JAPANESEDENIMFORDSTANDARDJEAN_L063_83151_1_3164e229-6bb0-43e1-86ea-12ac8bc12bd1.jpg?v=1793903790&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12125.105_JAPANESEDENIMFORDSTANDARDJEAN_D061_83431_1.jpg?v=1794423767&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -7799,7 +7739,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-classic-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.101_PIMA-CLASSIC-TEE_GOLDEN-WHEAT_52059_1.jpg?v=1790403931&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.578HGR_HEATHER-GREY-PIMA-CLASSIC-TEE_0698.jpg?v=1739417134&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7879,7 +7819,7 @@
      "compare": null,
      "type": "Jackets",
      "url": "https://www.buckmason.com/products/felted-field-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/FeltedFieldJacket_Grey2.jpg?v=1786058313&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16078.403_FELTEDFIELDSHIRT_MARLEDINK_81167_1.jpg?v=1790187521&width=400",
      "g": "M",
      "c": "Outerwear"
     },
@@ -7889,7 +7829,7 @@
      "compare": null,
      "type": "Sweaters",
      "url": "https://www.buckmason.com/products/seafarer-cotton-rib-crew",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16351.999SDR_SEAFARER-COTTON-RIB-CREW_SAND-DOLLAR_4464.jpg?v=1769199783&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16351.999_SEAFARER-COTTON-RIB-CREW_HUNTER-GREEN_54539_1.jpg?v=1788545586&width=400",
      "g": "M",
      "c": "Knitwear"
     },
@@ -7929,7 +7869,7 @@
      "compare": null,
      "type": "Jeans",
      "url": "https://www.buckmason.com/products/japanese-loomstate-selvedge-full-saddle-jean",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12126.789_JAPANESELOOMSTATESELVEDGEFULLSADDLEJEAN_L061_84302_1.jpg?v=1793987781&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12126.789D018_Full_Saddle_52287_1.jpg?v=1785868737&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -7959,7 +7899,7 @@
      "compare": null,
      "type": "Pants",
      "url": "https://www.buckmason.com/products/craftsman-corduroy-ford-standard-jean",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM14123.929_CRAFTSMAN-CORDUROY-FORD-STANDARD-JEAN_FEATHERSTONE_56691.jpg?v=1789748141&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/tan-corduroy-5-pocket-pant-front_2.jpg?v=1794431197&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -8029,7 +7969,7 @@
      "compare": null,
      "type": "Sweats",
      "url": "https://www.buckmason.com/products/vintage-interloop-oversized-crew",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW15219.1242VHG_VINTAGEINTERLOOPOVERSIZEDCREW_VINTAGEHEATHERGREY_18922_2.jpg?v=1777487731&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW15219.1176_VINTAGEINTERLOOPOVERSIZEDCREW_BOTTLEGREENVENICEWASH_62476_6copy.jpg?v=1790791475&width=400",
      "g": "W",
      "c": "Other"
     },
@@ -8169,7 +8109,7 @@
      "compare": null,
      "type": "Coats",
      "url": "https://www.buckmason.com/products/felted-wool-wrap-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW17247.403_FELTEDWOOLWRAPCOAT_BLACK_63235.jpg?v=1792608435&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW17247.487_FELTEDWOOLWRAPCOAT_MARLEDOLIVE_60911-001_5.jpg?v=1789842456&width=400",
      "g": "W",
      "c": "Outerwear"
     },
@@ -9228,6 +9168,96 @@
    "collection": "https://ericemanuel.com/collections/new",
    "items": [
     {
+     "title": "EE® Rhinestone Cap",
+     "price": 78.0,
+     "compare": null,
+     "type": "",
+     "url": "https://ericemanuel.com/products/ee-r-rhinestone-cap-20261218-1",
+     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Hat_Black-1_6394021a-c4d9-46cb-b36f-2630dcf1c38c.jpg?v=1797607444&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "EE® Rhinestone Cap",
+     "price": 78.0,
+     "compare": null,
+     "type": "",
+     "url": "https://ericemanuel.com/products/ee-r-rhinestone-cap-20261218-2",
+     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Hat_Navy-1_6830ae51-3c6a-4baa-876f-9a57fddd4447.jpg?v=1797607439&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "EE® Rhinestone Cap",
+     "price": 78.0,
+     "compare": null,
+     "type": "",
+     "url": "https://ericemanuel.com/products/ee-r-rhinestone-cap-20261218-3",
+     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Hat_Green-1_cdd032d4-0efd-4d23-83c2-24c83daf7b29.jpg?v=1797607435&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "EE® Puffer Jacket",
+     "price": 278.0,
+     "compare": null,
+     "type": "",
+     "url": "https://ericemanuel.com/products/ee-r-puffer-jacket-20261218-3",
+     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Puffer_Blue-1.jpg?v=1797545160&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "EE® Puffer Jacket",
+     "price": 278.0,
+     "compare": null,
+     "type": "",
+     "url": "https://ericemanuel.com/products/ee-r-puffer-jacket-20261218-2",
+     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Puffer_Navy-1.jpg?v=1797545134&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "EE® Puffer Jacket",
+     "price": 278.0,
+     "compare": null,
+     "type": "",
+     "url": "https://ericemanuel.com/products/ee-r-puffer-jacket-20261218-1",
+     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Puffer_Green-1.jpg?v=1797545127&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "EE® Sweater",
+     "price": 148.0,
+     "compare": null,
+     "type": "",
+     "url": "https://ericemanuel.com/products/ee-r-sweater-20261218-1",
+     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Sweater_Yellow-1.jpg?v=1797545155&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "EE® Sweater",
+     "price": 148.0,
+     "compare": null,
+     "type": "",
+     "url": "https://ericemanuel.com/products/ee-r-sweater-20261218-3",
+     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Sweater_Navy-1.jpg?v=1797545114&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "EE® Sweater",
+     "price": 148.0,
+     "compare": null,
+     "type": "",
+     "url": "https://ericemanuel.com/products/ee-r-sweater-20261218-2",
+     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Sweater_Red-1.jpg?v=1797545121&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
      "title": "EE® Beanie",
      "price": 48.0,
      "compare": null,
@@ -9376,46 +9406,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Velour_Jacket_Green-1_bd512784-2a82-4985-8f2b-28e9a1811fed.jpg?v=1796936826&width=400",
      "g": "M",
      "c": "Outerwear"
-    },
-    {
-     "title": "EE® Track Pant",
-     "price": 148.0,
-     "compare": null,
-     "type": "",
-     "url": "https://ericemanuel.com/products/ee-r-track-pant-20261211-2",
-     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Velour_Pant_Blue-1.jpg?v=1796936847&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "EE® Track Pant",
-     "price": 148.0,
-     "compare": null,
-     "type": "",
-     "url": "https://ericemanuel.com/products/ee-r-track-pant-20261211-1",
-     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Velour_Pant_Red-1.jpg?v=1796936860&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "EE® Track Pant",
-     "price": 148.0,
-     "compare": null,
-     "type": "",
-     "url": "https://ericemanuel.com/products/ee-r-track-pant-20261211-3",
-     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Velour_Pant_Green-1.jpg?v=1796936819&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "EE® Basketball",
-     "price": 48.0,
-     "compare": null,
-     "type": "",
-     "url": "https://ericemanuel.com/products/ee-r-basic-basketball-20261211-1",
-     "img": "https://cdn.shopify.com/s/files/1/0708/1301/files/EE_Basketball_Skyline-1.jpg?v=1796936419&width=400",
-     "g": "M",
-     "c": "Accessories"
     }
    ]
   },
@@ -9746,16 +9736,6 @@
      "c": "Tops"
     },
     {
-     "title": "Kitten Yarn T-shirt - Subterranean",
-     "price": 60.0,
-     "compare": null,
-     "type": "t-shirt",
-     "url": "https://wearebraindead.com/products/kitten-yarn-t-shirt-subterranean",
-     "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Kitten_Yarn_Tee_Subterranean_Front-optimized_2.jpg?v=1792167874&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
      "title": "Rumble In The Jungle T-shirt - White",
      "price": 60.0,
      "compare": null,
@@ -9866,16 +9846,6 @@
      "c": "Outerwear"
     },
     {
-     "title": "Embroidered 3D Flight Jacket  - Black",
-     "price": 295.0,
-     "compare": null,
-     "type": "jacket",
-     "url": "https://wearebraindead.com/products/embroidered-3d-flight-jacket-black",
-     "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Embroidered_3D_Flight_Jacket_Black_Front_optimized.jpg?v=1795196296&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
      "title": "Dimension Puffer Jacket - Reflective Slate",
      "price": 795.0,
      "compare": null,
@@ -9912,6 +9882,26 @@
      "type": "shirt",
      "url": "https://wearebraindead.com/products/brooks-brothers-california-button-up-blue-stripe",
      "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brooks_Brothers_California_Button_Up_Blue_Stripe_Front_optimized.jpg?v=1794347876&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Brooks Brothers California Half Placket Oxford Button Up - Puckered Blue",
+     "price": 340.0,
+     "compare": null,
+     "type": "shirt",
+     "url": "https://wearebraindead.com/products/brooks-brothers-california-half-placket-oxford-button-up-puckered-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brooks_Brothers_California_Half_Placket_Oxford_Button_Up_Front_optimized.jpg?v=1794347684&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Brooks Brothers California Patchwork Oxford Button Up - Blue Stripe",
+     "price": 375.0,
+     "compare": null,
+     "type": "shirt",
+     "url": "https://wearebraindead.com/products/brooks-brothers-california-patchwork-oxford-button-up-blue-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0642/8893/files/Brooks_Brothers_California_Patchwork_Oxford_Button_Up_Front_optimized.jpg?v=1794347710&width=400",
      "g": "M",
      "c": "Tops"
     }
@@ -10410,255 +10400,6 @@
      "type": "T-SHIRT",
      "url": "https://pleasuresnow.com/products/puppies-t-shirt-white-blackfriday-bf26",
      "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/PUPPIES.SHIRT.WHITE.02.jpg?v=1794437368&width=400",
-     "g": "M",
-     "c": "Tops"
-    }
-   ]
-  },
-  {
-   "brand": "Awake NY",
-   "domain": "awakenyclothing.com",
-   "cat": "street",
-   "currency": "USD",
-   "collection": "https://awakenyclothing.com/collections/all",
-   "items": [
-    {
-     "title": "Awake x GAP x '47 Brand Mets Cap",
-     "price": 60.0,
-     "compare": null,
-     "type": "Accessory",
-     "url": "https://awakenyclothing.com/products/awake-x-gap-47-brand-mets-cap-1",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-gapmetscap.png?v=1795901354&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Awake x GAP Icon Denim Jacket",
-     "price": 118.0,
-     "compare": null,
-     "type": "Outerwear",
-     "url": "https://awakenyclothing.com/products/awake-x-gap-icon-denim-jacket",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-gap-front.png?v=1795876923&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Awake x GAP Oversized Logo Quarter Zip Pullover",
-     "price": 108.0,
-     "compare": null,
-     "type": "",
-     "url": "https://awakenyclothing.com/products/awake-x-gap-oversized-logo-hoodie-copy",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-gapswearer.png?v=1795877241&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "AWAKE x GAP DOTTED DENIM BASEBALL HAT",
-     "price": 18.0,
-     "compare": null,
-     "type": "",
-     "url": "https://awakenyclothing.com/products/awake-x-gap-oversized-logo-quarter-zip-pullover-copy",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-gapdenimcap.png?v=1795901909&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Awake x GAP Cargo Baggy Joggers",
-     "price": 118.0,
-     "compare": null,
-     "type": "",
-     "url": "https://awakenyclothing.com/products/awake-x-gap-icon-denim-shorts-copy",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-gap-baggy.png?v=1795878907&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Awake NY x New Era 59Fifty x NY Mets Orchard Cherries Fitted Cap",
-     "price": 65.0,
-     "compare": null,
-     "type": "Hats",
-     "url": "https://awakenyclothing.com/products/awake-ny-x-new-york-mets-orchard-cherries-fitted-cap",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-metorchard-fw26-front.png?v=1795286433&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Awake NY x New Era 59Fifty x NY Mets Subway Series 2026 Hat",
-     "price": 65.0,
-     "compare": null,
-     "type": "Hats",
-     "url": "https://awakenyclothing.com/products/awake-ny-x-new-era-59fifty-x-subway-series-2023-new-york-mets-hat-copy",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-metsubwayseries-fw26-front.png?v=1795286069&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Awake NY x New Era 59Fifty x NY Yankees Subway Series 2026 Hat",
-     "price": 65.0,
-     "compare": null,
-     "type": "Hats",
-     "url": "https://awakenyclothing.com/products/awake-ny-x-new-era-59fifty-x-ny-yankees-subway-series-2021-hat-copy",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/1-awakeny-yankeegreysubwayseries-fw26-front.png?v=1795284614&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Awake NY x New Era 59Fifty x NY Yankees Subway Series 2026 Hat",
-     "price": 65.0,
-     "compare": null,
-     "type": "Hats",
-     "url": "https://awakenyclothing.com/products/awake-ny-x-new-era-59fifty-x-subway-series-2023-new-york-yankees-hat-copy",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-yankeesubwayseries-fw26-front..png?v=1795285576&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Angelic Graphic Tee",
-     "price": 60.0,
-     "compare": null,
-     "type": "Tees",
-     "url": "https://awakenyclothing.com/products/angelic-graphic-tee-copy",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-fallwinter2026-115.png?v=1793037357&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Made for the World Tee",
-     "price": 60.0,
-     "compare": null,
-     "type": "Tees",
-     "url": "https://awakenyclothing.com/products/made-for-the-world-tee-1",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-fallwinter2026-44-v2.png?v=1793030602&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Made for the World Tee",
-     "price": 60.0,
-     "compare": null,
-     "type": "Tees",
-     "url": "https://awakenyclothing.com/products/made-for-the-world-tee",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-fallwinter2026-44.png?v=1792885801&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Made for the World Tee",
-     "price": 60.0,
-     "compare": null,
-     "type": "Tees",
-     "url": "https://awakenyclothing.com/products/worldwide-static-tee-copy",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-fallwinter2026-42.png?v=1792884462&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Worldwide Static Tee",
-     "price": 60.0,
-     "compare": null,
-     "type": "Tees",
-     "url": "https://awakenyclothing.com/products/worldwide-static-tee-1",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-fallwinter2026-55.png?v=1792893050&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Worldwide Static Tee",
-     "price": 60.0,
-     "compare": null,
-     "type": "Tees",
-     "url": "https://awakenyclothing.com/products/worldwide-static-tee",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-fallwinter2026-54.png?v=1792893028&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Worldwide Static Tee",
-     "price": 60.0,
-     "compare": null,
-     "type": "Tees",
-     "url": "https://awakenyclothing.com/products/angelic-graphic-tee-2",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-fallwimter2026-53.png?v=1792892549&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Angelic Graphic Tee",
-     "price": 60.0,
-     "compare": null,
-     "type": "Tees",
-     "url": "https://awakenyclothing.com/products/angelic-graphic-tee-1",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-fallwinter2026-113_eb637ff4-616c-4e6d-b98f-6eb4c6fcc73a.png?v=1793037401&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Angelic Graphic Tee",
-     "price": 60.0,
-     "compare": null,
-     "type": "Tees",
-     "url": "https://awakenyclothing.com/products/angelic-graphic-tee",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-fallwinter2026-110_fd3482b6-ebd1-41bd-a433-961894c1d298.png?v=1793037446&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "\"From The Womb\" Graphic Tee",
-     "price": 60.0,
-     "compare": null,
-     "type": "Tees",
-     "url": "https://awakenyclothing.com/products/from-the-womb-graphic-tee-2",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-fallwinter2026-68.png?v=1793020955&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "\"From The Womb\" Graphic Tee",
-     "price": 60.0,
-     "compare": null,
-     "type": "Tees",
-     "url": "https://awakenyclothing.com/products/from-the-womb-graphic-tee-1",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-fallwinter2026-70.png?v=1793021093&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "\"From The Womb\" Graphic Tee",
-     "price": 60.0,
-     "compare": null,
-     "type": "Tees",
-     "url": "https://awakenyclothing.com/products/from-the-womb-graphic-tee",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-fallwinter2026-72.png?v=1793021172&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "\"One Day at a Time\" Graphic Tee",
-     "price": 60.0,
-     "compare": null,
-     "type": "Tees",
-     "url": "https://awakenyclothing.com/products/one-day-at-a-time-graphic-tee-2",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-fallwinter2026-58.png?v=1793020622&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "\"One Day at a Time\" Graphic Tee",
-     "price": 60.0,
-     "compare": null,
-     "type": "Tees",
-     "url": "https://awakenyclothing.com/products/one-day-at-a-time-graphic-tee-1",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-fallwinter2026-61copy.png?v=1793032196&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "\"One Day at a Time\" Graphic Tee",
-     "price": 60.0,
-     "compare": null,
-     "type": "Tees",
-     "url": "https://awakenyclothing.com/products/one-day-at-a-time-graphic-tee",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-fallwinter2026-61-2.png?v=1793031564&width=400",
      "g": "M",
      "c": "Tops"
     }

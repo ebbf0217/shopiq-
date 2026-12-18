@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T09:42:11+00:00",
+ "fetched_at": "2026-12-18T17:43:51+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -1185,6 +1185,16 @@
      "c": "Bottoms"
     },
     {
+     "title": "Boxy alpaca knit black",
+     "pct": 40,
+     "price": 2700.0,
+     "compare": 4500.0,
+     "url": "https://www.toteme.com/products/boxy-alpaca-knit-black-2",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_FW25__KNITWEAR_CARRY_OVER_211-574-757_BOXY_ALPACA_KNIT_BLACK_200__2582_A.jpg?v=1755873328&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
      "title": "Oversized striped shirt ink/pink petite",
      "pct": 40,
      "price": 2340.0,
@@ -1423,16 +1433,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS_FW24_BAGS_244-WAL0053-LE0046_CINCHED_TOTE_BLACK_NAPLAK_front_GB.jpg?v=1721047278&width=400",
      "g": "W",
      "c": "Bags"
-    },
-    {
-     "title": "Mini T-flap naplack bag black",
-     "pct": 40,
-     "price": 4500.0,
-     "compare": 7500.0,
-     "url": "https://www.toteme.com/products/mini-t-flap-naplack-leather-bag-black",
-     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS_FW24_BAGS_244-WAL0049-LE0046_MINI_T-FLAP_BAG_BLACK_NAPLAK_front_GB.jpg?v=1721047142&width=400",
-     "g": "W",
-     "c": "Bags"
     }
    ]
   },
@@ -1441,8 +1441,8 @@
    "domain": "www.faithfullthebrand.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 880,
-   "on_sale": 673,
+   "checked": 878,
+   "on_sale": 671,
    "max_pct": 80,
    "median_pct": 60,
    "top": [
@@ -1637,16 +1637,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Poet Mini Dress Oatmeal - Final Sale",
-     "pct": 80,
-     "price": 44.0,
-     "compare": 220.0,
-     "url": "https://www.faithfullthebrand.com/products/poet-mini-dress-oatmeal",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S85-FF3292-OAT-24401-FaithfullTheBrand-D2-2707.webp?v=1728625068&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
      "title": "Henni Bikini Bottom Bistre - Final Sale",
      "pct": 80,
      "price": 18.0,
@@ -1695,6 +1685,16 @@
      "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S24-FF3138-WNE-24079-FaithfullTheBrand-D1-2718.webp?v=1721888854&width=400",
      "g": "W",
      "c": "Dresses"
+    },
+    {
+     "title": "Margot Top Gingham Black - Final Sale",
+     "pct": 80,
+     "price": 30.0,
+     "compare": 150.0,
+     "url": "https://www.faithfullthebrand.com/products/margot-top-gingham-black",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S135-FF3773-GGB-24691-FaithfullTheBrand-D2-0991.webp?v=1736748264&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "Playa Mini Short Cila Stripe Navy - Final Sale",
@@ -4330,7 +4330,7 @@
    "cat": "designer",
    "currency": "USD",
    "checked": 1111,
-   "on_sale": 450,
+   "on_sale": 451,
    "max_pct": 60,
    "median_pct": 50,
    "top": [
@@ -4833,6 +4833,308 @@
      "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_PearlLSSilkBlouse_FA260214_NOIRMILLE-FLEUR_01_MAIN.jpg?v=1783522630&width=400",
      "g": "W",
      "c": "Tops"
+    }
+   ]
+  },
+  {
+   "brand": "Loeffler Randall",
+   "domain": "www.loefflerrandall.com",
+   "cat": "designer",
+   "currency": "USD",
+   "checked": 1064,
+   "on_sale": 423,
+   "max_pct": 60,
+   "median_pct": 40,
+   "top": [
+    {
+     "title": "Sora Skirt",
+     "pct": 60,
+     "price": 158.0,
+     "compare": 395.0,
+     "url": "https://www.loefflerrandall.com/products/sora-black-tiered-skirt",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/SORA-TA-BLACK_082.jpg?v=1761857039&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Maxwell Dress",
+     "pct": 60,
+     "price": 140.0,
+     "compare": 350.0,
+     "url": "https://www.loefflerrandall.com/products/maxwell-black-floral-dress",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/MAXWELL-ECD-BLKFL_032.jpg?v=1727971392&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Everett Denim Short",
+     "pct": 60,
+     "price": 78.0,
+     "compare": 195.0,
+     "url": "https://www.loefflerrandall.com/products/everett-black-denim-short",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/EVERETT-DEN-BLACK_2619.jpg?v=1755016120&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Odile Ballet Pump",
+     "pct": 60,
+     "price": 118.0,
+     "compare": 295.0,
+     "url": "https://www.loefflerrandall.com/products/odile-ballet-pump",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/ODILE-GLCF-BLACK_058.jpg?v=1738089796&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Franco Boat Shoe - MD",
+     "pct": 40,
+     "price": 195.0,
+     "compare": 325.0,
+     "url": "https://www.loefflerrandall.com/products/franco-boat-shoe-md",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/franco-black-leather-boat-shoe_1.jpg?v=1784838729&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Emery Flat - MD",
+     "pct": 40,
+     "price": 210.0,
+     "compare": 350.0,
+     "url": "https://www.loefflerrandall.com/products/emery-flat-md",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/emery-natural-crochet-ballet-flat_1.jpg?v=1781107065&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Siya Boot - MD",
+     "pct": 40,
+     "price": 270.0,
+     "compare": 450.0,
+     "url": "https://www.loefflerrandall.com/products/siya-boot-md",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/siya-moss-suede-ankle-boot_6.jpg?v=1789409688&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Pauline Top - MD",
+     "pct": 40,
+     "price": 150.0,
+     "compare": 250.0,
+     "url": "https://www.loefflerrandall.com/products/pauline-top-md",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/pauline-light-brown-embroidered-lace-blouse_1.jpg?v=1786043591&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Lolo Tee - MD",
+     "pct": 40,
+     "price": 57.0,
+     "compare": 95.0,
+     "url": "https://www.loefflerrandall.com/products/lolo-tee-md",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/LOLO-PNTL-GREY_118.jpg?v=1737471168&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Vega Top - MD",
+     "pct": 40,
+     "price": 117.0,
+     "compare": 195.0,
+     "url": "https://www.loefflerrandall.com/products/vega-top-md",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/VEGA-CTN-BCPLK_032_66931ec6-d78a-4db1-9c40-e6da283e5035.jpg?v=1770324813&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Emlyn Skirt - MD",
+     "pct": 40,
+     "price": 177.0,
+     "compare": 295.0,
+     "url": "https://www.loefflerrandall.com/products/emlyn-skirt-md",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/emlyn-maroon-lilac-plaid-midi-skirt_1.jpg?v=1786035375&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Sol Brown/White Crochet Beach Tote",
+     "pct": 40,
+     "price": 177.0,
+     "compare": 295.0,
+     "url": "https://www.loefflerrandall.com/products/sol-brown-white-striped-crochet-beach-tote",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/sol-green-brown-striped-crochet-beach-tote_1.jpg?v=1777667595&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Winona Black/Crystal Denim Pant",
+     "pct": 40,
+     "price": 177.0,
+     "compare": 295.0,
+     "url": "https://www.loefflerrandall.com/products/winona-black-crystal-denim-pant",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/WINONA-DEN-BLKCR_036_97e67910-12c4-4576-b710-969f8858f93b.jpg?v=1761856918&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Suki Dress",
+     "pct": 40,
+     "price": 297.0,
+     "compare": 495.0,
+     "url": "https://www.loefflerrandall.com/products/suki-black-bubble-dress",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/SUKI-JE-BLACK_081.jpg?v=1761857162&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Nuri Mesh Dress",
+     "pct": 40,
+     "price": 297.0,
+     "compare": 495.0,
+     "url": "https://www.loefflerrandall.com/products/nuri-black-crystal-mesh-dress",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/NURI-MESH-BLKCR_041.jpg?v=1761857329&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Inaya Dress",
+     "pct": 40,
+     "price": 237.0,
+     "compare": 395.0,
+     "url": "https://www.loefflerrandall.com/products/inaya-leopard-jersey-dress",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/INAYA-JE-LEPRD_013.jpg?v=1761857471&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Quincy Jacket",
+     "pct": 40,
+     "price": 237.0,
+     "compare": 395.0,
+     "url": "https://www.loefflerrandall.com/products/quincy-dark-camo-jacket",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/QUINCY-DEN-DCAMO_029.jpg?v=1761237961&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Pippa Puffer Coat",
+     "pct": 40,
+     "price": 357.0,
+     "compare": 595.0,
+     "url": "https://www.loefflerrandall.com/products/pippa-navy-brown-puffer-coat",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/PIPPA-KNYL-NAVBR_039.jpg?v=1761238468&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Quincy Jacket",
+     "pct": 40,
+     "price": 237.0,
+     "compare": 395.0,
+     "url": "https://www.loefflerrandall.com/products/quincy-tan-brown-jacket",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/QUINCY-DEN-BLKPK_617.jpg?v=1757510248&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Quincy Jacket",
+     "pct": 40,
+     "price": 237.0,
+     "compare": 395.0,
+     "url": "https://www.loefflerrandall.com/products/quincy-black-pink-jacket",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/QUINCY-DEN-BLKPK_114.jpg?v=1757510232&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Kennedy Jacket",
+     "pct": 40,
+     "price": 177.0,
+     "compare": 295.0,
+     "url": "https://www.loefflerrandall.com/products/kennedy-natural-brown-jacket",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/KENNEDY-CV-NATBR_202.jpg?v=1749589385&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Mae Sleeveless Top",
+     "pct": 40,
+     "price": 150.0,
+     "compare": 250.0,
+     "url": "https://www.loefflerrandall.com/products/mae-black-sleeveless-top",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/MAE-TA-BLACK_026.jpg?v=1727794924&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Idris Intarsia Cardigan",
+     "pct": 40,
+     "price": 177.0,
+     "compare": 295.0,
+     "url": "https://www.loefflerrandall.com/products/idris-leopard-cardigan",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/IDRIS-WOI-LEOPA_002.jpg?v=1724167227&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Nico Blush Two-Band Sandal",
+     "pct": 40,
+     "price": 210.0,
+     "compare": 350.0,
+     "url": "https://www.loefflerrandall.com/products/nico-blush-two-band-sandal",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/NICO-CWR-BLUSH_3.jpg?v=1769721977&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Isabella Platform Sandal",
+     "pct": 40,
+     "price": 297.0,
+     "compare": 495.0,
+     "url": "https://www.loefflerrandall.com/products/isabella-platform-sandal",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/ISABELLA-CM-GOLD_2_5eb14fae-7418-4bcb-8506-70ab2947b35e.jpg?v=1790181918&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Mayella Dress",
+     "pct": 40,
+     "price": 297.0,
+     "compare": 495.0,
+     "url": "https://www.loefflerrandall.com/products/mayella-dress",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/MAYELLA-ORGA-BLACK_6be0e951-f2c1-461e-8ab6-68778c16be19.jpg?v=1793125837&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Mona Clutch",
+     "pct": 40,
+     "price": 195.0,
+     "compare": 325.0,
+     "url": "https://www.loefflerrandall.com/products/mona-clutch",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/MONA-PLFA-BLACK_1.jpg?v=1793125714&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Isabella Black/Floral Platform Sandal",
+     "pct": 40,
+     "price": 297.0,
+     "compare": 495.0,
+     "url": "https://www.loefflerrandall.com/products/isabella-black-floral-platform-sandal",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/ISABELLA-MO-BLGRD_2.jpg?v=1793125931&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Alexandra Black/Crystal Slingback Heeled Sandal",
+     "pct": 40,
+     "price": 270.0,
+     "compare": 450.0,
+     "url": "https://www.loefflerrandall.com/products/alexandra-black-crystal-slingback-heeled-sandal",
+     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/ALEXANDRA-SATN-BLCRT_2.jpg?v=1793125897&width=400",
+     "g": "W",
+     "c": "Shoes"
     }
    ]
   },
@@ -5423,7 +5725,7 @@
    "domain": "www.khaite.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1253,
+   "checked": 1254,
    "on_sale": 371,
    "max_pct": 50,
    "median_pct": 40,
@@ -6828,308 +7130,6 @@
      "url": "https://www.outdoorvoices.com/products/m-high-stride-5in-short-2-milk-stone",
      "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/high-stride-shorts-outdoor-voices-lightweight-pockets-cloudknit.jpg?v=1776648115&width=400",
      "g": "M",
-     "c": "Bottoms"
-    }
-   ]
-  },
-  {
-   "brand": "Loeffler Randall",
-   "domain": "www.loefflerrandall.com",
-   "cat": "designer",
-   "currency": "USD",
-   "checked": 1055,
-   "on_sale": 282,
-   "max_pct": 60,
-   "median_pct": 40,
-   "top": [
-    {
-     "title": "Sora Skirt",
-     "pct": 60,
-     "price": 158.0,
-     "compare": 395.0,
-     "url": "https://www.loefflerrandall.com/products/sora-black-tiered-skirt",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/SORA-TA-BLACK_082.jpg?v=1761857039&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Maxwell Dress",
-     "pct": 60,
-     "price": 140.0,
-     "compare": 350.0,
-     "url": "https://www.loefflerrandall.com/products/maxwell-black-floral-dress",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/MAXWELL-ECD-BLKFL_032.jpg?v=1727971392&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Everett Denim Short",
-     "pct": 60,
-     "price": 78.0,
-     "compare": 195.0,
-     "url": "https://www.loefflerrandall.com/products/everett-black-denim-short",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/EVERETT-DEN-BLACK_2619.jpg?v=1755016120&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Odile Ballet Pump",
-     "pct": 60,
-     "price": 118.0,
-     "compare": 295.0,
-     "url": "https://www.loefflerrandall.com/products/odile-ballet-pump",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/ODILE-GLCF-BLACK_058.jpg?v=1738089796&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Winona Black/Crystal Denim Pant",
-     "pct": 40,
-     "price": 177.0,
-     "compare": 295.0,
-     "url": "https://www.loefflerrandall.com/products/winona-black-crystal-denim-pant",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/WINONA-DEN-BLKCR_036_97e67910-12c4-4576-b710-969f8858f93b.jpg?v=1761856918&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Suki Dress",
-     "pct": 40,
-     "price": 297.0,
-     "compare": 495.0,
-     "url": "https://www.loefflerrandall.com/products/suki-black-bubble-dress",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/SUKI-JE-BLACK_081.jpg?v=1761857162&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Nuri Mesh Dress",
-     "pct": 40,
-     "price": 297.0,
-     "compare": 495.0,
-     "url": "https://www.loefflerrandall.com/products/nuri-black-crystal-mesh-dress",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/NURI-MESH-BLKCR_041.jpg?v=1761857329&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Inaya Dress",
-     "pct": 40,
-     "price": 237.0,
-     "compare": 395.0,
-     "url": "https://www.loefflerrandall.com/products/inaya-leopard-jersey-dress",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/INAYA-JE-LEPRD_013.jpg?v=1761857471&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Quincy Jacket",
-     "pct": 40,
-     "price": 237.0,
-     "compare": 395.0,
-     "url": "https://www.loefflerrandall.com/products/quincy-dark-camo-jacket",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/QUINCY-DEN-DCAMO_029.jpg?v=1761237961&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Pippa Puffer Coat",
-     "pct": 40,
-     "price": 357.0,
-     "compare": 595.0,
-     "url": "https://www.loefflerrandall.com/products/pippa-navy-brown-puffer-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/PIPPA-KNYL-NAVBR_039.jpg?v=1761238468&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Quincy Jacket",
-     "pct": 40,
-     "price": 237.0,
-     "compare": 395.0,
-     "url": "https://www.loefflerrandall.com/products/quincy-tan-brown-jacket",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/QUINCY-DEN-BLKPK_617.jpg?v=1757510248&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Quincy Jacket",
-     "pct": 40,
-     "price": 237.0,
-     "compare": 395.0,
-     "url": "https://www.loefflerrandall.com/products/quincy-black-pink-jacket",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/QUINCY-DEN-BLKPK_114.jpg?v=1757510232&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Kennedy Jacket",
-     "pct": 40,
-     "price": 177.0,
-     "compare": 295.0,
-     "url": "https://www.loefflerrandall.com/products/kennedy-natural-brown-jacket",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/KENNEDY-CV-NATBR_202.jpg?v=1749589385&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Mae Sleeveless Top",
-     "pct": 40,
-     "price": 150.0,
-     "compare": 250.0,
-     "url": "https://www.loefflerrandall.com/products/mae-black-sleeveless-top",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/MAE-TA-BLACK_026.jpg?v=1727794924&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Idris Intarsia Cardigan",
-     "pct": 40,
-     "price": 177.0,
-     "compare": 295.0,
-     "url": "https://www.loefflerrandall.com/products/idris-leopard-cardigan",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/IDRIS-WOI-LEOPA_002.jpg?v=1724167227&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Mallory Toffee Woven Suede Crossbody",
-     "pct": 40,
-     "price": 210.0,
-     "compare": 350.0,
-     "url": "https://www.loefflerrandall.com/products/mallory-toffee-woven-suede-crossbody",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/MALLORY-SPLS-TOFFE_1.jpg?v=1712860526&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Delphine Espresso Suede Shoulder Bag",
-     "pct": 40,
-     "price": 210.0,
-     "compare": 350.0,
-     "url": "https://www.loefflerrandall.com/products/delpine-espresso-woven-suede-crossbody",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/DELPHINE-WS-ESPRE_1.jpg?v=1723730893&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Margot Leopard Jersey Bow Mule",
-     "pct": 40,
-     "price": 237.0,
-     "compare": 395.0,
-     "url": "https://www.loefflerrandall.com/products/margot-leopard-jersey-bow-mule",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/MARGOT-JE-LEPRD_1.jpg?v=1758566333&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Shelly Sandal MD",
-     "pct": 40,
-     "price": 177.0,
-     "compare": 295.0,
-     "url": "https://www.loefflerrandall.com/products/shelly-sandal-1",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/SHELLY-KS-TMORO_3.jpg?v=1771971009&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Nico Sandal MD",
-     "pct": 40,
-     "price": 225.0,
-     "compare": 375.0,
-     "url": "https://www.loefflerrandall.com/products/nico-sandal-1",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/nico-chocolate-natural-two-band-sandal_1.jpg?v=1780603244&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Minna Heel",
-     "pct": 40,
-     "price": 225.0,
-     "compare": 375.0,
-     "url": "https://www.loefflerrandall.com/products/minna-heel-1",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/minna-snake-leather-heeled-sandal_6.jpg?v=1790184945&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Mareka Heel",
-     "pct": 40,
-     "price": 237.0,
-     "compare": 395.0,
-     "url": "https://www.loefflerrandall.com/products/mareka-heel-1",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/MAREKA-N-DUNE_2.jpg?v=1769722534&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Cooper Sneaker",
-     "pct": 40,
-     "price": 117.0,
-     "compare": 195.0,
-     "url": "https://www.loefflerrandall.com/products/cooper-sneaker",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/COOPER-VL-LEPRD_3.jpg?v=1755014876&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Isaac Belt",
-     "pct": 40,
-     "price": 150.0,
-     "compare": 250.0,
-     "url": "https://www.loefflerrandall.com/products/isaac-belt-1",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/ISAAC-HC-VIZEB_1.jpg?v=1770322583&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Molly Jean",
-     "pct": 40,
-     "price": 135.0,
-     "compare": 225.0,
-     "url": "https://www.loefflerrandall.com/products/molly-jean",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/MOLLY-DEN-BROST_060.jpg?v=1767823596&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Kay Short",
-     "pct": 40,
-     "price": 117.0,
-     "compare": 195.0,
-     "url": "https://www.loefflerrandall.com/products/kay-short",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/kay-blue-striped-lace-trimmed-denim-shorts_2.jpg?v=1777656617&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Demi Pant",
-     "pct": 40,
-     "price": 150.0,
-     "compare": 250.0,
-     "url": "https://www.loefflerrandall.com/products/demi-pant",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/DEMI-CV-TAN_015.jpg?v=1769551256&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Prescott Crochet Top",
-     "pct": 40,
-     "price": 117.0,
-     "compare": 195.0,
-     "url": "https://www.loefflerrandall.com/products/prescott-yellow-navy-red-crochet-top",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/prescott-yellow-navy-red-crochet-top_1.jpg?v=1781705067&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Lela Crochet Skirt",
-     "pct": 40,
-     "price": 177.0,
-     "compare": 295.0,
-     "url": "https://www.loefflerrandall.com/products/lela-yellow-navy-red-crochet-skirt",
-     "img": "https://cdn.shopify.com/s/files/1/0253/4385/2596/files/lela-yellow-navy-red-crochet-skirt_1.jpg?v=1781705101&width=400",
-     "g": "W",
      "c": "Bottoms"
     }
    ]
@@ -8635,8 +8635,8 @@
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 725,
-   "on_sale": 118,
+   "checked": 701,
+   "on_sale": 115,
    "max_pct": 41,
    "median_pct": 30,
    "top": [
@@ -8661,12 +8661,12 @@
      "c": "Tops"
     },
     {
-     "title": "Sheer Glow Bra - Taupe",
-     "pct": 32,
-     "price": 30.0,
-     "compare": 44.0,
-     "url": "https://www.aloyoga.com/products/w9760r-sheer-glow-bra-taupe",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9760R_04481_b2_s1_a1_m191.jpg?v=1750654977&width=400",
+     "title": "Alosoft Ribbed Revelation Tank - Botanical Green",
+     "pct": 41,
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-botanical-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05444_b1_s1_a4_1_m54.jpg?v=1724278313&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -8691,6 +8691,56 @@
      "c": "Accessories"
     },
     {
+     "title": "Bead It Oversized Scrunchie - Neon Bubblegum",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-neon-bubblegum",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/a0494u_06279_b1_s1_a2.jpg?v=1751442448&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Cropped In The Air Short Sleeve Hoodie - Ivory",
+     "pct": 31,
+     "price": 61.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/w3912r-cropped-in-the-air-short-sleeve-hoodie-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3912R_03299_b1_s1_a1_1_m196.jpg?v=1722373051&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Ribbed Mesh Secret Dress - Crystal Clear Blue",
+     "pct": 31,
+     "price": 75.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/w8303r-ribbed-mesh-secret-dress-crystal-clear-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8303R_06030_b1_s1_a1_m191.jpg?v=1743063171&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Airlift Ribbed Jump Start V-Neck Bra - Black",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9601r-airlift-ribbed-jump-start-v-neck-bra-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9601R_01_b1_s1_a1_1_m18.jpg?v=1714602559&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Unisex Scrunch Sock - Seashell Blue",
+     "pct": 31,
+     "price": 22.0,
+     "compare": 32.0,
+     "url": "https://www.aloyoga.com/products/a0690u-unisex-scrunch-sock-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0690U_05442_b1_s1_a4.jpg?v=1749763831&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
      "title": "Airbrush Better Together Bra - Spearmint/White",
      "pct": 31,
      "price": 61.0,
@@ -8707,26 +8757,6 @@
      "compare": 88.0,
      "url": "https://www.aloyoga.com/products/w6509r-dreamscape-tennis-skirt-macadamia",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6509R_04831_b2_s1_a1_m18.jpg?v=1747040659&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Chill Crew Neck Pullover - Mushroom",
-     "pct": 31,
-     "price": 75.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/m3207r-chill-crew-pullover-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3207R_05498_b1_s1_a1_1_m214_05ab9333-742e-46b9-9890-cc7a69e265e9.jpg?v=1740090748&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Match Point Short - Macadamia",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6334r-match-point-short-macadamia",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_04831_b2_s1_a1_m239_8c976eee-4fb3-4621-80c0-d97f1538cb6b.jpg?v=1747074876&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -8757,26 +8787,6 @@
      "compare": 68.0,
      "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-crystal-clear-blue-white",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_06047_b1_s1_a5_m189_f83b6295-2247-473d-82d8-6a921dda17db.jpg?v=1743713639&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Cargo Ripstop Trouser - Black",
-     "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_01_b1_s1_a1_1_m214.jpg?v=1747865224&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft Center Stage Bra - Winter Ivy",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9785r-alosoft-center-stage-bra-winter-ivy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9785R_05819_b1_s1_a1_1_m191.jpg?v=1739423727&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -8881,16 +8891,6 @@
      "c": "Swim"
     },
     {
-     "title": "High-Waist Airlift Legging - Sweet Pink",
-     "pct": 31,
-     "price": 93.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-sweet-pink",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51312R_05817_b1_s1_a1_1_m191.jpg?v=1764220007&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "Cargo Ripstop Trouser - Espresso",
      "pct": 31,
      "price": 82.0,
@@ -8911,16 +8911,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Elevate Waffle Long Sleeve Crew - Bone",
-     "pct": 30,
-     "price": 89.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/m3265r-elevate-waffle-long-sleeve-crew-bone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3265R_03040_b1_s1_a1_1_m221.jpg?v=1732230757&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
      "title": "Game Time Ripstop Jacket - Limestone",
      "pct": 30,
      "price": 117.0,
@@ -8929,16 +8919,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4198R_04457_b1_s1_a1_m221.jpg?v=1747108047&width=400",
      "g": "M",
      "c": "Outerwear"
-    },
-    {
-     "title": "Women's Plush Lush Sock - Burgundy",
-     "pct": 22,
-     "price": 25.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0429w-plush-lush-sock-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0429W_06465_b2_s1_a1.jpg?v=1757540978&width=400",
-     "g": "W",
-     "c": "Accessories"
     },
     {
      "title": "Unisex Half-Crew Scrunch Sock - Bright Red",
@@ -8959,6 +8939,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0649U_06662_b1_s1_a3.jpg?v=1787093172&width=400",
      "g": "U",
      "c": "Accessories"
+    },
+    {
+     "title": "Alosoft Back For More Tee - Bright Red",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06662_b2_s1_a1_m190.jpg?v=1763958013&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
      "title": "Airlift Mesh Just Right Bra - Black",
@@ -9131,14 +9121,34 @@
      "c": "Tops"
     },
     {
-     "title": "Sherpa Edge Bomber - Brownstone",
-     "pct": 20,
-     "price": 182.0,
-     "compare": 228.0,
-     "url": "https://www.aloyoga.com/products/w4530r-sherpa-edge-bomber-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4530R_06659_b1_s1_a3_m261.jpg?v=1762152627&width=400",
+     "title": "ALO Softsculpt Precision Bra - Bluestone",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9858r-alo-softsculpt-precision-bra-bluestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9858R_04352_b1_s1_a2_m191_db9de20d-0cde-4757-971b-ba8a77c09b23.jpg?v=1760134039&width=400",
      "g": "W",
-     "c": "Outerwear"
+     "c": "Tops"
+    },
+    {
+     "title": "Airlift Intrigue Bra - Green Olive",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9557R_06464_b1_s1_a1_m18.jpg?v=1755865786&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airlift Advantage Racerback Bra - Burgundy",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9555r-airlift-advantage-racerback-bra-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9555R_06465_b1_s1_a2_m18.jpg?v=1757522649&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "Serenity Wide Leg Sweatpant - Bluestone",
@@ -9151,44 +9161,14 @@
      "c": "Bottoms"
     },
     {
-     "title": "Double Take Short Sleeve - Brownstone",
+     "title": "ALO Runner (Unisex) - Burgundy",
      "pct": 20,
-     "price": 70.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-brownstone-womens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_06659_b1_s1_a1_m261.jpg?v=1763486065&width=400",
+     "price": 156.0,
+     "compare": 195.0,
+     "url": "https://www.aloyoga.com/products/a0590u-alo-runner-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0590U_06465_b1_s1_a4.jpg?v=1765847092&width=400",
      "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Double Take Short Sleeve - Brownstone",
-     "pct": 20,
-     "price": 70.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_06659_b2_s1_a1_m243.jpg?v=1763420794&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Double Take Hoodie - Green Olive",
-     "pct": 20,
-     "price": 102.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/m3245r-double-take-hoodie-green-olive-womens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3245R_06464_b1_s1_a4_m241.jpg?v=1757094118&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Double Take Hoodie - Green Olive",
-     "pct": 20,
-     "price": 102.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/m3245r-double-take-hoodie-green-olive",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3245R_06464_b2_s1_a7_m180.jpg?v=1757355806&width=400",
-     "g": "M",
-     "c": "Outerwear"
+     "c": "Shoes"
     },
     {
      "title": "Domain Rib Knit Sweatpant - Gravel",
@@ -9199,6 +9179,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5210R_05438_b1_s3_a1_m180.jpg?v=1731968375&width=400",
      "g": "M",
      "c": "Bottoms"
+    },
+    {
+     "title": "Cotton Canvas Coaches Jacket - Burgundy",
+     "pct": 20,
+     "price": 182.0,
+     "compare": 228.0,
+     "url": "https://www.aloyoga.com/products/m4201r-cotton-canvas-coaches-jacket-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4201R_06465_b1_s1_a2_m243.jpg?v=1757968582&width=400",
+     "g": "M",
+     "c": "Outerwear"
     }
    ]
   },
@@ -11691,7 +11681,7 @@
    "domain": "madhappy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 885,
+   "checked": 908,
    "on_sale": 1,
    "max_pct": 75,
    "median_pct": 75,
@@ -11735,7 +11725,7 @@
    "domain": "www.apc.fr",
    "cat": "french",
    "currency": "EUR",
-   "checked": 1325,
+   "checked": 1324,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -11779,7 +11769,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 978,
+   "checked": 977,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -11790,7 +11780,7 @@
    "domain": "www.aimeleondore.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1133,
+   "checked": 1134,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -11867,18 +11857,7 @@
    "domain": "ericemanuel.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 837,
-   "on_sale": 0,
-   "max_pct": 0,
-   "median_pct": 0,
-   "top": []
-  },
-  {
-   "brand": "Awake NY",
-   "domain": "awakenyclothing.com",
-   "cat": "street",
-   "currency": "USD",
-   "checked": 244,
+   "checked": 846,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -11886,6 +11865,7 @@
   }
  ],
  "failed": [
+  "awakenyclothing.com",
   "www.abercrombie.com"
  ]
 }
