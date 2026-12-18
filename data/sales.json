@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T19:45:44+00:00",
+ "fetched_at": "2026-12-18T00:39:32+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8,7 +8,7 @@
    "cat": "american",
    "currency": "USD",
    "checked": 4998,
-   "on_sale": 4066,
+   "on_sale": 4081,
    "max_pct": 85,
    "median_pct": 60,
    "top": [
@@ -1441,8 +1441,8 @@
    "domain": "www.faithfullthebrand.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 881,
-   "on_sale": 674,
+   "checked": 880,
+   "on_sale": 673,
    "max_pct": 80,
    "median_pct": 60,
    "top": [
@@ -5423,7 +5423,7 @@
    "domain": "www.khaite.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1250,
+   "checked": 1253,
    "on_sale": 371,
    "max_pct": 50,
    "median_pct": 40,
@@ -8636,19 +8636,19 @@
    "cat": "active",
    "currency": "USD",
    "checked": 703,
-   "on_sale": 111,
-   "max_pct": 75,
+   "on_sale": 114,
+   "max_pct": 41,
    "median_pct": 30,
    "top": [
     {
-     "title": "Triumph Long Sleeve Tee - Grey Heather",
-     "pct": 75,
-     "price": 17.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m3079r-triumph-long-sleeve-tee-grey-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/M3079R_01502_b1_s4_a1_1_M17.jpg?v=1605586298&width=400",
-     "g": "M",
-     "c": "Tops"
+     "title": "Goddess Ribbed Go-To Dress - Ivory",
+     "pct": 41,
+     "price": 64.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/w8207r-goddess-ribbed-go-to-dress-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8207R_03299_b1_s1_a1_1_m76.jpg?v=1698428314&width=400",
+     "g": "W",
+     "c": "Swim"
     },
     {
      "title": "Block Pant - Espresso",
@@ -8711,6 +8711,46 @@
      "c": "Accessories"
     },
     {
+     "title": "Aspire Tank - Crystal Clear Blue/White",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-crystal-clear-blue-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_06047_b1_s1_a5_m189_f83b6295-2247-473d-82d8-6a921dda17db.jpg?v=1743713639&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Cargo Ripstop Trouser - Black",
+     "pct": 31,
+     "price": 82.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_01_b1_s1_a1_1_m214.jpg?v=1747865224&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Alosoft Center Stage Bra - Winter Ivy",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9785r-alosoft-center-stage-bra-winter-ivy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9785R_05819_b1_s1_a1_1_m191.jpg?v=1739423727&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Alosoft High-Waist 7/8 Highlight Legging - Bold Red",
+     "pct": 31,
+     "price": 75.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/w51104r-alosoft-high-waist-7-8-highlight-legging-bold-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51104R_05814_b1_s1_a1_1_m215.jpg?v=1733505752&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
      "title": "7/8 High-Waist Airlift Legging - Sweet Pink",
      "pct": 31,
      "price": 93.0,
@@ -8727,16 +8767,6 @@
      "compare": 98.0,
      "url": "https://www.aloyoga.com/products/w9830r-airlift-mesh-divine-long-sleeve-bra-black",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9830R_01_b1_s1_a1_1_m207.jpg?v=1743436932&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Aspire Tank - Crystal Clear Blue/White",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-crystal-clear-blue-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_06047_b1_s1_a5_m189_f83b6295-2247-473d-82d8-6a921dda17db.jpg?v=1743713639&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -8768,16 +8798,6 @@
      "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-celestial-blue",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_05816_b1_s1_a1_1_m191.jpg?v=1729295273&width=400",
      "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Coastal Terry Button Up - Black",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/m1235r-coastal-terry-button-up-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1235R_01_b1_s1_a1_1_m221.jpg?v=1759331491&width=400",
-     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -8869,36 +8889,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9679R_05541_b1_s1_a1_1_m191.jpg?v=1734376544&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "Alosoft Serve It Up Bra - Seashell Blue",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9835r-alosoft-serve-it-up-bra-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9835R_05442_b1_s1_a1_m218.jpg?v=1749467031&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "3\" ALO Softsculpt High-Waist Precision Short - Candy Red",
-     "pct": 31,
-     "price": 58.0,
-     "compare": 84.0,
-     "url": "https://www.aloyoga.com/products/w6495r-3-alo-softsculpt-high-waist-precision-short-candy-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6495R_06281_b2_s1_a5_m239.jpg?v=1746045862&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Sport Star Short - Candy Red",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6489r-sport-star-short-candy-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6489R_06281_b2_s1_a1_m18.jpg?v=1745901366&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "7\" Repetition Short - Winter Ivy",
@@ -9161,24 +9151,34 @@
      "c": "Tops"
     },
     {
-     "title": "Alosoft High-Waist Iconic 90's Capri - Bright Red",
+     "title": "Supernatural Sweater Cardigan - Burgundy",
      "pct": 20,
-     "price": 78.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/w51024r-alosoft-high-waist-iconic-90s-capri-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51024R_06662_b2_s1_a1_m18_e12f5075-a099-4881-9899-afaef92100d5.jpg?v=1764704480&width=400",
+     "price": 118.0,
+     "compare": 148.0,
+     "url": "https://www.aloyoga.com/products/w3934r-supernatural-sweater-cardigan-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3934R_06465_b1_s1_a2_m240.jpg?v=1757418486&width=400",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Outerwear"
     },
     {
-     "title": "Sweater Knit Unwind Long Sleeve - Plum Kiss",
+     "title": "ALO Softsculpt Halter Tennis Dress - Green Olive/Black",
      "pct": 20,
      "price": 110.0,
      "compare": 138.0,
-     "url": "https://www.aloyoga.com/products/w31030r-sweater-knit-unwind-long-sleeve-plum-kiss",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W31030R_0965_b2_s1_a1_dSP26_m210.jpg?v=1769082491&width=400",
+     "url": "https://www.aloyoga.com/products/w8332r-alo-sftscpt-halter-tennis-dress-green-olive-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8332R_06552_b2_s1_a1_m54_b2ee446f-027d-49b3-be9e-8e434147058c.jpg?v=1756418066&width=400",
      "g": "W",
-     "c": "Tops"
+     "c": "Swim"
+    },
+    {
+     "title": "Double Take Short Sleeve - Bluestone",
+     "pct": 20,
+     "price": 70.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-bluestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_04352_b1_s1_a2_m243.jpg?v=1760084350&width=400",
+     "g": "M",
+     "c": "Bottoms"
     },
     {
      "title": "Domain Rib Knit Sweatpant - Gravel",
@@ -11746,7 +11746,7 @@
    "domain": "www.agolde.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 634,
+   "checked": 617,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -11768,7 +11768,7 @@
    "domain": "www.citizensofhumanity.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 932,
+   "checked": 849,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
