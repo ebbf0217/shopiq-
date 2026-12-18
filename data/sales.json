@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T00:39:32+00:00",
+ "fetched_at": "2026-12-18T09:42:11+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8635,21 +8635,11 @@
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 703,
-   "on_sale": 114,
+   "checked": 725,
+   "on_sale": 118,
    "max_pct": 41,
    "median_pct": 30,
    "top": [
-    {
-     "title": "Goddess Ribbed Go-To Dress - Ivory",
-     "pct": 41,
-     "price": 64.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/w8207r-goddess-ribbed-go-to-dress-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8207R_03299_b1_s1_a1_1_m76.jpg?v=1698428314&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
     {
      "title": "Block Pant - Espresso",
      "pct": 41,
@@ -8671,12 +8661,12 @@
      "c": "Tops"
     },
     {
-     "title": "Alosoft Ribbed Revelation Tank - Botanical Green",
-     "pct": 41,
-     "price": 40.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-botanical-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05444_b1_s1_a4_1_m54.jpg?v=1724278313&width=400",
+     "title": "Sheer Glow Bra - Taupe",
+     "pct": 32,
+     "price": 30.0,
+     "compare": 44.0,
+     "url": "https://www.aloyoga.com/products/w9760r-sheer-glow-bra-taupe",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9760R_04481_b2_s1_a1_m191.jpg?v=1750654977&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -8701,14 +8691,64 @@
      "c": "Accessories"
     },
     {
-     "title": "Bead It Oversized Scrunchie - Neon Bubblegum",
-     "pct": 32,
-     "price": 26.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-neon-bubblegum",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/a0494u_06279_b1_s1_a2.jpg?v=1751442448&width=400",
+     "title": "Airbrush Better Together Bra - Spearmint/White",
+     "pct": 31,
+     "price": 61.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/w9918r-airbrush-better-together-bra-spearmint-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9918R_06332_b2_s1_a1_m191.jpg?v=1747885542&width=400",
      "g": "W",
-     "c": "Accessories"
+     "c": "Tops"
+    },
+    {
+     "title": "Dreamscape Tennis Skirt - Macadamia",
+     "pct": 31,
+     "price": 61.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/w6509r-dreamscape-tennis-skirt-macadamia",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6509R_04831_b2_s1_a1_m18.jpg?v=1747040659&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Chill Crew Neck Pullover - Mushroom",
+     "pct": 31,
+     "price": 75.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/m3207r-chill-crew-pullover-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3207R_05498_b1_s1_a1_1_m214_05ab9333-742e-46b9-9890-cc7a69e265e9.jpg?v=1740090748&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Match Point Short - Macadamia",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6334r-match-point-short-macadamia",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_04831_b2_s1_a1_m239_8c976eee-4fb3-4621-80c0-d97f1538cb6b.jpg?v=1747074876&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airlift Mesh Divine Long Sleeve Bra - Black",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/w9830r-airlift-mesh-divine-long-sleeve-bra-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9830R_01_b1_s1_a1_1_m207.jpg?v=1743436932&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airlift Winter Warm High-Waist Legging - Steel Grey",
+     "pct": 31,
+     "price": 100.0,
+     "compare": 144.0,
+     "url": "https://www.aloyoga.com/products/w51220r-airlift-winter-warm-high-waist-legging-steel-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51220R_05541_b1_s1_a1_1_m54.jpg?v=1734400422&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
      "title": "Aspire Tank - Crystal Clear Blue/White",
@@ -8761,16 +8801,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Airlift Mesh Divine Long Sleeve Bra - Black",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/w9830r-airlift-mesh-divine-long-sleeve-bra-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9830R_01_b1_s1_a1_1_m207.jpg?v=1743436932&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "7/8 High-Waist Airlift Legging - Seashell Blue",
      "pct": 31,
      "price": 93.0,
@@ -8799,16 +8829,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_05816_b1_s1_a1_1_m191.jpg?v=1729295273&width=400",
      "g": "W",
      "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Solar Visor - Neon Bubblegum",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-neon-bubblegum",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/a0684u_06279_b1_s1_a3.jpg?v=1751442936&width=400",
-     "g": "U",
-     "c": "Accessories"
     },
     {
      "title": "Micro Plisse Game On Bra - Spruce Green",
@@ -8881,16 +8901,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Airlift Intrigue Bra - Steel Grey",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9679R_05541_b1_s1_a1_1_m191.jpg?v=1734376544&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "7\" Repetition Short - Winter Ivy",
      "pct": 31,
      "price": 54.0,
@@ -8951,14 +8961,14 @@
      "c": "Accessories"
     },
     {
-     "title": "Alosoft Back For More Tee - Bright Red",
+     "title": "Airlift Mesh Just Right Bra - Black",
      "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06662_b2_s1_a1_m190.jpg?v=1763958013&width=400",
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9853r-airlift-mesh-just-right-bra-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9853R_01_b1_s1_a1_m54.jpg?v=1751046600&width=400",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Tops"
     },
     {
      "title": "Triumph Raglan Tee - Lunar Grey",
@@ -9121,64 +9131,64 @@
      "c": "Tops"
     },
     {
-     "title": "ALO Softsculpt Precision Bra - Bluestone",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9858r-alo-softsculpt-precision-bra-bluestone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9858R_04352_b1_s1_a2_m191_db9de20d-0cde-4757-971b-ba8a77c09b23.jpg?v=1760134039&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airlift Intrigue Bra - Green Olive",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-green-olive",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9557R_06464_b1_s1_a1_m18.jpg?v=1755865786&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airlift Advantage Racerback Bra - Burgundy",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9555r-airlift-advantage-racerback-bra-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9555R_06465_b1_s1_a2_m18.jpg?v=1757522649&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Supernatural Sweater Cardigan - Burgundy",
+     "title": "Sherpa Edge Bomber - Brownstone",
      "pct": 20,
-     "price": 118.0,
-     "compare": 148.0,
-     "url": "https://www.aloyoga.com/products/w3934r-supernatural-sweater-cardigan-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3934R_06465_b1_s1_a2_m240.jpg?v=1757418486&width=400",
+     "price": 182.0,
+     "compare": 228.0,
+     "url": "https://www.aloyoga.com/products/w4530r-sherpa-edge-bomber-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4530R_06659_b1_s1_a3_m261.jpg?v=1762152627&width=400",
      "g": "W",
      "c": "Outerwear"
     },
     {
-     "title": "ALO Softsculpt Halter Tennis Dress - Green Olive/Black",
+     "title": "Serenity Wide Leg Sweatpant - Bluestone",
      "pct": 20,
-     "price": 110.0,
-     "compare": 138.0,
-     "url": "https://www.aloyoga.com/products/w8332r-alo-sftscpt-halter-tennis-dress-green-olive-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8332R_06552_b2_s1_a1_m54_b2ee446f-027d-49b3-be9e-8e434147058c.jpg?v=1756418066&width=400",
+     "price": 102.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/w54162r-serenity-wide-leg-sweatpant-bluestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54162R_04352_b2_s1_a2_m256.jpg?v=1762198993&width=400",
      "g": "W",
-     "c": "Swim"
+     "c": "Bottoms"
     },
     {
-     "title": "Double Take Short Sleeve - Bluestone",
+     "title": "Double Take Short Sleeve - Brownstone",
      "pct": 20,
      "price": 70.0,
      "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-bluestone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_04352_b1_s1_a2_m243.jpg?v=1760084350&width=400",
+     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-brownstone-womens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_06659_b1_s1_a1_m261.jpg?v=1763486065&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Double Take Short Sleeve - Brownstone",
+     "pct": 20,
+     "price": 70.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_06659_b2_s1_a1_m243.jpg?v=1763420794&width=400",
      "g": "M",
      "c": "Bottoms"
+    },
+    {
+     "title": "Double Take Hoodie - Green Olive",
+     "pct": 20,
+     "price": 102.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/m3245r-double-take-hoodie-green-olive-womens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3245R_06464_b1_s1_a4_m241.jpg?v=1757094118&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Double Take Hoodie - Green Olive",
+     "pct": 20,
+     "price": 102.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/m3245r-double-take-hoodie-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3245R_06464_b2_s1_a7_m180.jpg?v=1757355806&width=400",
+     "g": "M",
+     "c": "Outerwear"
     },
     {
      "title": "Domain Rib Knit Sweatpant - Gravel",
@@ -9189,16 +9199,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5210R_05438_b1_s3_a1_m180.jpg?v=1731968375&width=400",
      "g": "M",
      "c": "Bottoms"
-    },
-    {
-     "title": "Cotton Canvas Coaches Jacket - Burgundy",
-     "pct": 20,
-     "price": 182.0,
-     "compare": 228.0,
-     "url": "https://www.aloyoga.com/products/m4201r-cotton-canvas-coaches-jacket-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4201R_06465_b1_s1_a2_m243.jpg?v=1757968582&width=400",
-     "g": "M",
-     "c": "Outerwear"
     }
    ]
   },
@@ -11735,7 +11735,7 @@
    "domain": "www.apc.fr",
    "cat": "french",
    "currency": "EUR",
-   "checked": 1323,
+   "checked": 1325,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
