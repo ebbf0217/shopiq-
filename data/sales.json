@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T19:08:02+00:00",
+ "fetched_at": "2026-12-19T23:53:48+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8948,7 +8948,7 @@
    "cat": "active",
    "currency": "USD",
    "checked": 702,
-   "on_sale": 94,
+   "on_sale": 93,
    "max_pct": 41,
    "median_pct": 30,
    "top": [
@@ -9023,6 +9023,16 @@
      "c": "Accessories"
     },
     {
+     "title": "Extreme Cropped Pullover - Macadamia",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/w3905r-extreme-cropped-pullover-macadamia",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3905R_04831_b1_s1_a1_m161.jpg?v=1748304002&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
      "title": "7\" Crinkle Nylon Excursion Cargo Short - Black",
      "pct": 31,
      "price": 68.0,
@@ -9081,16 +9091,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9835R_05442_b1_s1_a1_m218_6d84ccf5-548c-42b5-9570-7556057602fd.jpg?v=1749507086&width=400",
      "g": "W",
      "c": "Bottoms"
-    },
-    {
-     "title": "Doubles Only Bra Tank - Black",
-     "pct": 31,
-     "price": 58.0,
-     "compare": 84.0,
-     "url": "https://www.aloyoga.com/products/w9768r-doubles-only-bra-tank-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9768R_01_b1_s1_a1_1_m191_fdf6dea8-0d7e-4ffd-8022-ecf0058d5430.jpg?v=1719606363&width=400",
-     "g": "W",
-     "c": "Tops"
     },
     {
      "title": "7/8 High-Waist Airlift Legging - Celestial Blue",
@@ -9213,16 +9213,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Edition Sueded Pant - Espresso",
-     "pct": 30,
-     "price": 89.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/m5177r-edition-sueded-pant-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5177R_04064_b1_s3_a1_1_m154.jpg?v=1713214168&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
      "title": "Unisex Half-Crew Scrunch Sock - Bright Red",
      "pct": 22,
      "price": 25.0,
@@ -9241,6 +9231,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0649U_06662_b1_s1_a3.jpg?v=1787093172&width=400",
      "g": "U",
      "c": "Accessories"
+    },
+    {
+     "title": "Alosoft Back For More Tee - Bright Red",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06662_b2_s1_a1_m190.jpg?v=1763958013&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
      "title": "Airlift Mesh Just Right Bra - Black",
@@ -9443,14 +9443,14 @@
      "c": "Tops"
     },
     {
-     "title": "Cropped 1/4 Zip Aerial Pullover - Black",
+     "title": "Airbrush Splendor Dress - Pink Wild Rose",
      "pct": 20,
      "price": 110.0,
      "compare": 138.0,
-     "url": "https://www.aloyoga.com/products/w3913r-cropped-1-4-zip-aerial-pullover-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/w3913r_01_b1_s1_a2_m241.jpg?v=1751443969&width=400",
+     "url": "https://www.aloyoga.com/products/w8346r-airbrush-splendor-dress-pink-wild-rose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8346R_06463_b1_s1_a4_m177.jpg?v=1753710254&width=400",
      "g": "W",
-     "c": "Outerwear"
+     "c": "Swim"
     },
     {
      "title": "ALO Runner (Unisex) - Burgundy",
@@ -9461,16 +9461,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0590U_06465_b1_s1_a4.jpg?v=1765847092&width=400",
      "g": "U",
      "c": "Shoes"
-    },
-    {
-     "title": "Mid-Rise Dreamlight Straight Pant - Candlelight Yellow",
-     "pct": 20,
-     "price": 102.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/w54302r-mid-rise-dreamlight-straight-pant-candlelight-yellow",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54302R_06645_b2_s1_a1_m177.jpg?v=1766052971&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "Domain Rib Knit Sweatpant - Gravel",
@@ -11836,7 +11826,7 @@
    "domain": "gallerydept.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 293,
+   "checked": 292,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
