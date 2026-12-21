@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T00:25:19+00:00",
+ "fetched_at": "2026-12-21T10:42:02+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -1441,8 +1441,8 @@
    "domain": "www.faithfullthebrand.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 873,
-   "on_sale": 666,
+   "checked": 838,
+   "on_sale": 665,
    "max_pct": 80,
    "median_pct": 60,
    "top": [
@@ -4329,8 +4329,8 @@
    "domain": "www.ullajohnson.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1084,
-   "on_sale": 424,
+   "checked": 1077,
+   "on_sale": 417,
    "max_pct": 60,
    "median_pct": 50,
    "top": [
@@ -4395,16 +4395,6 @@
      "c": "Tops"
     },
     {
-     "title": "Remi Sleeveless Pullover - Moontide",
-     "pct": 60,
-     "price": 440.0,
-     "compare": 1100.0,
-     "url": "https://www.ullajohnson.com/products/remi-knitted-embroidered-sleeveless-pullover",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_RemiSleevelessPullover_MOONTIDE_SP260726_01_MAIN.jpg?v=1768933802&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
      "title": "Claire Pleated Long Sleeve Mini Dress - Lumen",
      "pct": 60,
      "price": 840.0,
@@ -4463,16 +4453,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_DitaCordedLaceMiniDress_NOIR_SP260102_01_MAIN.jpg?v=1789521925&width=400",
      "g": "W",
      "c": "Dresses"
-    },
-    {
-     "title": "The Willow Wide Leg Jean - Infinite Flower",
-     "pct": 60,
-     "price": 248.0,
-     "compare": 620.0,
-     "url": "https://www.ullajohnson.com/products/the-willow-wide-leg-jean-infinite-flower",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/UJ9904065_WillowJean_INFINITEFLOWER_a_web.jpg?v=1762371350&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "Talie Puff Sleeve Mini Dress - Noir",
@@ -4555,16 +4535,6 @@
      "c": "Dresses"
     },
     {
-     "title": "Adonis Silk Applique Blouse - Noir",
-     "pct": 60,
-     "price": 356.0,
-     "compare": 890.0,
-     "url": "https://www.ullajohnson.com/products/adonis-ls-silk-applique-blouse-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_AdonisLSSilkAppliqueBlouse_NOIR_SP260217_01_MAIN.jpg?v=1768936844&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "Tula Mini Dress Coverup - Midnight",
      "pct": 60,
      "price": 180.0,
@@ -4583,6 +4553,36 @@
      "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_JayaTop_URCHIN_SP261733_01_Main.jpg?v=1768939615&width=400",
      "g": "W",
      "c": "Swim"
+    },
+    {
+     "title": "Angelica Dress - Moss",
+     "pct": 60,
+     "price": 340.0,
+     "compare": 850.0,
+     "url": "https://www.ullajohnson.com/products/angelica-dress-moss",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_AngelicaDress_AC260730_MOSS_01_MAIN.jpg?v=1775483196&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Noelia Mini Dress with Neck Tie - Abalone",
+     "pct": 50,
+     "price": 235.0,
+     "compare": 470.0,
+     "url": "https://www.ullajohnson.com/products/noelia-ls-mini-dress-with-neck-tie-abalone",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/PF260139_ABALONE_1.jpg?v=1794948159&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Laure Barrel Leg Trouser - Fawn",
+     "pct": 50,
+     "price": 260.0,
+     "compare": 520.0,
+     "url": "https://www.ullajohnson.com/products/laure-barrel-leg-trouser-fawn",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/LaureBarrelLegTrouser-Fawn.jpg?v=1793912094&width=400",
+     "g": "W",
+     "c": "Dresses"
     },
     {
      "title": "Ottavia Satin Bustier Top - Noir",
@@ -8631,324 +8631,12 @@
    ]
   },
   {
-   "brand": "Pleasures",
-   "domain": "pleasuresnow.com",
-   "cat": "street",
-   "currency": "USD",
-   "checked": 231,
-   "on_sale": 109,
-   "max_pct": 83,
-   "median_pct": 67,
-   "top": [
-    {
-     "title": "CRASH HEAVYWEIGHT SHIRT",
-     "pct": 83,
-     "price": 12.0,
-     "compare": 70.0,
-     "url": "https://pleasuresnow.com/products/pleasures-crash-heavyweight-shirt-multi-su26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/CRASH-HEAVYWEIGHT-SHIRT-MULTI-01.jpg?v=1781048502&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "ONYX T-SHIRT",
-     "pct": 78,
-     "price": 10.0,
-     "compare": 46.0,
-     "url": "https://pleasuresnow.com/products/onyx-t-shirt-forest-blackfriday-bf26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ONYX.SHIRT.FOREST.01.jpg?v=1794437529&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "OFTV JERSEY",
-     "pct": 78,
-     "price": 20.0,
-     "compare": 90.0,
-     "url": "https://pleasuresnow.com/products/pleasures-oftv-jersey-blue-summer26smu-of",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/OFTV.JERSEY.01.jpg?v=1785277727&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "ANTI-POP BUTTON UP",
-     "pct": 77,
-     "price": 25.0,
-     "compare": 110.0,
-     "url": "https://pleasuresnow.com/products/pleasures-anti-pop-button-up-multi-su26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ANTIPOPBUTTON.01.jpg?v=1781646534&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "CUP HEAVYWEIGHT SHIRT",
-     "pct": 77,
-     "price": 16.0,
-     "compare": 70.0,
-     "url": "https://pleasuresnow.com/products/pleasures-cup-heavyweight-shirt-ash-grey-wc26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/CUP-HEAVYWEIGHT-SHIRT-ASH-GREY-01.jpg?v=1781048632&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "MONA SINGLE BREASTED COAT",
-     "pct": 75,
-     "price": 40.0,
-     "compare": 160.0,
-     "url": "https://pleasuresnow.com/products/pleasures-mona-single-breasted-coat-beige-sp26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Mona-Single-Breasted-Coat-01.jpg?v=1770882145&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "OJ JERSEY",
-     "pct": 75,
-     "price": 20.0,
-     "compare": 80.0,
-     "url": "https://pleasuresnow.com/products/pleasures-oj-jersey-multi-wc26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/OJ-JERSEY-MULTI-01.jpg?v=1781048599&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "SPRAY FORMULA BAGGY JEANS",
-     "pct": 75,
-     "price": 35.0,
-     "compare": 140.0,
-     "url": "https://pleasuresnow.com/products/pleasures-spray-formula-baggy-jeans-blue-f26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Spray-Formula-Baggy-Jeans-Blue-01.jpg?v=1790012847&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "SPRAY BOOTCUT JEANS",
-     "pct": 75,
-     "price": 35.0,
-     "compare": 140.0,
-     "url": "https://pleasuresnow.com/products/pleasures-spray-jamming-bootcut-jeans-brown-f26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Spray-Bootcut-Jeans-Brown-01.jpg?v=1790012755&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "WORDMARK T-SHIRT",
-     "pct": 74,
-     "price": 12.0,
-     "compare": 46.0,
-     "url": "https://pleasuresnow.com/products/pleasures-wordmark-t-shirt-white-sp26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Wordmark-T-Shirt-White-01.jpg?v=1776191764&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "NATURE T-SHIRT",
-     "pct": 74,
-     "price": 12.0,
-     "compare": 46.0,
-     "url": "https://pleasuresnow.com/products/nature-t-shirt-natural-blackfriday-bf26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/NATURE.SHIRT.NATURAL.01.jpg?v=1794437458&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "NATURE T-SHIRT",
-     "pct": 74,
-     "price": 12.0,
-     "compare": 46.0,
-     "url": "https://pleasuresnow.com/products/nature-t-shirt-black-blackfriday-bf26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/NATURE.SHIRT.BLACK.01.jpg?v=1794437441&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "SOCIAL RUGBY POLO",
-     "pct": 72,
-     "price": 26.0,
-     "compare": 94.0,
-     "url": "https://pleasuresnow.com/products/pleasures-social-rugby-polo-black-su26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/SOCIAL-RUGBY-POLO-01.jpg?v=1778795555&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "PUPPIES HOODIE",
-     "pct": 72,
-     "price": 30.0,
-     "compare": 106.0,
-     "url": "https://pleasuresnow.com/products/puppies-hoodie-black-blackfriday-bf26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/PUPPIES.HOODIE.BLACK.02.jpg?v=1794439320&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "PUPPIES T-SHIRT",
-     "pct": 72,
-     "price": 13.0,
-     "compare": 46.0,
-     "url": "https://pleasuresnow.com/products/puppies-t-shirt-white-blackfriday-bf26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/PUPPIES.SHIRT.WHITE.02.jpg?v=1794437368&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "ANGEL HOODIE",
-     "pct": 72,
-     "price": 30.0,
-     "compare": 106.0,
-     "url": "https://pleasuresnow.com/products/angel-hoodie-ash-blackfriday-bf26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ANGEL.HOODIE.GREY.01.jpg?v=1794443076&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "ANGEL HOODIE",
-     "pct": 72,
-     "price": 30.0,
-     "compare": 106.0,
-     "url": "https://pleasuresnow.com/products/angel-hoodie-black-blackfriday-bf26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ANGEL.HOODIE.BLACK.01.jpg?v=1794441940&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "GARGOYLE HOODIE",
-     "pct": 72,
-     "price": 30.0,
-     "compare": 106.0,
-     "url": "https://pleasuresnow.com/products/gargoyle-hoodie-black-blackfriday-bf26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/GARGOYLE.HOODIE.01.jpg?v=1794441054&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "SENSATION CAMO SHIRT",
-     "pct": 71,
-     "price": 20.0,
-     "compare": 70.0,
-     "url": "https://pleasuresnow.com/products/pleasures-sensation-camo-shirt-orange-sp26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Sensation-Camo-Shirt-01.jpg?v=1770882257&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "FOREVER TRACK JACKET",
-     "pct": 71,
-     "price": 40.0,
-     "compare": 140.0,
-     "url": "https://pleasuresnow.com/products/forever-track-jacket-powder-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Forever-Track-Jacket-PowderedBlue-01.jpg?v=1772586058&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "MONA SPORT SHIRT",
-     "pct": 71,
-     "price": 25.0,
-     "compare": 86.0,
-     "url": "https://pleasuresnow.com/products/pleasures-mona-sport-shirt-yellow-su26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/MONA-SPORT-SHIRT-YELLOW-01.jpg?v=1781048422&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "FORTUNATE ACTIVE SHORTS",
-     "pct": 71,
-     "price": 20.0,
-     "compare": 70.0,
-     "url": "https://pleasuresnow.com/products/pleasures-fortunate-active-shorts-black-su26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/FORTUNATE-ACTIVE-SHORTS-BLACK-01.jpg?v=1778795265&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "TROPHY RAGLAN SHIRT",
-     "pct": 71,
-     "price": 20.0,
-     "compare": 70.0,
-     "url": "https://pleasuresnow.com/products/pleasures-trophy-raglan-shirt-black-wc26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/TROPHY-RAGLAN-SHIRT-BLACK-01.jpg?v=1781048734&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "WORDMARK T-SHIRT",
-     "pct": 70,
-     "price": 15.0,
-     "compare": 50.0,
-     "url": "https://pleasuresnow.com/products/pleasures-wordmark-t-shirt-woodland-sp26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Wordmark-T-Shirt-Camo-02.jpg?v=1770973437&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "WORDMARK ZIP HOODIE",
-     "pct": 70,
-     "price": 30.0,
-     "compare": 100.0,
-     "url": "https://pleasuresnow.com/products/pleasures-woodmark-zip-hoodie-black-sp26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Wordmark-Zip-Hoodie-02.jpg?v=1770973581&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "FORMULA FAUX LEATHER PANTS",
-     "pct": 48,
-     "price": 80.0,
-     "compare": 155.0,
-     "url": "https://pleasuresnow.com/products/pleasures-formula-pants-black-h26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/Formula-Pants-Black-01.jpg?v=1793295284&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "FREAK T-SHIRT",
-     "pct": 46,
-     "price": 25.0,
-     "compare": 46.0,
-     "url": "https://pleasuresnow.com/products/pleasures-freak-t-shirt-black-famous-cc26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/FREAK.TEE.BLACKGLITTER.01_911a8aed-7737-40d2-9a24-9c5f590ecf3d.jpg?v=1792538041&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "STATUE T-SHIRT",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://pleasuresnow.com/products/pleasures-statue-t-shirt-black-apollo-red-cc26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ApolloRedStatueTeeFront.jpg?v=1791164863&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "BAT T-SHIRT",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://pleasuresnow.com/products/pleasures-bat-t-shirt-washed-black-apollo-red-cc26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/ApolloRedBatTeePigmentDye.jpg?v=1791164675&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "DEATH T-SHIRT",
-     "pct": 44,
-     "price": 28.0,
-     "compare": 50.0,
-     "url": "https://pleasuresnow.com/products/pleasures-death-t-shirt-black-oil-wash-famous-cc26",
-     "img": "https://cdn.shopify.com/s/files/1/0879/6548/files/DEATH.TEE.CHARCOAL.01.jpg?v=1792538059&width=400",
-     "g": "M",
-     "c": "Tops"
-    }
-   ]
-  },
-  {
    "brand": "Alo Yoga",
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 702,
-   "on_sale": 96,
+   "checked": 696,
+   "on_sale": 100,
    "max_pct": 56,
    "median_pct": 30,
    "top": [
@@ -9023,14 +8711,64 @@
      "c": "Accessories"
     },
     {
-     "title": "Good Shade Puffer Bucket Hat - Black",
+     "title": "7/8 High-Waist Airlift Legging - Sweet Pink",
      "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0656u-good-shade-puffer-bucket-hat-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0656U_01_b1_s1_a3.jpg?v=1720028974&width=400",
-     "g": "U",
-     "c": "Accessories"
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-sweet-pink",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_05817_b1_s1_a1_1_m54.jpg?v=1736212471&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Extreme Cropped Pullover - Macadamia",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/w3905r-extreme-cropped-pullover-macadamia",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3905R_04831_b1_s1_a1_m161.jpg?v=1748304002&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "7/8 High-Waist Airlift Legging - Macadamia",
+     "pct": 31,
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-macadamia",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_04831_b1_s1_a5_m161_79c6a7e9-8255-41cc-9ea0-07e9e1a28d08.jpg?v=1747177204&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "All Day Tank - Spruce Green",
+     "pct": 31,
+     "price": 40.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/w2730r-all-day-tank-spruce-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2730R_06023_b1_s1_a1_1_m54.jpg?v=1739240243&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "7/8 High-Waist Airlift Legging - Seashell Blue",
+     "pct": 31,
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9835R_05442_b1_s1_a1_m218_6d84ccf5-548c-42b5-9570-7556057602fd.jpg?v=1749507086&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7/8 High-Waist Airlift Legging - Smoky Quartz",
+     "pct": 31,
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-smoky-quartz",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_02512_b1_s1_a4_m233_31e50b89-f325-4bc9-92da-f13e93e84fab.jpg?v=1743131505&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
      "title": "Chill Short - Burgundy Truffle",
@@ -9163,16 +8901,6 @@
      "c": "Swim"
     },
     {
-     "title": "High-Waist Airlift Legging - Sweet Pink",
-     "pct": 31,
-     "price": 93.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-sweet-pink",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51312R_05817_b1_s1_a1_1_m191.jpg?v=1764220007&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "Cargo Ripstop Trouser - Espresso",
      "pct": 31,
      "price": 82.0,
@@ -9183,42 +8911,22 @@
      "c": "Bottoms"
     },
     {
-     "title": "Airlift Intrigue Bra - Steel Grey",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9679R_05541_b1_s1_a1_1_m191.jpg?v=1734376544&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Alosoft Serve It Up Bra - Seashell Blue",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9835r-alosoft-serve-it-up-bra-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9835R_05442_b1_s1_a1_m218.jpg?v=1749467031&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "3\" ALO Softsculpt High-Waist Precision Short - Candy Red",
-     "pct": 31,
-     "price": 58.0,
-     "compare": 84.0,
-     "url": "https://www.aloyoga.com/products/w6495r-3-alo-softsculpt-high-waist-precision-short-candy-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6495R_06281_b2_s1_a5_m239.jpg?v=1746045862&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "7\" Repetition Short - Winter Ivy",
      "pct": 31,
      "price": 54.0,
      "compare": 78.0,
      "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-winter-ivy",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6128R_05819_b1_s1_a1_1_m214.jpg?v=1732566851&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Scholar Straight Leg Sweatpant - Celestial Blue Heather",
+     "pct": 30,
+     "price": 131.0,
+     "compare": 188.0,
+     "url": "https://www.aloyoga.com/products/m5171r-scholar-straight-leg-sweatpant-celestial-blue-heather",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5171R_05829_b1_s1_a1_1_m180.jpg?v=1731963189&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -9453,6 +9161,26 @@
      "c": "Tops"
     },
     {
+     "title": "Airlift Line Up Bra - Celestial Blue",
+     "pct": 20,
+     "price": 78.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/w9533r-airlift-line-up-bra-celestial-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9681R_05816_b1_s1_a1_1_m18.jpg?v=1728748920&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Sway Full Zip Hoodie - Brownstone",
+     "pct": 20,
+     "price": 102.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/w3980r-sway-full-zip-hoodie-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3980R_06659_b2_s1_a1_m191.jpg?v=1762166289&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
      "title": "Chill Hoodie - Brownstone",
      "pct": 20,
      "price": 94.0,
@@ -9461,26 +9189,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3210R_06659_b1_s1_a2_m198.jpg?v=1762933540&width=400",
      "g": "M",
      "c": "Outerwear"
-    },
-    {
-     "title": "Satin Off-Duty Cap - Brownstone",
-     "pct": 20,
-     "price": 78.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/a0637u-satin-off-duty-cap-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0637U_06659_b1_s1_a3.jpg?v=1762150311&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Sway Bootcut Sweatpant - Brownstone",
-     "pct": 20,
-     "price": 102.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/w51304r-sway-boot-cut-sweatpant-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51304R_06659_b1_s1_a2_m125.jpg?v=1775149898&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "Domain Rib Knit Sweatpant - Gravel",
@@ -11725,7 +11433,7 @@
    "domain": "www.apc.fr",
    "cat": "french",
    "currency": "EUR",
-   "checked": 1324,
+   "checked": 1326,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -11769,7 +11477,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 977,
+   "checked": 978,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -11857,7 +11565,18 @@
    "domain": "ericemanuel.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 845,
+   "checked": 842,
+   "on_sale": 0,
+   "max_pct": 0,
+   "median_pct": 0,
+   "top": []
+  },
+  {
+   "brand": "Pleasures",
+   "domain": "pleasuresnow.com",
+   "cat": "street",
+   "currency": "USD",
+   "checked": 122,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
