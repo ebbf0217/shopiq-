@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T19:21:38+00:00",
+ "fetched_at": "2026-12-21T00:25:19+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -1441,8 +1441,8 @@
    "domain": "www.faithfullthebrand.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 874,
-   "on_sale": 667,
+   "checked": 873,
+   "on_sale": 666,
    "max_pct": 80,
    "median_pct": 60,
    "top": [
@@ -1627,16 +1627,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "En Vau Shirt Pinstripe Garnet Blush - Final Sale",
-     "pct": 80,
-     "price": 44.0,
-     "compare": 220.0,
-     "url": "https://www.faithfullthebrand.com/products/en-vau-shirt-pinstripe-garnet-blush",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S161-FF3476-PGB-24401-FaithfullTheBrand-D1-1755.webp?v=1728545917&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "Lulea Pant Wine - Final Sale",
      "pct": 80,
      "price": 48.0,
@@ -1695,6 +1685,16 @@
      "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S93-FF3700-EPG-24691-FaithfullTheBrand-D2-24911.webp?v=1734507631&width=400",
      "g": "W",
      "c": "Bottoms"
+    },
+    {
+     "title": "Auve Mini Dress White - Final Sale",
+     "pct": 80,
+     "price": 40.0,
+     "compare": 200.0,
+     "url": "https://www.faithfullthebrand.com/products/auve-mini-dress-white",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S31-FF3378-WHT-24401-FaithfullTheBrand-D3-1542.webp?v=1729146981&width=400",
+     "g": "W",
+     "c": "Dresses"
     },
     {
      "title": "Playa Mini Short Cila Stripe Navy - Final Sale",
@@ -8948,10 +8948,20 @@
    "cat": "active",
    "currency": "USD",
    "checked": 702,
-   "on_sale": 94,
-   "max_pct": 41,
+   "on_sale": 96,
+   "max_pct": 56,
    "median_pct": 30,
    "top": [
+    {
+     "title": "High-Waist Airlift Legging - Chartreuse",
+     "pct": 56,
+     "price": 59.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-chartreuse",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W5561R_03503_b1_s1_a1_m18.jpg?v=1605921680&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
     {
      "title": "Alosoft Head Start Dress - Black",
      "pct": 41,
@@ -8961,16 +8971,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8261R_01_b1_s1_a1_dSP26_m18.jpg?v=1771614617&width=400",
      "g": "W",
      "c": "Swim"
-    },
-    {
-     "title": "Block Pant - Espresso",
-     "pct": 41,
-     "price": 76.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/m5131r-block-pant-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5131R_04064_b1_s3_a1_1_m93.jpg?v=1697487380&width=400",
-     "g": "M",
-     "c": "Bottoms"
     },
     {
      "title": "Alosoft Ribbed Revelation Tank - Steel Grey",
@@ -9021,6 +9021,46 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/a0494u_06279_b1_s1_a2.jpg?v=1751442448&width=400",
      "g": "W",
      "c": "Accessories"
+    },
+    {
+     "title": "Good Shade Puffer Bucket Hat - Black",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/a0656u-good-shade-puffer-bucket-hat-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0656U_01_b1_s1_a3.jpg?v=1720028974&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Chill Short - Burgundy Truffle",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6122r-chill-short-burgundy-truffle-womens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_05815_b1_s1_a2_1_m230.jpg?v=1734455460&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Chill Short - Burgundy Truffle",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6122r-chill-short-burgundy-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_05815_b1_s1_a1_1_m221.jpg?v=1734707454&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Washed Alosoft Highlight Bra - Grey Sky Wash",
+     "pct": 31,
+     "price": 58.0,
+     "compare": 84.0,
+     "url": "https://www.aloyoga.com/products/w9842r-washed-alosoft-highlight-bra-grey-sky-wash",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9842R_06024_b2_s1_a1_2_m196.jpg?v=1747163282&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "4\" Alosoft High-Waist Heart Throb Short - Seashell Blue Heather/White",
@@ -9173,36 +9213,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Sport Star Short - Candy Red",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6489r-sport-star-short-candy-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6489R_06281_b2_s1_a1_m18.jpg?v=1745901366&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "High-Waist Airlift Legging - Macadamia",
-     "pct": 31,
-     "price": 93.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-macadamia",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51312R_04831_b1_s1_a4_m161.jpg?v=1747177184&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "High-Waist Airbrush Capri - Spearmint",
-     "pct": 31,
-     "price": 75.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/w5475r-high-waist-airbrush-capri-spearmint",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5475R_06326_b1_s1_a5_m161.jpg?v=1748624933&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "7\" Repetition Short - Winter Ivy",
      "pct": 31,
      "price": 54.0,
@@ -9223,26 +9233,6 @@
      "c": "Tops"
     },
     {
-     "title": "Heritage Full Zip Sweater - Black",
-     "pct": 30,
-     "price": 159.0,
-     "compare": 228.0,
-     "url": "https://www.aloyoga.com/products/m4184r-heritage-full-zip-sweater-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4184R_01_b1_s1_a1_1_m214_3a0772ad-f9ad-4469-a612-073a5437b3b9.jpg?v=1732653625&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Elevate Waffle Long Sleeve Crew - Bone",
-     "pct": 30,
-     "price": 89.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/m3265r-elevate-waffle-long-sleeve-crew-bone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3265R_03040_b1_s1_a1_1_m221.jpg?v=1732230757&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
      "title": "Unisex Half-Crew Scrunch Sock - Bright Red",
      "pct": 22,
      "price": 25.0,
@@ -9259,26 +9249,6 @@
      "compare": 32.0,
      "url": "https://www.aloyoga.com/products/a0649u-unisex-half-crew-understated-sock-bright-red",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0649U_06662_b1_s1_a3.jpg?v=1787093172&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Notable Beanie - Bright Red",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0499u-notable-beanie-bright-red-mens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0499U_06662_b1_s1_a3.jpg?v=1763657683&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Notable Beanie - Bright Red",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0499u-notable-beanie-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0499U_06662_b1_s1_a1.jpg?v=1764709575&width=400",
      "g": "U",
      "c": "Accessories"
     },
@@ -9481,6 +9451,26 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9555R_06465_b1_s1_a2_m18.jpg?v=1757522649&width=400",
      "g": "W",
      "c": "Tops"
+    },
+    {
+     "title": "Chill Hoodie - Brownstone",
+     "pct": 20,
+     "price": 94.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m3210r-chill-hoodie-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3210R_06659_b1_s1_a2_m198.jpg?v=1762933540&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Satin Off-Duty Cap - Brownstone",
+     "pct": 20,
+     "price": 78.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/a0637u-satin-off-duty-cap-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0637U_06659_b1_s1_a3.jpg?v=1762150311&width=400",
+     "g": "U",
+     "c": "Accessories"
     },
     {
      "title": "Sway Bootcut Sweatpant - Brownstone",
