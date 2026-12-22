@@ -1,11 +1,50 @@
 {
- "fetched_at": "2026-12-21T21:06:12+00:00",
+ "fetched_at": "2026-12-22T02:41:55+00:00",
  "tracking_since": "2026-11-24T07:03:45+00:00",
- "runs_compared": 84,
- "products_tracked": 39287,
- "new_this_run": 18,
- "total": 1518,
+ "runs_compared": 85,
+ "products_tracked": 39286,
+ "new_this_run": 3,
+ "total": 1501,
  "items": [
+  {
+   "title": "Kith Two-Tone Smooth Leather & Suede Belt - Kindling",
+   "brand": "Kith",
+   "g": "M",
+   "c": "Accessories",
+   "currency": "USD",
+   "url": "https://www.kith.com/products/khma340093-211",
+   "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA340093-211_P_23145732_Detail_0.jpg?v=1793023612&width=400",
+   "old": 125.0,
+   "new": 95.0,
+   "pct": 24,
+   "detected_at": "2026-12-22T02:41:55+00:00"
+  },
+  {
+   "title": "California Cashmere Polo",
+   "brand": "Buck Mason",
+   "g": "M",
+   "c": "Tops",
+   "currency": "USD",
+   "url": "https://www.buckmason.com/products/california-cashmere-polo",
+   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16214.852_CALIFORNIACASHMEREPOLO_HEATHEROAT_85495_1.jpg?v=1791844627&width=400",
+   "old": 298.0,
+   "new": 268.0,
+   "pct": 10,
+   "detected_at": "2026-12-22T02:41:55+00:00"
+  },
+  {
+   "title": "Field-Spec Rugby Polo",
+   "brand": "Buck Mason",
+   "g": "W",
+   "c": "Tops",
+   "currency": "USD",
+   "url": "https://www.buckmason.com/products/field-spec-rugby-polo",
+   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11406.1492_NATURAL--NAVY-STRIPE_FIELD-SPEC-RUGBY-POLO_68075_7.jpg?v=1791994977&width=400",
+   "old": 118.0,
+   "new": 108.0,
+   "pct": 8,
+   "detected_at": "2026-12-22T02:41:55+00:00"
+  },
   {
    "title": "Seersucker Pull-On Short",
    "brand": "Abercrombie & Fitch",
@@ -239,19 +278,6 @@
    "new": 41441.0,
    "pct": 8,
    "detected_at": "2026-12-21T21:06:12+00:00"
-  },
-  {
-   "title": "California Cashmere Polo",
-   "brand": "Buck Mason",
-   "g": "M",
-   "c": "Tops",
-   "currency": "USD",
-   "url": "https://www.buckmason.com/products/california-cashmere-polo",
-   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/CACashmere_Sandlewood.jpg?v=1791845890&width=400",
-   "old": 298.0,
-   "new": 268.0,
-   "pct": 10,
-   "detected_at": "2026-12-20T19:21:38+00:00"
   },
   {
    "title": "The Box-Cut Tee in Essential Cotton | Rose Violet | No Pocket",
@@ -7688,19 +7714,6 @@
    "new": 179.0,
    "pct": 14,
    "detected_at": "2026-12-19T12:18:13+00:00"
-  },
-  {
-   "title": "Field-Spec Rugby Polo",
-   "brand": "Buck Mason",
-   "g": "W",
-   "c": "Tops",
-   "currency": "USD",
-   "url": "https://www.buckmason.com/products/field-spec-rugby-polo",
-   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11406.1492_VINTAGEGREEN-NAVYSTRIPE_FIELD-SPECRUGBYPOLO_67800_6.jpg?v=1791921600&width=400",
-   "old": 118.0,
-   "new": 108.0,
-   "pct": 8,
-   "detected_at": "2026-12-18T22:03:14+00:00"
   },
   {
    "title": "Gais Knit Skirt with Fringe - Sunweave",
@@ -19490,19 +19503,6 @@
    "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_PF23_ACCESSORIES_214-881-807_CLASSIC_WOOL_SCARF_DARK_GREY_MELANGE_2_GB_aae14f6c-1ddd-4359-999a-c9ae2893a3fd.jpg?v=1735314682&width=400",
    "old": 1500.0,
    "new": 900.0,
-   "pct": 40,
-   "detected_at": "2026-12-17T13:13:39+00:00"
-  },
-  {
-   "title": "Teddy shearling clasp jacket black",
-   "brand": "TOTEME",
-   "g": "W",
-   "c": "Outerwear",
-   "currency": "SEK",
-   "url": "https://www.toteme.com/products/teddy-shearling-clasp-jacket-black",
-   "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_FW25__JACKET_CARRY_OVER_214-120-604_TEDDY_SHEARLING_CLASP_JACKET_BLACK_200__2043_A.jpg?v=1755863368&width=400",
-   "old": 20000.0,
-   "new": 12000.0,
    "pct": 40,
    "detected_at": "2026-12-17T13:13:39+00:00"
   }

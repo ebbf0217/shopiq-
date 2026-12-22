@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T21:06:12+00:00",
+ "fetched_at": "2026-12-22T02:41:55+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -2053,7 +2053,7 @@
    "domain": "www.loveshackfancy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1722,
+   "checked": 1723,
    "on_sale": 659,
    "max_pct": 86,
    "median_pct": 30,
@@ -9418,10 +9418,20 @@
    "cat": "active",
    "currency": "USD",
    "checked": 718,
-   "on_sale": 90,
+   "on_sale": 93,
    "max_pct": 41,
-   "median_pct": 30,
+   "median_pct": 22,
    "top": [
+    {
+     "title": "Conquer Reform Long Sleeve With Hood - Woodrose",
+     "pct": 41,
+     "price": 64.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/m3199r-conquer-reform-long-sleeve-with-hood-woodrose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3199R_03814_b1_s3_a1_1_m110.jpg?v=1709852440&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
     {
      "title": "Denim Knit Cloche - Black/Anthracite",
      "pct": 41,
@@ -9451,6 +9461,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05541_b1_s1_a1_1_m76.jpg?v=1734054623&width=400",
      "g": "W",
      "c": "Tops"
+    },
+    {
+     "title": "Unisex Throwback Sock - Marathon Blue/White",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0357u-unisex-throwback-sock-marathon-blue-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0357U_06140_b1_s1_a1.jpg?v=1742097839&width=400",
+     "g": "U",
+     "c": "Accessories"
     },
     {
      "title": "Unisex Half-Crew Throwback Sock - White/Seashell Blue",
@@ -9493,14 +9513,24 @@
      "c": "Accessories"
     },
     {
-     "title": "Extreme Cropped Pullover - Macadamia",
+     "title": "Conquer Reform Crewneck Short Sleeve - Burgundy Truffle",
      "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/w3905r-extreme-cropped-pullover-macadamia",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3905R_04831_b1_s1_a1_m161.jpg?v=1748304002&width=400",
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-burgundy-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_05815_b1_s1_a1_1_m221.jpg?v=1734455200&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "High-Waist Airlift Legging - Taupe",
+     "pct": 31,
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-taupe",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5561R_04481_b1_s1_a1_m54.jpg?v=1750413305&width=400",
      "g": "W",
-     "c": "Outerwear"
+     "c": "Bottoms"
     },
     {
      "title": "Airlift Down The Line Tennis Skirt - Smoky Quartz",
@@ -9509,26 +9539,6 @@
      "compare": 88.0,
      "url": "https://www.aloyoga.com/products/w6435r-airlift-down-the-line-tennis-skirt-smoky-quartz",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6435R_02512_b1_s1_a1_m207_6e639f76-2df9-4381-9c2f-779c2f8f282b.jpg?v=1774653202&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Advantage Racerback Bra - Pink Quartz",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9555r-airlift-advantage-racerback-bra-pink-quartz",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9678R_06027_b1_s1_a6_m76.jpg?v=1744848577&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "7/8 High-Waist Airlift Legging - Sweet Pink",
-     "pct": 31,
-     "price": 93.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-sweet-pink",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_05817_b1_s1_a1_1_m54.jpg?v=1736212471&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -9663,16 +9673,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Sport Star Short - Candy Red",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6489r-sport-star-short-candy-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6489R_06281_b2_s1_a1_m18.jpg?v=1745901366&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "7\" Repetition Short - Winter Ivy",
      "pct": 31,
      "price": 54.0,
@@ -9681,16 +9681,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6128R_05819_b1_s1_a1_1_m214.jpg?v=1732566851&width=400",
      "g": "M",
      "c": "Bottoms"
-    },
-    {
-     "title": "Elevate Waffle Long Sleeve Crew - Black",
-     "pct": 30,
-     "price": 89.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/m3265r-elevate-waffle-long-sleeve-crew-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3265R_01_b1_s3_a1_m180.jpg?v=1731886221&width=400",
-     "g": "M",
-     "c": "Tops"
     },
     {
      "title": "Unisex Half-Crew Scrunch Sock - Bright Red",
@@ -9711,6 +9701,26 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0649U_06662_b1_s1_a3.jpg?v=1787093172&width=400",
      "g": "U",
      "c": "Accessories"
+    },
+    {
+     "title": "Alosoft Back For More Tee - Plum Kiss",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-plum-kiss",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_0965_b2_s1_a1_dSP26_m125.jpg?v=1769080837&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Conquer Reform Crewneck Short Sleeve - Bluestone",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-bluestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_04352_b2_s1_a2_m245_1787b5e6-9037-424c-aee3-6d43a9d60142.jpg?v=1760482753&width=400",
+     "g": "M",
+     "c": "Bottoms"
     },
     {
      "title": "Alosoft Back For More Tee - Bright Red",
@@ -9893,54 +9903,44 @@
      "c": "Tops"
     },
     {
-     "title": "AloBreezy Wide Leg Pant (Long) - Lunar Grey",
+     "title": "7/8 High-Waist Airlift Legging - Bluestone",
      "pct": 20,
-     "price": 126.0,
-     "compare": 158.0,
-     "url": "https://www.aloyoga.com/products/w54163r-breezy-wide-leg-pant-long-lunar-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54163R_06461_b1_s1_a1_m125.jpg?v=1755109567&width=400",
+     "price": 107.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-bluestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5766R_04352_b1_s1_a5_m207.jpg?v=1760031896&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Airlift High-Waist 7/8 Car Club Legging - Black/White",
+     "title": "Gold Rush Puffer - Burgundy",
      "pct": 20,
-     "price": 110.0,
-     "compare": 138.0,
-     "url": "https://www.aloyoga.com/products/w51234r-airlift-high-waist-7-8-car-club-legging-black-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W51234R_0100_b1_s1_a1_1_m18.jpg?v=1675705811&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Double Take Short Sleeve - Green Olive",
-     "pct": 20,
-     "price": 70.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-green-olive-womens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_06464_b1_s1_a2_m241_62d4e6e1-680c-4972-9791-efae801d914c.jpg?v=1756376170&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Double Take Short Sleeve - Green Olive",
-     "pct": 20,
-     "price": 70.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-green-olive",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_06464_b2_s1_a6_m180.jpg?v=1757355864&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Sway Full Zip Hoodie - Brownstone",
-     "pct": 20,
-     "price": 102.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/w3980r-sway-full-zip-hoodie-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3980R_06659_b2_s1_a1_m191.jpg?v=1762166289&width=400",
+     "price": 158.0,
+     "compare": 198.0,
+     "url": "https://www.aloyoga.com/products/w4380r-gold-rush-puffer-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4380R_06465_b1_s1_a3_m18.jpg?v=1757538802&width=400",
      "g": "W",
      "c": "Outerwear"
+    },
+    {
+     "title": "Mesh Mirage Trouser - White",
+     "pct": 20,
+     "price": 118.0,
+     "compare": 148.0,
+     "url": "https://www.aloyoga.com/products/w54222r-mesh-mirage-trouser-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54222R_00_b2_s1_a1_m18.jpg?v=1742790740&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Double Take Short Sleeve - Brownstone",
+     "pct": 20,
+     "price": 70.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_06659_b2_s1_a1_m243.jpg?v=1763420794&width=400",
+     "g": "M",
+     "c": "Bottoms"
     },
     {
      "title": "Light Weight Takeaway Track Pullover - Lunar Grey",
@@ -12141,7 +12141,7 @@
    "domain": "madhappy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 934,
+   "checked": 936,
    "on_sale": 1,
    "max_pct": 75,
    "median_pct": 75,
@@ -12306,7 +12306,7 @@
    "domain": "gallerydept.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 292,
+   "checked": 288,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
