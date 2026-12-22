@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T10:20:23+00:00",
+ "fetched_at": "2026-12-22T19:23:06+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -929,8 +929,8 @@
    "domain": "www.toteme.com",
    "cat": "scandi",
    "currency": "SEK",
-   "checked": 1960,
-   "on_sale": 865,
+   "checked": 1966,
+   "on_sale": 871,
    "max_pct": 70,
    "median_pct": 40,
    "top": [
@@ -1185,6 +1185,56 @@
      "c": "Bottoms"
     },
     {
+     "title": "Oversized cotton trench beige petite",
+     "pct": 40,
+     "price": 5100.0,
+     "compare": 8500.0,
+     "url": "https://www.toteme.com/products/oversized-cotton-trench-beige-1",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_SEASONAL_OUTERWEAR_PF26_263-WRO0283-FB0564-072_OVERSIZED_COTTON_TRENCH_BEIGE__115_A_02af5b6b-3470-40ff-82c6-dd55676ed881.jpg?v=1775660168&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "High-waist fluid trousers ecru petite",
+     "pct": 40,
+     "price": 2820.0,
+     "compare": 4700.0,
+     "url": "https://www.toteme.com/products/high-waist-trousers-ecru-1",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_SEASONAL_TROUSERS_FW26_264-WRB0397-FB0475-116_HIGH-WAIST_TROUSERS_ECRU__097_A_9ec42ae4-5264-43b4-986e-ade0550dd561.jpg?v=1786626893&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Sculpted knit dress sage petite",
+     "pct": 40,
+     "price": 3540.0,
+     "compare": 5900.0,
+     "url": "https://www.toteme.com/products/sculpted-knit-dress-sage-1",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_SEASONAL_DRESSES_FW26_264-WRD0381-YA0336-447_VISCOSE_POLY_SAGE_SCULPTED_KNIT_DRESS_SAGE__008_A.jpg?v=1783001049&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Wide classic wool scarf ivory",
+     "pct": 40,
+     "price": 1140.0,
+     "compare": 1900.0,
+     "url": "https://www.toteme.com/products/wide-classic-wool-scarf-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS_SEASONAL_PS25_SCARF_251-WSC0079-FB0050_WIDE_CLASSIC_WOOL_SCARF_IVORY_008_front_GB_e55a566a-3e97-4c0e-a2e7-1c01bc240323.jpg?v=1729003048&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Silky shearling coat eggnog",
+     "pct": 40,
+     "price": 21000.0,
+     "compare": 35000.0,
+     "url": "https://www.toteme.com/products/silky-shearling-coat-eggnog",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_FW24_OUTERWEAR_244-WRO0158-LE0084_FUZZY_SHEARLING_COAT_EGGNOG_002.jpg?v=1721033963&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
      "title": "Boxy alpaca knit black",
      "pct": 40,
      "price": 2700.0,
@@ -1383,56 +1433,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/products/53_TOTEME_PF22_KNITS_222-571-753_MONOGRAM_EMBROIDERY_KNIT_BONE_007.jpg?v=1650463547&width=400",
      "g": "W",
      "c": "Knitwear"
-    },
-    {
-     "title": "Lumio trousers beige",
-     "pct": 40,
-     "price": 1260.0,
-     "compare": 2100.0,
-     "url": "https://www.toteme.com/products/lumio-trousers-beige",
-     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/products/16_Lumio_Beige_204-225-730_007.jpg?v=1605659176&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Barzio dress off-white",
-     "pct": 40,
-     "price": 1320.0,
-     "compare": 2200.0,
-     "url": "https://www.toteme.com/products/barzio-dress-off-white",
-     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/products/16_TOTEME_MODEL_SS20_Dresses_Barzio_Off_white_200124_054-2.jpg?v=1605657278&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Alaior trousers beige melange",
-     "pct": 40,
-     "price": 1920.0,
-     "compare": 3200.0,
-     "url": "https://www.toteme.com/products/alaior-trousers-beige-melange-1",
-     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/products/02_TOTEME_MODEL_PF20_Drop_1_Trouser_Alaior_Beige_201103_218_adfcd5b3-6990-4238-9343-2fcf9fb3cbd0.jpg?v=1605656739&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "T-lock croco-embossed top handle black",
-     "pct": 40,
-     "price": 6540.0,
-     "compare": 10900.0,
-     "url": "https://www.toteme.com/products/t-lock-top-handle-black-croco",
-     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS_PF24_BAGS_243-WAL961-LE0076_T-LOCK_TOP_HANDLE_BLACK_CROCO_front_GB.jpg?v=1713530585&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Belted Naplack bucket bag black",
-     "pct": 40,
-     "price": 5520.0,
-     "compare": 9200.0,
-     "url": "https://www.toteme.com/products/belted-naplack-leather-bucket-bag-black",
-     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS_FW24_BAGS_244-WAL0053-LE0046_CINCHED_TOTE_BLACK_NAPLAK_front_GB.jpg?v=1721047278&width=400",
-     "g": "W",
-     "c": "Bags"
     }
    ]
   },
@@ -1441,8 +1441,8 @@
    "domain": "www.faithfullthebrand.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 838,
-   "on_sale": 665,
+   "checked": 837,
+   "on_sale": 664,
    "max_pct": 80,
    "median_pct": 60,
    "top": [
@@ -1577,16 +1577,6 @@
      "c": "Tops"
     },
     {
-     "title": "Penne Mini Dress Leilani Red - Final Sale",
-     "pct": 80,
-     "price": 32.0,
-     "compare": 160.0,
-     "url": "https://www.faithfullthebrand.com/products/penne-mini-dress-leilani-print-red",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S98-FF2569-MCV-23935-FaithfullTheBrand-D3-1054.webp?v=1716871403&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
      "title": "Emalee Mini Dress Oliander Blush - Final Sale",
      "pct": 80,
      "price": 32.0,
@@ -1693,6 +1683,16 @@
      "compare": 200.0,
      "url": "https://www.faithfullthebrand.com/products/auve-mini-dress-white",
      "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S31-FF3378-WHT-24401-FaithfullTheBrand-D3-1542.webp?v=1729146981&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Emma Mini Dress White - Final Sale",
+     "pct": 80,
+     "price": 52.0,
+     "compare": 260.0,
+     "url": "https://www.faithfullthebrand.com/products/emma-mini-dress-white",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S5-FF3356-WHT-24834-FaithfullTheBrand-1384.webp?v=1729667779&width=400",
      "g": "W",
      "c": "Dresses"
     },
@@ -2053,8 +2053,8 @@
    "domain": "www.loveshackfancy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1723,
-   "on_sale": 659,
+   "checked": 1718,
+   "on_sale": 657,
    "max_pct": 86,
    "median_pct": 30,
    "top": [
@@ -2619,16 +2619,6 @@
      "c": "Tops"
     },
     {
-     "title": "LoveShackFancy x Roller Rabbit Doily Beux Women's Polo Pajama Set",
-     "pct": 29,
-     "price": 105.0,
-     "compare": 148.0,
-     "url": "https://www.loveshackfancy.com/products/doily-beux-womens-polo-pajama-wlns26007d",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/015-DOILY_BEUX_PINK_SUGAR.jpg?v=1769624171&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "Wrangler x LoveShackFancy Laser Print Micro Short",
      "pct": 29,
      "price": 77.0,
@@ -2817,6 +2807,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/headband2chantilly.jpg?v=1761233983&width=400",
      "g": "W",
      "c": "Accessories"
+    },
+    {
+     "title": "Prym Cotton PJ Set",
+     "pct": 25,
+     "price": 124.0,
+     "compare": 165.0,
+     "url": "https://www.loveshackfancy.com/products/prym-pj-set-lx020-3817",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/STRAWBERRY_MACAROON20260511_FA26_Robes_PJ_Ecomm_SKomarovski_SKO_26034_LSF_PRYMPJSET-STRAWBERRYMACAROON-LX020-3817_015.jpg?v=1787155272&width=400",
+     "g": "W",
+     "c": "Dresses"
     },
     {
      "title": "Mens Kai Printed Swim Shorts",
@@ -8403,8 +8403,8 @@
    "domain": "www.allbirds.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 326,
-   "on_sale": 170,
+   "checked": 331,
+   "on_sale": 173,
    "max_pct": 60,
    "median_pct": 30,
    "top": [
@@ -8609,6 +8609,16 @@
      "c": "Shoes"
     },
     {
+     "title": "Allbirds Wool Slipper - Light Tan",
+     "pct": 42,
+     "price": 30.0,
+     "compare": 52.0,
+     "url": "https://www.allbirds.com/products/allbirds-slipper",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12022_25Q4_Wool-Slipper-Light-Tan-Light-Tan-Sole_PDP_LEFT.png?v=1759335798&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
      "title": "Women's Cruiser Jersey - True Navy (Blizzard Sole)",
      "pct": 40,
      "price": 72.0,
@@ -8779,22 +8789,32 @@
      "c": "Shoes"
     },
     {
-     "title": "Women's Tree Runner - Jet Black (White Sole)",
-     "pct": 40,
-     "price": 60.0,
-     "compare": 100.0,
-     "url": "https://www.allbirds.com/products/womens-tree-runners-jet-black-white",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TR3MJBW080_SHOE_LEFT_GLOBAL_MENS_TREE_RUNNER_JET_BLACK_WHITE_c081cf2c-e25d-4bbf-aaff-7412be639de5.png?v=1751165490&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
      "title": "Men's Cruiser Canvas Slip On - Sea Spray (Natural White Sole)",
      "pct": 30,
      "price": 77.0,
      "compare": 110.0,
      "url": "https://www.allbirds.com/products/mens-cruiser-canvas-slip-on-sea-spray-natural-white-sole",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/All-birds_0005_43458c4f-246f-41b5-8016-db9cca7dae6d.png?v=1793829121&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Tree Runner NZ - Burnt Olive (Burnt Olive Sole)",
+     "pct": 20,
+     "price": 80.0,
+     "compare": 100.0,
+     "url": "https://www.allbirds.com/products/mens-tree-runner-nz-burnt-olive",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12485_26Q1_Tree-Runner-NZ-Burnt-Olive-Burnt-Olive-Sole_PDP_LEFT_9487ac29-5786-4fd4-8b61-1f9430bdd42b.png?v=1765834155&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Men's Dasher NZ - Anthracite (Dark Anthracite Sole)",
+     "pct": 20,
+     "price": 112.0,
+     "compare": 140.0,
+     "url": "https://www.allbirds.com/products/mens-dasher-nz-anthracite",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768948005&width=400",
      "g": "M",
      "c": "Shoes"
     },
@@ -9025,26 +9045,6 @@
      "compare": 135.0,
      "url": "https://www.allbirds.com/products/mens-runner-nz-terralux",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12422_26Q1_Runner-NZ-Terralux-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768955022&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Varsity Terralux™ - Anthracite (Dark Anthracite Sole)",
-     "pct": 20,
-     "price": 116.0,
-     "compare": 145.0,
-     "url": "https://www.allbirds.com/products/mens-varsity-terralux",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12419_26Q3_Varsity-Terralux-Anthracite-Dark-Anthracite-Sole_PDP_LEFT.png?v=1768955197&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Runner NZ Jersey - Light Grey/Anthracite (Blizzard Sole)",
-     "pct": 20,
-     "price": 88.0,
-     "compare": 110.0,
-     "url": "https://www.allbirds.com/products/mens-runner-nz-jersey",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12561_26Q1_Runner-NZ-Jersey-Light-Grey-Anthracite-Blizzard-Sole_PDP_LEFT.png?v=1774551567&width=400",
      "g": "M",
      "c": "Shoes"
     }
@@ -9409,578 +9409,6 @@
      "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0030_9CS26_WL08_4116.jpg?v=1772663810&width=400",
      "g": "W",
      "c": "Tops"
-    }
-   ]
-  },
-  {
-   "brand": "Alo Yoga",
-   "domain": "www.aloyoga.com",
-   "cat": "active",
-   "currency": "USD",
-   "checked": 718,
-   "on_sale": 89,
-   "max_pct": 41,
-   "median_pct": 21,
-   "top": [
-    {
-     "title": "Alosoft Ribbed Revelation Tank - Steel Grey",
-     "pct": 41,
-     "price": 40.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05541_b1_s1_a1_1_m76.jpg?v=1734054623&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Unisex Half-Crew Throwback Sock - White/Seashell Blue",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-white-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_05506_b1_s1_a1_1.jpg?v=1715967967&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Unisex Throwback Sock - Limestone/White",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0357u-unisex-throwback-sock-limestone-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0043U_04466_b1_s1_a2.jpg?v=1746651031&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Micro Plisse Oversize Scrunchie - Oat Milk",
-     "pct": 32,
-     "price": 26.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0742u-micro-plisse-oversize-scrunchie-oat-milk",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0742U_05850_b1_s1_a3_1_m54.jpg?v=1734370919&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Bead It Oversized Scrunchie - Spearmint",
-     "pct": 32,
-     "price": 26.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-spearmint",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_06326_b1_s1_a2_m.jpg?v=1747803185&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Airlift Sleek Bra Tank - Smoky Quartz",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9829r-airlift-sleek-bra-tank-smoky-quartz",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9829R_02512_b1_s1_a5_m233.jpg?v=1774653257&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Tennis Club Sweater Knit Skirt - Crystal Clear Blue/White",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/w6427r-tennis-club-sweater-knit-skirt-crystal-clear-blue-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6427R_06047_b1_s1_a1_m207_20947091-fac6-4fab-b48b-98b4071c4ca0.jpg?v=1747165461&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cargo Ripstop Trouser - Black",
-     "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_01_b1_s1_a1_1_m214.jpg?v=1747865224&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Charger Bra - Crystal Clear Blue/White",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9844r-airlift-charger-bra-crystal-clear-blue-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9844R_06047_b1_s1_a1_m189.jpg?v=1743076565&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "High-Waist Airlift Legging - Taupe",
-     "pct": 31,
-     "price": 93.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-taupe",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5561R_04481_b1_s1_a1_m54.jpg?v=1750413305&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Down The Line Tennis Skirt - Smoky Quartz",
-     "pct": 31,
-     "price": 61.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/w6435r-airlift-down-the-line-tennis-skirt-smoky-quartz",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6435R_02512_b1_s1_a1_m207_6e639f76-2df9-4381-9c2f-779c2f8f282b.jpg?v=1774653202&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Micro Plisse Game On Bra - Spruce Green",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9802r-micro-plisse-game-on-bra-spruce-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9802R_06023_b1_s1_a1_1_m174.jpg?v=1739242082&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airlift Solar Visor - Spearmint",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-spearmint",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0648U_06326_b1_s1_a1.jpg?v=1747805622&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Tennis Club Sweater Knit Bra - White/Spruce Green",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9808r-tennis-club-sweater-knit-bra-white-spruce-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9808R_06054_b1_s1_a1_1_m54.jpg?v=1747163411&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Airlift Solar Visor - Seashell Blue",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0684U_05442_b1_s1_a6_a52e84b0-dadf-40a2-bdb7-19dbc2de5969.jpg?v=1750959752&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "High-Waist Airlift Legging - Sweet Pink",
-     "pct": 31,
-     "price": 93.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-sweet-pink",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51312R_05817_b1_s1_a1_1_m191.jpg?v=1764220007&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cargo Ripstop Trouser - Espresso",
-     "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_04064_b1_s1_a2_m180.jpg?v=1760118365&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Intrigue Bra - Steel Grey",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9679R_05541_b1_s1_a1_1_m191.jpg?v=1734376544&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Alosoft Serve It Up Bra - Seashell Blue",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9835r-alosoft-serve-it-up-bra-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9835R_05442_b1_s1_a1_m218.jpg?v=1749467031&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "3\" ALO Softsculpt High-Waist Precision Short - Candy Red",
-     "pct": 31,
-     "price": 58.0,
-     "compare": 84.0,
-     "url": "https://www.aloyoga.com/products/w6495r-3-alo-softsculpt-high-waist-precision-short-candy-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6495R_06281_b2_s1_a5_m239.jpg?v=1746045862&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Sport Star Short - Candy Red",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6489r-sport-star-short-candy-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6489R_06281_b2_s1_a1_m18.jpg?v=1745901366&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "High-Waist Airlift Legging - Macadamia",
-     "pct": 31,
-     "price": 93.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-macadamia",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51312R_04831_b1_s1_a4_m161.jpg?v=1747177184&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "High-Waist Airbrush Capri - Spearmint",
-     "pct": 31,
-     "price": 75.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/w5475r-high-waist-airbrush-capri-spearmint",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5475R_06326_b1_s1_a5_m161.jpg?v=1748624933&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Sheer Glow Tank - Seashell Blue",
-     "pct": 31,
-     "price": 40.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/w2763r-sheer-glow-tank-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2763R_05442_b2_s1_a1_m18.jpg?v=1749540762&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "ALO Softsculpt Tank - Candy Red",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2704r-alo-softsculpt-precision-tank-candy-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2704R_06281_b2_s1_a1_m239.jpg?v=1746045928&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "7\" Repetition Short - Winter Ivy",
-     "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-winter-ivy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6128R_05819_b1_s1_a1_1_m214.jpg?v=1732566851&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Conquer React Performance Pant - Black",
-     "pct": 30,
-     "price": 89.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/m5142r-conquer-react-performance-pant-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5142R_01_b1_s1_a1_1_m214.jpg?v=1747862111&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Unisex Half-Crew Scrunch Sock - Bright Red",
-     "pct": 22,
-     "price": 25.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0838u-unisex-half-crew-scrunch-sock-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0838U_06662_b1_s1_a1.jpg?v=1763637801&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Unisex Half-Crew Understated Sock - Bright Red",
-     "pct": 22,
-     "price": 25.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0649u-unisex-half-crew-understated-sock-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0649U_06662_b1_s1_a3.jpg?v=1787093172&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Notable Beanie - Bright Red",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0499u-notable-beanie-bright-red-mens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0499U_06662_b1_s1_a3.jpg?v=1763657683&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Notable Beanie - Bright Red",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0499u-notable-beanie-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0499U_06662_b1_s1_a1.jpg?v=1764709575&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Airlift Mesh Just Right Bra - Black",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9853r-airlift-mesh-just-right-bra-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9853R_01_b1_s1_a1_m54.jpg?v=1751046600&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Triumph Raglan Tee - Lunar Grey",
-     "pct": 21,
-     "price": 46.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/m1133r-triumph-raglan-tee-lunar-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1133R_06461_b1_s1_a4_m180_77125dbc-2777-4181-996f-33f3b8f43011.jpg?v=1755211725&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Rhythm Scrunchie - Brownstone",
-     "pct": 21,
-     "price": 38.0,
-     "compare": 48.0,
-     "url": "https://www.aloyoga.com/products/a0851u-airlift-rhythm-scrunchie-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0851U_06659_b1_s1_a1.jpg?v=1762150365&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Women's Pulse Grip Sock - Pink Wild Rose",
-     "pct": 21,
-     "price": 30.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0485w-womens-pulse-grip-sock-pink-wild-rose",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0485W_06463_b1_s1_a3.jpg?v=1753850752&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Airlift Headband - Bright Red",
-     "pct": 21,
-     "price": 30.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0054u-airlift-headband-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0054U_06662_b1_s1_a3.jpg?v=1763743612&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Women's Pivot Barre Sock - Bright Red",
-     "pct": 21,
-     "price": 30.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0094w-womens-pivot-barre-sock-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0094W_06662_b1_s1_a1.jpg?v=1763664705&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "High-Waist Socialite Short - Candlelight Yellow",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6522r-high-waist-socialite-short-candlelight-yellow",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6522R_06645_b2_s1_a1_m190.jpg?v=1766052162&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "ALO Softsculpt Precision Bra - Green Olive",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9858r-alo-softsculpt-precision-bra-green-olive",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9858R_06464_b1_s1_a3_m191_47613da3-e720-4e5e-966b-5d47c89aff47.jpg?v=1757007628&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Ribbed En Pointe Tank - Burgundy",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9777r-ribbed-en-pointe-tank-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9777R_06465_b1_s1_a1_m54_bb5ce3b3-7bef-4a0d-9783-36bbbd518eb3.jpg?v=1757623665&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Wild Thing Bra - Pink Wild Rose",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9609r-wild-thing-bra-pink-wild-rose",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9609R_06463_b1_s1_a4_m191.jpg?v=1753710887&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airlift Intrigue Bra - Pink Wild Rose",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-pink-wild-rose",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9557R_06463_b2_s1_a1_m143.jpg?v=1753429014&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airbrush Streamlined Bra Tank - Pink Wild Rose/White",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9538r-airbrush-streamlined-bra-tank-pink-wild-rose-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9538R_06515_b2_s1_a1_m143.jpg?v=1753424698&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Splendor Bra - Lunar Grey/White",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9351rg-splendor-bra-lunar-grey-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9351RG_06513_b1_s1_a2_m18.jpg?v=1754633478&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Goddess Ribbed Go-To Tank - Green Olive",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2737r-goddess-ribbed-go-to-tank-green-olive",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2737R_06464_b2_s1_a1_m54_a9443bf7-3daa-42bd-a0c4-53ec118123d9.jpg?v=1756405761&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "7\" Conquer React Performance Short - Burgundy",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_06465_b1_s1_a3_m243.jpg?v=1758574962&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cropped Sport Star Tank - Black",
-     "pct": 21,
-     "price": 46.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/w2785r-cropped-sport-star-tank-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2785R_01_b1_s1_a1_m241.jpg?v=1745385536&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airbrush Real Bra Tank - Ballet Pink",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9587r-real-bra-tank-ballet-pink",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9587R_05602_b2_s1_a1_m203.jpg?v=1721935162&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airbrush High-Waist 7/8 Better Together Legging - Bluestone/White",
-     "pct": 20,
-     "price": 107.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w54309r-airbrush-high-waist-7-8-better-together-legging-bluestone-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54309R_06514_b2_s1_a1_m255.jpg?v=1759986436&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Game Time Full Zip Jacket - Lunar Grey",
-     "pct": 20,
-     "price": 126.0,
-     "compare": 158.0,
-     "url": "https://www.aloyoga.com/products/w3956r-game-time-full-zip-jacket-lunar-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3956R_06461_b1_s1_a3_m177.jpg?v=1754632135&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Airbrush Corset Full Zip Jacket - Lunar Grey",
-     "pct": 20,
-     "price": 110.0,
-     "compare": 138.0,
-     "url": "https://www.aloyoga.com/products/w4529r-airbrush-corset-full-zip-jacket-lunar-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4529R_06461_b1_s1_a3_m18.jpg?v=1758048595&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Sherpa Edge Bomber - Brownstone",
-     "pct": 20,
-     "price": 182.0,
-     "compare": 228.0,
-     "url": "https://www.aloyoga.com/products/w4530r-sherpa-edge-bomber-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4530R_06659_b1_s1_a3_m261.jpg?v=1762152627&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Chill Vintage Wash Hoodie - Bluestone Wash",
-     "pct": 20,
-     "price": 102.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/m3254r-chill-vintage-wash-hoodie-bluestone-wash",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3254R_05435_b1_s1_a4_m243.jpg?v=1760082471&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Chill Hoodie - Brownstone",
-     "pct": 20,
-     "price": 94.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/m3210r-chill-hoodie-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3210R_06659_b1_s1_a2_m198.jpg?v=1762933540&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Light Weight Takeaway Track Pullover - Lunar Grey",
-     "pct": 20,
-     "price": 118.0,
-     "compare": 148.0,
-     "url": "https://www.aloyoga.com/products/m3259r-light-weight-takeaway-track-pullover-lunar-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3259R_06401_b1_s1_a1_m180_24a790ff-6cee-4c53-80b4-ba2c1644b3e7.jpg?v=1766782980&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Domain Rib Knit Sweatpant - Gravel",
-     "pct": 20,
-     "price": 134.0,
-     "compare": 168.0,
-     "url": "https://www.aloyoga.com/products/m5210r-domain-rib-knit-sweatpant-gravel",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5210R_05438_b1_s3_a1_m180.jpg?v=1731968375&width=400",
-     "g": "M",
-     "c": "Bottoms"
     }
    ]
   },
@@ -10403,6 +9831,1110 @@
      "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Tights_BLACK_1.jpg?v=1782195871&width=400",
      "g": "W",
      "c": "Accessories"
+    }
+   ]
+  },
+  {
+   "brand": "Alo Yoga",
+   "domain": "www.aloyoga.com",
+   "cat": "active",
+   "currency": "USD",
+   "checked": 696,
+   "on_sale": 83,
+   "max_pct": 41,
+   "median_pct": 21,
+   "top": [
+    {
+     "title": "Alosoft Ribbed Revelation Tank - Steel Grey",
+     "pct": 41,
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-steel-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05541_b1_s1_a1_1_m76.jpg?v=1734054623&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Alosoft Ribbed Revelation Tank - Botanical Green",
+     "pct": 41,
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-botanical-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05444_b1_s1_a4_1_m54.jpg?v=1724278313&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Unisex Half-Crew Throwback Sock - White/Seashell Blue",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-white-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_05506_b1_s1_a1_1.jpg?v=1715967967&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Unisex Throwback Sock - Limestone/White",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0357u-unisex-throwback-sock-limestone-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0043U_04466_b1_s1_a2.jpg?v=1746651031&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Micro Plisse Oversize Scrunchie - Oat Milk",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0742u-micro-plisse-oversize-scrunchie-oat-milk",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0742U_05850_b1_s1_a3_1_m54.jpg?v=1734370919&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Bead It Oversized Scrunchie - Spearmint",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-spearmint",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_06326_b1_s1_a2_m.jpg?v=1747803185&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Bead It Oversized Scrunchie - Neon Bubblegum",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-neon-bubblegum",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/a0494u_06279_b1_s1_a2.jpg?v=1751442448&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Tennis Club Sweater Knit Skirt - Crystal Clear Blue/White",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/w6427r-tennis-club-sweater-knit-skirt-crystal-clear-blue-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6427R_06047_b1_s1_a1_m207_20947091-fac6-4fab-b48b-98b4071c4ca0.jpg?v=1747165461&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "High-Waist Airlift Legging - Taupe",
+     "pct": 31,
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-taupe",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5561R_04481_b1_s1_a1_m54.jpg?v=1750413305&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airlift Down The Line Tennis Skirt - Smoky Quartz",
+     "pct": 31,
+     "price": 61.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/w6435r-airlift-down-the-line-tennis-skirt-smoky-quartz",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6435R_02512_b1_s1_a1_m207_6e639f76-2df9-4381-9c2f-779c2f8f282b.jpg?v=1774653202&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Micro Plisse Game On Bra - Spruce Green",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9802r-micro-plisse-game-on-bra-spruce-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9802R_06023_b1_s1_a1_1_m174.jpg?v=1739242082&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airlift Solar Visor - Spearmint",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-spearmint",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0648U_06326_b1_s1_a1.jpg?v=1747805622&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Tennis Club Sweater Knit Bra - White/Spruce Green",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9808r-tennis-club-sweater-knit-bra-white-spruce-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9808R_06054_b1_s1_a1_1_m54.jpg?v=1747163411&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Airlift Solar Visor - Seashell Blue",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0684U_05442_b1_s1_a6_a52e84b0-dadf-40a2-bdb7-19dbc2de5969.jpg?v=1750959752&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "High-Waist Airlift Legging - Sweet Pink",
+     "pct": 31,
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-sweet-pink",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51312R_05817_b1_s1_a1_1_m191.jpg?v=1764220007&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Cargo Ripstop Trouser - Espresso",
+     "pct": 31,
+     "price": 82.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-espresso",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_04064_b1_s1_a2_m180.jpg?v=1760118365&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Alosoft Serve It Up Bra - Seashell Blue",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9835r-alosoft-serve-it-up-bra-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9835R_05442_b1_s1_a1_m218.jpg?v=1749467031&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "3\" ALO Softsculpt High-Waist Precision Short - Candy Red",
+     "pct": 31,
+     "price": 58.0,
+     "compare": 84.0,
+     "url": "https://www.aloyoga.com/products/w6495r-3-alo-softsculpt-high-waist-precision-short-candy-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6495R_06281_b2_s1_a5_m239.jpg?v=1746045862&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Sport Star Short - Candy Red",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6489r-sport-star-short-candy-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6489R_06281_b2_s1_a1_m18.jpg?v=1745901366&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "High-Waist Airlift Legging - Macadamia",
+     "pct": 31,
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-macadamia",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51312R_04831_b1_s1_a4_m161.jpg?v=1747177184&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "High-Waist Airbrush Capri - Spearmint",
+     "pct": 31,
+     "price": 75.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/w5475r-high-waist-airbrush-capri-spearmint",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5475R_06326_b1_s1_a5_m161.jpg?v=1748624933&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Sheer Glow Tank - Seashell Blue",
+     "pct": 31,
+     "price": 40.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/w2763r-sheer-glow-tank-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2763R_05442_b2_s1_a1_m18.jpg?v=1749540762&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "ALO Softsculpt Tank - Candy Red",
+     "pct": 31,
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2704r-alo-softsculpt-precision-tank-candy-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2704R_06281_b2_s1_a1_m239.jpg?v=1746045928&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airlift Mesh Cherish Bra - Smoky Quartz",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9814r-airlift-mesh-cherish-bra-smoky-quartz",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9814R_02512_b1_s1_a1_1_m233.jpg?v=1742496179&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "High-Waist Airlift Legging - Crystal Clear Blue",
+     "pct": 31,
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-crystal-clear-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51312R_06030_b2_s1_a1_m18.jpg?v=1742790212&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7\" Repetition Short - Winter Ivy",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6154r-7-repetition-short-winter-ivy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6128R_05819_b1_s1_a1_1_m214.jpg?v=1732566851&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Unisex Half-Crew Scrunch Sock - Bright Red",
+     "pct": 22,
+     "price": 25.0,
+     "compare": 32.0,
+     "url": "https://www.aloyoga.com/products/a0838u-unisex-half-crew-scrunch-sock-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0838U_06662_b1_s1_a1.jpg?v=1763637801&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Unisex Half-Crew Understated Sock - Bright Red",
+     "pct": 22,
+     "price": 25.0,
+     "compare": 32.0,
+     "url": "https://www.aloyoga.com/products/a0649u-unisex-half-crew-understated-sock-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0649U_06662_b1_s1_a3.jpg?v=1787093172&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Airlift Mesh Just Right Bra - Black",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9853r-airlift-mesh-just-right-bra-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9853R_01_b1_s1_a1_m54.jpg?v=1751046600&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Triumph Raglan Tee - Lunar Grey",
+     "pct": 21,
+     "price": 46.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/m1133r-triumph-raglan-tee-lunar-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1133R_06461_b1_s1_a4_m180_77125dbc-2777-4181-996f-33f3b8f43011.jpg?v=1755211725&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airlift Rhythm Scrunchie - Brownstone",
+     "pct": 21,
+     "price": 38.0,
+     "compare": 48.0,
+     "url": "https://www.aloyoga.com/products/a0851u-airlift-rhythm-scrunchie-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0851U_06659_b1_s1_a1.jpg?v=1762150365&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Women's Pulse Grip Sock - Pink Wild Rose",
+     "pct": 21,
+     "price": 30.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0485w-womens-pulse-grip-sock-pink-wild-rose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0485W_06463_b1_s1_a3.jpg?v=1753850752&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Women's Pivot Barre Sock - Bright Red",
+     "pct": 21,
+     "price": 30.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0094w-womens-pivot-barre-sock-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0094W_06662_b1_s1_a1.jpg?v=1763664705&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "High-Waist Socialite Short - Candlelight Yellow",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6522r-high-waist-socialite-short-candlelight-yellow",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6522R_06645_b2_s1_a1_m190.jpg?v=1766052162&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "ALO Softsculpt Precision Bra - Green Olive",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9858r-alo-softsculpt-precision-bra-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9858R_06464_b1_s1_a3_m191_47613da3-e720-4e5e-966b-5d47c89aff47.jpg?v=1757007628&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Ribbed En Pointe Tank - Burgundy",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9777r-ribbed-en-pointe-tank-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9777R_06465_b1_s1_a1_m54_bb5ce3b3-7bef-4a0d-9783-36bbbd518eb3.jpg?v=1757623665&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Wild Thing Bra - Pink Wild Rose",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9609r-wild-thing-bra-pink-wild-rose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9609R_06463_b1_s1_a4_m191.jpg?v=1753710887&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airlift Intrigue Bra - Pink Wild Rose",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-pink-wild-rose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9557R_06463_b2_s1_a1_m143.jpg?v=1753429014&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airbrush Streamlined Bra Tank - Pink Wild Rose/White",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9538r-airbrush-streamlined-bra-tank-pink-wild-rose-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9538R_06515_b2_s1_a1_m143.jpg?v=1753424698&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Splendor Bra - Lunar Grey/White",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9351rg-splendor-bra-lunar-grey-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9351RG_06513_b1_s1_a2_m18.jpg?v=1754633478&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Goddess Ribbed Go-To Tank - Green Olive",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2737r-goddess-ribbed-go-to-tank-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2737R_06464_b2_s1_a1_m54_a9443bf7-3daa-42bd-a0c4-53ec118123d9.jpg?v=1756405761&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "7\" Conquer React Performance Short - Burgundy",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_06465_b1_s1_a3_m243.jpg?v=1758574962&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Cropped Sport Star Tank - Black",
+     "pct": 21,
+     "price": 46.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/w2785r-cropped-sport-star-tank-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2785R_01_b1_s1_a1_m241.jpg?v=1745385536&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airbrush Real Bra Tank - Ballet Pink",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9587r-real-bra-tank-ballet-pink",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9587R_05602_b2_s1_a1_m203.jpg?v=1721935162&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "ALO Softsculpt Precision Bra - Bluestone",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9858r-alo-softsculpt-precision-bra-bluestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9858R_04352_b1_s1_a2_m191_db9de20d-0cde-4757-971b-ba8a77c09b23.jpg?v=1760134039&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airlift Intrigue Bra - Green Olive",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9557R_06464_b1_s1_a1_m18.jpg?v=1755865786&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airlift Advantage Racerback Bra - Burgundy",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9555r-airlift-advantage-racerback-bra-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9555R_06465_b1_s1_a2_m18.jpg?v=1757522649&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Game Time Full Zip Jacket - Lunar Grey",
+     "pct": 20,
+     "price": 126.0,
+     "compare": 158.0,
+     "url": "https://www.aloyoga.com/products/w3956r-game-time-full-zip-jacket-lunar-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3956R_06461_b1_s1_a3_m177.jpg?v=1754632135&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Sherpa Edge Bomber - Brownstone",
+     "pct": 20,
+     "price": 182.0,
+     "compare": 228.0,
+     "url": "https://www.aloyoga.com/products/w4530r-sherpa-edge-bomber-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4530R_06659_b1_s1_a3_m261.jpg?v=1762152627&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Chill Vintage Wash Hoodie - Bluestone Wash",
+     "pct": 20,
+     "price": 102.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/m3254r-chill-vintage-wash-hoodie-bluestone-wash-womens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3254R_05435_b1_s1_a2_m209.jpg?v=1760082151&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Chill Vintage Wash Hoodie - Bluestone Wash",
+     "pct": 20,
+     "price": 102.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/m3254r-chill-vintage-wash-hoodie-bluestone-wash",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3254R_05435_b1_s1_a4_m243.jpg?v=1760082471&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Light Weight Takeaway Track Pullover - Lunar Grey",
+     "pct": 20,
+     "price": 118.0,
+     "compare": 148.0,
+     "url": "https://www.aloyoga.com/products/m3259r-light-weight-takeaway-track-pullover-lunar-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3259R_06401_b1_s1_a1_m180_24a790ff-6cee-4c53-80b4-ba2c1644b3e7.jpg?v=1766782980&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Domain Rib Knit Sweatpant - Gravel",
+     "pct": 20,
+     "price": 134.0,
+     "compare": 168.0,
+     "url": "https://www.aloyoga.com/products/m5210r-domain-rib-knit-sweatpant-gravel",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5210R_05438_b1_s3_a1_m180.jpg?v=1731968375&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Cotton Canvas Coaches Jacket - Burgundy",
+     "pct": 20,
+     "price": 182.0,
+     "compare": 228.0,
+     "url": "https://www.aloyoga.com/products/m4201r-cotton-canvas-coaches-jacket-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4201R_06465_b1_s1_a2_m243.jpg?v=1757968582&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    }
+   ]
+  },
+  {
+   "brand": "BY FAR",
+   "domain": "www.byfar.com",
+   "cat": "designer",
+   "currency": "EUR",
+   "checked": 186,
+   "on_sale": 79,
+   "max_pct": 50,
+   "median_pct": 30,
+   "top": [
+    {
+     "title": "Eloise Leather Shoulder Bag",
+     "pct": 50,
+     "price": 295.0,
+     "compare": 590.0,
+     "url": "https://www.byfar.com/products/eloise-black-nappa-leather-1",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/EloiseBlackNappaLeather_1_04ab0d49-aa83-4f7e-80c5-7adc1ed627f6.jpg?v=1764313596&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Yaka Creeper Semi Patent Creeper",
+     "pct": 50,
+     "price": 275.0,
+     "compare": 550.0,
+     "url": "https://www.byfar.com/products/yaka-creeper-ristretto-semi-patent-ltr",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Yaka_Creeper_Ristretto_1.jpg?v=1755525318&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Trayana Leather Crossbody Bag",
+     "pct": 50,
+     "price": 345.0,
+     "compare": 690.0,
+     "url": "https://www.byfar.com/products/trayana-black-washed-leather-1",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Trayana_Black_Washed_1_a96f158f-d79f-427d-8dc7-274d727b06dc.jpg?v=1757052480&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Trayana Leather Crossbody Bag",
+     "pct": 50,
+     "price": 345.0,
+     "compare": 690.0,
+     "url": "https://www.byfar.com/products/trayana-limewash-washed-leather-1",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Trayana_Limewash_1_2.jpg?v=1755671341&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Francisco Nappa Mule",
+     "pct": 40,
+     "price": 234.0,
+     "compare": 390.0,
+     "url": "https://www.byfar.com/products/francisco-baby-pink-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/FranciscoBabyPinkNappa_1.jpg?v=1764935589&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Francisco Suede Mule",
+     "pct": 40,
+     "price": 234.0,
+     "compare": 390.0,
+     "url": "https://www.byfar.com/products/francisco-black-suede-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/FranciscoBlackSuedeLeather_1.jpg?v=1764935565&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Amber Folio Semi Patent Shoulder Bag",
+     "pct": 40,
+     "price": 378.0,
+     "compare": 630.0,
+     "url": "https://www.byfar.com/products/amber-folio-black-semi-patent-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/AmberFolioBlackSemiPatent_1.jpg?v=1766133442&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Cush Suede Shoulder Bag",
+     "pct": 40,
+     "price": 276.0,
+     "compare": 460.0,
+     "url": "https://www.byfar.com/products/cush-black-suede-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/CushBlackSuede_1.jpg?v=1766132430&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Baby Kayla Nappa Top-Handle Bag",
+     "pct": 40,
+     "price": 258.0,
+     "compare": 430.0,
+     "url": "https://www.byfar.com/products/baby-kayla-black-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/BabyKaylaBlackNappaLeather_1.jpg?v=1764935662&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Teese Glossy Textured Pump",
+     "pct": 40,
+     "price": 276.0,
+     "compare": 460.0,
+     "url": "https://www.byfar.com/products/teese-pump-black-glossy-textured-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Teese_Pump_Black_1_c2a2fb4c-84e5-43c1-ac49-5e99b79c3d16.jpg?v=1755524971&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Leda Leather Mule",
+     "pct": 40,
+     "price": 258.0,
+     "compare": 430.0,
+     "url": "https://www.byfar.com/products/leda-black-lamb-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Leda_Black_1.jpg?v=1755522832&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Francisco Leather Mule",
+     "pct": 40,
+     "price": 234.0,
+     "compare": 390.0,
+     "url": "https://www.byfar.com/products/francisco-ristretto-and-limewash-lamb-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Francisco_Ristretto_1.jpg?v=1755522466&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Francisco Leather Mule",
+     "pct": 40,
+     "price": 234.0,
+     "compare": 390.0,
+     "url": "https://www.byfar.com/products/francisco-limewash-lamb-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Francisco_Limewash_1.jpg?v=1755521095&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Josiah Leather Ankle Boot",
+     "pct": 40,
+     "price": 294.0,
+     "compare": 490.0,
+     "url": "https://www.byfar.com/products/josiah-mangrove-lamb-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Josiah_Mangrove_1_56b600d1-4b2d-46d1-9d96-78326d772baf.jpg?v=1756294331&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Mini Mini Croco Embossed Charm",
+     "pct": 35,
+     "price": 110.5,
+     "compare": 170.0,
+     "url": "https://www.byfar.com/products/mini-mini-fresh-croco-embossed-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/1352_4895887d-a04a-4a67-b3c2-a638782b5ee1.jpg?v=1761903799&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Mini Mini Leather Charm",
+     "pct": 35,
+     "price": 123.5,
+     "compare": 190.0,
+     "url": "https://www.byfar.com/products/mini-mini-silver-disco-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/RGG2589_2.jpg?v=1765178679&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Mini Mini Semi Patent Charm",
+     "pct": 35,
+     "price": 110.5,
+     "compare": 170.0,
+     "url": "https://www.byfar.com/products/mini-mini-blood-red-semi-patent-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/1356_abd321ff-95b1-44f5-a695-a89fa71fbf9d.jpg?v=1761817496&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Nara Mangrove Semi Patent Leather Crossbody Bag",
+     "pct": 30,
+     "price": 343.0,
+     "compare": 490.0,
+     "url": "https://www.byfar.com/products/nara-mangrove-semi-patent-leather-1",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Nara_Mangrove_Semi_1_d43d0a5f-f4e3-4f1a-b9db-eb764ebd5e54.jpg?v=1755757611&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Prudent Suede Sneaker",
+     "pct": 30,
+     "price": 224.0,
+     "compare": 320.0,
+     "url": "https://www.byfar.com/products/prudent-sneaker-deep-purple-suede-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/PrudentDeepPurpleSuedeLeather_1.jpg?v=1764935365&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Zoe Nubuck Knee-High Boot",
+     "pct": 30,
+     "price": 441.0,
+     "compare": 630.0,
+     "url": "https://www.byfar.com/products/zoe-honey-mahogany-grain-nubuck-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/ZoeHoneyMahoganyGrainNubuckLeather_1.jpg?v=1769681660&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Zoe Nubuck Knee-High Boot",
+     "pct": 30,
+     "price": 441.0,
+     "compare": 630.0,
+     "url": "https://www.byfar.com/products/zoe-cavolo-nero-grain-nubuck-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/ZoeCavoloNeroGrainNubuckLeather_1.jpg?v=1769681625&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Prudent Nubuck Sneaker",
+     "pct": 30,
+     "price": 224.0,
+     "compare": 320.0,
+     "url": "https://www.byfar.com/products/prudent-sneaker-honey-mahogany-grain-nubuck-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/RGG410515.jpg?v=1786370515&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Prudent Leather Sneaker",
+     "pct": 30,
+     "price": 224.0,
+     "compare": 320.0,
+     "url": "https://www.byfar.com/products/prudent-sneaker-cyan-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/PrudentSneakerCyanNappaLeather_1.jpg?v=1769680865&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Miranda Baguette Croco Embossed Shoulder Bag",
+     "pct": 30,
+     "price": 273.0,
+     "compare": 390.0,
+     "url": "https://www.byfar.com/products/miranda-baguette-cavolo-nero-croco-embossed-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/MirandaBaguetteCavoloNeroCrocoEmbossed_1.jpg?v=1769679718&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Mini 2.0 Leather Top-Handle Bag",
+     "pct": 30,
+     "price": 315.0,
+     "compare": 450.0,
+     "url": "https://www.byfar.com/products/mini-2-0-rosalie-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Copyof_RGG6661_3.jpg?v=1769675671&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Mini 2.0 Semi Patent Top-Handle Bag",
+     "pct": 30,
+     "price": 315.0,
+     "compare": 450.0,
+     "url": "https://www.byfar.com/products/mini-2-0-honey-mahogany-semi-patent-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Mini2.0HoneyMahoganySemiPatentLeather_1.jpg?v=1769675615&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Koko Pony Hair Top-Handle Bag",
+     "pct": 30,
+     "price": 273.0,
+     "compare": 390.0,
+     "url": "https://www.byfar.com/products/koko-cheetah-pony-hair-and-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/KokoCheetahPonyHairandNappaLeather_1.jpg?v=1769675544&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Koko Metallic Top-Handle Bag",
+     "pct": 30,
+     "price": 273.0,
+     "compare": 390.0,
+     "url": "https://www.byfar.com/products/koko-silver-mirror-metallic-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/KOKOCHAMPAGNE_1.jpg?v=1782887175&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Gala Metallic Sandal",
+     "pct": 30,
+     "price": 273.0,
+     "compare": 390.0,
+     "url": "https://www.byfar.com/products/gala-champagne-metallic-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/GalaChampagneMetallicLeather_6.jpg?v=1769674721&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Viva Creased Leather Pump",
+     "pct": 25,
+     "price": 322.5,
+     "compare": 430.0,
+     "url": "https://www.byfar.com/products/viva-black-creased-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/viva-black-creased_1-2_c9640c1a-d512-40f1-840f-0b8078d42c65.png?v=1748355662&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Tanya Leather Mule",
+     "pct": 25,
+     "price": 292.5,
+     "compare": 390.0,
+     "url": "https://www.byfar.com/products/tanya-baby-pink-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/TanyaBabyPinkNappaLeather_1.jpg?v=1766133245&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Chimera Interlaced Semi Patent Belt",
+     "pct": 25,
+     "price": 142.5,
+     "compare": 190.0,
+     "url": "https://www.byfar.com/products/chimera-interlaced-belt-black-semi-patent-and-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Chimera_Interlaced_Black_1_1.jpg?v=1755509693&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Lysander Leather Ankle Boot",
+     "pct": 25,
+     "price": 397.5,
+     "compare": 530.0,
+     "url": "https://www.byfar.com/products/lysander-black-lamb-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/P_MWFBO068LL028BK001PL_1_1.jpg?v=1758192802&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Babylady Croco Embossed Mule",
+     "pct": 20,
+     "price": 344.0,
+     "compare": 430.0,
+     "url": "https://www.byfar.com/products/babylady-light-tan-croco-embossed-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/BabyladyLightTanCrocoLeather_1_5a1762c7-320f-4141-875e-2d037640a814.jpg?v=1764932350&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Mini Mini Leather Charm",
+     "pct": 20,
+     "price": 120.0,
+     "compare": 150.0,
+     "url": "https://www.byfar.com/products/mini-mini-rosalie-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/MiniMiniRosalieNappaleather_1.jpg?v=1769679515&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Mini Mini Leather Charm",
+     "pct": 20,
+     "price": 120.0,
+     "compare": 150.0,
+     "url": "https://www.byfar.com/products/mini-mini-cyan-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/MiniMiniCyanNappaLeather_1.jpg?v=1769679206&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Mini Mini Pony Hair Charm",
+     "pct": 20,
+     "price": 120.0,
+     "compare": 150.0,
+     "url": "https://www.byfar.com/products/mini-mini-cheetah-pony-hair-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/MiniMiniCheetahPonyHair_1.jpg?v=1769679164&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Tanya Flat Suede Flat",
+     "pct": 20,
+     "price": 264.0,
+     "compare": 330.0,
+     "url": "https://www.byfar.com/products/tanya-flat-summer-tan-suede-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/TanyaFlatSummerTanSuede_1.jpg?v=1766133308&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Tanya Flat Black Suede Leather",
+     "pct": 20,
+     "price": 264.0,
+     "compare": 330.0,
+     "url": "https://www.byfar.com/products/tanya-flat-black-suede-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/TanyaFlatBlackSuede_1.jpg?v=1766133335&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Dasha 2.0 Leather Flip-Flop Sandal",
+     "pct": 20,
+     "price": 248.0,
+     "compare": 310.0,
+     "url": "https://www.byfar.com/products/dasha-2-0-blood-red-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Dasha2.0BloodRedNappaLeather_1.jpg?v=1766132617&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Tanya Croco Embossed Mule",
+     "pct": 20,
+     "price": 312.0,
+     "compare": 390.0,
+     "url": "https://www.byfar.com/products/tanya-light-tan-croco-embossed-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/TanyaLightTanCrocoLeather_1.jpg?v=1766133292&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Tanya Suede Mule",
+     "pct": 20,
+     "price": 312.0,
+     "compare": 390.0,
+     "url": "https://www.byfar.com/products/tanya-black-suede-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/TanyaBlackSuede_1.jpg?v=1766133273&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Mini Mini Croco Embossed Charm",
+     "pct": 20,
+     "price": 120.0,
+     "compare": 150.0,
+     "url": "https://www.byfar.com/products/mini-mini-light-tan-croco-embossed-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/1355_fc98de2e-2722-4e49-92c7-72e0b9797811.jpg?v=1761818279&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Dasha Heel Leather Heel",
+     "pct": 20,
+     "price": 312.0,
+     "compare": 390.0,
+     "url": "https://www.byfar.com/products/dasha-heel-black-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/DashaHeelBlackNappaLeather_1.jpg?v=1766131536&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Dasha Heel Raffia Heel",
+     "pct": 20,
+     "price": 312.0,
+     "compare": 390.0,
+     "url": "https://www.byfar.com/products/dasha-heel-natural-raffia",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/DashaHeelNaturalRaffia_1.jpg?v=1766131576&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Babygirl Leather Mule",
+     "pct": 20,
+     "price": 312.0,
+     "compare": 390.0,
+     "url": "https://www.byfar.com/products/babygirl-black-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/BabygirlBlackNappaLeather_1_1f560a3b-8ed4-4606-ad21-b9d75fcdf54a.jpg?v=1764931137&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Serena Croco Embossed Mule",
+     "pct": 20,
+     "price": 344.0,
+     "compare": 430.0,
+     "url": "https://www.byfar.com/products/serena-fresh-croco-embossed-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/SerenaFreshCrocoLeather_1.jpg?v=1764934100&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Serena Semi Patent Mule",
+     "pct": 20,
+     "price": 344.0,
+     "compare": 430.0,
+     "url": "https://www.byfar.com/products/serena-black-semi-patent-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/SerenaBlackSemiPatentLeather_1.jpg?v=1764934074&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Babygirl Croco Embossed Mule",
+     "pct": 20,
+     "price": 312.0,
+     "compare": 390.0,
+     "url": "https://www.byfar.com/products/babygirl-fresh-croco-embossed-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/BabygirlFreshCrocoLeather_1.jpg?v=1764085888&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Kimberly Bowler Leather Shoulder Bag",
+     "pct": 20,
+     "price": 312.0,
+     "compare": 390.0,
+     "url": "https://www.byfar.com/products/kimberly-bowler-black-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/KimberlyBowlerBlackNappaLeather_1_8c3f579e-a2ad-4746-a2f6-73061fd4963d.jpg?v=1764932203&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Dasha Heel Pony Hair Heel",
+     "pct": 20,
+     "price": 312.0,
+     "compare": 390.0,
+     "url": "https://www.byfar.com/products/dasha-heel-black-cheetah-pony-hair",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/RGG2527.jpg?v=1767004768&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Mini Mini Semi Patent Charm",
+     "pct": 20,
+     "price": 120.0,
+     "compare": 150.0,
+     "url": "https://www.byfar.com/products/mini-mini-black-semi-patent-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/1358_885898a7-a98f-4cc5-9e05-40a6c0f464fb.jpg?v=1761817541&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Nieves Leather Knee-High Boot",
+     "pct": 20,
+     "price": 472.0,
+     "compare": 590.0,
+     "url": "https://www.byfar.com/products/nieves-black-lamb-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Nieves_Black_1.jpg?v=1755523183&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Nieves Leather Knee-High Boot",
+     "pct": 20,
+     "price": 472.0,
+     "compare": 590.0,
+     "url": "https://www.byfar.com/products/nieves-ristretto-lamb-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Nieves_Ristretto_1_849a2fa7-1cdd-47c1-b2da-a6e742c17d11.jpg?v=1755618295&width=400",
+     "g": "W",
+     "c": "Shoes"
     }
    ]
   },
@@ -10995,528 +11527,6 @@
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SH071SS25_RIP_STOP_CARGO_SHORT_0170.jpg?v=1744901046&width=400",
      "g": "M",
      "c": "Bottoms"
-    }
-   ]
-  },
-  {
-   "brand": "BY FAR",
-   "domain": "www.byfar.com",
-   "cat": "designer",
-   "currency": "EUR",
-   "checked": 186,
-   "on_sale": 58,
-   "max_pct": 50,
-   "median_pct": 30,
-   "top": [
-    {
-     "title": "Eloise Leather Shoulder Bag",
-     "pct": 50,
-     "price": 295.0,
-     "compare": 590.0,
-     "url": "https://www.byfar.com/products/eloise-black-nappa-leather-1",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/EloiseBlackNappaLeather_1_04ab0d49-aa83-4f7e-80c5-7adc1ed627f6.jpg?v=1764313596&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Yaka Creeper Semi Patent Creeper",
-     "pct": 50,
-     "price": 275.0,
-     "compare": 550.0,
-     "url": "https://www.byfar.com/products/yaka-creeper-ristretto-semi-patent-ltr",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Yaka_Creeper_Ristretto_1.jpg?v=1755525318&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Trayana Leather Crossbody Bag",
-     "pct": 50,
-     "price": 345.0,
-     "compare": 690.0,
-     "url": "https://www.byfar.com/products/trayana-black-washed-leather-1",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Trayana_Black_Washed_1_a96f158f-d79f-427d-8dc7-274d727b06dc.jpg?v=1757052480&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Trayana Leather Crossbody Bag",
-     "pct": 50,
-     "price": 345.0,
-     "compare": 690.0,
-     "url": "https://www.byfar.com/products/trayana-limewash-washed-leather-1",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Trayana_Limewash_1_2.jpg?v=1755671341&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Francisco Nappa Mule",
-     "pct": 40,
-     "price": 234.0,
-     "compare": 390.0,
-     "url": "https://www.byfar.com/products/francisco-baby-pink-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/FranciscoBabyPinkNappa_1.jpg?v=1764935589&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Francisco Suede Mule",
-     "pct": 40,
-     "price": 234.0,
-     "compare": 390.0,
-     "url": "https://www.byfar.com/products/francisco-black-suede-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/FranciscoBlackSuedeLeather_1.jpg?v=1764935565&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Amber Folio Semi Patent Shoulder Bag",
-     "pct": 40,
-     "price": 378.0,
-     "compare": 630.0,
-     "url": "https://www.byfar.com/products/amber-folio-black-semi-patent-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/AmberFolioBlackSemiPatent_1.jpg?v=1766133442&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Cush Suede Shoulder Bag",
-     "pct": 40,
-     "price": 276.0,
-     "compare": 460.0,
-     "url": "https://www.byfar.com/products/cush-black-suede-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/CushBlackSuede_1.jpg?v=1766132430&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Baby Kayla Nappa Top-Handle Bag",
-     "pct": 40,
-     "price": 258.0,
-     "compare": 430.0,
-     "url": "https://www.byfar.com/products/baby-kayla-black-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/BabyKaylaBlackNappaLeather_1.jpg?v=1764935662&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Teese Glossy Textured Pump",
-     "pct": 40,
-     "price": 276.0,
-     "compare": 460.0,
-     "url": "https://www.byfar.com/products/teese-pump-black-glossy-textured-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Teese_Pump_Black_1_c2a2fb4c-84e5-43c1-ac49-5e99b79c3d16.jpg?v=1755524971&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Leda Leather Mule",
-     "pct": 40,
-     "price": 258.0,
-     "compare": 430.0,
-     "url": "https://www.byfar.com/products/leda-black-lamb-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Leda_Black_1.jpg?v=1755522832&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Francisco Leather Mule",
-     "pct": 40,
-     "price": 234.0,
-     "compare": 390.0,
-     "url": "https://www.byfar.com/products/francisco-ristretto-and-limewash-lamb-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Francisco_Ristretto_1.jpg?v=1755522466&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Francisco Leather Mule",
-     "pct": 40,
-     "price": 234.0,
-     "compare": 390.0,
-     "url": "https://www.byfar.com/products/francisco-limewash-lamb-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Francisco_Limewash_1.jpg?v=1755521095&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Josiah Leather Ankle Boot",
-     "pct": 40,
-     "price": 294.0,
-     "compare": 490.0,
-     "url": "https://www.byfar.com/products/josiah-mangrove-lamb-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Josiah_Mangrove_1_56b600d1-4b2d-46d1-9d96-78326d772baf.jpg?v=1756294331&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Mini Mini Croco Embossed Charm",
-     "pct": 35,
-     "price": 110.5,
-     "compare": 170.0,
-     "url": "https://www.byfar.com/products/mini-mini-fresh-croco-embossed-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/1352_4895887d-a04a-4a67-b3c2-a638782b5ee1.jpg?v=1761903799&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Mini Mini Leather Charm",
-     "pct": 35,
-     "price": 123.5,
-     "compare": 190.0,
-     "url": "https://www.byfar.com/products/mini-mini-silver-disco-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/RGG2589_2.jpg?v=1765178679&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Mini Mini Semi Patent Charm",
-     "pct": 35,
-     "price": 110.5,
-     "compare": 170.0,
-     "url": "https://www.byfar.com/products/mini-mini-blood-red-semi-patent-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/1356_abd321ff-95b1-44f5-a695-a89fa71fbf9d.jpg?v=1761817496&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Nara Mangrove Semi Patent Leather Crossbody Bag",
-     "pct": 30,
-     "price": 343.0,
-     "compare": 490.0,
-     "url": "https://www.byfar.com/products/nara-mangrove-semi-patent-leather-1",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Nara_Mangrove_Semi_1_d43d0a5f-f4e3-4f1a-b9db-eb764ebd5e54.jpg?v=1755757611&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Prudent Suede Sneaker",
-     "pct": 30,
-     "price": 224.0,
-     "compare": 320.0,
-     "url": "https://www.byfar.com/products/prudent-sneaker-deep-purple-suede-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/PrudentDeepPurpleSuedeLeather_1.jpg?v=1764935365&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Ginny Semi Patent Mary Jane Pump",
-     "pct": 30,
-     "price": 273.0,
-     "compare": 390.0,
-     "url": "https://www.byfar.com/products/ginny-black-semi-patent-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/P_21PFGINPBLW_updated1.jpg?v=1750862315&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Kayla Nappa Shoulder Bag",
-     "pct": 30,
-     "price": 371.0,
-     "compare": 530.0,
-     "url": "https://www.byfar.com/products/kayla-black-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Kayla_Black_Lamb_1_2fa7e10c-5f69-408a-b035-bc5e03f03f7b.jpg?v=1757052591&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Yasha Leather Slingback Pump",
-     "pct": 30,
-     "price": 294.0,
-     "compare": 420.0,
-     "url": "https://www.byfar.com/products/yasha-baby-pink-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/YashaBabyPinkNappaLeather_1.jpg?v=1766132697&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Yasha Leather Slingback Pump",
-     "pct": 30,
-     "price": 294.0,
-     "compare": 420.0,
-     "url": "https://www.byfar.com/products/yasha-black-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/YashaBlackNappaLeather_1_73b27cda-a331-43b8-a87f-f79e57e16e46.jpg?v=1766132756&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Leda Leather Mule",
-     "pct": 30,
-     "price": 301.0,
-     "compare": 430.0,
-     "url": "https://www.byfar.com/products/leda-grape-calf-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/LedaGrapeCalfLeather_1.jpg?v=1766132600&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Dasha 2.0 Leather Flip-Flop Sandal",
-     "pct": 30,
-     "price": 217.0,
-     "compare": 310.0,
-     "url": "https://www.byfar.com/products/dasha-2-0-summer-tan-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Dasha2.0SummerTanNappaLeather_1.jpg?v=1766132652&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Dasha Heel Raffia Heel",
-     "pct": 30,
-     "price": 273.0,
-     "compare": 390.0,
-     "url": "https://www.byfar.com/products/dasha-heel-grape-raffia",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/DashaHeelGrapeRaffia_1_f5f34bc8-0388-4ac8-935c-1308fc06cd4c.jpg?v=1766131626&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Yasha Peep Flat Leather Flat",
-     "pct": 30,
-     "price": 252.0,
-     "compare": 360.0,
-     "url": "https://www.byfar.com/products/yasha-peep-flat-blood-red-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/YashaPeepBloodRedNappaLeather_1.jpg?v=1764932302&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Yasha Peep Flat Leather Flat",
-     "pct": 30,
-     "price": 252.0,
-     "compare": 360.0,
-     "url": "https://www.byfar.com/products/yasha-peep-flat-black-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/YashaPeepBlackNappaLeather_1.jpg?v=1764932271&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Babylady Semi Patent Mule",
-     "pct": 30,
-     "price": 301.0,
-     "compare": 430.0,
-     "url": "https://www.byfar.com/products/babylady-black-semi-patent-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/BabyladyBlackSemiPatentLeather_1_c1c92f14-0dbb-4432-a09f-3c19a41b8a5a.jpg?v=1764932385&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Viva Creased Leather Pump",
-     "pct": 25,
-     "price": 322.5,
-     "compare": 430.0,
-     "url": "https://www.byfar.com/products/viva-black-creased-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/viva-black-creased_1-2_c9640c1a-d512-40f1-840f-0b8078d42c65.png?v=1748355662&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Tanya Leather Mule",
-     "pct": 25,
-     "price": 292.5,
-     "compare": 390.0,
-     "url": "https://www.byfar.com/products/tanya-baby-pink-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/TanyaBabyPinkNappaLeather_1.jpg?v=1766133245&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Chimera Interlaced Semi Patent Belt",
-     "pct": 25,
-     "price": 142.5,
-     "compare": 190.0,
-     "url": "https://www.byfar.com/products/chimera-interlaced-belt-black-semi-patent-and-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Chimera_Interlaced_Black_1_1.jpg?v=1755509693&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Lysander Leather Ankle Boot",
-     "pct": 25,
-     "price": 397.5,
-     "compare": 530.0,
-     "url": "https://www.byfar.com/products/lysander-black-lamb-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/P_MWFBO068LL028BK001PL_1_1.jpg?v=1758192802&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Babylady Croco Embossed Mule",
-     "pct": 20,
-     "price": 344.0,
-     "compare": 430.0,
-     "url": "https://www.byfar.com/products/babylady-light-tan-croco-embossed-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/BabyladyLightTanCrocoLeather_1_5a1762c7-320f-4141-875e-2d037640a814.jpg?v=1764932350&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Tanya Flat Suede Flat",
-     "pct": 20,
-     "price": 264.0,
-     "compare": 330.0,
-     "url": "https://www.byfar.com/products/tanya-flat-summer-tan-suede-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/TanyaFlatSummerTanSuede_1.jpg?v=1766133308&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Tanya Flat Black Suede Leather",
-     "pct": 20,
-     "price": 264.0,
-     "compare": 330.0,
-     "url": "https://www.byfar.com/products/tanya-flat-black-suede-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/TanyaFlatBlackSuede_1.jpg?v=1766133335&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Dasha 2.0 Leather Flip-Flop Sandal",
-     "pct": 20,
-     "price": 248.0,
-     "compare": 310.0,
-     "url": "https://www.byfar.com/products/dasha-2-0-black-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Dasha2.0BlackNappaLeather_1.jpg?v=1766132633&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Dasha 2.0 Leather Flip-Flop Sandal",
-     "pct": 20,
-     "price": 248.0,
-     "compare": 310.0,
-     "url": "https://www.byfar.com/products/dasha-2-0-blood-red-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Dasha2.0BloodRedNappaLeather_1.jpg?v=1766132617&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Tanya Croco Embossed Mule",
-     "pct": 20,
-     "price": 312.0,
-     "compare": 390.0,
-     "url": "https://www.byfar.com/products/tanya-light-tan-croco-embossed-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/TanyaLightTanCrocoLeather_1.jpg?v=1766133292&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Tanya Suede Mule",
-     "pct": 20,
-     "price": 312.0,
-     "compare": 390.0,
-     "url": "https://www.byfar.com/products/tanya-black-suede-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/TanyaBlackSuede_1.jpg?v=1766133273&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Dasha Heel Leather Heel",
-     "pct": 20,
-     "price": 312.0,
-     "compare": 390.0,
-     "url": "https://www.byfar.com/products/dasha-heel-black-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/DashaHeelBlackNappaLeather_1.jpg?v=1766131536&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Dasha Heel Raffia Heel",
-     "pct": 20,
-     "price": 312.0,
-     "compare": 390.0,
-     "url": "https://www.byfar.com/products/dasha-heel-natural-raffia",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/DashaHeelNaturalRaffia_1.jpg?v=1766131576&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Babygirl Leather Mule",
-     "pct": 20,
-     "price": 312.0,
-     "compare": 390.0,
-     "url": "https://www.byfar.com/products/babygirl-black-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/BabygirlBlackNappaLeather_1_1f560a3b-8ed4-4606-ad21-b9d75fcdf54a.jpg?v=1764931137&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Serena Croco Embossed Mule",
-     "pct": 20,
-     "price": 344.0,
-     "compare": 430.0,
-     "url": "https://www.byfar.com/products/serena-fresh-croco-embossed-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/SerenaFreshCrocoLeather_1.jpg?v=1764934100&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Serena Semi Patent Mule",
-     "pct": 20,
-     "price": 344.0,
-     "compare": 430.0,
-     "url": "https://www.byfar.com/products/serena-black-semi-patent-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/SerenaBlackSemiPatentLeather_1.jpg?v=1764934074&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Babygirl Croco Embossed Mule",
-     "pct": 20,
-     "price": 312.0,
-     "compare": 390.0,
-     "url": "https://www.byfar.com/products/babygirl-fresh-croco-embossed-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/BabygirlFreshCrocoLeather_1.jpg?v=1764085888&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Kimberly Bowler Leather Shoulder Bag",
-     "pct": 20,
-     "price": 312.0,
-     "compare": 390.0,
-     "url": "https://www.byfar.com/products/kimberly-bowler-black-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/KimberlyBowlerBlackNappaLeather_1_8c3f579e-a2ad-4746-a2f6-73061fd4963d.jpg?v=1764932203&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Dasha Heel Pony Hair Heel",
-     "pct": 20,
-     "price": 312.0,
-     "compare": 390.0,
-     "url": "https://www.byfar.com/products/dasha-heel-black-cheetah-pony-hair",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/RGG2527.jpg?v=1767004768&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Nieves Leather Knee-High Boot",
-     "pct": 20,
-     "price": 472.0,
-     "compare": 590.0,
-     "url": "https://www.byfar.com/products/nieves-black-lamb-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Nieves_Black_1.jpg?v=1755523183&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Nieves Leather Knee-High Boot",
-     "pct": 20,
-     "price": 472.0,
-     "compare": 590.0,
-     "url": "https://www.byfar.com/products/nieves-ristretto-lamb-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Nieves_Ristretto_1_849a2fa7-1cdd-47c1-b2da-a6e742c17d11.jpg?v=1755618295&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Yaka Boot Leather Knee-High Boot",
-     "pct": 20,
-     "price": 504.0,
-     "compare": 630.0,
-     "url": "https://www.byfar.com/products/yaka-boot-black-washed-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/Yaka_Boot_Black_1_385c484d-513e-435b-848c-60204756e927.jpg?v=1755618502&width=400",
-     "g": "W",
-     "c": "Shoes"
     }
    ]
   },
@@ -12183,7 +12193,7 @@
    "domain": "www.rouje.com",
    "cat": "french",
    "currency": "EUR",
-   "checked": 646,
+   "checked": 645,
    "on_sale": 1,
    "max_pct": 20,
    "median_pct": 20,
@@ -12227,7 +12237,7 @@
    "domain": "www.r13denim.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 893,
+   "checked": 884,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -12238,7 +12248,7 @@
    "domain": "www.citizensofhumanity.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 853,
+   "checked": 842,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -12271,7 +12281,7 @@
    "domain": "www.cuyana.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 967,
+   "checked": 970,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
