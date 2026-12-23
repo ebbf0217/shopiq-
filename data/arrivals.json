@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T01:26:13+00:00",
+ "fetched_at": "2026-12-23T10:12:07+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -10,202 +10,112 @@
    "collection": "https://www.aloyoga.com/collections/new-arrivals",
    "items": [
     {
-     "title": "Alpha Shell Pant - Rich Bordeaux",
-     "price": 238.0,
+     "title": "Airmesh Venus Bralette - Rich Bordeaux",
+     "price": 48.0,
      "compare": null,
-     "type": "Men:Bottoms:Pants",
-     "url": "https://www.aloyoga.com/products/m5240r-alpha-shell-pant-rich-bordeaux",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5240R_06547_b2_s1_a1_dFA26_m257.jpg?v=1791361339&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Love Knots Tie Scrunchie - Vintage Pink",
-     "price": 34.0,
-     "compare": null,
-     "type": "Women:Accessories:Hair Management:Hair Ties",
-     "url": "https://www.aloyoga.com/products/a0225u-love-knots-tie-scrunchie-vintage-pink",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0225U_05818_b1_s1_a2_dSP26.jpg?v=1771359637&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Tennis Club Sweater Knit Cropped Polo - Black/Ivory",
-     "price": 128.0,
-     "compare": null,
-     "type": "Women:Tops:Short Sleeves",
-     "url": "https://www.aloyoga.com/products/w1484r-tennis-club-sweater-knit-cropped-polo-black-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1484R_03850_b1_s1_a1_m143.jpg?v=1749475224&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Pinstripe Daylight Button Down Long Sleeve - Light Provence Blue/White",
-     "price": 138.0,
-     "compare": null,
-     "type": "Women:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/w3893r-pinstripe-daylight-button-down-long-sleeve-light-provence-blue-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3893R_07780_s1_a1_dSP26_m18.jpg?v=1777935234&width=400",
+     "type": "Women:Bras",
+     "url": "https://www.aloyoga.com/products/w9514r-airmesh-venus-bralette-rich-bordeaux",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9514R_06547_b1_s1_a4_dFA26_m241_1.jpg?v=1791270992&width=400",
      "g": "W",
      "c": "Tops"
     },
     {
-     "title": "ALO Softsculpt Precision 1/4 Zip Long Sleeve - California Blue",
-     "price": 118.0,
-     "compare": null,
-     "type": "Women:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/w3967r-alo-softsculpt-precision-1-4-zip-long-sleeve-california-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3967R_08193_b2_s1_a1_dFA26_m280.jpg?v=1786445360&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "High-Waist Dreamscape Trouser (Long) - Brownstone",
-     "price": 118.0,
-     "compare": 148.0,
-     "type": "Women:Bottoms:Pants",
-     "url": "https://www.aloyoga.com/products/w51263r-high-waist-dreamscape-trouser-long-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51263R_06659_b1_s1_a5_m209.jpg?v=1762466497&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft High-Waist Heart Throb Legging - Pink Quartz Heather/White",
-     "price": 93.0,
-     "compare": 134.0,
-     "type": "Women:Bottoms:Leggings",
-     "url": "https://www.aloyoga.com/products/w54172r-alosoft-high-waist-heart-throb-legging-pink-quartz-heather-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54172R_06014_b1_s1_a6_m189.jpg?v=1744131163&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Double Take Long Sleeve 1/4 Zip - Monument",
-     "price": 128.0,
-     "compare": null,
-     "type": "Women:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/m3290r-double-take-long-sleeve-1-4-zip-monument-womens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3290R_03497_b1_s1_a1_dFA26_m241.jpg?v=1785526780&width=400",
-     "g": "U",
-     "c": "Tops"
-    },
-    {
-     "title": "Double Take Long Sleeve 1/4 Zip - Monument",
-     "price": 128.0,
-     "compare": null,
-     "type": "Men:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/m3290r-double-take-long-sleeve-1-4-zip-monument",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3290R_03497_b2_s1_a2_dFA26_m257.png?v=1786465604&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Double Face Wool City Girl Long Coat - Black",
-     "price": 498.0,
-     "compare": null,
-     "type": "Women:Outerwear:Jackets",
-     "url": "https://www.aloyoga.com/products/w4757r-double-face-wool-city-girl-long-coat-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4757R_01_b2_s1_a1_dSP26_m242.jpg?v=1769081550&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Airlift Solar Visor - Crystal Clear Blue",
-     "price": 54.0,
-     "compare": 78.0,
-     "type": "Accessories:Hats:Visors",
-     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-crystal-clear-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0684U_06030_b1_s1_a2.jpg?v=1743529917&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Sherpa Edge Shacket - Java Brown",
-     "price": 238.0,
-     "compare": null,
-     "type": "Men:Outerwear:Jackets",
-     "url": "https://www.aloyoga.com/products/u4029r-sherpa-edge-shacket-java-brown-mens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U4029R_08194_b1_s1_a20_dFA26_m257.jpg?v=1790899656&width=400",
-     "g": "U",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Airlift Polka Dot High-Waist Iconic 90's Capri - Espresso/White",
-     "price": 128.0,
-     "compare": null,
-     "type": "Women:Bottoms:Leggings",
-     "url": "https://www.aloyoga.com/products/w54530r-airlift-polka-dot-high-waist-iconic-90s-capri-espresso-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54530R_04259_b1_s1_a2_dFA26_m18.jpg?v=1786957793&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft Finesse Cami Tank - Vintage Athletic Heather",
-     "price": 58.0,
-     "compare": null,
-     "type": "Women:Tops:Tanks",
-     "url": "https://www.aloyoga.com/products/w2856r-alosoft-finesse-cami-tank-vintage-athletic-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2856R_07081_b2_s1_a1_dFA26_m280.jpg?v=1785483883&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Textured Knit Long Sleeve Polo - Rich Bordeaux",
+     "title": "Suit Up Trouser (Short) - Rich Bordeaux",
      "price": 148.0,
      "compare": null,
-     "type": "Men:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/m3310r-textured-knit-long-sleeve-polo-rich-bordeaux",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3310R_06547_b2_s1_a1_dFA26_m257.jpg?v=1791360955&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Street Essential Tee - Anthracite",
-     "price": 68.0,
-     "compare": null,
-     "type": "Men:Tops:Short Sleeves",
-     "url": "https://www.aloyoga.com/products/m1258r-street-essential-tee-anthracite",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1258R_02125_b2_s1_a1_dFA26_m243.jpg?v=1791360637&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Airlift High-Waist Sleek Capri - Navy",
-     "price": 128.0,
-     "compare": null,
-     "type": "Women:Bottoms:Leggings",
-     "url": "https://www.aloyoga.com/products/w54396r-airlift-high-waist-sleek-capri-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54396R_03842_b2_s1_a1_dSU26_m191.jpg?v=1780100434&width=400",
+     "type": "Women:Bottoms:Pants",
+     "url": "https://www.aloyoga.com/products/w54428r-suit-up-trouser-short-rich-bordeaux",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54187R_06547_b1_s1_a2_dFA26_m18_1.jpg?v=1791269348&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Sweater Sunlit Cardigan - Ivory",
-     "price": 138.0,
+     "title": "Goddess Ribbed First Pick Bra Tank - Black/White",
+     "price": 88.0,
      "compare": null,
-     "type": "Women:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/w31068r-sweater-sunlit-cardigan-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W31068R_03299_b1_s1_a3_dSU26_m191_7e8c9c69-6f6b-4ee3-8147-068c5a341187.jpg?v=1780608456&width=400",
+     "type": "Women:Tops:Tanks",
+     "url": "https://www.aloyoga.com/products/w9960r-goddess-ribbed-first-pick-bra-tank-black-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9960R_06401_b2_s1_a1_dSU26_m241_06d29b2a-eb21-443b-9721-bb6d624ed9fe.jpg?v=1785175772&width=400",
      "g": "W",
      "c": "Tops"
     },
     {
-     "title": "Acrylic Illusion Claw Clip - Dune Grass/Chrome",
-     "price": 44.0,
-     "compare": null,
-     "type": "Women:Accessories:Hair Management:Hair Ties",
-     "url": "https://www.aloyoga.com/products/a0657u-acrylic-illusion-claw-clip-dune-grass-chrome",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0657U_08074_b1_s1_a3_dSU26_1.jpg?v=1784541440&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Match Point Tennis Skirt - Light Provence Blue",
+     "title": "Match Point Tennis Skirt - Azure Blue",
      "price": 78.0,
      "compare": null,
      "type": "Women:Bottoms:Skirts",
-     "url": "https://www.aloyoga.com/products/w6240r-match-point-tennis-skirt-light-provence-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6240R_0968_b1_s1_a2_dSP26_m191.jpg?v=1775104201&width=400",
+     "url": "https://www.aloyoga.com/products/w6240r-match-point-tennis-skirt-azure-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6240R_04830_b1_s1_a2_dSU26_m241.jpg?v=1780654542&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Sway On The Go Jacket - Black",
+     "price": 138.0,
+     "compare": null,
+     "type": "Women:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/w31104r-sway-on-the-go-jacket-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W31104R_01_b2_s1_a3_dSU26_m191.jpg?v=1783620413&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Prismatic Jacket - Black",
+     "price": 158.0,
+     "compare": null,
+     "type": "Women:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/w4839r-prismatic-jacket-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4839R_01_b1_s1_a1_dFA26_m191.jpg?v=1784875891&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Mid-Rise Scout Cargo Pant - Black",
+     "price": 168.0,
+     "compare": null,
+     "type": "Women:Bottoms:Pants",
+     "url": "https://www.aloyoga.com/products/w54277r-mid-rise-scout-cargo-pant-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54277R_01_b1_s1_a4_m134.jpg?v=1766040011&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Tennis Club Sweater Knit Cardigan - Candy Red/White",
+     "price": 124.0,
+     "compare": 178.0,
+     "type": "Women:Outerwear:Coverups:Sweaters",
+     "url": "https://www.aloyoga.com/products/w3847r-tennis-club-sweater-knit-cardigan-candy-red-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3847R_06335_b2_s1_a1_m207.jpg?v=1745838751&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Ribbed Sea Coast Long Sleeve - Black",
+     "price": 74.0,
+     "compare": null,
+     "type": "Women:Tops:Long Sleeves",
+     "url": "https://www.aloyoga.com/products/w3781r-ribbed-sea-coast-long-sleeve-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3781R_01_b1_s1_a1_dSU26_m54_d2d9f108-efaa-4292-a9db-d84c9bd4e60a.jpg?v=1772063194&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Goddess Ribbed First Pick Bra Tank - Azure Blue/White",
+     "price": 88.0,
+     "compare": null,
+     "type": "Women:Tops:Tanks",
+     "url": "https://www.aloyoga.com/products/w9960r-goddess-ribbed-first-pick-bra-tank-azure-blue-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9960R_08039_b2_s1_a12_dSU26_m143.jpg?v=1785184774&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Serenity Wide Leg Sweatpant - Oatmeal Heather",
+     "price": 128.0,
+     "compare": null,
+     "type": "Women:Bottoms:Sweatpants",
+     "url": "https://www.aloyoga.com/products/w54162r-serenity-wide-leg-sweatpant-oatmeal-heather",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54162R_04357_b2_s1_a1_dSP26_m54.jpg?v=1772526507&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -220,34 +130,124 @@
      "c": "Tops"
     },
     {
-     "title": "Sweet Escape Zip Up Hoodie - Vintage Pink",
-     "price": 118.0,
+     "title": "Chill Hoodie - Brownstone",
+     "price": 94.0,
+     "compare": 118.0,
+     "type": "Men:Outerwear:Coverups:Hoodies",
+     "url": "https://www.aloyoga.com/products/m3210r-chill-hoodie-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3210R_06659_b1_s1_a2_m198.jpg?v=1762933540&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Tennis Club Sweater Knit Dress - Navy/Ivory",
+     "price": 148.0,
      "compare": null,
-     "type": "Women:Outerwear:Coverups:Hoodies",
-     "url": "https://www.aloyoga.com/products/w3859r-sweet-escape-zip-up-hoodie-vintage-pink",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3859R_05818_b2_s1_a1_dSP26_m91.jpg?v=1771231278&width=400",
+     "type": "Women:One Piece:Dresses",
+     "url": "https://www.aloyoga.com/products/w8277r-tennis-club-sweater-knit-dress-navy-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8277R_05617_b2_s1_a1_m54.jpg?v=1752223182&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Polar Fleece Wintry Mix Pant - Black",
+     "price": 110.0,
+     "compare": 158.0,
+     "type": "Women:Bottoms:Pants",
+     "url": "https://www.aloyoga.com/products/w51374r-polar-fleece-wintry-mix-pant-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51374R_01_b1_s1_a1_1_m174.jpg?v=1736900719&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "ALO Softsculpt Foldover Flare Legging (Regular) - Bamboo Green",
+     "price": 144.0,
+     "compare": null,
+     "type": "Women:Bottoms:Leggings",
+     "url": "https://www.aloyoga.com/products/w54304r-alo-softsculpt-foldover-flare-legging-bamboo-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9859R_08195_b1_s1_a1000_dFA26_m161.jpg?v=1790783198&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Cropped Timeless Tee - Espresso",
+     "price": 64.0,
+     "compare": null,
+     "type": "Women:Tops:Short Sleeves",
+     "url": "https://www.aloyoga.com/products/w1511r-cropped-timeless-tee-espresso",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1511R_04064_b1_s1_a4_dFA26_m143.jpg?v=1786956463&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airlift Rhythm Scrunchie - Warm Butter",
+     "price": 48.0,
+     "compare": null,
+     "type": "Women:Accessories:Hair Management:Hair Ties",
+     "url": "https://www.aloyoga.com/products/a0851u-airlift-rhythm-scrunchie-warm-butter",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0851U_06026_b1_s1_a1_dFA26.jpg?v=1786666592&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Waffle Chenille Edition Straight Leg Pant - Black",
+     "price": 178.0,
+     "compare": null,
+     "type": "Men:Bottoms:Pants",
+     "url": "https://www.aloyoga.com/products/m5279r-waffle-chenille-edition-straight-leg-pant-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5279R_01_b1_s1_a3_dFA26_m245.jpg?v=1788857251&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "ALO Softsculpt Amp It Up Short Sleeve Bra - Black",
+     "price": 98.0,
+     "compare": null,
+     "type": "Women:Bras",
+     "url": "https://www.aloyoga.com/products/w9972r-alo-softsculpt-amp-it-up-short-sleeve-bra-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9972R_01_b2_s1_a2_dSU26_m241.jpg?v=1786148111&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Conquer Reform Crewneck Short Sleeve - Garnet",
+     "price": 78.0,
+     "compare": null,
+     "type": "Men:Tops:Short Sleeves",
+     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-garnet",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_07949_b2_s1_a1_dSU26_m276.jpg?v=1780925145&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airbrush Streamlined Dress - Candy Heart Pink/White",
+     "price": 138.0,
+     "compare": null,
+     "type": "Women:One Piece:Dresses",
+     "url": "https://www.aloyoga.com/products/w8278r-airbrush-streamlined-dress-candy-heart-pink-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8278R_0998_b2_s1_a1_dSP26_m210.jpg?v=1769081768&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Tennis Club Sweater Knit Cardigan - Black/Ivory",
+     "price": 178.0,
+     "compare": null,
+     "type": "Women:Outerwear:Coverups:Sweaters",
+     "url": "https://www.aloyoga.com/products/w3847r-tennis-club-sweater-knit-cardigan-black-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3847R_01_b1_s1_a3_dWT26_m224.jpg?v=1792516206&width=400",
      "g": "W",
      "c": "Outerwear"
     },
     {
-     "title": "Sherpa Downtown Jacket - Black",
-     "price": 238.0,
+     "title": "Airbrush Splendor Dress - Azure Blue",
+     "price": 138.0,
      "compare": null,
-     "type": "Women:Outerwear:Jackets",
-     "url": "https://www.aloyoga.com/products/w4710r-sherpa-downtown-jacket-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4710R_01_b1_s1_a2_m54.jpg?v=1758530553&width=400",
+     "type": "Women:One Piece:Dresses",
+     "url": "https://www.aloyoga.com/products/w8346r-airbrush-splendor-dress-azure-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8346R_04830_b2_s1_a1_dSU26_m269.png?v=1781007749&width=400",
      "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Captivate Puffer - Black",
-     "price": 248.0,
-     "compare": null,
-     "type": "Women:Outerwear:Jackets",
-     "url": "https://www.aloyoga.com/products/w4701r-captivate-puffer-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4701R_01_b1_s1_a1_m191_1276497d-48cf-4dd4-80a2-d660007848bf.jpg?v=1759281680&width=400",
-     "g": "W",
-     "c": "Outerwear"
+     "c": "Swim"
     },
     {
      "title": "Faux Suede Downtime Short Sleeve - Bone",
@@ -748,6 +748,16 @@
    "collection": "https://www.stinegoya.com/collections/all-new-products",
    "items": [
     {
+     "title": "Cotton Tote - Graphic Rose",
+     "price": 249.0,
+     "compare": null,
+     "type": "Accessories",
+     "url": "https://www.stinegoya.com/products/cotton-tote-accessories-graphic-rose",
+     "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Cotton_Tote-Accessories-SG-PS27-A016-2285-Graphic_Rose.jpg?v=1792590593&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
      "title": "Cotton Tote - Wallpaper",
      "price": 249.0,
      "compare": null,
@@ -974,16 +984,6 @@
      "type": "Pants",
      "url": "https://www.stinegoya.com/products/barrel-fit-pants-pants-rose-embroidery",
      "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Barrel_Fit_Pants-Pants-SG-PS27-P212-2453-Rose_Embroidery.jpg?v=1792590865&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Straight Cropped Pants - Wallpaper",
-     "price": 1999.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.stinegoya.com/products/straight-cropped-pants-pants-wallpaper",
-     "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Straight_Cropped_Pants-Pants-SG-PS27-P209-2579-Wallpaper.jpg?v=1792590849&width=400",
      "g": "W",
      "c": "Bottoms"
     }
@@ -3092,16 +3092,6 @@
      "c": "Tops"
     },
     {
-     "title": "Satin tee white",
-     "price": 1700.0,
-     "compare": 3400.0,
-     "type": "Blouses",
-     "url": "https://www.toteme.com/products/satin-tee-white",
-     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS26_SEASONAL_SHIRTS___BLOUSES_261-WRT0629-FB0546-047_SATIN_TEE_WHITE__3356_A.jpg?v=1759318752&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "Broad coat charcoal",
      "price": 23000.0,
      "compare": null,
@@ -3190,6 +3180,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_FLATS_PS27_SHOES_271-WAS0432-005-317_BAR_PYTHON-EMBOSSED_PUMPS_BLACK_ECRU_side_GB.jpg?v=1790687426&width=400",
      "g": "W",
      "c": "Shoes"
+    },
+    {
+     "title": "Satin lapel tweed coat ecru",
+     "price": 12900.0,
+     "compare": null,
+     "type": "Coat",
+     "url": "https://www.toteme.com/products/satin-lapel-tweed-coat-ecru",
+     "img": "https://cdn.shopify.com/s/files/1/0480/1141/1607/files/TOTEME_ECOM_PS27_OUTERWEAR_271-WRO0372-002-116_SATIN_LAPEL_BOUCLE_COAT_ECRU__2793_A_015db434-d64d-4821-b048-cb257dfe9cf9.jpg?v=1793288419&width=400",
+     "g": "W",
+     "c": "Outerwear"
     }
    ]
   },
@@ -4625,6 +4625,136 @@
    "collection": "https://www.kith.com/collections/new-arrivals",
    "items": [
     {
+     "title": "Essentials Classic Half Raglan Hoodie - Washed Vintage Black",
+     "price": 250.0,
+     "compare": null,
+     "type": "Hoodies",
+     "url": "https://www.kith.com/products/essrw01623-0314",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/ESSRW01623-0314-Detail.jpg?v=1795542735&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Essentials Classic Raglan Hoodie - Sulphur Cloud",
+     "price": 250.0,
+     "compare": null,
+     "type": "Hoodies",
+     "url": "https://www.kith.com/products/essrw01062-0315",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/ESSRW01062-0315-Detail.jpg?v=1795542736&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Essentials Classic Slouchy Sweatpant - Sulphur Cloud",
+     "price": 220.0,
+     "compare": null,
+     "type": "Sweatpants",
+     "url": "https://www.kith.com/products/essrw01064-0315",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/ESSRW01064-0315-Detail.jpg?v=1795542737&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Engineered Garments 14oz Workaday USNA Jacket - Black",
+     "price": 620.0,
+     "compare": null,
+     "type": "Denim Jackets",
+     "url": "https://www.kith.com/products/engtx673-nl103",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/ENGTX673-NL103-Detail.jpg?v=1797276188&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Engineered Garments Workaday Sea Bees Jacket - Indigo",
+     "price": 490.0,
+     "compare": null,
+     "type": "Denim Jackets",
+     "url": "https://www.kith.com/products/engtx654-nl113",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/ENGTX654-NL113-Detail.jpg?v=1797276187&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Engineered Garments Painter Pant - Brown",
+     "price": 400.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.kith.com/products/engtx343-ct302",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/ENGTX343-CT302-Detail.jpg?v=1793733704&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Ksubi Speedrat Halen Krete Short Sleeve Tee - Grey",
+     "price": 180.0,
+     "compare": null,
+     "type": "Short Sleeve Tees",
+     "url": "https://www.kith.com/products/ksumfa26te031-004",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KSUMFA26TE031-004-Detail.jpg?v=1796762310&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Ksubi Slouchy Leather Bomber Jacket - Brown",
+     "price": 1000.0,
+     "compare": null,
+     "type": "Bomber Jackets",
+     "url": "https://www.kith.com/products/ksumfa26jk011-011",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KSUMFA26JK011-011-Detail.jpg?v=1793210944&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Stone Island Jacket - Biscuit",
+     "price": 1450.0,
+     "compare": null,
+     "type": "Jackets",
+     "url": "https://www.kith.com/products/sto4100046s0462v0094",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/STO4100046S0462V0094-Detail.jpg?v=1792440028&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Stone Island Wool Nylon Flannel TC Zip Up Overshirt - Biscuit",
+     "price": 900.0,
+     "compare": null,
+     "type": "Shirts",
+     "url": "https://www.kith.com/products/sto1200033s0451v0094",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/STO1200033S0451V0094-Detail.jpg?v=1792442960&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Stone Island Wool Nylon Flannel TC Loose Fit Sweatpant - Biscuit",
+     "price": 800.0,
+     "compare": null,
+     "type": "Sweatpants",
+     "url": "https://www.kith.com/products/sto3100050s0451v0094",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/STO3100050S0451V0094-Detail.jpg?v=1792440027&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "GOOD ART HLYWD Poplock Triple Cutout A Bracelet - Silver",
+     "price": 445.0,
+     "compare": null,
+     "type": "Bracelets",
+     "url": "https://www.kith.com/products/1210-pop-0tc-090",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/1210-POP-0TC-090-1_f46c609c-8524-4767-8c40-0441a506056c.jpg?v=1783456725&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "ASESPI Comfort Nylon And Cotton Poplin Shirt - Navy",
+     "price": 775.0,
+     "compare": null,
+     "type": "Button Up Shirts",
+     "url": "https://www.kith.com/products/asei-6i19-l176-1098",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/ASEI-6I19-L176-1098-Detail.jpg?v=1796762376&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
      "title": "Kith for The Lord of the Rings One Ring Vintage Tee - Black",
      "price": 70.0,
      "compare": null,
@@ -4683,136 +4813,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/OAKFOS90267132F-Detail.jpg?v=1794433269&width=400",
      "g": "M",
      "c": "Accessories"
-    },
-    {
-     "title": "Oakley x Metalwood Wingtip Dad Cap - Pitch Black",
-     "price": 60.0,
-     "compare": null,
-     "type": "Fitted Caps",
-     "url": "https://www.kith.com/products/oakfos902671021",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/OAKFOS902671021-Detail.jpg?v=1794433271&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Auralee High Twist Cotton Silk Check Shirt - Pink Check",
-     "price": 740.0,
-     "compare": null,
-     "type": "Button Up Shirts",
-     "url": "https://www.kith.com/products/aura26as01kc-pnk",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURA26AS01KC-PNK-Detail.jpg?v=1794929493&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Auralee Wool Cashmere Corduroy 5P Pant - Smoky Brown",
-     "price": 1065.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.kith.com/products/aura26ap03fc-brn",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURA26AP03FC-BRN-Detail.jpg?v=1794929539&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Marni Textured Knit Cardigan - Raisin",
-     "price": 2400.0,
-     "compare": null,
-     "type": "Cardigans",
-     "url": "https://www.kith.com/products/mrncdmg0200a0-00m40",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/MRNCDMG0200A0-00M40-Detail.jpg?v=1794929482&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Marni Cotton Wool Knit Jacket - Lilac",
-     "price": 2400.0,
-     "compare": null,
-     "type": "Jackets",
-     "url": "https://www.kith.com/products/mrnjumg0006nq-rvc40",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/MRNJUMG0006NQ-RVC40-Detail.jpg?v=1795542721&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Loewe Cotton Corduroy Shirt - Orange",
-     "price": 1250.0,
-     "compare": null,
-     "type": "Button Up Shirts",
-     "url": "https://www.kith.com/products/lweh526y05wiv-9100",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/LWEH526Y05WIV-9100-Detail.jpg?v=1794934574&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Khoki Quilt Bomber Jacket - Khaki",
-     "price": 2902.0,
-     "compare": null,
-     "type": "Bomber Jackets",
-     "url": "https://www.kith.com/products/kho26fw-jk-01",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHO26FW-JK-01-Detail.jpg?v=1795542746&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Khoki Vintage Finished Work Jacket - Blue",
-     "price": 2021.0,
-     "compare": null,
-     "type": "Jackets",
-     "url": "https://www.kith.com/products/kho26fw-jk-05",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHO26FW-JK-05-Detail.jpg?v=1795542747&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Khoki Vintage-Effect Checked Puffer Jacket - Red",
-     "price": 1420.0,
-     "compare": null,
-     "type": "Puffers",
-     "url": "https://www.kith.com/products/kho26fw-jk-09-red",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHO26FW-JK-09-RED-Detail.jpg?v=1796762305&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Khoki Quilt Patchwork Sleeves Sweater - Khaki",
-     "price": 850.0,
-     "compare": null,
-     "type": "Sweaters",
-     "url": "https://www.kith.com/products/kho26fw-b-06",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHO26FW-B-06-Detail.jpg?v=1795542747&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Fear Of God Raglan Hoodie - Tarmac",
-     "price": 575.0,
-     "compare": null,
-     "type": "Hoodies",
-     "url": "https://www.kith.com/products/fearw01019-0159",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/FEARW01019-0159-Detail.jpg?v=1795542726&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Fear Of God Wide Leg Sweatpant - Tarmac",
-     "price": 550.0,
-     "compare": null,
-     "type": "Sweatpants",
-     "url": "https://www.kith.com/products/fearw01016-0159",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/FEARW01016-0159-Detail.jpg?v=1795542745&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Essentials Slouchy 90s Hoodie - Vintage Black",
-     "price": 250.0,
-     "compare": null,
-     "type": "Hoodies",
-     "url": "https://www.kith.com/products/essrw01677-0287",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/ESSRW01677-0287-Detail.jpg?v=1795542737&width=400",
-     "g": "M",
-     "c": "Knitwear"
     }
    ]
   },
@@ -4865,8 +4865,8 @@
     },
     {
      "title": "Cropped Ribbed Crew in Everyday Cotton | Italian Straw",
-     "price": 108.0,
-     "compare": null,
+     "price": 76.0,
+     "compare": 108.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-cty-crop-crew-sun",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-12-13_F-SWTR-CTY-CROP-CREW-SUN_01.jpg?v=1796367467&width=400",
@@ -4875,8 +4875,8 @@
     },
     {
      "title": "Cropped Ribbed Crew in Everyday Cotton | Downtown Brown",
-     "price": 108.0,
-     "compare": null,
+     "price": 76.0,
+     "compare": 108.0,
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-cty-crop-crew-brn",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-12-13_F-SWTR-CTY-CROP-CREW-BRN_01.jpg?v=1796236051&width=400",
@@ -5035,8 +5035,8 @@
     },
     {
      "title": "Straight-Leg Trouser in Buttersmooth | Heather Steel",
-     "price": 104.0,
-     "compare": 148.0,
+     "price": 148.0,
+     "compare": null,
      "type": "Bottoms",
      "url": "https://www.everlane.com/products/f-btm-mds-clmn-trsr-steel",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-12-06_F-BTM-MDS-CLMN-TRSR-STEEL_01.jpg?v=1797444695&width=400",
@@ -5045,8 +5045,8 @@
     },
     {
      "title": "Straight-Leg Trouser in Buttersmooth | Dark Charcoal Heather",
-     "price": 104.0,
-     "compare": 148.0,
+     "price": 148.0,
+     "compare": null,
      "type": "Bottoms",
      "url": "https://www.everlane.com/products/f-btm-mds-clmn-trsr-char",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-12-06_F-BTM-MDS-CLMN-TRSR-CHAR_01.jpg?v=1797459108&width=400",
@@ -7689,7 +7689,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-classic-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.101DYO_DUSTYOLIVEPIMACLASSICTEE_1.jpg?v=1793124159&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.101_PIMA_CLASSIC_TEE_FADED_BLUE_VENICE_WASH_82877_1.jpg?v=1790807009&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7899,7 +7899,7 @@
      "compare": null,
      "type": "Coats",
      "url": "https://www.buckmason.com/products/felted-wool-chore-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16057.403_MARLEDMAPLE_MARLEDMAPLE_34125copy.jpg?v=1788209456&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16057.403_HEATHERSMOKE_FELTEDWOOLCHORECOAT_72360_3.jpg?v=1797035931&width=400",
      "g": "W",
      "c": "Outerwear"
     },
