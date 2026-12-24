@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T10:28:31+00:00",
+ "fetched_at": "2026-12-24T18:48:28+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8,7 +8,7 @@
    "cat": "american",
    "currency": "USD",
    "checked": 4998,
-   "on_sale": 4183,
+   "on_sale": 4184,
    "max_pct": 85,
    "median_pct": 60,
    "top": [
@@ -2845,8 +2845,8 @@
    "domain": "www.faithfullthebrand.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 826,
-   "on_sale": 653,
+   "checked": 825,
+   "on_sale": 652,
    "max_pct": 80,
    "median_pct": 60,
    "top": [
@@ -4320,7 +4320,7 @@
    "cat": "multi",
    "currency": "USD",
    "checked": 5000,
-   "on_sale": 495,
+   "on_sale": 491,
    "max_pct": 80,
    "median_pct": 60,
    "top": [
@@ -4465,36 +4465,6 @@
      "c": "Tops"
     },
     {
-     "title": "New Balance Abzorb 1890 - Black / Silver Metallic / Black Cement",
-     "pct": 70,
-     "price": 54.0,
-     "compare": 180.0,
-     "url": "https://www.kith.com/products/nwbu189093h",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/u189093h_nb_02_i.jpg?v=1794501721&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "New Balance ABZORB 1890 - Linen / Pumpernickel / Basil Oil",
-     "pct": 70,
-     "price": 57.0,
-     "compare": 190.0,
-     "url": "https://www.kith.com/products/nbu18904as",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/u18904as_2.jpg?v=1783612400&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "New Balance Abzorb 1890 - Faded Black / Utility Green",
-     "pct": 70,
-     "price": 54.0,
-     "compare": 179.99,
-     "url": "https://www.kith.com/products/nbu189071h",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NBU189071H-Detail.jpg?v=1782325802&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
      "title": "New Balance Abzorb 2000 - Ice Wine / Earth Shadow",
      "pct": 70,
      "price": 51.0,
@@ -4571,6 +4541,36 @@
      "compare": 125.0,
      "url": "https://www.kith.com/products/vecv0702565cj",
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/VECV0702565CJ-Front.jpg?v=1702583953&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Veja Junior V-12 - Extra White / Esplar Platine",
+     "pct": 60,
+     "price": 48.0,
+     "compare": 120.0,
+     "url": "https://www.kith.com/products/vesv0503408cj",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/R04353986_WHITEOTH_M_1.jpg?v=1744124156&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Veja WMNS Campo - Extra White / Aqua",
+     "pct": 60,
+     "price": 60.0,
+     "compare": 150.0,
+     "url": "https://www.kith.com/products/vecp0503645a",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/VECP0503645AVejaCampoExtraWhiteAquaWmns_9143.jpg?v=1732722682&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Veja Baby Pierre - Clay",
+     "pct": 60,
+     "price": 30.0,
+     "compare": 75.0,
+     "url": "https://www.kith.com/products/vebf0303440c",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/BF0303440C_1.jpg?v=1708531302&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -6157,11 +6157,51 @@
    "domain": "www.khaite.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1250,
-   "on_sale": 367,
+   "checked": 1260,
+   "on_sale": 377,
    "max_pct": 50,
    "median_pct": 40,
    "top": [
+    {
+     "title": "Lotta Cardigan in Parchment",
+     "pct": 50,
+     "price": 1400.0,
+     "compare": 2800.0,
+     "url": "https://www.khaite.com/products/lotta-cardigan-in-parchment",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/LOTTA-CARDIGAN_PARCHMENT_18274137-684_GHOST_copy.jpg?v=1777559182&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Miles Loafer in Vintage Brown Leather",
+     "pct": 50,
+     "price": 540.0,
+     "compare": 1080.0,
+     "url": "https://www.khaite.com/products/miles-loafer-35-in-vintage-brown-leather",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/MILES-LOAFER-35_VINTAGE-BROWN_F4060-992-646_A_jpg.jpg?v=1757969860&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Leta Sweater in Biscotti",
+     "pct": 50,
+     "price": 590.0,
+     "compare": 1180.0,
+     "url": "https://www.khaite.com/products/leta-sweater-in-biscotti",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/LETA_BISCOTTI_CASHMERE_GHOST.jpg?v=1746663008&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Marfa Knee-High Boot in Black Leather",
+     "pct": 50,
+     "price": 790.0,
+     "compare": 1580.0,
+     "url": "https://www.khaite.com/products/marfa-classic-flat-knee-high-boot-in-black",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/MARFA_KNEEHIGH_BLACK_1992_Product_4a06d113-a570-4612-ba75-ec44d40fd2f2.jpg?v=1747859992&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
     {
      "title": "Raelle Short in Storm",
      "pct": 50,
@@ -6373,46 +6413,6 @@
      "c": "Shoes"
     },
     {
-     "title": "Colt Wedge in Black Glazed Leather",
-     "pct": 50,
-     "price": 495.0,
-     "compare": 990.0,
-     "url": "https://www.khaite.com/products/colt-wedge-mule-75-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/COLT_WEDGE_BLACK_1.jpg?v=1747936876&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Farley Jean in Benson",
-     "pct": 50,
-     "price": 310.0,
-     "compare": 620.0,
-     "url": "https://www.khaite.com/products/farley-jean-in-benson",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/FARLEY-JEAN_BENSON_1181908040-040_GHOST_jpg.jpg?v=1759328779&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Clover Pant in Grey Melange",
-     "pct": 50,
-     "price": 990.0,
-     "compare": 1980.0,
-     "url": "https://www.khaite.com/products/clover-pant-in-grey-melange",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/CLOVER_WOOL_GREY-MELANGE_GHOST.jpg?v=1747936729&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Liria Sandal in Black Glazed Leather",
-     "pct": 50,
-     "price": 440.0,
-     "compare": 880.0,
-     "url": "https://www.khaite.com/products/liria-sandal-55-in-black-leather",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/LIRIA-SANDAL-55_BLACK_F3101-943-200_A_jpg.jpg?v=1757969759&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
      "title": "Shellar Jacket in Classic Brown Leather",
      "pct": 47,
      "price": 2375.0,
@@ -6461,6 +6461,66 @@
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/SHELLAR_BLACK.jpg?v=1747741037&width=400",
      "g": "W",
      "c": "Outerwear"
+    },
+    {
+     "title": "Auggie Short in Ivory Glow",
+     "pct": 40,
+     "price": 1008.0,
+     "compare": 1680.0,
+     "url": "https://www.khaite.com/products/auggie-short-in-ivory-glow",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/EC77F2D4-6382-48D7-8A19-0F70C539B7E4.jpg?v=1778856409&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Wyatt Jacket in White",
+     "pct": 40,
+     "price": 708.0,
+     "compare": 1180.0,
+     "url": "https://www.khaite.com/products/wyatt-jacket-with-corduroy-collar-in-white",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/WYATT-JACKET_WHITE_1192913100-100_GHOST.jpg?v=1768485678&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Emmylou T-Shirt in Petal",
+     "pct": 40,
+     "price": 192.0,
+     "compare": 320.0,
+     "url": "https://www.khaite.com/products/emmylou-tee-shirt-in-petal",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/EMMYLOU-T-SHIRT_PETAL_2266138-579_GHOST.jpg?v=1768486733&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Pippa Top in Black",
+     "pct": 40,
+     "price": 1128.0,
+     "compare": 1880.0,
+     "url": "https://www.khaite.com/products/pippa-top-in-black",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/PIPPA-TOP_BLACK_2465735-200_GHOST.jpg?v=1768488495&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Garret Jacket in Grey Melange",
+     "pct": 40,
+     "price": 1740.0,
+     "compare": 2900.0,
+     "url": "https://www.khaite.com/products/garret-jacket-in-grey-melange",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/GARRET_GREY-MELANGE_GHOST.jpg?v=1747936907&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Loxley Skirt in Mud Leather",
+     "pct": 40,
+     "price": 2340.0,
+     "compare": 3900.0,
+     "url": "https://www.khaite.com/products/loxley-skirt-in-mud-leather",
+     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/LOXLEY-SKIRT_MUD_4108937-737_GHOST.jpg?v=1755782927&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
      "title": "Roma Pant in Black Wool",
@@ -6601,66 +6661,6 @@
      "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/MEADOW-SWEATER_BLACK-SILK_18298539-200_GHOST.jpg?v=1777559492&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "Yasmina Top in Black Crepe",
-     "pct": 40,
-     "price": 1440.0,
-     "compare": 2400.0,
-     "url": "https://www.khaite.com/products/yasmina-top-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/YASMINA-TOP_BLACK-CREPE_24914114-200_GHOST.jpg?v=1777560093&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Anden Skirt in Black Leather",
-     "pct": 40,
-     "price": 2640.0,
-     "compare": 4400.0,
-     "url": "https://www.khaite.com/products/anden-skirt-in-black-leather",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/ANDEN-SKIRT_BLACK-LEATHER_41851012-200_GHOST.jpg?v=1768486075&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Liria Kitten Heel Sandal in Dattero Suede",
-     "pct": 40,
-     "price": 648.0,
-     "compare": 1080.0,
-     "url": "https://www.khaite.com/products/liria-kitten-heel-sandal-35-in-dattero",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/LIRIA-ANKLE-STRAP-SANDAL-35_DATTERO_F3124-1046-775_A.jpg?v=1777501420&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Marlow Mule in Black Glazed Leather",
-     "pct": 40,
-     "price": 708.0,
-     "compare": 1180.0,
-     "url": "https://www.khaite.com/products/marlow-mule-55-in-black-leather",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/MARLOW-MULE-55_BLACK_F3108-1027-200_A.jpg?v=1768488198&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Raelle Short in Black",
-     "pct": 40,
-     "price": 1320.0,
-     "compare": 2200.0,
-     "url": "https://www.khaite.com/products/raelle-short-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/RAELLE-SHORT_BLACK_3200582-200_GHOST.jpg?v=1768488560&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Claude Dress in Cream",
-     "pct": 40,
-     "price": 1680.0,
-     "compare": 2800.0,
-     "url": "https://www.khaite.com/products/claude-dress-in-cream",
-     "img": "https://cdn.shopify.com/s/files/1/1519/7996/files/CLAUDE-DRESS_CREAM-LINEN_5637232-103_GHOST.jpg?v=1777560584&width=400",
-     "g": "W",
-     "c": "Dresses"
     }
    ]
   },
@@ -9061,26 +9061,6 @@
    "median_pct": 30,
    "top": [
     {
-     "title": "Women's Strappy Siren Grip Sock - Soft Mulberry",
-     "pct": 42,
-     "price": 28.0,
-     "compare": 48.0,
-     "url": "https://www.aloyoga.com/products/a0411w-womens-strappy-siren-grip-sock-soft-mulberry",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0411W_05276_b1_s1_a1.jpg?v=1705688067&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Ribbed Sea Coast Scoop Neck Tank - Lilac Blue",
-     "pct": 42,
-     "price": 28.0,
-     "compare": 48.0,
-     "url": "https://www.aloyoga.com/products/w2757r-ribbed-sea-coast-scoop-neck-tank-lilac-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2757R_05135_b1_s1_a1_1_m54.jpg?v=1704842855&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "Airmesh Venus Bralette - Pink Summer Crush",
      "pct": 42,
      "price": 28.0,
@@ -9099,6 +9079,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9514R_05276_b1_s1_a1_1_m18.jpg?v=1704254573&width=400",
      "g": "W",
      "c": "Tops"
+    },
+    {
+     "title": "Fresh Mini Scrunchie 3-Pack - Bold Red/Sweet Pink/White",
+     "pct": 41,
+     "price": 20.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0290u-fresh-mini-scrunchie-3-pack-bold-red-sweet-pink-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0290U_06243_b1_s1_a1_1.jpg?v=1733508613&width=400",
+     "g": "W",
+     "c": "Accessories"
     },
     {
      "title": "Alosoft Head Start Bra - Athletic Heather Grey",
@@ -9121,16 +9111,6 @@
      "c": "Tops"
     },
     {
-     "title": "Standout Long Sleeve - Soft Mulberry",
-     "pct": 41,
-     "price": 44.0,
-     "compare": 74.0,
-     "url": "https://www.aloyoga.com/products/w3806r-standout-long-sleeve-soft-mulberry",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3806R_05276_b1_s1_a1_1_m54.jpg?v=1706154785&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "5\" Seamless Ribbed Favorite Short - Lilac Blue",
      "pct": 41,
      "price": 46.0,
@@ -9139,16 +9119,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6290R_05135_b1_s1_a1_1_m174.jpg?v=1708648783&width=400",
      "g": "W",
      "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Winter Warm 1/4 Zip Long Sleeve - Soft Mulberry",
-     "pct": 41,
-     "price": 76.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/w3788r-airlift-winter-warm-1-4-zip-long-sleeve-soft-mulberry",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3788R_05276_b1_s1_a1_1_m174.jpg?v=1707785532&width=400",
-     "g": "W",
-     "c": "Tops"
     },
     {
      "title": "Alosoft Head Start Bra - Black",
@@ -9301,14 +9271,44 @@
      "c": "Accessories"
     },
     {
-     "title": "7/8 High-Waist Airbrush Legging - Spruce Green",
+     "title": "Performance Fleece Gloves - Steel Grey",
      "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/w5604r-7-8-high-waist-airbrush-legging-spruce-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5604R_06023_b1_s1_a1_1_m54.jpg?v=1747165528&width=400",
+     "price": 33.0,
+     "compare": 48.0,
+     "url": "https://www.aloyoga.com/products/a0434u-performance-fleece-tech-glove-steel-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0434U_05541_b1_s1_a2.jpg?v=1759942220&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Polar Fleece Wintry Mix Skirt - Ivory",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/w6476r-polar-fleece-wintry-mix-skirt-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6476R_03299_b1_s1_a1_1_m231.jpg?v=1747163463&width=400",
      "g": "W",
      "c": "Bottoms"
+    },
+    {
+     "title": "Washed Low Key Sweat Short - Cool Grey Wash",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6488r-washed-low-key-sweat-short-cool-grey-wash",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6488R_06081_b2_s1_a1_1_m191.jpg?v=1747163452&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Washed Alosoft Crop Finesse Long Sleeve - Cool Grey Wash",
+     "pct": 31,
+     "price": 58.0,
+     "compare": 84.0,
+     "url": "https://www.aloyoga.com/products/w3930r-washed-alosoft-crop-finesse-long-sleeve-cool-grey-wash",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3930R_06081_b1_s1_a1_1_m91.jpg?v=1747165738&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "5\" Revival 2-in-1 Short - Burgundy Truffle/Black",
@@ -9331,16 +9331,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "7\" Crinkle Nylon Excursion Cargo Short - Black",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/m6144r-7-crinkle-nylon-excursion-cargo-short-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6144R_01_b1_s1_a1_1_m180_6f8303b9-db12-439a-9d43-041df7949f26.jpg?v=1747181502&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
      "title": "Cargo Ripstop Trouser - Espresso",
      "pct": 31,
      "price": 82.0,
@@ -9359,6 +9349,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6128R_05819_b1_s1_a1_1_m214.jpg?v=1732566851&width=400",
      "g": "M",
      "c": "Bottoms"
+    },
+    {
+     "title": "Vantage Nylon Ripstop Track Jacket - Burgundy Truffle",
+     "pct": 30,
+     "price": 96.0,
+     "compare": 138.0,
+     "url": "https://www.aloyoga.com/products/m4166r-vantage-nylon-ripstop-track-jacket-burgundy-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4166R_05815_b1_s1_a1_1_m221.jpg?v=1734455376&width=400",
+     "g": "M",
+     "c": "Outerwear"
     },
     {
      "title": "Cable Knit Crew Neck Sweater - Bone",
@@ -9391,36 +9391,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Vantage Nylon Ripstop Track Jacket - Mushroom",
-     "pct": 30,
-     "price": 96.0,
-     "compare": 138.0,
-     "url": "https://www.aloyoga.com/products/m4166r-vantage-nylon-ripstop-track-jacket-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4166R_05498_b1_s1_a1_1_m214.jpg?v=1739238754&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Women's Plush Lush Sock - Burgundy",
-     "pct": 22,
-     "price": 25.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0429w-plush-lush-sock-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0429W_06465_b2_s1_a1.jpg?v=1757540978&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Women's Lettuce Edge Sock - Bright Red",
-     "pct": 22,
-     "price": 25.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0660w-womens-lettuce-edge-sock-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0660W_06662_b1_s1_a1.jpg?v=1763637580&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
      "title": "Unisex Half-Crew Scrunch Sock - Bright Red",
      "pct": 22,
      "price": 25.0,
@@ -9441,6 +9411,46 @@
      "c": "Accessories"
     },
     {
+     "title": "Fresh Mini Scrunchie 3-Pack - Brownstone/White/Clover Green",
+     "pct": 21,
+     "price": 27.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0290u-fresh-mini-scrunchie-3-pack-brownstone-white-clover-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0290U_07914_b1_s1_a2.jpg?v=1762149799&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "All Day Tank - Ballet Pink",
+     "pct": 21,
+     "price": 46.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/w2730r-all-day-tank-ballet-pink",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2730R_05602_b1_s1_a1_1_m199.jpg?v=1720666957&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Chill Short - Italian Plum",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6122r-chill-short-italian-plum-womens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_05603_b1_s1_a1_1_m78.jpg?v=1734054618&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Chill Short - Italian Plum",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m6122r-chill-short-italian-plum",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_05603_b1_s1_a1_1_m204_c464a4bd-dd8a-443a-99a1-623dfab384e0.jpg?v=1734054736&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
      "title": "Alosoft Spotlight Bra - Ballet Pink",
      "pct": 21,
      "price": 54.0,
@@ -9449,26 +9459,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9774R_05602_b1_s1_a1_1_m191.jpg?v=1720665970&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "Conquer Reform Crewneck Short Sleeve - Bluestone",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-bluestone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_04352_b2_s1_a2_m245_1787b5e6-9037-424c-aee3-6d43a9d60142.jpg?v=1760482753&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Solar Visor - Bright Red",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0684u-airlift-solar-visor-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0684U_06662_b1_s1_a3_e1aecc22-65f5-43dc-802e-9a2c3d2d628e.jpg?v=1764974910&width=400",
-     "g": "W",
-     "c": "Accessories"
     },
     {
      "title": "90's Claw Clip - Plum Kiss Clear",
@@ -9561,16 +9551,6 @@
      "c": "Accessories"
     },
     {
-     "title": "Airlift Headband - Green Olive",
-     "pct": 21,
-     "price": 30.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0054u-airlift-headband-green-olive",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0054U_06464_b1_s1_a3.jpg?v=1755903875&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
      "title": "Love Knots Tie Scrunchie - Pink Wild Rose",
      "pct": 21,
      "price": 27.0,
@@ -9589,16 +9569,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_06659_b2_s1_a1_m214.jpg?v=1763420579&width=400",
      "g": "U",
      "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Mesh Just Right Bra - Black",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9853r-airlift-mesh-just-right-bra-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9853R_01_b1_s1_a1_m54.jpg?v=1751046600&width=400",
-     "g": "W",
-     "c": "Tops"
     },
     {
      "title": "Triumph Raglan Tee - Lunar Grey",
@@ -9651,6 +9621,26 @@
      "c": "Bottoms"
     },
     {
+     "title": "ALO Softsculpt Precision Bra - Green Olive",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9858r-alo-softsculpt-precision-bra-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9858R_06464_b1_s1_a3_m191_47613da3-e720-4e5e-966b-5d47c89aff47.jpg?v=1757007628&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Ribbed En Pointe Tank - Burgundy",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9777r-ribbed-en-pointe-tank-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9777R_06465_b1_s1_a1_m54_bb5ce3b3-7bef-4a0d-9783-36bbbd518eb3.jpg?v=1757623665&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
      "title": "7\" Conquer React Performance Short - Burgundy",
      "pct": 21,
      "price": 54.0,
@@ -9659,6 +9649,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_06465_b1_s1_a3_m243.jpg?v=1758574962&width=400",
      "g": "M",
      "c": "Bottoms"
+    },
+    {
+     "title": "Chill Hoodie - Brownstone",
+     "pct": 20,
+     "price": 94.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m3210r-chill-hoodie-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3210R_06659_b1_s1_a2_m198.jpg?v=1762933540&width=400",
+     "g": "M",
+     "c": "Outerwear"
     },
     {
      "title": "7\" Repetition Pro Short - Lunar Grey",
@@ -10220,7 +10220,7 @@
    "cat": "american",
    "currency": "USD",
    "checked": 328,
-   "on_sale": 170,
+   "on_sale": 171,
    "max_pct": 60,
    "median_pct": 30,
    "top": [
@@ -10595,12 +10595,12 @@
      "c": "Shoes"
     },
     {
-     "title": "Men's Cruiser Slip On - Deep Navy (Natural White Sole)",
+     "title": "Men's Wool Cruiser - Soft Eucalyptus (Burnt Olive Sole)",
      "pct": 30,
-     "price": 70.0,
-     "compare": 100.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-slip-on",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12504_26Q1_Cruiser-Slip-On-Deep-Navy-Natural-White-Sole_PDP_LEFT.png?v=1768947157&width=400",
+     "price": 84.0,
+     "compare": 120.0,
+     "url": "https://www.allbirds.com/products/mens-wool-cruiser-soft-eucalyptus-burnt-olive-sole",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12857M085-SOFTEUCALYPTUS_SIDE_TRANSPARENT.png?v=1793753487&width=400",
      "g": "M",
      "c": "Shoes"
     },
@@ -13034,7 +13034,7 @@
    "domain": "www.agolde.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 587,
+   "checked": 593,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -13045,7 +13045,7 @@
    "domain": "www.r13denim.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 880,
+   "checked": 879,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
