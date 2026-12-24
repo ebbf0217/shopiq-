@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T19:03:02+00:00",
+ "fetched_at": "2026-12-24T01:30:18+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8,7 +8,7 @@
    "cat": "american",
    "currency": "USD",
    "checked": 4998,
-   "on_sale": 4184,
+   "on_sale": 4185,
    "max_pct": 85,
    "median_pct": 60,
    "top": [
@@ -929,10 +929,10 @@
    "domain": "www.loveshackfancy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 2094,
-   "on_sale": 1112,
+   "checked": 1978,
+   "on_sale": 969,
    "max_pct": 86,
-   "median_pct": 49,
+   "median_pct": 41,
    "top": [
     {
      "title": "Loeffler Randall Rivka Platform Sandal",
@@ -1115,144 +1115,74 @@
      "c": "Dresses"
     },
     {
-     "title": "Ruffle Mini Luna Rosa Fleur Skirt",
+     "title": "Gillian Wool-Blend Blazer",
      "pct": 70,
-     "price": 74.0,
-     "compare": 245.0,
-     "url": "https://www.loveshackfancy.com/products/ruffle-mini-skirt-ls002-2785",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/PETRACARDIGN_Magnolia_019_2f5245dc-7494-4187-9cc4-13c0b0fe6974.jpg?v=1754661281&width=400",
+     "price": 210.0,
+     "compare": 695.0,
+     "url": "https://www.loveshackfancy.com/products/gillian-jacket-lj853-2752",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/GILLIAN-JACKET-CAMEL-LJ853-2752-012_7a0874d9-8534-49a9-9992-e68341c0f465.jpg?v=1765836862&width=400",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Outerwear"
     },
     {
-     "title": "Delphie Cotton Lace-Detailed Mini Skirt",
+     "title": "Martti Stretch Pointelle Cardigan",
      "pct": 70,
-     "price": 98.0,
-     "compare": 325.0,
-     "url": "https://www.loveshackfancy.com/products/delphie-skirt-ls968-2752",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/DELPHIE-SKIRT-SPICED-BERRY-LS968-2752-086.jpg?v=1765897024&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Romilly Cotton Lace Ruffle Blouse",
-     "pct": 70,
-     "price": 89.0,
-     "compare": 295.0,
-     "url": "https://www.loveshackfancy.com/products/romilly-blouse-t1423-2752",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/DELPHIE-SKIRT-SPICED-BERRY-LS968-2752-033_8037e727-21c8-4150-8924-5496f0bd69d6.jpg?v=1765897243&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Lilias Cotton Mini Dress",
-     "pct": 70,
-     "price": 119.0,
-     "compare": 395.0,
-     "url": "https://www.loveshackfancy.com/products/lilias-dress-d2873-2752",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/LILIAS-DRESS-SPICED-BERRY-D2873-2752-029.jpg?v=1765896559&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Evony Satin Crepe Top",
-     "pct": 70,
-     "price": 80.0,
-     "compare": 265.0,
-     "url": "https://www.loveshackfancy.com/products/evony-top-t1426-2706",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/EVONYTOP-IVORY-T1426-2706_0083.jpg?v=1755631584&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Sibelle Silk Ribbon Mini Dress",
-     "pct": 70,
-     "price": 150.0,
-     "compare": 495.0,
-     "url": "https://www.loveshackfancy.com/products/sibelle-dress-d2856-2692",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/SIBELLEDRESS-BLACK-D2856-2692_2999.jpg?v=1765895518&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Ivania Silk Bubble Shorts",
-     "pct": 70,
-     "price": 104.0,
+     "price": 105.0,
      "compare": 345.0,
-     "url": "https://www.loveshackfancy.com/products/ivania-shorts-lp177-2692",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/MARTICARDIGN_EAUDENIL_008-FrenchRose.jpg?v=1754503645&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Aralina Silk Blouse",
-     "pct": 49,
-     "price": 200.0,
-     "compare": 395.0,
-     "url": "https://www.loveshackfancy.com/products/aralina-blouse-t1410-2692",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/ARALINABLOUSE-BLACK-T1410-2692_3105.jpg?v=1765838161&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Ambrina Bow Print Wide Leg Jeans",
-     "pct": 49,
-     "price": 225.0,
-     "compare": 445.0,
-     "url": "https://www.loveshackfancy.com/products/ambrina-jeans-lp183-2734",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/ivoryAMBRINA_JEANS_BOW_CHAMBRAY_056.jpg?v=1754661372&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Petra Knit Heart Argyle Cardigan",
-     "pct": 49,
-     "price": 150.0,
-     "compare": 295.0,
-     "url": "https://www.loveshackfancy.com/products/petra-cardigan-k1409-2761",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/PETRACARDIGN_PARCHMENT_081.jpg?v=1754504033&width=400",
+     "url": "https://www.loveshackfancy.com/products/martti-cardigan-k1997-2757",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/MARTTICARDIGAN-BLACK-K1997-2757_4521.jpg?v=1759437656&width=400",
      "g": "W",
      "c": "Knitwear"
     },
     {
-     "title": "Baby Carlita Luna Rosa Fleur Pinafore",
-     "pct": 49,
-     "price": 43.0,
-     "compare": 85.0,
-     "url": "https://www.loveshackfancy.com/products/carlita-pinafore-gp019-2785",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/CARLITA_PINAFORE_APPLE_BLOSSOM_029.jpg?v=1754660644&width=400",
+     "title": "Fauber Faux Leather Mini Dress",
+     "pct": 70,
+     "price": 135.0,
+     "compare": 445.0,
+     "url": "https://www.loveshackfancy.com/products/fauber-dress-d2902-2743",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/FAUBERDRESS-BLACK-D2902-2743_4713.jpg?v=1759437211&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Sormina Tartan Cotton Top",
+     "pct": 70,
+     "price": 68.0,
+     "compare": 225.0,
+     "url": "https://www.loveshackfancy.com/products/sormina-top-t1457-2860",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/PDP-2026-11-29T191936.017CHERRY_JUBILEE.jpg?v=1795998000&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Little Girls Violin Sequin Bow Sweatpants",
+     "pct": 70,
+     "price": 41.0,
+     "compare": 135.0,
+     "url": "https://www.loveshackfancy.com/products/violin-sweatpants-ck262-2995",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/arcticblushviolinsweatpants_e2f775d2-7079-4450-bd12-693e5521654b.jpg?v=1761680288&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Balletta Floral Barrette",
-     "pct": 49,
-     "price": 33.0,
-     "compare": 65.0,
-     "url": "https://www.loveshackfancy.com/products/balletta-barrette-la455-2785",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/BALLETTABARRETTE-appleblossom.jpg?v=1754492566&width=400",
+     "title": "Meryl Rib Pointelle Mini Skirt",
+     "pct": 70,
+     "price": 104.0,
+     "compare": 345.0,
+     "url": "https://www.loveshackfancy.com/products/meryl-skirt-k2088-2967",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/MERYL-SKIRT-CANDY-APPLE-K2088-2967-026_0b7848b8-fecf-4dba-8a4b-a011cd7091dd.jpg?v=1761665843&width=400",
      "g": "W",
-     "c": "Accessories"
+     "c": "Bottoms"
     },
     {
-     "title": "Penny Scrunchie Set",
-     "pct": 49,
-     "price": 23.0,
-     "compare": 45.0,
-     "url": "https://www.loveshackfancy.com/products/penny-scrunchie-la004-2785",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/PENNYSCRUNCHIE.jpg?v=1754496944&width=400",
+     "title": "Ruffle Mini Tartan Skirt",
+     "pct": 70,
+     "price": 74.0,
+     "compare": 245.0,
+     "url": "https://www.loveshackfancy.com/products/ruffle-mini-skirt-4-ls002-2860",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/RUFFLE-MINI-SKIRT-CHERRY-JUBILEE-LS002-2860-058.jpg?v=1761666380&width=400",
      "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Oran Luna Rosa Fleur Weekender",
-     "pct": 49,
-     "price": 150.0,
-     "compare": 295.0,
-     "url": "https://www.loveshackfancy.com/products/oran-weekender-la057-2812",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/ORANWEEKENDER-AppleBlossom.jpg?v=1754496919&width=400",
-     "g": "W",
-     "c": "Bags"
+     "c": "Bottoms"
     },
     {
      "title": "Condie Floral Cotton Voile Top",
@@ -1263,36 +1193,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/CONDIE-TOP-RASPBERRY-FIELDS-T1339-2753-019.jpg?v=1756832754&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "Ruffle Mini Pearl-Embellished Skirt",
-     "pct": 49,
-     "price": 165.0,
-     "compare": 325.0,
-     "url": "https://www.loveshackfancy.com/products/ruffle-mini-skirt-ls002-2721",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/RUFFLE-MINI-SKIRT-OFF-WHITE-LS002-2721-072.jpg?v=1756836256&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Baby Lany Cotton Floral Onesie",
-     "pct": 49,
-     "price": 48.0,
-     "compare": 95.0,
-     "url": "https://www.loveshackfancy.com/products/lany-onesie-gt083-2810",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/LANY-ONESIE-SHADOWED-LILAC-GT083-2810-003.jpg?v=1756832611&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Secret Crush Ruffle Mini Skirt",
-     "pct": 49,
-     "price": 125.0,
-     "compare": 245.0,
-     "url": "https://www.loveshackfancy.com/products/ruffle-mini-skirt-ls002-2893",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/SC-RUFFLE-MINI-016-CHANTILLY.jpg?v=1758210798&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "Sabeline Sequin Winding Bow Mini Dress",
@@ -1435,6 +1335,106 @@
      "c": "Accessories"
     },
     {
+     "title": "Little Girls Aldora One-Piece Swimsuit",
+     "pct": 49,
+     "price": 48.0,
+     "compare": 95.0,
+     "url": "https://www.loveshackfancy.com/products/aldora-swimsuit-cw273-3172",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/ALDORASWIMSUIT_f8468da6-07b7-47cf-87fe-23ae1f5754c7-CHAPPARAL_BLUE.jpg?v=1773331970&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Little Girls Finnie Ditsy Floral Bikini",
+     "pct": 49,
+     "price": 48.0,
+     "compare": 95.0,
+     "url": "https://www.loveshackfancy.com/products/finnie-bikini-1-cw274-3172",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/FINNIEBIKINI-ChapparalBlue.jpg?v=1771884202&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Clem Floral Cotton Scarf",
+     "pct": 49,
+     "price": 23.0,
+     "compare": 45.0,
+     "url": "https://www.loveshackfancy.com/products/clem-head-scarf-la499-3337",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/CLEMHEADSCARF-CHAPPARAL_BLUE.jpg?v=1770656614&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Heirloom Print Medium Travel Pouch",
+     "pct": 49,
+     "price": 48.0,
+     "compare": 95.0,
+     "url": "https://www.loveshackfancy.com/products/medium-travel-pouch-la484-3028",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/MEDIUMTRAVELPOUCH-WhisperBlue.jpg?v=1773848156&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Palo Pullover",
+     "pct": 49,
+     "price": 99.0,
+     "compare": 195.0,
+     "url": "https://www.loveshackfancy.com/products/palo-pullover-k1587-1755",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/PALO_PULLOVER--LAVENDER_MIST_007.jpg?v=1773850690&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Livetta Blue Floral Active Skirt",
+     "pct": 48,
+     "price": 85.0,
+     "compare": 165.0,
+     "url": "https://www.loveshackfancy.com/products/livetta-skirt-k2026-2786",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/DIERDRABRA-CIDERSKY-K1810-2786_0061copy_cd1fa629-a863-47dd-98f5-f4c5ca447a3d.jpg?v=1755189299&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Made With Liberty Fabrics Elsette Top",
+     "pct": 48,
+     "price": 153.0,
+     "compare": 295.0,
+     "url": "https://www.loveshackfancy.com/products/elsette-top-t1396-3508",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/AMRINASKIRT-CANDYGARDEN-LS943-3508-ELSETTETOP-CANDYGARDEN-T1396-3508_072.jpg?v=1777391201&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Made With Liberty Fabrics Patten Maxi Skirt",
+     "pct": 48,
+     "price": 255.0,
+     "compare": 495.0,
+     "url": "https://www.loveshackfancy.com/products/patten-skirt-ls945-3508",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/PDP_18petalparade.jpg?v=1777483380&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Made With Liberty Fabrics Zyra One-Piece Swimsuit",
+     "pct": 48,
+     "price": 117.0,
+     "compare": 225.0,
+     "url": "https://www.loveshackfancy.com/products/zyra-swimsuit-lw168-3509",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/ZYRASWIMSUIT-GOLDENHILLSIDE-LW168-3509_007.jpg?v=1777391886&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Made With Liberty Fabrics Esilda Maxi Dress",
+     "pct": 48,
+     "price": 255.0,
+     "compare": 495.0,
+     "url": "https://www.loveshackfancy.com/products/esilda-dress-1-d2245-3508",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/ESILDADRESS-CANDYGARDEN-D2245-3508_003.jpg?v=1777391285&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
      "title": "MR FANCY Kai Blue Floral Swim Shorts",
      "pct": 40,
      "price": 87.0,
@@ -1453,26 +1453,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/PDP-2026-06-08T124329.146BLUE_MARINA.jpg?v=1780937083&width=400",
      "g": "M",
      "c": "Bottoms"
-    },
-    {
-     "title": "Cori Crepe Lace Bow Mini Dress",
-     "pct": 29,
-     "price": 265.0,
-     "compare": 375.0,
-     "url": "https://www.loveshackfancy.com/products/cori-dress-d2934-2883",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/cream20250807_FA25_Hamptons_Editorial_DIsidro_SHOT_14_0012.jpg?v=1755807343&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Larine Pearl-Embellished Cotton Blouse",
-     "pct": 29,
-     "price": 265.0,
-     "compare": 375.0,
-     "url": "https://www.loveshackfancy.com/products/larine-top-t1436-2721",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/LARINE-TOP-OFF-WHITE-T1436-2721-005.jpg?v=1756835705&width=400",
-     "g": "W",
-     "c": "Tops"
     },
     {
      "title": "Edeness Bow Embellished Mini Skirt",
@@ -1533,26 +1513,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/ClassicPlatform4-BALLERINA_PINK.jpg?v=1771949981&width=400",
      "g": "W",
      "c": "Shoes"
-    },
-    {
-     "title": "Dierdra Floral Bow Print Active Bra",
-     "pct": 28,
-     "price": 90.0,
-     "compare": 125.0,
-     "url": "https://www.loveshackfancy.com/products/dierdra-bra-k1810-2830",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/DIERDRABRA-PEONYSUGAR-K1810-2830_0210copy.jpg?v=1755188907&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Girls Secret Crush Billie Skirt",
-     "pct": 28,
-     "price": 90.0,
-     "compare": 125.0,
-     "url": "https://www.loveshackfancy.com/products/billie-skirt-gs106-2893",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/SC-BILLIE-SKIRT-003-CHANTILLY.jpg?v=1758210589&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "Yarn Dye Gingham Napkins - Set of 4",
@@ -1701,6 +1661,46 @@
      "compare": 125.0,
      "url": "https://www.loveshackfancy.com/products/fabielle-top-gt017-1771-color-hibiscus",
      "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/FABIELLE_TOP_-_Hibiscus.jpg?v=1773870146&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Sweetheart Nacova Cotton Hoodie - PINK PEPPERMINT",
+     "pct": 20,
+     "price": 180.0,
+     "compare": 225.0,
+     "url": "https://www.loveshackfancy.com/products/sweetheart-nacova-cotton-hoodie-k1900-3308-color-pink-peppermint",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/NACOVAHOODIE-PINKPEPPERMINT-K1900-3308_164.jpg?v=1773337896&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Sweetheart Lolana Cotton Sweatpants - PINK PEPPERMINT",
+     "pct": 20,
+     "price": 180.0,
+     "compare": 225.0,
+     "url": "https://www.loveshackfancy.com/products/lolana-sweatpant-k1895-3308-color-pink-peppermint",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/LOLANASWEATPANT-PINKPEPPERMINT-K1895-3308_016.jpg?v=1773332086&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Sweetheart Rubin Cropped Tee - PINK PEPPERMINT",
+     "pct": 20,
+     "price": 92.0,
+     "compare": 115.0,
+     "url": "https://www.loveshackfancy.com/products/rubin-cropped-tee-1-lk203-3262-color-pink-peppermint",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/RUBINCROPPEDTEE-PINKPEPPERMINT-LK203-3262_019.jpg?v=1773333666&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Sweetheart Cadelle Sports Bra - PINK PEPPERMINT",
+     "pct": 20,
+     "price": 116.0,
+     "compare": 145.0,
+     "url": "https://www.loveshackfancy.com/products/cadelle-bra-k2148-3159-color-pink-peppermint",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/CADELLEBRA-PINKPEPPERMINT-K2148-3159-HIGHLANDLEGGING-PINKPEPPERMINT-K1467-3159_050.jpg?v=1773329661&width=400",
      "g": "W",
      "c": "Tops"
     }
@@ -2223,8 +2223,8 @@
    "domain": "www.faithfullthebrand.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 832,
-   "on_sale": 659,
+   "checked": 830,
+   "on_sale": 657,
    "max_pct": 80,
    "median_pct": 60,
    "top": [
@@ -4321,6 +4321,448 @@
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BBCJP253P002_BLACK_001_1024x1024_2x_403a6728-4ec7-446a-88dc-547f7ad88c6b.png?v=1759519749&width=400",
      "g": "M",
      "c": "Bottoms"
+    }
+   ]
+  },
+  {
+   "brand": "Kith",
+   "domain": "www.kith.com",
+   "cat": "multi",
+   "currency": "USD",
+   "checked": 5000,
+   "on_sale": 495,
+   "max_pct": 80,
+   "median_pct": 60,
+   "top": [
+    {
+     "title": "Ranra Purs Light Nylon Padded Jacket - Military Olive",
+     "pct": 80,
+     "price": 192.0,
+     "compare": 960.0,
+     "url": "https://www.kith.com/products/amfw26ow01131",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AMFW26OW01131-Detail.jpg?v=1794525924&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Ranra Kennari Cotton Pant - Military Olive",
+     "pct": 80,
+     "price": 94.0,
+     "compare": 470.0,
+     "url": "https://www.kith.com/products/amfw26pa01310-olv",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AMFW26PA01310-OLV-Detail.jpg?v=1794525901&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Ranra Epitome Padded Overshirt - Steeple Grey",
+     "pct": 80,
+     "price": 144.0,
+     "compare": 720.0,
+     "url": "https://www.kith.com/products/amfw26os01132",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AMFW26OS01132-Detail.jpg?v=1797356282&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Ranra Ascender Canvas Nylon Jacket - After Dark",
+     "pct": 80,
+     "price": 150.0,
+     "compare": 750.0,
+     "url": "https://www.kith.com/products/amfw26ow01132",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AMFW26OW01132-Detail.jpg?v=1794525905&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "New Balance 204L - Silver Metallic / Garter Snake",
+     "pct": 70,
+     "price": 33.0,
+     "compare": 109.99,
+     "url": "https://www.kith.com/products/nbu204lswb",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NBU204LSWB-Front.jpg?v=1772636052&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Birkenstock Utti Lace Leve - Cork Brown",
+     "pct": 70,
+     "price": 50.0,
+     "compare": 165.0,
+     "url": "https://www.kith.com/products/bir1031546",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-10at5.17.32PM.jpg?v=1786467742&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Chamula Peace Moc Loafers - Moca",
+     "pct": 70,
+     "price": 59.0,
+     "compare": 198.0,
+     "url": "https://www.kith.com/products/ch8536252-mo",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/CH8536252-MOPeaceMocMoca_0270.jpg?v=1777990421&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Converse First String Chuck Taylor All Star - Silver / Snow White / Black",
+     "pct": 70,
+     "price": 77.0,
+     "compare": 255.0,
+     "url": "https://www.kith.com/products/cna18412c",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/FirstStringChuckTaylorAllStar-Silver-SnowWhite-Black-A18412C-9_bf3592db-4180-4e08-90f5-e965804e428b.jpg?v=1774278181&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Converse First String Chuck Taylor All Star - Natural / Marshmallow",
+     "pct": 70,
+     "price": 69.0,
+     "compare": 230.0,
+     "url": "https://www.kith.com/products/cna19930c",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/converse-first-string-ct-hi-all-star-fs-natural-marshmallow-a19930c-1_1160x_98a91eaf-8f1b-4041-a91f-5fc58a3675f2.jpg?v=1774643933&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "New Balance 2010 - Pink Salt",
+     "pct": 70,
+     "price": 44.0,
+     "compare": 145.0,
+     "url": "https://www.kith.com/products/nwbu2010142",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/U2010142_01.jpg?v=1789992247&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "New Balance 1954R - Slate Grey / Castlerock",
+     "pct": 70,
+     "price": 57.0,
+     "compare": 189.99,
+     "url": "https://www.kith.com/products/nbu195438r",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/new-balance-1954r-1.jpg?v=1784053785&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "New Balance 2010 - Raincloud / Harbor Grey / White",
+     "pct": 70,
+     "price": 48.0,
+     "compare": 159.99,
+     "url": "https://www.kith.com/products/nbu201011n",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NB_U201011N_M028.jpg?v=1775834368&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "New Balance 1906 Loafer - Pink /  Metallic Silver",
+     "pct": 70,
+     "price": 48.0,
+     "compare": 159.99,
+     "url": "https://www.kith.com/products/nbu1906lau",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NBU1906LAUNewBalance1906L_118.jpg?v=1765197728&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "New Balance 983 - Black / Dark Night",
+     "pct": 70,
+     "price": 50.0,
+     "compare": 165.0,
+     "url": "https://www.kith.com/products/nwbu9833m7",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-09-22145906.jpg?v=1790278193&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "New Balance Abzorb 1890 - Black / Silver Metallic / Black Cement",
+     "pct": 70,
+     "price": 54.0,
+     "compare": 180.0,
+     "url": "https://www.kith.com/products/nwbu189093h",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/u189093h_nb_02_i.jpg?v=1794501721&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "New Balance ABZORB 1890 - Linen / Pumpernickel / Basil Oil",
+     "pct": 70,
+     "price": 57.0,
+     "compare": 190.0,
+     "url": "https://www.kith.com/products/nbu18904as",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/u18904as_2.jpg?v=1783612400&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "New Balance Abzorb 1890 - Faded Black / Utility Green",
+     "pct": 70,
+     "price": 54.0,
+     "compare": 179.99,
+     "url": "https://www.kith.com/products/nbu189071h",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NBU189071H-Detail.jpg?v=1782325802&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "New Balance Abzorb 2000 - Ice Wine / Earth Shadow",
+     "pct": 70,
+     "price": 51.0,
+     "compare": 169.99,
+     "url": "https://www.kith.com/products/nbu20002t8",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/u20002t8_2.jpg?v=1775852939&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "New Balance TDS MT2 - Burnt Orange / Blacktop",
+     "pct": 70,
+     "price": 42.0,
+     "compare": 139.99,
+     "url": "https://www.kith.com/products/nbmt27xk",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-13at3.29.48PM.jpg?v=1786709186&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Saucony ProGrid V2 - Black / Night Sky",
+     "pct": 70,
+     "price": 45.0,
+     "compare": 150.0,
+     "url": "https://www.kith.com/products/sas71023-4",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/SAS71023-4-Front.jpg?v=1767982198&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "GUIZIO Low Rise Paillette Skirt - Chocolate",
+     "pct": 70,
+     "price": 89.4,
+     "compare": 298.0,
+     "url": "https://www.kith.com/products/dgf23313w020-choco",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/DGF23313W020-CHOCO-Detail.jpg?v=1793213943&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "New Balance GS 740 - Silver Metallic",
+     "pct": 63,
+     "price": 26.0,
+     "compare": 70.0,
+     "url": "https://www.kith.com/products/nbpz740nw",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PZ740NW_2.jpg?v=1757027352&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Timberland Euro Hiker Cordura - Brown / Forest",
+     "pct": 60,
+     "price": 56.0,
+     "compare": 140.0,
+     "url": "https://www.kith.com/products/tb095100214",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/TB095100214TimberlandEuroHikerMidHikerMediumBrownFullGrain_7358_56e60227-4389-4ed7-9f06-b5697abafa62.jpg?v=1759240190&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Veja WMNS Campo - Extra White / Black",
+     "pct": 60,
+     "price": 70.0,
+     "compare": 175.0,
+     "url": "https://www.kith.com/products/vecp0501537a",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/VECP0501537AVejaCampoExtraWhiteBlackWmns_0229_a61860bc-ae8d-46f4-8ff6-d8413eb2c4df.jpg?v=1746466181&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Veja Junior V-10 - White / Black",
+     "pct": 60,
+     "price": 50.0,
+     "compare": 125.0,
+     "url": "https://www.kith.com/products/vecv0702565cj",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/VECV0702565CJ-Front.jpg?v=1702583953&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Rick Owens WMNS Beatle Bogun Chelsea Boots - Dark Dust",
+     "pct": 60,
+     "price": 704.0,
+     "compare": 1760.0,
+     "url": "https://www.kith.com/products/rp01f6832-loo-78",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/RP01F6832_LOO_78_01.jpg?v=1769625704&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Rick Owens Concordians Calf Pull On Bogun Boots - Black",
+     "pct": 60,
+     "price": 958.0,
+     "compare": 2395.0,
+     "url": "https://www.kith.com/products/rp02e4834-lge-09",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/RP02E4834-LGE-09StivaliInPelleCalfPullOnBogunBlack_12559.jpg?v=1766422554&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Rick Owens WMNS DRKSHDW Mega Bumper Knee High Lunar Boots - Black / Milk",
+     "pct": 60,
+     "price": 528.0,
+     "compare": 1320.0,
+     "url": "https://www.kith.com/products/rods02e7833-do-91",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/RODS02E7833-DO-91MegaBumperKneeHighLunarOverdyedDenimBlackMilk_12929.jpg?v=1757017881&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Nike WMNS Air Max Muse - Black / Metallic Silver",
+     "pct": 50,
+     "price": 80.0,
+     "compare": 160.0,
+     "url": "https://www.kith.com/products/nkfv1920-003",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_FV1920-003_PHSRH000-2000.jpg?v=1743438160&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Nike WMNS Air Max Portal - White / Pure Platinum",
+     "pct": 50,
+     "price": 58.0,
+     "compare": 115.0,
+     "url": "https://www.kith.com/products/nkhf3053-100",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKHF3053-100-Front.jpg?v=1776980885&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Nike WMNS Pegasus Premium - Particle Pink / Metallic Rose Gold / Silt Red",
+     "pct": 50,
+     "price": 110.0,
+     "compare": 220.0,
+     "url": "https://www.kith.com/products/nkhq2593-603",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKHQ2593-603-Front.jpg?v=1760645216&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Nike WMNS V2K Run SE - White / Team Red / Black",
+     "pct": 50,
+     "price": 65.0,
+     "compare": 130.0,
+     "url": "https://www.kith.com/products/nkhq3500-100",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKHQ3500-100WNikeV2KRunSeHWhiteTeamRedBlack_4967_cc0dd68a-c7ad-4768-9f4f-654866cd6198.jpg?v=1767111629&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Nike GS V5 RNR - White / Metallic Silver / Pure Platinum",
+     "pct": 49,
+     "price": 38.0,
+     "compare": 75.0,
+     "url": "https://www.kith.com/products/nkhq6411-103",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_HQ6411-103_PHSRH000-2000.jpg?v=1755875794&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Nike Reactx Rejuven8 - Khaki / Khaki / Khaki",
+     "pct": 49,
+     "price": 38.0,
+     "compare": 75.0,
+     "url": "https://www.kith.com/products/nkhv5060-200",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKHV5060-200-Detail.jpg?v=1784149711&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Nike Blazy - Pine Green / Sail / White",
+     "pct": 49,
+     "price": 48.0,
+     "compare": 95.0,
+     "url": "https://www.kith.com/products/nkim2523-300",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKIM2523-300NIKEBLAZYPINEGREENPINEGREEN-SAIL-WHITE_218.jpg?v=1787241123&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Jordan PS Jordan 3 Retro - Obsidian / Track Red / Chalk / Chalk",
+     "pct": 40,
+     "price": 57.0,
+     "compare": 95.0,
+     "url": "https://www.kith.com/products/jorhq0783-400",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_HQ0783-400_PHSRH001-2000.jpg?v=1795617727&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Jordan TD Jordan 6 Retro Low - Black / Pink Foam / Laser Fuchsia",
+     "pct": 40,
+     "price": 36.0,
+     "compare": 60.0,
+     "url": "https://www.kith.com/products/joriq5607-001",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_IQ5607-001_PHSRH001-2000.jpg?v=1794531351&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Jordan WMNS Air Jordan 6 Low - Black / Desert Berry",
+     "pct": 40,
+     "price": 123.0,
+     "compare": 205.0,
+     "url": "https://www.kith.com/products/jorix5195-001",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_IX5195-001_PHSRH000-2000.jpg?v=1789501972&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Jordan Air Jordan 7 - Phantom / Lime Blast",
+     "pct": 40,
+     "price": 129.0,
+     "compare": 215.0,
+     "url": "https://www.kith.com/products/jbiv6508-030",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_IV6508-030_PHSRH000-2000.jpg?v=1788902499&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Jordan GS Spizike Low - Black / Palomino / Phantom / University Red",
+     "pct": 40,
+     "price": 78.0,
+     "compare": 130.0,
+     "url": "https://www.kith.com/products/jbfq3950-014",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-18122805.jpg?v=1787860499&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Jordan GS Air Jordan 1 Retro Low OG - Black / Palomino / Summit White / Multicolor",
+     "pct": 40,
+     "price": 72.0,
+     "compare": 120.0,
+     "url": "https://www.kith.com/products/jbiv7010-001",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AIR_JORDAN_1_RETRO_LOW_OG_GS.jpg?v=1787343515&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Jordan GS Air Jordan 1 Mid SE - Black / Opti Yellow / Silver",
+     "pct": 40,
+     "price": 72.0,
+     "compare": 120.0,
+     "url": "https://www.kith.com/products/jbiv6811-001",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_IV6811-001_PHSRH000-2000.jpg?v=1785942492&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Nike Air Jordan Grade School Spizike Low - Black / Anthracite",
+     "pct": 40,
+     "price": 75.0,
+     "compare": 125.0,
+     "url": "https://www.kith.com/products/jbfq3950-001",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_FQ3950-001_PHSRH000-2000.jpg?v=1722428841&width=400",
+     "g": "M",
+     "c": "Tops"
     }
    ]
   },
@@ -7135,398 +7577,6 @@
    ]
   },
   {
-   "brand": "Kith",
-   "domain": "www.kith.com",
-   "cat": "multi",
-   "currency": "USD",
-   "checked": 5000,
-   "on_sale": 349,
-   "max_pct": 80,
-   "median_pct": 60,
-   "top": [
-    {
-     "title": "Ranra Purs Light Nylon Padded Jacket - Military Olive",
-     "pct": 80,
-     "price": 192.0,
-     "compare": 960.0,
-     "url": "https://www.kith.com/products/amfw26ow01131",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AMFW26OW01131-Detail.jpg?v=1794525924&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Ranra Kennari Cotton Pant - Military Olive",
-     "pct": 80,
-     "price": 94.0,
-     "compare": 470.0,
-     "url": "https://www.kith.com/products/amfw26pa01310-olv",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AMFW26PA01310-OLV-Detail.jpg?v=1794525901&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Ranra Epitome Padded Overshirt - Steeple Grey",
-     "pct": 80,
-     "price": 144.0,
-     "compare": 720.0,
-     "url": "https://www.kith.com/products/amfw26os01132",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AMFW26OS01132-Detail.jpg?v=1797356282&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Ranra Ascender Canvas Nylon Jacket - After Dark",
-     "pct": 80,
-     "price": 150.0,
-     "compare": 750.0,
-     "url": "https://www.kith.com/products/amfw26ow01132",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AMFW26OW01132-Detail.jpg?v=1794525905&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Birkenstock Utti Lace Leve - Cork Brown",
-     "pct": 70,
-     "price": 50.0,
-     "compare": 165.0,
-     "url": "https://www.kith.com/products/bir1031546",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-10at5.17.32PM.jpg?v=1786467742&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Chamula Peace Moc Loafers - Moca",
-     "pct": 70,
-     "price": 59.0,
-     "compare": 198.0,
-     "url": "https://www.kith.com/products/ch8536252-mo",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/CH8536252-MOPeaceMocMoca_0270.jpg?v=1777990421&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Converse First String Chuck Taylor All Star - Silver / Snow White / Black",
-     "pct": 70,
-     "price": 77.0,
-     "compare": 255.0,
-     "url": "https://www.kith.com/products/cna18412c",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/FirstStringChuckTaylorAllStar-Silver-SnowWhite-Black-A18412C-9_bf3592db-4180-4e08-90f5-e965804e428b.jpg?v=1774278181&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Converse First String Chuck Taylor All Star - Natural / Marshmallow",
-     "pct": 70,
-     "price": 69.0,
-     "compare": 230.0,
-     "url": "https://www.kith.com/products/cna19930c",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/converse-first-string-ct-hi-all-star-fs-natural-marshmallow-a19930c-1_1160x_98a91eaf-8f1b-4041-a91f-5fc58a3675f2.jpg?v=1774643933&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "New Balance 2010 - Pink Salt",
-     "pct": 70,
-     "price": 44.0,
-     "compare": 145.0,
-     "url": "https://www.kith.com/products/nwbu2010142",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/U2010142_01.jpg?v=1789992247&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "New Balance 1954R - Slate Grey / Castlerock",
-     "pct": 70,
-     "price": 57.0,
-     "compare": 189.99,
-     "url": "https://www.kith.com/products/nbu195438r",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/new-balance-1954r-1.jpg?v=1784053785&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "New Balance 2010 - Raincloud / Harbor Grey / White",
-     "pct": 70,
-     "price": 48.0,
-     "compare": 159.99,
-     "url": "https://www.kith.com/products/nbu201011n",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NB_U201011N_M028.jpg?v=1775834368&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "New Balance 1906 Loafer - Pink /  Metallic Silver",
-     "pct": 70,
-     "price": 48.0,
-     "compare": 159.99,
-     "url": "https://www.kith.com/products/nbu1906lau",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NBU1906LAUNewBalance1906L_118.jpg?v=1765197728&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "New Balance 983 - Black / Dark Night",
-     "pct": 70,
-     "price": 50.0,
-     "compare": 165.0,
-     "url": "https://www.kith.com/products/nwbu9833m7",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-09-22145906.jpg?v=1790278193&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "New Balance Abzorb 1890 - Black / Silver Metallic / Black Cement",
-     "pct": 70,
-     "price": 54.0,
-     "compare": 180.0,
-     "url": "https://www.kith.com/products/nwbu189093h",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/u189093h_nb_02_i.jpg?v=1794501721&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "New Balance ABZORB 1890 - Linen / Pumpernickel / Basil Oil",
-     "pct": 70,
-     "price": 57.0,
-     "compare": 190.0,
-     "url": "https://www.kith.com/products/nbu18904as",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/u18904as_2.jpg?v=1783612400&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "New Balance Abzorb 1890 - Faded Black / Utility Green",
-     "pct": 70,
-     "price": 54.0,
-     "compare": 179.99,
-     "url": "https://www.kith.com/products/nbu189071h",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NBU189071H-Detail.jpg?v=1782325802&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "New Balance Abzorb 2000 - Ice Wine / Earth Shadow",
-     "pct": 70,
-     "price": 51.0,
-     "compare": 169.99,
-     "url": "https://www.kith.com/products/nbu20002t8",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/u20002t8_2.jpg?v=1775852939&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "New Balance TDS MT2 - Burnt Orange / Blacktop",
-     "pct": 70,
-     "price": 42.0,
-     "compare": 139.99,
-     "url": "https://www.kith.com/products/nbmt27xk",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-13at3.29.48PM.jpg?v=1786709186&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Saucony ProGrid V2 - Black / Night Sky",
-     "pct": 70,
-     "price": 45.0,
-     "compare": 150.0,
-     "url": "https://www.kith.com/products/sas71023-4",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/SAS71023-4-Front.jpg?v=1767982198&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "GUIZIO Low Rise Paillette Skirt - Chocolate",
-     "pct": 70,
-     "price": 89.4,
-     "compare": 298.0,
-     "url": "https://www.kith.com/products/dgf23313w020-choco",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/DGF23313W020-CHOCO-Detail.jpg?v=1793213943&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "New Balance GS 740 - Silver Metallic",
-     "pct": 63,
-     "price": 26.0,
-     "compare": 70.0,
-     "url": "https://www.kith.com/products/nbpz740nw",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PZ740NW_2.jpg?v=1757027352&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "ABRA Rose Boot - Beige",
-     "pct": 60,
-     "price": 420.0,
-     "compare": 1051.0,
-     "url": "https://www.kith.com/products/abass26ff14-460",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/ABASS26FF14-460RoseBootBeige_4335.jpg?v=1785784854&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "adidas Y-3 Adios 9 - Black / Grey Five / Off White",
-     "pct": 60,
-     "price": 112.0,
-     "compare": 280.0,
-     "url": "https://www.kith.com/products/y3ki9544",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Y3KI9544Y3Adios9Black_316.jpg?v=1785337706&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "adidas Y-3 Adios Pro 4 - Black / Off White / Grey Five",
-     "pct": 60,
-     "price": 132.0,
-     "compare": 330.0,
-     "url": "https://www.kith.com/products/y3ki7128",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Y-3_ADIOS_PRO_4_sneakers_Black_KI7128_01_00_standard_e58e58e0-08ab-4c39-91b3-b735d0605c4c.jpg?v=1783346490&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "adidas Y-3 Adios Pro 4 - Night Red / Warm Clay / Active Maroon",
-     "pct": 60,
-     "price": 132.0,
-     "compare": 330.0,
-     "url": "https://www.kith.com/products/y3ki7791",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Y-3_ADIOS_PRO_4_sneakers_Burgundy_KI7791_01_00_standard.jpg?v=1783346489&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Rick Owens WMNS Beatle Bogun Chelsea Boots - Dark Dust",
-     "pct": 60,
-     "price": 704.0,
-     "compare": 1760.0,
-     "url": "https://www.kith.com/products/rp01f6832-loo-78",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/RP01F6832_LOO_78_01.jpg?v=1769625704&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Rick Owens Concordians Calf Pull On Bogun Boots - Black",
-     "pct": 60,
-     "price": 958.0,
-     "compare": 2395.0,
-     "url": "https://www.kith.com/products/rp02e4834-lge-09",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/RP02E4834-LGE-09StivaliInPelleCalfPullOnBogunBlack_12559.jpg?v=1766422554&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Rick Owens WMNS DRKSHDW Mega Bumper Knee High Lunar Boots - Black / Milk",
-     "pct": 60,
-     "price": 528.0,
-     "compare": 1320.0,
-     "url": "https://www.kith.com/products/rods02e7833-do-91",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/RODS02E7833-DO-91MegaBumperKneeHighLunarOverdyedDenimBlackMilk_12929.jpg?v=1757017881&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Nike WMNS V2K Run SE - White / Team Red / Black",
-     "pct": 50,
-     "price": 65.0,
-     "compare": 130.0,
-     "url": "https://www.kith.com/products/nkhq3500-100",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKHQ3500-100WNikeV2KRunSeHWhiteTeamRedBlack_4967_cc0dd68a-c7ad-4768-9f4f-654866cd6198.jpg?v=1767111629&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Nike Blazy - Pine Green / Sail / White",
-     "pct": 49,
-     "price": 48.0,
-     "compare": 95.0,
-     "url": "https://www.kith.com/products/nkim2523-300",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NKIM2523-300NIKEBLAZYPINEGREENPINEGREEN-SAIL-WHITE_218.jpg?v=1787241123&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Jordan PS Jordan 3 Retro - Obsidian / Track Red / Chalk / Chalk",
-     "pct": 40,
-     "price": 57.0,
-     "compare": 95.0,
-     "url": "https://www.kith.com/products/jorhq0783-400",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_HQ0783-400_PHSRH001-2000.jpg?v=1795617727&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Jordan TD Jordan 6 Retro Low - Black / Pink Foam / Laser Fuchsia",
-     "pct": 40,
-     "price": 36.0,
-     "compare": 60.0,
-     "url": "https://www.kith.com/products/joriq5607-001",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_IQ5607-001_PHSRH001-2000.jpg?v=1794531351&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Jordan WMNS Air Jordan 6 Low - Black / Desert Berry",
-     "pct": 40,
-     "price": 123.0,
-     "compare": 205.0,
-     "url": "https://www.kith.com/products/jorix5195-001",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_IX5195-001_PHSRH000-2000.jpg?v=1789501972&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Jordan Air Jordan 7 - Phantom / Lime Blast",
-     "pct": 40,
-     "price": 129.0,
-     "compare": 215.0,
-     "url": "https://www.kith.com/products/jbiv6508-030",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_IV6508-030_PHSRH000-2000.jpg?v=1788902499&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Jordan GS Spizike Low - Black / Palomino / Phantom / University Red",
-     "pct": 40,
-     "price": 78.0,
-     "compare": 130.0,
-     "url": "https://www.kith.com/products/jbfq3950-014",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/Screenshot2026-08-18122805.jpg?v=1787860499&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Jordan GS Air Jordan 1 Retro Low OG - Black / Palomino / Summit White / Multicolor",
-     "pct": 40,
-     "price": 72.0,
-     "compare": 120.0,
-     "url": "https://www.kith.com/products/jbiv7010-001",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AIR_JORDAN_1_RETRO_LOW_OG_GS.jpg?v=1787343515&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Jordan GS Air Jordan 1 Mid SE - Black / Opti Yellow / Silver",
-     "pct": 40,
-     "price": 72.0,
-     "compare": 120.0,
-     "url": "https://www.kith.com/products/jbiv6811-001",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_IV6811-001_PHSRH000-2000.jpg?v=1785942492&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Nike Air Jordan Grade School Spizike Low - Black / Anthracite",
-     "pct": 40,
-     "price": 75.0,
-     "compare": 125.0,
-     "url": "https://www.kith.com/products/jbfq3950-001",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_FQ3950-001_PHSRH000-2000.jpg?v=1722428841&width=400",
-     "g": "M",
-     "c": "Tops"
-    }
-   ]
-  },
-  {
    "brand": "Abercrombie & Fitch",
    "domain": "www.abercrombie.com",
    "cat": "american",
@@ -8303,8 +8353,8 @@
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 1196,
-   "on_sale": 230,
+   "checked": 968,
+   "on_sale": 193,
    "max_pct": 42,
    "median_pct": 30,
    "top": [
@@ -8337,6 +8387,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9514R_05276_b1_s1_a1_1_m18.jpg?v=1704254573&width=400",
      "g": "W",
      "c": "Tops"
+    },
+    {
+     "title": "Goddess Ribbed Short Sleeve Dress - Black",
+     "pct": 41,
+     "price": 64.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/w8201r-goddess-ribbed-short-sleeve-dress-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8201R_01_b1_s1_a1_1_m91.jpg?v=1761939954&width=400",
+     "g": "W",
+     "c": "Swim"
     },
     {
      "title": "Alosoft Head Start Bra - Athletic Heather Grey",
@@ -8379,26 +8439,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Conquer Reform Long Sleeve With Hood - Woodrose",
-     "pct": 41,
-     "price": 64.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/m3199r-conquer-reform-long-sleeve-with-hood-woodrose",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3199R_03814_b1_s3_a1_1_m110.jpg?v=1709852440&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "All Day Tank - Soft Mulberry",
-     "pct": 41,
-     "price": 34.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/w2730r-all-day-tank-soft-mulberry",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2730R_05276_b1_s1_a001_1_m18.jpg?v=1704256568&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "Airlift Winter Warm 1/4 Zip Long Sleeve - Soft Mulberry",
      "pct": 41,
      "price": 76.0,
@@ -8429,16 +8469,6 @@
      "c": "Tops"
     },
     {
-     "title": "Fresh Mini Scrunchie 3-Pack - Bold Red/Sweet Pink/White",
-     "pct": 41,
-     "price": 20.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0290u-fresh-mini-scrunchie-3-pack-bold-red-sweet-pink-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0290U_06243_b1_s1_a1_1.jpg?v=1733508613&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
      "title": "Alolux High-Waist Me Time Short - Winter Ivy",
      "pct": 41,
      "price": 38.0,
@@ -8457,36 +8487,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05541_b1_s1_a1_1_m76.jpg?v=1734054623&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "Alosoft Ribbed Revelation Tank - Botanical Green",
-     "pct": 41,
-     "price": 40.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-botanical-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05444_b1_s1_a4_1_m54.jpg?v=1724278313&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Prime Trench - Toasted Almond",
-     "pct": 40,
-     "price": 148.0,
-     "compare": 248.0,
-     "url": "https://www.aloyoga.com/products/w4620r-prime-trench-toasted-almond",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4620R_05131_b1_s1_a1_1_m91_15ecb56b-34c5-437c-9f58-34b962c082eb.jpg?v=1742961403&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Airmesh Venus Thong - Sweet Pink",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0285w-airmesh-venus-thong-sweet-pink",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0285W_05817_b1_s1_a1_1_m54_53ee0e68-5f78-4502-a190-439cff5231b9.jpg?v=1736212620&width=400",
-     "g": "W",
-     "c": "Accessories"
     },
     {
      "title": "Sheer Glow Bra - Seashell Blue",
@@ -8559,6 +8559,56 @@
      "c": "Accessories"
     },
     {
+     "title": "Love Knots Tie Scrunchie - Macadamia",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0225u-love-knots-tie-scrunchie-macadamia",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0225U_04831_b1_s1_a2.jpg?v=1747069003&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Unisex Half-Crew Throwback Sock - Smoky Quartz/White",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-smoky-quartz-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_03469_b1_s1_a1.jpg?v=1741696849&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Unisex Half-Crew Throwback Sock - White/Seashell Blue",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-white-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_05506_b1_s1_a1_1.jpg?v=1715967967&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Micro Plisse Oversize Scrunchie - Oat Milk",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0742u-micro-plisse-oversize-scrunchie-oat-milk",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0742U_05850_b1_s1_a3_1_m54.jpg?v=1734370919&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Bead It Oversized Scrunchie - Spearmint",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-spearmint",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_06326_b1_s1_a2_m.jpg?v=1747803185&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
      "title": "5\" Revival 2-in-1 Short - Burgundy Truffle/Black",
      "pct": 31,
      "price": 68.0,
@@ -8585,16 +8635,6 @@
      "compare": 98.0,
      "url": "https://www.aloyoga.com/products/m6144r-7-crinkle-nylon-excursion-cargo-short-black",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6144R_01_b1_s1_a1_1_m180_6f8303b9-db12-439a-9d43-041df7949f26.jpg?v=1747181502&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Triumph Tee - Seashell Blue",
-     "pct": 31,
-     "price": 40.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/m1257r-triumph-tee-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1257R_05442_b1_s1_a1_m236.jpg?v=1750068272&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -8649,14 +8689,24 @@
      "c": "Bottoms"
     },
     {
-     "title": "Women's Lettuce Edge Sock - Bright Red",
-     "pct": 22,
-     "price": 25.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0660w-womens-lettuce-edge-sock-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0660W_06662_b1_s1_a1.jpg?v=1763637580&width=400",
-     "g": "W",
-     "c": "Accessories"
+     "title": "Takeaway Track Pant - Limestone",
+     "pct": 30,
+     "price": 103.0,
+     "compare": 148.0,
+     "url": "https://www.aloyoga.com/products/m5172r-takeaway-track-pant-limestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5172R_04457_b1_s1_a1_m214.jpg?v=1746504008&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Vantage Nylon Ripstop Track Jacket - Mushroom",
+     "pct": 30,
+     "price": 96.0,
+     "compare": 138.0,
+     "url": "https://www.aloyoga.com/products/m4166r-vantage-nylon-ripstop-track-jacket-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4166R_05498_b1_s1_a1_1_m214.jpg?v=1739238754&width=400",
+     "g": "M",
+     "c": "Outerwear"
     },
     {
      "title": "Women's Lettuce Edge Sock - Candlelight Yellow",
@@ -8727,46 +8777,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_04352_b1_s1_a2_m207.jpg?v=1759985795&width=400",
      "g": "W",
      "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft Spotlight Bra - Ballet Pink",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9774r-alosoft-spotlight-bra-ballet-pink",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9774R_05602_b1_s1_a1_1_m191.jpg?v=1720665970&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Alosoft Ribbed Revelation Tank - Ballet Pink",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-ballet-pink",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05602_b1_s1_a3_dSP26_m18.jpg?v=1771612363&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "All Day Tank - Ballet Pink",
-     "pct": 21,
-     "price": 46.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/w2730r-all-day-tank-ballet-pink",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2730R_05602_b1_s1_a1_1_m199.jpg?v=1720666957&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airlift Headband - Bright Red",
-     "pct": 21,
-     "price": 30.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0054u-airlift-headband-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0054U_06662_b1_s1_a3.jpg?v=1763743612&width=400",
-     "g": "W",
-     "c": "Accessories"
     },
     {
      "title": "Alosoft Back For More Tee - Bright Red",
@@ -8899,6 +8909,56 @@
      "c": "Accessories"
     },
     {
+     "title": "Women's Pivot Barre Sock - Bright Red",
+     "pct": 21,
+     "price": 30.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0094w-womens-pivot-barre-sock-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0094W_06662_b1_s1_a1.jpg?v=1763664705&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "High-Waist Socialite Short - Candlelight Yellow",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6522r-high-waist-socialite-short-candlelight-yellow",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6522R_06645_b2_s1_a1_m190.jpg?v=1766052162&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "ALO Softsculpt Precision Bra - Green Olive",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9858r-alo-softsculpt-precision-bra-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9858R_06464_b1_s1_a3_m191_47613da3-e720-4e5e-966b-5d47c89aff47.jpg?v=1757007628&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Ribbed En Pointe Tank - Burgundy",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9777r-ribbed-en-pointe-tank-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9777R_06465_b1_s1_a1_m54_bb5ce3b3-7bef-4a0d-9783-36bbbd518eb3.jpg?v=1757623665&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Wild Thing Bra - Pink Wild Rose",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9609r-wild-thing-bra-pink-wild-rose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9609R_06463_b1_s1_a4_m191.jpg?v=1753710887&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
      "title": "7\" Conquer React Performance Short - Burgundy",
      "pct": 21,
      "price": 54.0,
@@ -8955,26 +9015,6 @@
      "compare": 148.0,
      "url": "https://www.aloyoga.com/products/m3259r-light-weight-takeaway-track-pullover-burgundy",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3259R_06465_b1_s1_a1_m253_8b7bd98e-ca00-4a0f-98e7-b00b54ad1750.jpg?v=1766783062&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Conquer 1/4 Zip Reform Long Sleeve - Green Olive",
-     "pct": 20,
-     "price": 86.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/m3193r-conquer-1-4-zip-reform-long-sleeve-green-olive",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3193R_06464_b2_s1_a1_m257.jpg?v=1757356001&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Chill Vintage Wash Hoodie - Bluestone Wash",
-     "pct": 20,
-     "price": 102.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/m3254r-chill-vintage-wash-hoodie-bluestone-wash",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3254R_05435_b1_s1_a4_m243.jpg?v=1760082471&width=400",
      "g": "M",
      "c": "Outerwear"
     },
@@ -10501,11 +10541,21 @@
    "domain": "www.hommegirls.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 179,
-   "on_sale": 83,
-   "max_pct": 70,
+   "checked": 180,
+   "on_sale": 84,
+   "max_pct": 71,
    "median_pct": 50,
    "top": [
+    {
+     "title": "Dress Socks in Black",
+     "pct": 71,
+     "price": 16.0,
+     "compare": 55.0,
+     "url": "https://www.hommegirls.com/products/dress-socks-in-black",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/DressSocks_HGKN020_Black-1.jpg?v=1773167939&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
     {
      "title": "Cropped Shirt in Multi Blue Stripe",
      "pct": 70,
@@ -10743,16 +10793,6 @@
      "compare": 135.0,
      "url": "https://www.hommegirls.com/products/hg-x-fotl-crewneck-sweatshirt-in-green",
      "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Greensweatshirt-Front.jpg?v=1757429168&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "HommeGirls x Fruit Of The Loom Sweatshirt in Yellow",
-     "pct": 50,
-     "price": 68.0,
-     "compare": 135.0,
-     "url": "https://www.hommegirls.com/products/hg-x-fotl-crewneck-sweatshirt-in-yellow",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Yellowsweatshirt-Front.jpg?v=1758885039&width=400",
      "g": "W",
      "c": "Knitwear"
     },
@@ -12685,7 +12725,7 @@
    "domain": "www.r13denim.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 884,
+   "checked": 880,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -12696,7 +12736,7 @@
    "domain": "www.citizensofhumanity.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 846,
+   "checked": 845,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -12707,7 +12747,7 @@
    "domain": "madhappy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 935,
+   "checked": 936,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -12751,7 +12791,7 @@
    "domain": "www.stussy.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 846,
+   "checked": 849,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -12795,7 +12835,7 @@
    "domain": "gallerydept.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 287,
+   "checked": 280,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,

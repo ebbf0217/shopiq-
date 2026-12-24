@@ -1,11 +1,50 @@
 {
- "fetched_at": "2026-12-23T19:03:02+00:00",
+ "fetched_at": "2026-12-24T01:30:18+00:00",
  "tracking_since": "2026-11-24T07:03:45+00:00",
- "runs_compared": 90,
- "products_tracked": 40112,
- "new_this_run": 10,
- "total": 1510,
+ "runs_compared": 91,
+ "products_tracked": 39759,
+ "new_this_run": 3,
+ "total": 1503,
  "items": [
+  {
+   "title": "Japanese Loomstate Selvedge Original Jean",
+   "brand": "Buck Mason",
+   "g": "W",
+   "c": "Bottoms",
+   "currency": "USD",
+   "url": "https://www.buckmason.com/products/japanese-loomstate-selvedge-original-jean",
+   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW12148.1727_JAPANESESELVEDGEORIGINALJEAN_B017_63057_8.jpg?v=1798067903&width=400",
+   "old": 278.0,
+   "new": 208.0,
+   "pct": 25,
+   "detected_at": "2026-12-24T01:30:18+00:00"
+  },
+  {
+   "title": "Archive Standard-Fit Cotton Crew | Navy / Burgundy",
+   "brand": "Everlane",
+   "g": "M",
+   "c": "Knitwear",
+   "currency": "USD",
+   "url": "https://www.everlane.com/products/m-t-fvj-crew-tee-nvystpe",
+   "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-09-13_M-T-FVJ-CREW-TEE-NVYSTPE_M1.jpg?v=1789769338&width=400",
+   "old": 38.0,
+   "new": 29.0,
+   "pct": 24,
+   "detected_at": "2026-12-24T01:30:18+00:00"
+  },
+  {
+   "title": "Cashmere Cropped Cardigan | Hunter Green",
+   "brand": "Everlane",
+   "g": "W",
+   "c": "Knitwear",
+   "currency": "USD",
+   "url": "https://www.everlane.com/products/womens-cashmere-in-cropped-cardigan-hunter-green",
+   "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/cc19185c_9881.jpg?v=1769799610&width=400",
+   "old": 107.0,
+   "new": 89.0,
+   "pct": 17,
+   "detected_at": "2026-12-24T01:30:18+00:00"
+  },
   {
    "title": "The Box-Cut Tee in Essential Cotton | Peyote | No Pocket",
    "brand": "Everlane",
@@ -19465,45 +19504,6 @@
    "old": 88.0,
    "new": 75.0,
    "pct": 15,
-   "detected_at": "2026-12-23T01:26:13+00:00"
-  },
-  {
-   "title": "Little Girls Billie Heart Print Skirt",
-   "brand": "LoveShackFancy",
-   "g": "W",
-   "c": "Bottoms",
-   "currency": "USD",
-   "url": "https://www.loveshackfancy.com/products/billie-skirt-15-cs079-3147",
-   "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/FABIELLETOP-ANGELKISS-CT110-3147BILLIESKIRT-ANGELKISS-CS079-3147_188_eef450a5-77cc-499d-8e8e-107c89deb6b1.jpg?v=1768937586&width=400",
-   "old": 88.0,
-   "new": 75.0,
-   "pct": 15,
-   "detected_at": "2026-12-23T01:26:13+00:00"
-  },
-  {
-   "title": "Norinda Floral Quilted Jacket",
-   "brand": "LoveShackFancy",
-   "g": "W",
-   "c": "Outerwear",
-   "currency": "USD",
-   "url": "https://www.loveshackfancy.com/products/norinda-jacket-ul-li-lj916-3671",
-   "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/INKWASH2_b44d5b28-dd80-442d-876a-2272b95615b7.jpg?v=1788887290&width=400",
-   "old": 495.0,
-   "new": 425.0,
-   "pct": 14,
-   "detected_at": "2026-12-23T01:26:13+00:00"
-  },
-  {
-   "title": "Lace Panty",
-   "brand": "LoveShackFancy",
-   "g": "W",
-   "c": "Bottoms",
-   "currency": "USD",
-   "url": "https://www.loveshackfancy.com/products/bejewled-panty-li010",
-   "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/Pantybabypink.jpg?v=1778704211&width=400",
-   "old": 21.0,
-   "new": 18.0,
-   "pct": 14,
    "detected_at": "2026-12-23T01:26:13+00:00"
   }
  ]
