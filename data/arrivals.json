@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T10:40:30+00:00",
+ "fetched_at": "2026-12-25T18:45:01+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -9,26 +9,6 @@
    "currency": "USD",
    "collection": "https://www.aloyoga.com/collections/new-arrivals",
    "items": [
-    {
-     "title": "Vantage Nylon Ripstop Track Jacket - Mushroom",
-     "price": 96.0,
-     "compare": 138.0,
-     "type": "Men:Outerwear:Jackets",
-     "url": "https://www.aloyoga.com/products/m4166r-vantage-nylon-ripstop-track-jacket-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4166R_05498_b1_s1_a1_1_m214.jpg?v=1739238754&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Airlift Headband - Green Olive",
-     "price": 30.0,
-     "compare": 38.0,
-     "type": "Women:Accessories:Hair Management:Headbands",
-     "url": "https://www.aloyoga.com/products/a0054u-airlift-headband-green-olive",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0054U_06464_b1_s1_a3.jpg?v=1755903875&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
     {
      "title": "Seamless Ribbed Favorite Onesie - Navy",
      "price": 128.0,
@@ -40,16 +20,6 @@
      "c": "Swim"
     },
     {
-     "title": "ALO Softsculpt Amp It Up Short Sleeve Bra - Black",
-     "price": 98.0,
-     "compare": null,
-     "type": "Women:Bras",
-     "url": "https://www.aloyoga.com/products/w9972r-alo-softsculpt-amp-it-up-short-sleeve-bra-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9972R_01_b2_s1_a2_dSU26_m241.jpg?v=1786148111&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "7\" Circuit Short - Navy",
      "price": 68.0,
      "compare": null,
@@ -57,16 +27,6 @@
      "url": "https://www.aloyoga.com/products/m6123r-7-circuit-short-navy",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6123R_03842_b1_s3_a3_1_m93.jpg?v=1719963403&width=400",
      "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Tennis Club Sweater Knit Skirt - White/Spruce Green",
-     "price": 68.0,
-     "compare": 98.0,
-     "type": "Women:Bottoms:Skirts",
-     "url": "https://www.aloyoga.com/products/w6427r-tennis-club-sweater-knit-skirt-white-spruce-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6427R_06054_b1_s1_a1_1_m54.jpg?v=1747165457&width=400",
-     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -108,16 +68,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3233R_01_b1_s3_a1_1_m93.jpg?v=1705085924&width=400",
      "g": "M",
      "c": "Outerwear"
-    },
-    {
-     "title": "Mesh Sheer Illusion Tank - Black",
-     "price": 54.0,
-     "compare": null,
-     "type": "Women:Tops:Tanks",
-     "url": "https://www.aloyoga.com/products/w2758r-mesh-sheer-illusion-tank-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2758R_01_b1_s1_a1_1_m18.jpg?v=1705347571&width=400",
-     "g": "W",
-     "c": "Tops"
     },
     {
      "title": "Seamless Chosen Tank - Black",
@@ -168,6 +118,56 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A1055U_05438_b1_s1_a1_dFA26.jpg?v=1788433147&width=400",
      "g": "U",
      "c": "Bags"
+    },
+    {
+     "title": "ALO Daily Voyage - Gravel Leather",
+     "price": 3300.0,
+     "compare": null,
+     "type": "Accessories:Luxury:Bag:Duffle",
+     "url": "https://www.aloyoga.com/products/a1048u-alo-daily-voyage-gravel-leather",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A1048U_05438_b1_s1_a1_dFA26.jpg?v=1788429017&width=400",
+     "g": "U",
+     "c": "Bags"
+    },
+    {
+     "title": "Sweater Knit Unwind Long Sleeve - Espresso",
+     "price": 138.0,
+     "compare": null,
+     "type": "Women:Tops:Long Sleeves",
+     "url": "https://www.aloyoga.com/products/w31030r-sweater-knit-unwind-long-sleeve-espresso",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W31030R_04064_b1_s1_a4_dSP26_m241.jpg?v=1769148578&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airlift A-List Onesie - Burgundy Truffle",
+     "price": 103.0,
+     "compare": 148.0,
+     "type": "Women:One Piece:Onesies",
+     "url": "https://www.aloyoga.com/products/w8283r-airlift-a-list-onesie-burgundy-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8283R_05815_b1_s1_a1_m54.jpg?v=1769643535&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Cropped 1/4 Zip Alumni Pullover - Sunshine",
+     "price": 128.0,
+     "compare": null,
+     "type": "Women:Outerwear:Coverups:Pullovers",
+     "url": "https://www.aloyoga.com/products/w3660r-cropped-1-4-zip-alumni-pullover-sunshine",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1406R_0967_b2_s1_a1_dSP26_m190_d872e057-34cd-4a16-9431-49c9778e542f.jpg?v=1773830842&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Washed Low Key Sweat Short - Cool Grey Wash",
+     "price": 54.0,
+     "compare": 78.0,
+     "type": "Women:Bottoms:Shorts",
+     "url": "https://www.aloyoga.com/products/w6488r-washed-low-key-sweat-short-cool-grey-wash",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6488R_06081_b2_s1_a1_1_m191.jpg?v=1747163452&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
      "title": "Faux Suede Downtime Short Sleeve - Bone",
@@ -4545,6 +4545,216 @@
    "collection": "https://www.kith.com/collections/new-arrivals",
    "items": [
     {
+     "title": "&Kin & New Balance Boucle Alpaca Bennie Hoodie - Combat",
+     "price": 595.0,
+     "compare": null,
+     "type": "Hoodies",
+     "url": "https://www.kith.com/products/khma030395-3068",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA030395-3068-Detail_d5401512-8cf2-40c0-95e3-5d45775f0933.jpg?v=1797442144&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "&Kin & New Balance Boucle Alpaca Javier Quarter Zip - Heather Grey",
+     "price": 595.0,
+     "compare": null,
+     "type": "Quarter Zips",
+     "url": "https://www.kith.com/products/khma030394-151",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA030394-151-Detail.jpg?v=1797441871&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "&Kin & New Balance Boucle Alpaca Braylee Crewneck - Lagoon",
+     "price": 495.0,
+     "compare": null,
+     "type": "Crewnecks",
+     "url": "https://www.kith.com/products/khma030393-5159",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA030393-5159-Detail.jpg?v=1797441875&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "&Kin & New Balance Madison Track Jacket - Rich",
+     "price": 395.0,
+     "compare": null,
+     "type": "Track Jackets",
+     "url": "https://www.kith.com/products/khma010271-3056",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA010271-3056-Detail_b578fc24-0b94-43ba-8387-0ae067aec2a5.jpg?v=1797441918&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "&Kin & New Balance Madison Track Jacket - Gamay",
+     "price": 395.0,
+     "compare": null,
+     "type": "Track Jackets",
+     "url": "https://www.kith.com/products/khma010271-7076",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA010271-7076-Detail_27ab659e-daf4-43b3-9078-355461e2ee3f.jpg?v=1797441915&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "&Kin & New Balance Madison Short - Rich",
+     "price": 245.0,
+     "compare": null,
+     "type": "Shorts",
+     "url": "https://www.kith.com/products/khma060181-3056",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA060181-3056-Detail_560350b7-0356-4f70-937d-8651a6c37dfa.jpg?v=1797442084&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "&Kin & New Balance Madison Short - Gamay",
+     "price": 245.0,
+     "compare": null,
+     "type": "Shorts",
+     "url": "https://www.kith.com/products/khma060181-7076",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA060181-7076-Detail.jpg?v=1797442098&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "&Kin & New Balance Plush Fleece Wilder Quarter Zip Hoodie - Rich",
+     "price": 265.0,
+     "compare": null,
+     "type": "Quarter Zips",
+     "url": "https://www.kith.com/products/khma030396-3056",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA030396-3056-Detail.jpg?v=1797441875&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "&Kin & New Balance Plush Fleece Wilder Hoodie - Avenue",
+     "price": 265.0,
+     "compare": null,
+     "type": "Hoodies",
+     "url": "https://www.kith.com/products/khma030397-279",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA030397-279-Detail_0bfa2707-f0a3-46f1-b1bb-7588c5396222.jpg?v=1797441972&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "&Kin & New Balance Akita Sweatpant - Rich",
+     "price": 220.0,
+     "compare": null,
+     "type": "Sweatpants",
+     "url": "https://www.kith.com/products/khma060179-3056",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA060179-3056-Detail_91f7fccb-1dde-4174-b1c8-b63222a8fd91.jpg?v=1797441919&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "&Kin & New Balance Emmons Sweatpant - Avenue",
+     "price": 220.0,
+     "compare": null,
+     "type": "Sweatpants",
+     "url": "https://www.kith.com/products/khma060180-279",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA060180-279-Detail.jpg?v=1797442120&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Kith & New Balance Plush Fleece Williams III Hoodie - Black",
+     "price": 245.0,
+     "compare": null,
+     "type": "Hoodies",
+     "url": "https://www.kith.com/products/khma030398-001",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA030398-001-Detail.jpg?v=1797442034&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Kith & New Balance Plush Fleece Williams III Hoodie - Gamay",
+     "price": 245.0,
+     "compare": null,
+     "type": "Hoodies",
+     "url": "https://www.kith.com/products/khma030398-7076",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA030398-7076-Detail.jpg?v=1797441876&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Kith & New Balance Plush Fleece Nelson Crewneck - Black",
+     "price": 220.0,
+     "compare": null,
+     "type": "Crewnecks",
+     "url": "https://www.kith.com/products/khma030399-001",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA030399-001-Detail.jpg?v=1797441936&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Kith & New Balance Plush Fleece Nelson Crewneck - Slate Blue",
+     "price": 220.0,
+     "compare": null,
+     "type": "Crewnecks",
+     "url": "https://www.kith.com/products/khma030399-477",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA030399-477-Detail.jpg?v=1797442006&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Kith & New Balance LAX Tee - Black",
+     "price": 68.0,
+     "compare": null,
+     "type": "Short Sleeve Tees",
+     "url": "https://www.kith.com/products/khma030400-001",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA030400-001-Detail.jpg?v=1797442150&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Kith & New Balance LAX Tee - Slate Blue",
+     "price": 68.0,
+     "compare": null,
+     "type": "Short Sleeve Tees",
+     "url": "https://www.kith.com/products/khma030400-477",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA030400-477-Detail.jpg?v=1797441880&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Kith & New Balance LAX Tee - Gamay",
+     "price": 68.0,
+     "compare": null,
+     "type": "Short Sleeve Tees",
+     "url": "https://www.kith.com/products/khma030400-7076",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA030400-7076-Detail_7cfbe45f-fe30-48b5-801a-c6eac1248173.jpg?v=1797442084&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "&Kin & New Balance Boucle Cito Beanie - Heather Grey",
+     "price": 145.0,
+     "compare": null,
+     "type": "Beanies",
+     "url": "https://www.kith.com/products/khma050238-151",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA050238-151-Detail_862227c7-3f88-4603-a0d9-34f59dd8a10e.jpg?v=1797442018&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Kith & '47 for New Balance Round Visor Clean Up Cap - Black",
+     "price": 60.0,
+     "compare": null,
+     "type": "Caps",
+     "url": "https://www.kith.com/products/khma050288-001",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA050288-001-Detail.jpg?v=1797441944&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Kith & '47 for New Balance Round Visor Clean Up Cap - Gamay",
+     "price": 60.0,
+     "compare": null,
+     "type": "Caps",
+     "url": "https://www.kith.com/products/khma050288-7076",
+     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KHMA050288-7076-Detail.jpg?v=1797441970&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
      "title": "Essentials Classic Half Raglan Hoodie - Washed Vintage Black",
      "price": 250.0,
      "compare": null,
@@ -4573,216 +4783,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/ESSRW01064-0315-Detail.jpg?v=1795542737&width=400",
      "g": "M",
      "c": "Bottoms"
-    },
-    {
-     "title": "Needles Wool Shaggy Half Zipped Pullover Hoody - Purple",
-     "price": 525.0,
-     "compare": null,
-     "type": "Hoodies",
-     "url": "https://www.kith.com/products/neety175-a",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NEETY175-A-Detail.jpg?v=1797865851&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Needles Cotton Ripstop Field Pant - Woodland",
-     "price": 290.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.kith.com/products/neety205-c",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NEETY205-C-Detail_942b14ca-5e0e-4217-a1b3-2c13cbdf5660.jpg?v=1797865889&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Needles Poly Smooth Track Jacket - Navy",
-     "price": 375.0,
-     "compare": null,
-     "type": "Track Jackets",
-     "url": "https://www.kith.com/products/neety349-a",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NEETY349-A-Detail.jpg?v=1797865849&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Needles Poly Smooth H.D. Track Pant - Navy",
-     "price": 300.0,
-     "compare": null,
-     "type": "Track Pants",
-     "url": "https://www.kith.com/products/neety355-a",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/NEETY355-A-Detail.jpg?v=1797865849&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Engineered Garments 14oz Workaday USNA Jacket - Black",
-     "price": 620.0,
-     "compare": null,
-     "type": "Denim Jackets",
-     "url": "https://www.kith.com/products/engtx673-nl103",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/ENGTX673-NL103-Detail.jpg?v=1797276188&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Engineered Garments Workaday Sea Bees Jacket - Indigo",
-     "price": 490.0,
-     "compare": null,
-     "type": "Denim Jackets",
-     "url": "https://www.kith.com/products/engtx654-nl113",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/ENGTX654-NL113-Detail.jpg?v=1797276187&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Engineered Garments Painter Pant - Brown",
-     "price": 400.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.kith.com/products/engtx343-ct302",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/ENGTX343-CT302-Detail.jpg?v=1793733704&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Ksubi Speedrat Halen Krete Short Sleeve Tee - Grey",
-     "price": 180.0,
-     "compare": null,
-     "type": "Short Sleeve Tees",
-     "url": "https://www.kith.com/products/ksumfa26te031-004",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KSUMFA26TE031-004-Detail.jpg?v=1796762310&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Ksubi Polar Fleece Zip Thru Jacket - Kammo",
-     "price": 280.0,
-     "compare": null,
-     "type": "Jackets",
-     "url": "https://www.kith.com/products/ksumps27jk004-031",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KSUMPS27JK004-031-Detail.jpg?v=1797865836&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Ksubi Slouchy Leather Bomber Jacket - Brown",
-     "price": 1000.0,
-     "compare": null,
-     "type": "Bomber Jackets",
-     "url": "https://www.kith.com/products/ksumfa26jk011-011",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/KSUMFA26JK011-011-Detail.jpg?v=1793210944&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Stone Island Jacket - Biscuit",
-     "price": 1450.0,
-     "compare": null,
-     "type": "Jackets",
-     "url": "https://www.kith.com/products/sto4100046s0462v0094",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/STO4100046S0462V0094-Detail.jpg?v=1792440028&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Stone Island Wool Nylon Flannel TC Zip Up Overshirt - Biscuit",
-     "price": 900.0,
-     "compare": null,
-     "type": "Shirts",
-     "url": "https://www.kith.com/products/sto1200033s0451v0094",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/STO1200033S0451V0094-Detail.jpg?v=1792442960&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Stone Island Wool Nylon Flannel TC Loose Fit Sweatpant - Biscuit",
-     "price": 800.0,
-     "compare": null,
-     "type": "Sweatpants",
-     "url": "https://www.kith.com/products/sto3100050s0451v0094",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/STO3100050S0451V0094-Detail.jpg?v=1792440027&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "G-SHOCK x Hidden NY GM2110HDN-8A Watch - Silver",
-     "price": 390.0,
-     "compare": null,
-     "type": "Watches",
-     "url": "https://www.kith.com/products/gm-2110hdm",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/GM-2110HDM-Detail_312b0c2f-934e-417e-9be1-52936e063ebc.jpg?v=1797865864&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "GOOD ART HLYWD Poplock Triple Cutout A Bracelet - Silver",
-     "price": 445.0,
-     "compare": null,
-     "type": "Bracelets",
-     "url": "https://www.kith.com/products/1210-pop-0tc-090",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/1210-POP-0TC-090-1_f46c609c-8524-4767-8c40-0441a506056c.jpg?v=1783456725&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "ASPESI Comfort Nylon And Cotton Poplin Shirt - Navy",
-     "price": 775.0,
-     "compare": null,
-     "type": "Button Up Shirts",
-     "url": "https://www.kith.com/products/asei-6i19-l176-1098",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/ASEI-6I19-L176-1098-Detail.jpg?v=1796762376&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "by Parra Evolution Long Sleeve Tee - Black",
-     "price": 80.0,
-     "compare": null,
-     "type": "Long Sleeve Tees",
-     "url": "https://www.kith.com/products/par56508",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PAR56508-Detail.jpg?v=1797865848&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "by Parra Signature Tee - Black",
-     "price": 75.0,
-     "compare": null,
-     "type": "Short Sleeve Tees",
-     "url": "https://www.kith.com/products/par56505",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PAR56505-Detail.jpg?v=1797865848&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "by Parra Entangled Tee - White",
-     "price": 70.0,
-     "compare": null,
-     "type": "Short Sleeve Tees",
-     "url": "https://www.kith.com/products/par56503",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PAR56503-Detail.jpg?v=1797865850&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "by Parra Lowercase Script Logo 6 Panel Hat - Black",
-     "price": 80.0,
-     "compare": null,
-     "type": "Fitted Caps",
-     "url": "https://www.kith.com/products/par56534",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PAR56534-Detail.jpg?v=1797866143&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "by Parra Lowercase Script Logo 6 Panel Hat - Purple",
-     "price": 80.0,
-     "compare": null,
-     "type": "Caps",
-     "url": "https://www.kith.com/products/par56533",
-     "img": "https://cdn.shopify.com/s/files/1/0094/2252/files/PAR56533-Detail_7f67f9c9-363a-42ed-8748-29e7a51adb26.jpg?v=1797865873&width=400",
-     "g": "M",
-     "c": "Accessories"
     }
    ]
   },
@@ -4793,6 +4793,46 @@
    "currency": "USD",
    "collection": "https://www.everlane.com/collections/womens-new-arrivals",
    "items": [
+    {
+     "title": "The ReTrack Crewneck Sweatshirt | Earth Day Grey",
+     "price": 29.0,
+     "compare": 98.0,
+     "type": "Knit Tops",
+     "url": "https://www.everlane.com/products/mens-retrack-crewneck-sweatshirt-earth-day-grey",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/3b2d748b_a5d0.jpg?v=1753411593&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "The Dream Pant® | Slate",
+     "price": 26.0,
+     "compare": 88.0,
+     "type": "Bottoms",
+     "url": "https://www.everlane.com/products/womens-dream-pant-slate",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/9f59cc28_7485.jpg?v=1753411407&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "The No-Sweat Polo | Tiger's Eye",
+     "price": 39.0,
+     "compare": 98.0,
+     "type": "Sweaters",
+     "url": "https://www.everlane.com/products/mens-no-sweat-polo-tigers-eye",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/7c523adc_cb64.jpg?v=1753411629&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "The ReTrack Crewneck Sweatshirt | Earth Day Grey Multi",
+     "price": 39.0,
+     "compare": 98.0,
+     "type": "Knit Tops",
+     "url": "https://www.everlane.com/products/mens-retrack-crewneck-sweatshirt-earth-day-grey-multi",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/aa9e49fb_b282.jpg?v=1753411592&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
     {
      "title": "The Boxy Crew in Cashmere | Heathered Grey",
      "price": 103.0,
@@ -4992,46 +5032,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/Reshoot_2026-12-20_F-T-WFK-BXY-HEN-CFFE_01.jpg?v=1797621699&width=400",
      "g": "W",
      "c": "Knitwear"
-    },
-    {
-     "title": "Waffle Knit V-Neck Top | Bone",
-     "price": 68.0,
-     "compare": null,
-     "type": "Knit Tops",
-     "url": "https://www.everlane.com/products/f-t-wfk-bxy-hen-bne",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/Reshoot_2026-12-20_F-T-WFK-BXY-HEN-BNE_01.jpg?v=1797448862&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Waffle Knit V-Neck Top | Overland",
-     "price": 68.0,
-     "compare": null,
-     "type": "Knit Tops",
-     "url": "https://www.everlane.com/products/f-t-wfk-bxy-hen-grn",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/Reshoot_2026-12-20_F-T-WFK-BXY-HEN-GRN_01.jpg?v=1797448887&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Wide-Leg Trouser in Buttersmooth | Grey | 30\" Inseam",
-     "price": 148.0,
-     "compare": null,
-     "type": "Bottoms",
-     "url": "https://www.everlane.com/products/f-btm-tncl-wide-trsr-char-regular",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-12-06_F-BTM-TNCL-WIDE-TRSR-CHAR_01_653bea76-1075-40cc-a353-aa569de52c2b.jpg?v=1796173682&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Wide-Leg Pant in Everyday Crepe | Navy",
-     "price": 148.0,
-     "compare": null,
-     "type": "Bottoms",
-     "url": "https://www.everlane.com/products/f-btm-csu-wdl-pnt-tnvy",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-11-08_F-BTM-CSU-WDL-PNT-TNVY_01.jpg?v=1796172899&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "Everyday Cotton Waffle Sweater | Navy",
@@ -6529,96 +6529,6 @@
      "c": "Dresses"
     },
     {
-     "title": "Ottavia Satin Bustier Top - Noir",
-     "price": 294.0,
-     "compare": 490.0,
-     "type": "Dresses",
-     "url": "https://www.ullajohnson.com/products/ottavia-satin-bustier-top-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA260410_NOIR_1_1.jpg?v=1796750980&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Klara Cotton Blouse - Nightfall",
-     "price": 210.0,
-     "compare": 350.0,
-     "type": "Tops",
-     "url": "https://www.ullajohnson.com/products/klara-ls-cotton-blouse-nightfall",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/KlaraCottonBlouseNightfallFA260243.jpg?v=1796748958&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Pia Barrel Leg Pant - Noir",
-     "price": 312.0,
-     "compare": 520.0,
-     "type": "Pants & Jumpsuits",
-     "url": "https://www.ullajohnson.com/products/pia-barrel-leg-pant-noir",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA260219_NOIR_1.jpg?v=1796748586&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Imara Knit Top - Turmeric",
-     "price": 234.0,
-     "compare": 390.0,
-     "type": "Knits",
-     "url": "https://www.ullajohnson.com/products/imara-ss-knit-top-turmeric",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ImaraTumericFA260703.jpg?v=1796748203&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Magda Knit Top - Noctis",
-     "price": 354.0,
-     "compare": 590.0,
-     "type": "Knits",
-     "url": "https://www.ullajohnson.com/products/magda-ls-knit-top-noctis",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA260737_NIGHTFALL_1.jpg?v=1796747575&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Mabel Silk Top - Noir Mille Fleur",
-     "price": 354.0,
-     "compare": 590.0,
-     "type": "Tops",
-     "url": "https://www.ullajohnson.com/products/mabel-ss-silk-top-noir-mille-fleur",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA260215_NOIRMILLE-FLEUR_1.jpg?v=1796747449&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Effie Silk Top - Cerise",
-     "price": 270.0,
-     "compare": 450.0,
-     "type": "Tops",
-     "url": "https://www.ullajohnson.com/products/effie-sl-silk-top-cerise",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA260237_CERISE_1.jpg?v=1796747229&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Elspen Silk Blouse - Pearl",
-     "price": 312.0,
-     "compare": 520.0,
-     "type": "Tops",
-     "url": "https://www.ullajohnson.com/products/elspen-ls-silk-blouse-pearl",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ElspenSilkBlouseFA260213.jpg?v=1796747135&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Polina Jersey Top - Loden",
-     "price": 270.0,
-     "compare": 450.0,
-     "type": "Cut and Sew",
-     "url": "https://www.ullajohnson.com/products/polina-ls-jersey-top-loden",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA260814_LODEN_1.jpg?v=1796746991&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "Celina Dress - Botanica",
      "price": 670.0,
      "compare": null,
@@ -6717,6 +6627,96 @@
      "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/FA261173_MINICHARLOTTECROSSBODY_LEOPARD_a_web_1081c17d-b5d5-44a8-b879-86494257e981.jpg?v=1784206013&width=400",
      "g": "W",
      "c": "Bags"
+    },
+    {
+     "title": "Yvonne Shearling Coat - Wilden",
+     "price": 3900.0,
+     "compare": null,
+     "type": "Outerwear",
+     "url": "https://www.ullajohnson.com/products/yvonne-shearling-coat-wilden",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_YvonneShearlingCoat_PS271203_WILDEN_01_MAIN.jpg?v=1792147018&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Zena Dress - Noir",
+     "price": 890.0,
+     "compare": null,
+     "type": "Dresses",
+     "url": "https://www.ullajohnson.com/products/zena-sl-dress-noir",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_ZenaSLDress_PS270814_NOIR_01_Main.jpg?v=1791283350&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Gigi Cropped Leather Jacket - Noir",
+     "price": 1700.0,
+     "compare": null,
+     "type": "Jackets & Vests",
+     "url": "https://www.ullajohnson.com/products/gigi-cropped-leather-jacket-noir",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_GigiCroppedLeatherJacket_PS270500_NOIR_new_01_Main.jpg?v=1793714077&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Vida Knit Top - Noir/Gardenia",
+     "price": 490.0,
+     "compare": null,
+     "type": "Knits",
+     "url": "https://www.ullajohnson.com/products/vida-sl-knit-top-noir-gardenia",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_VidaSLKnitTop_PS270744_NOIR_GARDENIA_01_MAIN.jpg?v=1792147581&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Carmen Knit Pullover - Noir/Gardenia",
+     "price": 490.0,
+     "compare": null,
+     "type": "Knits",
+     "url": "https://www.ullajohnson.com/products/carmen-ls-knit-pullover-noir-gardenia",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_CarmenLSKnitPullover_PS270743_NOIR_GARDENIA_01_Main.jpg?v=1792147595&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Ames Leather Culotte - Noir",
+     "price": 990.0,
+     "compare": null,
+     "type": "Pants & Jumpsuits",
+     "url": "https://www.ullajohnson.com/products/ames-leather-culotte-noir",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_AmesLeatherCulotte_PS270400_NOIR_01_Main.jpg?v=1793178703&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Monika Leather Mini Skirt - Noir",
+     "price": 990.0,
+     "compare": null,
+     "type": "Skirts",
+     "url": "https://www.ullajohnson.com/products/monika-leather-mini-skirt-noir",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_MonikaLeatherMiniSkirt_PS270301_NOIR_01_MAIN.jpg?v=1793178831&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Nadine Knit Dress - Noir/Gardenia",
+     "price": 790.0,
+     "compare": null,
+     "type": "Knits",
+     "url": "https://www.ullajohnson.com/products/nadine-sl-knit-dress-noir-gardenia",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_NadineSLKnitDress_PS270742_NOIR_GARDENIA_01_Main_63679d0d-1f0d-4943-87f1-31845e430158.jpg?v=1793039185&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Valeria Fringe Dress - Lucent",
+     "price": 1200.0,
+     "compare": null,
+     "type": "Dresses",
+     "url": "https://www.ullajohnson.com/products/valeria-sl-fringe-dress-lucent",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_ValeriaSLFringeDress_PS270116_LUCENT_01_Main.jpg?v=1793179678&width=400",
+     "g": "W",
+     "c": "Dresses"
     }
    ]
   },
@@ -7989,7 +7989,7 @@
      "compare": null,
      "type": "Coats",
      "url": "https://www.buckmason.com/products/felted-wool-chore-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16057.487_FELTEDWOOLCHORECOAT_MARLEDDEEPCHARCOAL_60768.jpg?v=1789669338&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW16057.403_HEATHERSMOKE_FELTEDWOOLCHORECOAT_72360_3.jpg?v=1797035931&width=400",
      "g": "W",
      "c": "Outerwear"
     },
@@ -8159,7 +8159,7 @@
      "compare": null,
      "type": "Coats",
      "url": "https://www.buckmason.com/products/felted-wool-wrap-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW17247.487_FELTEDWOOLWRAPCOAT_MARLEDCARDAMOM_32844.jpg?v=1787084464&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW17247.403_FELTEDWOOLWRAPCOAT_CLOVE_35172.jpg?v=1787084368&width=400",
      "g": "W",
      "c": "Outerwear"
     },
@@ -10099,8 +10099,8 @@
      "price": 150.0,
      "compare": null,
      "type": "Polos",
-     "url": "https://bbcicecream.com/products/rifby-ls-knit-461-9307-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9307_LAY-FRONT_1_da4cd371-f849-4cba-af63-28eeb2cdc890.png?v=1797230836&width=400",
+     "url": "https://bbcicecream.com/products/rifby-ls-knit-461-9307-american-beauty",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9307_LAY-FRONT_1.png?v=1797221584&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -10109,8 +10109,8 @@
      "price": 150.0,
      "compare": null,
      "type": "Polos",
-     "url": "https://bbcicecream.com/products/rifby-ls-knit-461-9307-american-beauty",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9307_LAY-FRONT_1.png?v=1797221584&width=400",
+     "url": "https://bbcicecream.com/products/rifby-ls-knit-461-9307-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9307_LAY-FRONT_1_da4cd371-f849-4cba-af63-28eeb2cdc890.png?v=1797230836&width=400",
      "g": "M",
      "c": "Tops"
     },
