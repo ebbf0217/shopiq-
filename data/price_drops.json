@@ -1,11 +1,24 @@
 {
- "fetched_at": "2026-12-25T01:22:59+00:00",
+ "fetched_at": "2026-12-25T10:40:30+00:00",
  "tracking_since": "2026-11-24T07:03:45+00:00",
- "runs_compared": 94,
- "products_tracked": 39833,
- "new_this_run": 3,
- "total": 1503,
+ "runs_compared": 95,
+ "products_tracked": 39823,
+ "new_this_run": 1,
+ "total": 1501,
  "items": [
+  {
+   "title": "V-Neck Sweater in Extrafine Luxe Merino | Berry Red",
+   "brand": "Everlane",
+   "g": "W",
+   "c": "Knitwear",
+   "currency": "USD",
+   "url": "https://www.everlane.com/products/womens-v-neck-sweater-extrafine-merino-berry-red",
+   "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/f2f65fc5_9077.jpg?v=1775782813&width=400",
+   "old": 89.0,
+   "new": 74.0,
+   "pct": 17,
+   "detected_at": "2026-12-25T10:40:30+00:00"
+  },
   {
    "title": "Boxy Henley in Cozy Waffle | Heather Beech",
    "brand": "Everlane",
@@ -19490,19 +19503,6 @@
    "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/GD258-3152_ZURITWEENDRESS_WHITE_059.jpg?v=1775061253&width=400",
    "old": 186.0,
    "new": 159.0,
-   "pct": 15,
-   "detected_at": "2026-12-23T01:26:13+00:00"
-  },
-  {
-   "title": "Tween Cotton Tiered Sampaio Maxi Skirt",
-   "brand": "LoveShackFancy",
-   "g": "W",
-   "c": "Bottoms",
-   "currency": "USD",
-   "url": "https://www.loveshackfancy.com/products/sampaio-tween-skirt-gs088-3152",
-   "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/GS088-3152_SAMPAIOTWEENSKIRT_WHITE_005.jpg?v=1775488821&width=400",
-   "old": 158.0,
-   "new": 135.0,
    "pct": 15,
    "detected_at": "2026-12-23T01:26:13+00:00"
   }
