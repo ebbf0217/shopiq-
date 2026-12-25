@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T18:48:28+00:00",
+ "fetched_at": "2026-12-25T01:22:59+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8,7 +8,7 @@
    "cat": "american",
    "currency": "USD",
    "checked": 4998,
-   "on_sale": 4184,
+   "on_sale": 4183,
    "max_pct": 85,
    "median_pct": 60,
    "top": [
@@ -2845,8 +2845,8 @@
    "domain": "www.faithfullthebrand.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 825,
-   "on_sale": 652,
+   "checked": 824,
+   "on_sale": 651,
    "max_pct": 80,
    "median_pct": 60,
    "top": [
@@ -2981,16 +2981,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Lulea Pant Wine - Final Sale",
-     "pct": 80,
-     "price": 48.0,
-     "compare": 240.0,
-     "url": "https://www.faithfullthebrand.com/products/lulea-pant-wine",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S3-FF3069-WNE-24536-FaithfullTheBrand-2664_87f36630-1388-47fe-a8ff-68e6ecb68681.webp?v=1721962879&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "Boda Midi Dress Amaryllis Floral Black - Final Sale",
      "pct": 80,
      "price": 44.0,
@@ -3099,6 +3089,16 @@
      "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S124-FFK267-COA-23935-FaithfullTheBrand-D4-0247.webp?v=1716528279&width=400",
      "g": "W",
      "c": "Dresses"
+    },
+    {
+     "title": "Calais Pant Foam - Final Sale",
+     "pct": 80,
+     "price": 44.0,
+     "compare": 220.0,
+     "url": "https://www.faithfullthebrand.com/products/calais-pant-foam",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S7-FF2905-FOA-23935-FaithfullTheBrand-D4-0187.webp?v=1714470993&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
      "title": "Playa Mini Short Cila Stripe Navy - Final Sale",
@@ -9055,8 +9055,8 @@
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 968,
-   "on_sale": 188,
+   "checked": 942,
+   "on_sale": 176,
    "max_pct": 42,
    "median_pct": 30,
    "top": [
@@ -9271,54 +9271,44 @@
      "c": "Accessories"
     },
     {
-     "title": "Performance Fleece Gloves - Steel Grey",
-     "pct": 31,
-     "price": 33.0,
-     "compare": 48.0,
-     "url": "https://www.aloyoga.com/products/a0434u-performance-fleece-tech-glove-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0434U_05541_b1_s1_a2.jpg?v=1759942220&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Polar Fleece Wintry Mix Skirt - Ivory",
+     "title": "Tennis Club Sweater Knit Skirt - White/Spruce Green",
      "pct": 31,
      "price": 68.0,
      "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/w6476r-polar-fleece-wintry-mix-skirt-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6476R_03299_b1_s1_a1_1_m231.jpg?v=1747163463&width=400",
+     "url": "https://www.aloyoga.com/products/w6427r-tennis-club-sweater-knit-skirt-white-spruce-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6427R_06054_b1_s1_a1_1_m54.jpg?v=1747165457&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Washed Low Key Sweat Short - Cool Grey Wash",
+     "title": "Alosoft High-Waist Heart Throb Legging - Pink Quartz Heather/White",
      "pct": 31,
-     "price": 54.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6488r-washed-low-key-sweat-short-cool-grey-wash",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6488R_06081_b2_s1_a1_1_m191.jpg?v=1747163452&width=400",
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w54172r-alosoft-high-waist-heart-throb-legging-pink-quartz-heather-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54172R_06014_b1_s1_a6_m189.jpg?v=1744131163&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Washed Alosoft Crop Finesse Long Sleeve - Cool Grey Wash",
+     "title": "Doubles Only Bra Tank - Ivory",
      "pct": 31,
      "price": 58.0,
      "compare": 84.0,
-     "url": "https://www.aloyoga.com/products/w3930r-washed-alosoft-crop-finesse-long-sleeve-cool-grey-wash",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3930R_06081_b1_s1_a1_1_m91.jpg?v=1747165738&width=400",
+     "url": "https://www.aloyoga.com/products/w9768r-doubles-only-bra-tank-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9768R_03299_b1_s1_a1_1_m18.jpg?v=1717801350&width=400",
      "g": "W",
      "c": "Tops"
     },
     {
-     "title": "5\" Revival 2-in-1 Short - Burgundy Truffle/Black",
+     "title": "Airlift Double Trouble Bra - Black",
      "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/m6114r-5-revival-2-in-1-short-burgundy-truffle-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6114R_05838_b1_s1_a1_1_m226.jpg?v=1734454904&width=400",
-     "g": "M",
-     "c": "Bottoms"
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9620r-airlift-double-trouble-bra-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9782R_01_b1_s1_a2_dSP26_m191.jpg?v=1771617078&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "5\" Revival 2-in-1 Short - Espresso/Black",
@@ -9349,26 +9339,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6128R_05819_b1_s1_a1_1_m214.jpg?v=1732566851&width=400",
      "g": "M",
      "c": "Bottoms"
-    },
-    {
-     "title": "Vantage Nylon Ripstop Track Jacket - Burgundy Truffle",
-     "pct": 30,
-     "price": 96.0,
-     "compare": 138.0,
-     "url": "https://www.aloyoga.com/products/m4166r-vantage-nylon-ripstop-track-jacket-burgundy-truffle",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4166R_05815_b1_s1_a1_1_m221.jpg?v=1734455376&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Cable Knit Crew Neck Sweater - Bone",
-     "pct": 30,
-     "price": 159.0,
-     "compare": 228.0,
-     "url": "https://www.aloyoga.com/products/m3222r-cable-knit-crew-neck-sweater-bone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3222R_03040_b1_s1_a1_1_m221.jpg?v=1731961036&width=400",
-     "g": "M",
-     "c": "Outerwear"
     },
     {
      "title": "Edition Sueded Pant - Espresso",
@@ -9411,14 +9381,14 @@
      "c": "Accessories"
     },
     {
-     "title": "Fresh Mini Scrunchie 3-Pack - Brownstone/White/Clover Green",
+     "title": "Alosoft Ribbed Revelation Tank - Ballet Pink",
      "pct": 21,
-     "price": 27.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0290u-fresh-mini-scrunchie-3-pack-brownstone-white-clover-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0290U_07914_b1_s1_a2.jpg?v=1762149799&width=400",
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-ballet-pink",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05602_b1_s1_a3_dSP26_m18.jpg?v=1771612363&width=400",
      "g": "W",
-     "c": "Accessories"
+     "c": "Tops"
     },
     {
      "title": "All Day Tank - Ballet Pink",
@@ -13034,7 +13004,7 @@
    "domain": "www.agolde.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 593,
+   "checked": 597,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -13155,7 +13125,7 @@
    "domain": "gallerydept.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 280,
+   "checked": 283,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,

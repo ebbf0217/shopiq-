@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-23T19:08:09+00:00",
+ "fetched_at": "2026-12-25T01:28:01+00:00",
  "brands": [
   {
    "brand": "Supreme",
    "source": "SupremeCommunity",
    "source_url": "https://www.supremecommunity.com/droplists/",
    "shop": "https://shop.supreme.com",
-   "checked": "2026-12-23T19:08:09+00:00",
+   "checked": "2026-12-25T01:28:01+00:00",
    "weeks": [
     {
      "date": "2026-12-24",
@@ -17,39 +17,55 @@
       {
        "title": "Supreme®/KODAK® Super 8 Camera",
        "category": "accessories",
-       "price": null,
-       "votes": 253,
+       "price": 6598.0,
+       "votes": 256,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-kodak-super-8-camera_white_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-kodak-super-8-camera/"
       },
       {
+       "title": "Supreme®/Umbro® Reversible Track Jacket",
+       "category": "jackets",
+       "price": 278.0,
+       "votes": 185,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-supreme-umbro-reversible-track-jacket_composite-1798057292_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-umbro-reversible-track-jacket/"
+      },
+      {
        "title": "Supreme®/Trusco® Kartio",
        "category": "accessories",
-       "price": null,
-       "votes": 142,
+       "price": 248.0,
+       "votes": 148,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-trusco-kartio_red_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-trusco-kartio/"
       },
       {
        "title": "Wool Camp Cap",
        "category": "hats",
-       "price": null,
-       "votes": 116,
+       "price": 78.0,
+       "votes": 137,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-wool-camp-cap_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-wool-camp-cap/"
       },
       {
        "title": "Leather Appliqué Zip Up Hooded Sweatshirt",
        "category": "sweatshirts",
-       "price": null,
-       "votes": 68,
+       "price": 188.0,
+       "votes": 80,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/sweatshirts/supreme-leather-applique-zip-up-hooded-sweatshirt_group-shots_3_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-leather-applique-zip-up-hooded-sweatshirt/"
       },
       {
+       "title": "Supreme®/Umbro® Track Pant",
+       "category": "pants",
+       "price": 178.0,
+       "votes": 32,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-supreme-umbro-track-pant_composite-1798058069_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-umbro-track-pant/"
+      },
+      {
        "title": "Crest Soccer Jersey",
        "category": "tops-sweaters",
-       "price": null,
+       "price": 128.0,
        "votes": 25,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-crest-soccer-jersey_group-shots_3_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-crest-soccer-jersey/"
@@ -57,48 +73,48 @@
       {
        "title": "New Era® Paneled Beanie",
        "category": "hats",
-       "price": null,
-       "votes": 9,
+       "price": 44.0,
+       "votes": 18,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-new-era-paneled-beanie_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-new-era-paneled-beanie/"
       },
       {
-       "title": "Brushed Argyle Zip Up Cardigan",
-       "category": "tops-sweaters",
-       "price": null,
-       "votes": 8,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-brushed-argyle-zip-up-cardigan_group-shots_4_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-brushed-argyle-zip-up-cardigan/"
-      },
-      {
        "title": "Faux Fur Collar Car Coat",
        "category": "jackets",
-       "price": null,
-       "votes": 3,
+       "price": 598.0,
+       "votes": 6,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/jackets/supreme-faux-fur-collar-car-coat_group-shots_5_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-faux-fur-collar-car-coat/"
       },
       {
+       "title": "Brushed Argyle Zip Up Cardigan",
+       "category": "tops-sweaters",
+       "price": 188.0,
+       "votes": 5,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/tops-sweaters/supreme-brushed-argyle-zip-up-cardigan_group-shots_4_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-brushed-argyle-zip-up-cardigan/"
+      },
+      {
        "title": "Glossy Nylon Box Logo Earflap New Era®",
        "category": "hats",
-       "price": null,
-       "votes": -7,
+       "price": 88.0,
+       "votes": -14,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-glossy-nylon-box-logo-earflap-new-era_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-glossy-nylon-box-logo-earflap-new-era/"
       },
       {
        "title": "Reflective Taping Denim Snap Shirt",
        "category": "shirts",
-       "price": null,
-       "votes": -24,
+       "price": 168.0,
+       "votes": -25,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/shirts/supreme-reflective-taping-denim-snap-shirt_group-shots_3_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-reflective-taping-denim-snap-shirt/"
       },
       {
        "title": "Supreme®/Dr. Martens® Woven 1461 3-Eye Shoe",
        "category": "shoes",
-       "price": null,
-       "votes": -135,
+       "price": 198.0,
+       "votes": -142,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-supreme-dr-martens-woven-1461-3-eye-shoe-41591228_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-dr-martens-woven-1461-3-eye-shoe/"
       }
@@ -114,7 +130,7 @@
        "title": "Satin Appliqué Zip Up Hooded Sweatshirt",
        "category": "sweatshirts",
        "price": 168.0,
-       "votes": 1330,
+       "votes": 1337,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/sweatshirts/supreme-satin-applique-zip-up-hooded-sweatshirt_group-shots_3_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-satin-applique-zip-up-hooded-sweatshirt/"
       },
@@ -122,7 +138,7 @@
        "title": "Supreme/Dyson V12 Detect™ Vacuum",
        "category": "accessories",
        "price": 798.0,
-       "votes": 516,
+       "votes": 514,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-dyson-v12-detect-vacuum_red_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-dyson-v12-detect-vacuum/"
       },
@@ -130,7 +146,7 @@
        "title": "Supreme®/Jacob & Co. Cross Box Logo Pendant",
        "category": "accessories",
        "price": 898.0,
-       "votes": 343,
+       "votes": 344,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-jacob-and-co-cross-box-logo-pendant_sterling-silver_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-jacob-and-co-cross-box-logo-pendant/"
       },
@@ -138,7 +154,7 @@
        "title": "Satin Appliqué Sweatpant",
        "category": "pants",
        "price": 158.0,
-       "votes": 251,
+       "votes": 253,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/pants/supreme-satin-applique-sweatpant_group-shots_2_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-satin-applique-sweatpant/"
       },
@@ -151,20 +167,20 @@
        "url": "https://www.supremecommunity.com/season/fall-winter2026/supreme-hiromix-tee/"
       },
       {
+       "title": "Supreme®/Jamo Capsule Light",
+       "category": "accessories",
+       "price": 698.0,
+       "votes": 225,
+       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-jamo-capsule-light_red_1_sqr_480px.jpg",
+       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-jamo-capsule-light/"
+      },
+      {
        "title": "Fuzzy Beanie",
        "category": "hats",
        "price": 78.0,
        "votes": 225,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-fuzzy-beanie_group-shots_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-fuzzy-beanie/"
-      },
-      {
-       "title": "Supreme®/Jamo Capsule Light",
-       "category": "accessories",
-       "price": 698.0,
-       "votes": 224,
-       "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-jamo-capsule-light_red_1_sqr_480px.jpg",
-       "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-jamo-capsule-light/"
       },
       {
        "title": "Big Logo Beanie",
@@ -202,7 +218,7 @@
        "title": "Puppies Camp Cap",
        "category": "hats",
        "price": 54.0,
-       "votes": 88,
+       "votes": 89,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-puppies-camp-cap_multicolor_1_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-puppies-camp-cap/"
       },
@@ -258,7 +274,7 @@
        "title": "Puppies S/S Work Shirt",
        "category": "shirts",
        "price": 148.0,
-       "votes": 6,
+       "votes": 7,
        "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/shirts/supreme-puppies-s-s-work-shirt_group-shots_4_sqr_480px.jpg",
        "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-puppies-s-s-work-shirt/"
       }
@@ -271,7 +287,7 @@
    "source": "PalaceCommunity",
    "source_url": "https://www.palacecmty.com/droplists/",
    "shop": "https://shop-usa.palaceskateboards.com",
-   "checked": "2026-12-23T19:08:09+00:00",
+   "checked": "2026-12-25T01:28:01+00:00",
    "weeks": [
     {
      "date": "2026-12-26",
@@ -283,7 +299,7 @@
        "title": "PALACE OAKLEY FLEECE BLACK CAMO",
        "category": "sweatshirts",
        "price": null,
-       "votes": 57,
+       "votes": 76,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-fleece-black-camo-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-fleece-black-camo/"
       },
@@ -291,31 +307,31 @@
        "title": "PALACE OAKLEY BEANIE BLACK",
        "category": "hats",
        "price": null,
-       "votes": 22,
+       "votes": 29,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-beanie-black-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-beanie-black/"
-      },
-      {
-       "title": "PALACE OAKLEY HOOD BLACK CAMO",
-       "category": "sweatshirts",
-       "price": null,
-       "votes": 16,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-hood-black-camo-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-hood-black-camo/"
       },
       {
        "title": "PALACE OAKLEY T-SHIRT BLACK",
        "category": "t-shirts",
        "price": null,
-       "votes": 14,
+       "votes": 22,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-t-shirt-black-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-t-shirt-black/"
+      },
+      {
+       "title": "PALACE OAKLEY HOOD BLACK CAMO",
+       "category": "sweatshirts",
+       "price": null,
+       "votes": 18,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-hood-black-camo-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-hood-black-camo/"
       },
       {
        "title": "PALACE OAKLEY SNOW JACKET BLACK CAMO",
        "category": "jackets",
        "price": null,
-       "votes": 14,
+       "votes": 16,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-snow-jacket-black-camo-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-snow-jacket-black-camo/"
       },
@@ -323,7 +339,7 @@
        "title": "PALACE OAKLEY PUFFA BLACK CAMO",
        "category": "jackets",
        "price": null,
-       "votes": 11,
+       "votes": 16,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-puffa-black-camo-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-puffa-black-camo/"
       },
@@ -331,9 +347,33 @@
        "title": "PALACE OAKLEY MAVEN D3O GLOVES BLACK CAMO",
        "category": "accessories",
        "price": null,
-       "votes": 10,
+       "votes": 13,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-maven-d3o-gloves-black-camo-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-maven-d3o-gloves-black-camo/"
+      },
+      {
+       "title": "PALACE OAKLEY SCAR SUNGLASSES GREY SMOKE PRIZM SAPPHIRE",
+       "category": "accessories",
+       "price": null,
+       "votes": 11,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-scar-sunglasses-grey-smoke-prizm-sapphire-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-scar-sunglasses-grey-smoke-prizm-sapphire/"
+      },
+      {
+       "title": "PALACE OAKLEY FLEECE GREEN CAMO",
+       "category": "sweatshirts",
+       "price": null,
+       "votes": 11,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-fleece-green-camo-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-fleece-green-camo/"
+      },
+      {
+       "title": "PALACE OAKLEY KITCHEN SINK BACKPACK BLACK CAMO",
+       "category": "luggage",
+       "price": null,
+       "votes": 11,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-kitchen-sink-backpack-black-camo-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-kitchen-sink-backpack-black-camo/"
       },
       {
        "title": "PALACE OAKLEY T-SHIRT FLAT GREY",
@@ -344,36 +384,12 @@
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-t-shirt-flat-grey/"
       },
       {
-       "title": "PALACE OAKLEY FLEECE GREEN CAMO",
-       "category": "sweatshirts",
-       "price": null,
-       "votes": 8,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-fleece-green-camo-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-fleece-green-camo/"
-      },
-      {
-       "title": "PALACE OAKLEY KITCHEN SINK BACKPACK BLACK CAMO",
-       "category": "luggage",
-       "price": null,
-       "votes": 8,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-kitchen-sink-backpack-black-camo-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-kitchen-sink-backpack-black-camo/"
-      },
-      {
-       "title": "PALACE OAKLEY SCAR SUNGLASSES GREY SMOKE PRIZM SAPPHIRE",
+       "title": "PALACE OAKLEY MONT SCAPE GOGGLES SMOKE / PRIZM SNOW SAPPHIRE",
        "category": "accessories",
        "price": null,
        "votes": 7,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-scar-sunglasses-grey-smoke-prizm-sapphire-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-scar-sunglasses-grey-smoke-prizm-sapphire/"
-      },
-      {
-       "title": "PALACE OAKLEY HOOD GREEN CAMO",
-       "category": "sweatshirts",
-       "price": null,
-       "votes": 7,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-hood-green-camo-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-hood-green-camo/"
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-mont-scape-goggles-smoke-prizm-snow-sapphire-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-mont-scape-goggles-smoke-prizm-snow-sapphire/"
       },
       {
        "title": "PALACE OAKLEY BACKWOODS BALACLAVA BLACK CAMO",
@@ -387,9 +403,25 @@
        "title": "PALACE OAKLEY KITCHEN SINK BACKPACK GREEN CAMO",
        "category": "luggage",
        "price": null,
-       "votes": 6,
+       "votes": 7,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-kitchen-sink-backpack-green-camo-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-kitchen-sink-backpack-green-camo/"
+      },
+      {
+       "title": "PALACE OAKLEY HOOD GREEN CAMO",
+       "category": "sweatshirts",
+       "price": null,
+       "votes": 6,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-hood-green-camo-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-hood-green-camo/"
+      },
+      {
+       "title": "PALACE OAKLEY 6-PANEL BLACK CAMO",
+       "category": "hats",
+       "price": null,
+       "votes": 6,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-6-panel-black-camo-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-6-panel-black-camo/"
       },
       {
        "title": "PALACE OAKLEY POLY BASE LAYER BLACK CAMO",
@@ -400,22 +432,6 @@
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-poly-base-layer-black-camo/"
       },
       {
-       "title": "PALACE OAKLEY 6-PANEL BLACK CAMO",
-       "category": "hats",
-       "price": null,
-       "votes": 5,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-6-panel-black-camo-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-6-panel-black-camo/"
-      },
-      {
-       "title": "PALACE OAKLEY MONT SCAPE GOGGLES SMOKE / PRIZM SNOW SAPPHIRE",
-       "category": "accessories",
-       "price": null,
-       "votes": 4,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-mont-scape-goggles-smoke-prizm-snow-sapphire-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-mont-scape-goggles-smoke-prizm-snow-sapphire/"
-      },
-      {
        "title": "PALACE OAKLEY TIMBERLINE MITTEN BLACK CAMO",
        "category": "accessories",
        "price": null,
@@ -424,20 +440,20 @@
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-timberline-mitten-black-camo/"
       },
       {
-       "title": "PALACE OAKLEY BEANIE SAGE",
-       "category": "hats",
-       "price": null,
-       "votes": 3,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-beanie-sage-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-beanie-sage/"
-      },
-      {
        "title": "PALACE OAKLEY SNOW JACKET GREEN CAMO",
        "category": "jackets",
        "price": null,
        "votes": 3,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-snow-jacket-green-camo-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-snow-jacket-green-camo/"
+      },
+      {
+       "title": "PALACE OAKLEY BEANIE SAGE",
+       "category": "hats",
+       "price": null,
+       "votes": 2,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-beanie-sage-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-beanie-sage/"
       },
       {
        "title": "PALACE OAKLEY POLY BASE LAYER GREEN CAMO",
@@ -456,10 +472,26 @@
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-rome-artifact-snowboard-black-camo/"
       },
       {
+       "title": "PALACE OAKLEY MOD SNC HELMET GREY SKULL",
+       "category": "accessories",
+       "price": null,
+       "votes": 2,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-mod-snc-helmet-grey-skull-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-mod-snc-helmet-grey-skull/"
+      },
+      {
+       "title": "PALACE OAKLEY TIMBERLINE MITTEN GREEN CAMO",
+       "category": "accessories",
+       "price": null,
+       "votes": 1,
+       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-timberline-mitten-green-camo-1_sqr_480px.jpg",
+       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-timberline-mitten-green-camo/"
+      },
+      {
        "title": "PALACE OAKLEY SNOW PANT GREEN CAMO",
        "category": "trousers",
        "price": null,
-       "votes": 2,
+       "votes": 1,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-snow-pant-green-camo-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-snow-pant-green-camo/"
       },
@@ -467,7 +499,7 @@
        "title": "PALACE OAKLEY SNOW PANT BLACK CAMO",
        "category": "trousers",
        "price": null,
-       "votes": 2,
+       "votes": 1,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-snow-pant-black-camo-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-snow-pant-black-camo/"
       },
@@ -475,7 +507,7 @@
        "title": "PALACE OAKLEY T-SHIRT WHITE",
        "category": "t-shirts",
        "price": null,
-       "votes": 1,
+       "votes": 0,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-t-shirt-white-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-t-shirt-white/"
       },
@@ -483,7 +515,7 @@
        "title": "PALACE OAKLEY T-SHIRT CAMO",
        "category": "t-shirts",
        "price": null,
-       "votes": 1,
+       "votes": 0,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-t-shirt-camo-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-t-shirt-camo/"
       },
@@ -491,7 +523,7 @@
        "title": "PALACE OAKLEY MAVEN D3O GLOVES GREEN CAMO",
        "category": "accessories",
        "price": null,
-       "votes": 1,
+       "votes": 0,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-maven-d3o-gloves-green-camo-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-maven-d3o-gloves-green-camo/"
       },
@@ -499,7 +531,7 @@
        "title": "PALACE OAKLEY PUFFA GREEN CAMO",
        "category": "jackets",
        "price": null,
-       "votes": 1,
+       "votes": 0,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-puffa-green-camo-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-puffa-green-camo/"
       },
@@ -507,7 +539,7 @@
        "title": "PALACE OAKLEY BACKWOODS BALACLAVA GREEN CAMO",
        "category": "hats",
        "price": null,
-       "votes": 1,
+       "votes": 0,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-backwoods-balaclava-green-camo-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-backwoods-balaclava-green-camo/"
       },
@@ -515,33 +547,17 @@
        "title": "PALACE OAKLEY 6-PANEL GREEN CAMO",
        "category": "hats",
        "price": null,
-       "votes": 1,
+       "votes": 0,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-6-panel-green-camo-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-6-panel-green-camo/"
-      },
-      {
-       "title": "PALACE OAKLEY MOD SNC HELMET GREY SKULL",
-       "category": "accessories",
-       "price": null,
-       "votes": 1,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-mod-snc-helmet-grey-skull-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-mod-snc-helmet-grey-skull/"
       },
       {
        "title": "PALACE OAKLEY T-SHIRT SAGE",
        "category": "t-shirts",
        "price": null,
-       "votes": 1,
+       "votes": 0,
        "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-t-shirt-sage-1_sqr_480px.jpg",
        "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-t-shirt-sage/"
-      },
-      {
-       "title": "PALACE OAKLEY TIMBERLINE MITTEN GREEN CAMO",
-       "category": "accessories",
-       "price": null,
-       "votes": 0,
-       "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-timberline-mitten-green-camo-1_sqr_480px.jpg",
-       "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-timberline-mitten-green-camo/"
       }
      ]
     },
