@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T17:42:13+00:00",
+ "fetched_at": "2026-12-26T21:55:13+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -929,8 +929,8 @@
    "domain": "www.loveshackfancy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 2001,
-   "on_sale": 992,
+   "checked": 1980,
+   "on_sale": 971,
    "max_pct": 86,
    "median_pct": 41,
    "top": [
@@ -1105,14 +1105,14 @@
      "c": "Dresses"
     },
     {
-     "title": "Tween Billie Tartan Skirt",
+     "title": "Natasha Stripe Cotton Mini Dress",
      "pct": 70,
-     "price": 38.0,
-     "compare": 125.0,
-     "url": "https://www.loveshackfancy.com/products/billie-tween-skirt-gs079-2860",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/BILLIESKIRT_a566978c-30a6-4b95-99e1-d6a7f827d585-cherry-jubilee.jpg?v=1761762985&width=400",
+     "price": 104.0,
+     "compare": 345.0,
+     "url": "https://www.loveshackfancy.com/products/natasha-dress-ld194-1899",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/20240617_SU24Ecomm_JGriffithNATASHA_DRESS-LD194-1899-CAPTIVA_PINK_060.jpg?v=1746631524&width=400",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Dresses"
     },
     {
      "title": "Serevina Lace Printed Cotton Mini Skirt",
@@ -1123,16 +1123,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/FAELITHTOP-CHANTILLY-T1422-2679_0013_72998757-5d76-498e-bc64-c7ba9ebee9f6.jpg?v=1755632448&width=400",
      "g": "W",
      "c": "Bottoms"
-    },
-    {
-     "title": "Nivara Lace Ruffle Mini Dress",
-     "pct": 70,
-     "price": 119.0,
-     "compare": 395.0,
-     "url": "https://www.loveshackfancy.com/products/nivara-dress-d2867-2679",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/NIVARADRESS-CHANTILLY-D2867-2679_0026.jpg?v=1755632303&width=400",
-     "g": "W",
-     "c": "Dresses"
     },
     {
      "title": "Gillian Wool-Blend Blazer",
@@ -1185,14 +1175,14 @@
      "c": "Bottoms"
     },
     {
-     "title": "Mini Octavia Floral Patchwork Pouch",
-     "pct": 49,
-     "price": 48.0,
-     "compare": 95.0,
-     "url": "https://www.loveshackfancy.com/products/mini-octavia-pouch-la474-3320",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/MINIOCTAVIAPOUCH-IVORY_CHAPPARAL.jpg?v=1770656108&width=400",
+     "title": "Meryl Rib Pointelle Mini Skirt",
+     "pct": 70,
+     "price": 104.0,
+     "compare": 345.0,
+     "url": "https://www.loveshackfancy.com/products/meryl-skirt-k2088-2967",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/MERYL-SKIRT-CANDY-APPLE-K2088-2967-026_0b7848b8-fecf-4dba-8a4b-a011cd7091dd.jpg?v=1761665843&width=400",
      "g": "W",
-     "c": "Bags"
+     "c": "Bottoms"
     },
     {
      "title": "Sweet Dreams Eye Mask",
@@ -1435,6 +1425,16 @@
      "c": "Bottoms"
     },
     {
+     "title": "Made With Liberty Fabrics Zyra One-Piece Swimsuit",
+     "pct": 48,
+     "price": 117.0,
+     "compare": 225.0,
+     "url": "https://www.loveshackfancy.com/products/zyra-swimsuit-lw168-3509",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/ZYRASWIMSUIT-GOLDENHILLSIDE-LW168-3509_007.jpg?v=1777391886&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
      "title": "MR FANCY Kai Blue Floral Swim Shorts",
      "pct": 40,
      "price": 87.0,
@@ -1473,16 +1473,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/DECKERDRESS-CONFETTIBLOOM-GD084-2414_0007.jpg?v=1738101996&width=400",
      "g": "W",
      "c": "Dresses"
-    },
-    {
-     "title": "LoveShackFancy x Roller Rabbit Heart Stripe Bow Tote Bag",
-     "pct": 29,
-     "price": 155.0,
-     "compare": 218.0,
-     "url": "https://www.loveshackfancy.com/products/candy-heart-stripe-bow-tote-bag-wacs26965c",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/20251215_LSFxRR_Valentines_Editorial_FMalthiery_013-BLUSH.jpg?v=1769617369&width=400",
-     "g": "W",
-     "c": "Accessories"
     },
     {
      "title": "LoveShackFancy x Roller Rabbit Ruffle Sock Set",
@@ -1701,6 +1691,16 @@
      "compare": 145.0,
      "url": "https://www.loveshackfancy.com/products/cadelle-bra-k2148-3159-color-pink-peppermint",
      "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/CADELLEBRA-PINKPEPPERMINT-K2148-3159-HIGHLANDLEGGING-PINKPEPPERMINT-K1467-3159_050.jpg?v=1773329661&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Medway Printed Zip-Up Active Top - PINK PEPPERMINT",
+     "pct": 20,
+     "price": 140.0,
+     "compare": 175.0,
+     "url": "https://www.loveshackfancy.com/products/medway-jacket-k1785-3159-color-pink-peppermint",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/MEDWAYJACKET-PINKPEPPERMINT-K1785-3159_117.jpg?v=1773332356&width=400",
      "g": "W",
      "c": "Tops"
     }
@@ -4369,8 +4369,8 @@
    "domain": "www.aimeleondore.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1151,
-   "on_sale": 617,
+   "checked": 1132,
+   "on_sale": 598,
    "max_pct": 60,
    "median_pct": 40,
    "top": [
@@ -6607,8 +6607,8 @@
    "domain": "www.ullajohnson.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1050,
-   "on_sale": 390,
+   "checked": 1046,
+   "on_sale": 386,
    "max_pct": 60,
    "median_pct": 50,
    "top": [
@@ -8529,724 +8529,12 @@
    ]
   },
   {
-   "brand": "Fear of God",
-   "domain": "fearofgod.com",
-   "cat": "street",
-   "currency": "USD",
-   "checked": 1169,
-   "on_sale": 204,
-   "max_pct": 50,
-   "median_pct": 50,
-   "top": [
-    {
-     "title": "NBA 90s Tee",
-     "pct": 50,
-     "price": 45.0,
-     "compare": 90.0,
-     "url": "https://fearofgod.com/products/essentials-nba-90s-tee-125nb252202f-cream-white",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/125NB252202F_NBA_90S_TEE-CREAM_WHITE_1.jpg?v=1763346974&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "NBA 90s Tee",
-     "pct": 50,
-     "price": 45.0,
-     "compare": 90.0,
-     "url": "https://fearofgod.com/products/essentials-nba-90s-tee-125nb252201f-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/125NB252201F_NBA_90S_TEE-BLACK_1.jpg?v=1763346884&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Essentials Hawks Tee",
-     "pct": 50,
-     "price": 35.0,
-     "compare": 70.0,
-     "url": "https://fearofgod.com/products/essentials-tops-s-s-tee-hawks-light-heather-grey-125al244109f",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/125AL244109F_ESSENTIALS_TEE_HAWKS-LIGHT_HEATHER_1.jpg?v=1738173787&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Essentials Grizzlies Tee",
-     "pct": 50,
-     "price": 35.0,
-     "compare": 70.0,
-     "url": "https://fearofgod.com/products/essentials-tops-s-s-tee-grizzlies-warm-heather-125al244103f",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/125AL244103F_ESSENTIALS_TEE_GRIZZLIES-WARM_HEATHER_1.jpg?v=1738173241&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Essentials Celtics Tee",
-     "pct": 50,
-     "price": 35.0,
-     "compare": 70.0,
-     "url": "https://fearofgod.com/products/essentials-nba-s-stee-celtics-warm-heather-125al244303f",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/125AL244303F_CELTICS_ESSENTIALS_TEE-WARM_HEATHER_1.jpg?v=1731638142&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Essentials FW25 Classic Tee",
-     "pct": 50,
-     "price": 35.0,
-     "compare": 70.0,
-     "url": "https://fearofgod.com/products/essentials-classic-short-sleeve-tee-125as254171f-vintage-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/A2_M45_2967_d859e000-fc70-44a7-976b-b6fea8d3358e.jpg?v=1764608502&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Essentials Sky Tee",
-     "pct": 50,
-     "price": 35.0,
-     "compare": 70.0,
-     "url": "https://fearofgod.com/products/essentials-nba-s-stee-sky-light-heather-125al244309f",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/125AL244309F_SKY_ESSENTIALS_TEE-LIGHT_HEATHER_1.jpg?v=1731966279&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Essentials Sparks Tee",
-     "pct": 50,
-     "price": 35.0,
-     "compare": 70.0,
-     "url": "https://fearofgod.com/products/essentials-nba-s-stee-sparks-warm-heather-125al244308f",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/12_bdab857d-cad0-476f-9016-5d5898449311.jpg?v=1738624234&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Essentials Sparks Hoodie",
-     "pct": 50,
-     "price": 75.0,
-     "compare": 150.0,
-     "url": "https://fearofgod.com/products/essentials-nba-pulloverhoodie-sparks-light-heather-192al246308f",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/10_865d1c24-ea92-4fc8-9f18-74b932941155.jpg?v=1738624202&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Essentials WNBA Tee",
-     "pct": 50,
-     "price": 35.0,
-     "compare": 70.0,
-     "url": "https://fearofgod.com/products/essentials-nba-s-stee-wnba-light-heather-125al244306f",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/125AL244306F_WNBA_ESSENTIALS_TEE-LIGHT_HEATHER_1.jpg?v=1731638235&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Base Layer Tank Top",
-     "pct": 50,
-     "price": 75.0,
-     "compare": 150.0,
-     "url": "https://fearofgod.com/products/lw-24-base-layer-tank-top-fg2lw50-5121rib-white",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW50-5121RIB-100-FRONT.jpg?v=1736293682&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Base Layer Tee",
-     "pct": 50,
-     "price": 87.5,
-     "compare": 175.0,
-     "url": "https://fearofgod.com/products/lw-24-base-layer-tee-fg2lw50-511rib-white",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW50-511RIB-100-FRONT.jpg?v=1736294666&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Jersey Lounge Tee",
-     "pct": 50,
-     "price": 125.0,
-     "compare": 250.0,
-     "url": "https://fearofgod.com/products/lw-24-jersey-tee-fg2lw50-510lsf-white",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW50-510LSF-100-FRONT.jpg?v=1736805329&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Printed Jersey Lounge Tee",
-     "pct": 50,
-     "price": 97.5,
-     "compare": 195.0,
-     "url": "https://fearofgod.com/products/lw-24-printed-jersey-tee-fg2lw50-5101lsf-white",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/241115_FEAROFGOD_Pre_FW25_S75_052-3-4Crops.jpg?v=1737072543&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Boxer Brief",
-     "pct": 50,
-     "price": 75.0,
-     "compare": 150.0,
-     "url": "https://fearofgod.com/products/lw-24-brief-fg2lw40-404rib-melange-mocha",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW40-404RIB-231-FRONT.jpg?v=1736793942&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Boxer Brief",
-     "pct": 50,
-     "price": 75.0,
-     "compare": 150.0,
-     "url": "https://fearofgod.com/products/lw-24-brief-fg2lw40-404rib-white",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW40-404RIB-100-FRONT.jpg?v=1736793770&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Base Layer Tank Top",
-     "pct": 50,
-     "price": 75.0,
-     "compare": 150.0,
-     "url": "https://fearofgod.com/products/lw-24-base-layer-tank-top-fg2lw50-5121rib-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/241115_FEAROFGOD_Pre_FW25_S76_018-3-4Crops.jpg?v=1737072612&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Base Layer Tee",
-     "pct": 50,
-     "price": 87.5,
-     "compare": 175.0,
-     "url": "https://fearofgod.com/products/lw-24-base-layer-tee-fg2lw50-511rib-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW50-511RIB-001-FRONT.jpg?v=1736294669&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Jersey Lounge Tee",
-     "pct": 50,
-     "price": 125.0,
-     "compare": 250.0,
-     "url": "https://fearofgod.com/products/lw-24-jersey-tee-fg2lw50-510lsf-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW50-510LSF-001-FRONT.jpg?v=1736805129&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Wool Cashmere V-Neck Lounge Tee",
-     "pct": 50,
-     "price": 600.0,
-     "compare": 1200.0,
-     "url": "https://fearofgod.com/products/lw-24-wool-cashmere-v-neck-tee-fg2lw50-508dwc-taupe",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW50-508DWC-225-FRONT.jpg?v=1736875559&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Jersey Lounge Short",
-     "pct": 50,
-     "price": 112.5,
-     "compare": 225.0,
-     "url": "https://fearofgod.com/products/lw-24-jersey-short-fg2lw40-408lsf-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW40-408LSF-001-FRONT.jpg?v=1736804829&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Wool Cashmere Lounge Pant",
-     "pct": 50,
-     "price": 600.0,
-     "compare": 1200.0,
-     "url": "https://fearofgod.com/products/lw-24-wool-cashmere-forum-pant-fg2lw40-406dwc-taupe",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW40-406DWC-225-FRONT.jpg?v=1736875238&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Boxer Brief",
-     "pct": 50,
-     "price": 75.0,
-     "compare": 150.0,
-     "url": "https://fearofgod.com/products/lw-24-brief-fg2lw40-404rib-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW40-404RIB-001-FRONT.jpg?v=1736793677&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Brief",
-     "pct": 50,
-     "price": 75.0,
-     "compare": 150.0,
-     "url": "https://fearofgod.com/products/lw-24-trunk-fg2lw40-403rib-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW40-403RIB-001-FRONTcopy.jpg?v=1737485596&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Knit Lounge Tee",
-     "pct": 50,
-     "price": 425.0,
-     "compare": 850.0,
-     "url": "https://fearofgod.com/products/lw-24-knit-tee-fg2lw20-209law-melange-mocha",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW20-209LAW-231-FRONT.jpg?v=1736805982&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Womens Suede Ballerina",
-     "pct": 50,
-     "price": 345.0,
-     "compare": 690.0,
-     "url": "https://fearofgod.com/products/ballerina-fg980-9007sofs-dark-brown",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG980-9007SOFS-DARK_BROWN_1.jpg?v=1775668856&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Womens Viscose Oxford Worker Pants",
-     "pct": 50,
-     "price": 360.0,
-     "compare": 720.0,
-     "url": "https://fearofgod.com/products/worker-pants-fg9w65-656dvlo-brown",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG9W65-656DVLO_WORKER_PANTS-BROWN_1.jpg?v=1772058378&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Womens Wool Ripstop Drawstring Shorts",
-     "pct": 50,
-     "price": 300.0,
-     "compare": 600.0,
-     "url": "https://fearofgod.com/products/drawstring-shorts-fg9w65-655twr-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG9W65-655TWR_DRAWSTRING_SHORTS-BLACK_1.jpg?v=1775233193&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Womens Wool Ripstop Drawstring Pants",
-     "pct": 50,
-     "price": 425.0,
-     "compare": 850.0,
-     "url": "https://fearofgod.com/products/drawstring-pants-fg9w65-653twr-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG9W65-653TWR_DRAWSTRING_PANTS-BLACK_1.jpg?v=1775502249&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Womens Superfine Wool Twill Wide Leg Pants",
-     "pct": 50,
-     "price": 495.0,
-     "compare": 990.0,
-     "url": "https://fearofgod.com/products/wide-leg-pants-fg9w65-651sfwt-off-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0013_9CS26_WKL05_4892.jpg?v=1772667425&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Womens Crinkle Viscose Track Jacket",
-     "pct": 50,
-     "price": 445.0,
-     "compare": 890.0,
-     "url": "https://fearofgod.com/products/tracking-jacket-fg9w64-651tcv-dark-brown",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0053_9CS26_WL25_4324.jpg?v=1772664457&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Womens Viscose Slip Dress",
-     "pct": 50,
-     "price": 550.0,
-     "compare": 1100.0,
-     "url": "https://fearofgod.com/products/slip-dress-fg9w63-630wvv-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0026_9CS26_WL07_3752.jpg?v=1775233562&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Collarless Jacket",
-     "pct": 50,
-     "price": 675.0,
-     "compare": 1350.0,
-     "url": "https://fearofgod.com/products/collarless-jacket-fg9w62-624sfwt-off-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0012_9CS26_WKL05_4818.jpg?v=1775227889&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Womens Wool Ripstop Shawl Collar Jacket",
-     "pct": 50,
-     "price": 750.0,
-     "compare": 1500.0,
-     "url": "https://fearofgod.com/products/shawl-collar-jacket-fg9w62-621twr-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0017_9CS26_WKL10_2666.jpg?v=1772663374&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Womens Silk Stretch Tank Top",
-     "pct": 50,
-     "price": 245.0,
-     "compare": 490.0,
-     "url": "https://fearofgod.com/products/tank-top-fg9w60-606sscj-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0030_9CS26_WL08_4116.jpg?v=1772663810&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Womens Storm Pant",
-     "pct": 40,
-     "price": 108.0,
-     "compare": 180.0,
-     "url": "https://fearofgod.com/products/essentials-womens-storm-pant-rw00378-vintage-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00378_WOMENS_STORM_PANT-VINTAGE_BLACK_1_0762da81-c605-4e63-80da-a180fb5134df.jpg?v=1781108857&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Ribbed Essential Tank",
-     "pct": 40,
-     "price": 36.0,
-     "compare": 60.0,
-     "url": "https://fearofgod.com/products/essentials-ribbed-essential-tank-rw00264-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00264_RIBBED_ESSENTIAL_TANK-IVORY_1.jpg?v=1780943795&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Panelled Lounge Pant",
-     "pct": 40,
-     "price": 93.0,
-     "compare": 155.0,
-     "url": "https://fearofgod.com/products/essentials-panelled-lounge-pant-rw00286-seal-heather-iron-grey",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00286_PANELLED_LOUNGE_PANT-SEAL_HEATHER_IRON_GREY_1.jpg?v=1780949719&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Panelled Lounge Pant",
-     "pct": 40,
-     "price": 93.0,
-     "compare": 155.0,
-     "url": "https://fearofgod.com/products/essentials-panelled-lounge-pant-rw00286-iron-grey-seal-heather",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00286_PANELLED_LOUNGE_PANT-IRON_GREY_SEAL_HEATHER_1.jpg?v=1780949743&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cropped Panelled Polo",
-     "pct": 40,
-     "price": 75.0,
-     "compare": 125.0,
-     "url": "https://fearofgod.com/products/essentials-panelled-crop-polo-rw00284-seal-heather-iron-grey",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00284_PANELLED_CROP_POLO-SEAL_HEATHER_IRON_GREY_1.jpg?v=1780949627&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Cropped Panelled Polo",
-     "pct": 40,
-     "price": 75.0,
-     "compare": 125.0,
-     "url": "https://fearofgod.com/products/essentials-panelled-crop-polo-rw00284-iron-grey-heather-seal-heather",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00284_PANELLED_CROP_POLO-IRON_GREY_HEATHER_SEAL_HEATHER_1.jpg?v=1781111832&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Essentials Los Feliz",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://fearofgod.com/products/essentials-los-feliz-ess80a-300eva-overcast",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/EVA_ESSENTIALS_LOSFELIZFOOTWEAR_OVERCAST_1.jpg?v=1779810749&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Cropped Relaxed Panelled Sweatshirt",
-     "pct": 40,
-     "price": 87.0,
-     "compare": 145.0,
-     "url": "https://fearofgod.com/products/essentials-cropped-relaxed-panelled-sweatshirt-rw00282-vanilla-heather-seal",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00282_0134_VANILLAHEATHER_SEAL_2.jpg?v=1781205464&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Cropped Relaxed Panelled Sweatshirt",
-     "pct": 40,
-     "price": 87.0,
-     "compare": 145.0,
-     "url": "https://fearofgod.com/products/essentials-cropped-relaxed-panelled-sweatshirt-rw00282-iron-grey-heather-seal-heather",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00282_CROPPED_RELAXED_PANELLED_SWEATSHIRT-IRON_GREY_HEATHER_SEAL_HEATHER_1.jpg?v=1781111422&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Cropped Relaxed Panelled Hoodie",
-     "pct": 40,
-     "price": 96.0,
-     "compare": 160.0,
-     "url": "https://fearofgod.com/products/essentials-cropped-relaxed-panelled-hoodie-rw00283-vanilla-heather-seal",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00283_VANILLA_HEATHER_SEAL_1.jpg?v=1781041044&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Cropped Relaxed Panelled Hoodie",
-     "pct": 40,
-     "price": 96.0,
-     "compare": 160.0,
-     "url": "https://fearofgod.com/products/essentials-cropped-relaxed-panelled-hoodie-rw00283-seal-heather-iron-grey",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00283_CROPPED_RELAXED_PANELLED_HOODIE-SEAL_HEATHER_IRON_GREY_1.jpg?v=1781111669&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Cropped Relaxed Panelled Hoodie",
-     "pct": 40,
-     "price": 96.0,
-     "compare": 160.0,
-     "url": "https://fearofgod.com/products/essentials-cropped-relaxed-panelled-hoodie-rw00283-iron-grey-heather-seal-heather",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00283_0120_IRONGREYHEATHER_SEALHEATHER_4.jpg?v=1781205556&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Classic Fleece Sweatpant",
-     "pct": 40,
-     "price": 87.0,
-     "compare": 145.0,
-     "url": "https://fearofgod.com/products/essentials-classic-fleece-sweatpant-rw00348-seal-heather",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00348_CLASSIC_FLEECE_SWEATPANT-SEAL_HEATHER_1.jpg?v=1780954281&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Fleece Cargo Field Pant",
-     "pct": 40,
-     "price": 99.0,
-     "compare": 165.0,
-     "url": "https://fearofgod.com/products/essentials-cargo-field-pant-rw00287-iron-grey",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00287_CARGO_FIELD_PANT-IRON_GREY_1.jpg?v=1780949801&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Fleece Cargo Basketball Short",
-     "pct": 40,
-     "price": 84.0,
-     "compare": 140.0,
-     "url": "https://fearofgod.com/products/essentials-cargo-basketball-short-rw00288-moss",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00288_CARGO_BASKETBALL_SHORT-MOSS_1.jpg?v=1781113476&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Fleece Cargo Basketball Short",
-     "pct": 40,
-     "price": 84.0,
-     "compare": 140.0,
-     "url": "https://fearofgod.com/products/essentials-cargo-basketball-short-rw00288-iron-grey",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/image_16.png?v=1781808216&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Essentials California 1.0",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://fearofgod.com/products/essentials-california-1-0-ess80a-100eva-mineral",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/ESS80A-100EVA_ESSENTIALS_CALIFORNIA_1.jpg?v=1782233886&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "NBA 9Fifty RC Snapback",
-     "pct": 40,
-     "price": 36.0,
-     "compare": 60.0,
-     "url": "https://fearofgod.com/products/essentials-fog-950-rc-33597-nbalog-blk-60891162",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/60891162_FOG_950_RC_33597_NBALOG_BLK-BLACK_1.jpg?v=1770932604&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "NBA 9Fifty RC Snapback",
-     "pct": 40,
-     "price": 36.0,
-     "compare": 60.0,
-     "url": "https://fearofgod.com/products/essentials-fog-950-rc-33597-nbalog-chw-60891161",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/60891161_FOG_950_RC_33597_NBALOG_CHW-CREAM_WHITE_1.jpg?v=1770932944&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Essentials Los Feliz",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://fearofgod.com/products/essentials-los-feliz-ess80a-300eva-almond",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/EVA_ESSENTIALS_LOSFELIZFOOTWEAR_ALMOND_1.jpg?v=1779810544&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Essentials Los Feliz",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://fearofgod.com/products/essentials-los-feliz-ess80a-300eva-clay",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/EVA_ESSENTIALS_LOSFELIZFOOTWEAR_CLAY_1.jpg?v=1779810666&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Essentials Los Feliz",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://fearofgod.com/products/essentials-los-feliz-ess80a-300eva-beige",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/EVA_ESSENTIALS_LOSFELIZFOOTWEAR_BEIGE_1.jpg?v=1779810635&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Essentials Los Feliz",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://fearofgod.com/products/essentials-los-feliz-ess80a-300eva-oyster",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/EVA_ESSENTIALS_LOSFELIZFOOTWEAR_OYSTER_1.jpg?v=1779810828&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Essentials California 1.0",
-     "pct": 40,
-     "price": 90.0,
-     "compare": 150.0,
-     "url": "https://fearofgod.com/products/essentials-california-1-0-ess80a-100eva-beige",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/ESS80A-100EVA_ESSENTIALS_CALIFORNIA_1.0-BEIGE_1.jpg?v=1779121481&width=400",
-     "g": "M",
-     "c": "Shoes"
-    },
-    {
-     "title": "Kids Training Flare Sweatpant",
-     "pct": 40,
-     "price": 81.0,
-     "compare": 135.0,
-     "url": "https://fearofgod.com/products/essentials-kids-training-flare-sweatpant-785sp263151k-faded-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/785SP263151K_KIDS_TRAINING_CLASSIC_FIT_SWEATPANT-FADED_BLACK_1.jpg?v=1772214805&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Womens Rib Knit Bike Short",
-     "pct": 40,
-     "price": 60.0,
-     "compare": 100.0,
-     "url": "https://fearofgod.com/products/essentials-rib-knit-bike-short-192sp269041fw-vintage-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/192SP269041FW_RIB_KNIT_BIKE_SHORT-VINTAGE_BLACK_2.jpg?v=1770751412&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Womens Signature Rib Knit Fitted Short Sleeve Tee",
-     "pct": 40,
-     "price": 72.0,
-     "compare": 120.0,
-     "url": "https://fearofgod.com/products/essentials-womens-signature-rib-knit-fitted-short-sleeve-tee-192sp267691fw-vintage-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/192SP267691FW_WOMENS_SIGNATURE_RIB_KNIT_FITTED_SHORT_SLEEVE_TEE-VINTAGE_BLACK_1.jpg?v=1770750938&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Womens Signature Classic Flare Sweatpant",
-     "pct": 40,
-     "price": 93.0,
-     "compare": 155.0,
-     "url": "https://fearofgod.com/products/essentials-womens-signature-classic-fit-flare-sweatpant-130sp265081fw-faded-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/130SP265081FW_WOMENS_SIGNATURE_CLASSIC_FIT_FLARE_SWEATPANT-FADED_BLACK_1.jpg?v=1773077626&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Womens Classic Knit Tank",
-     "pct": 40,
-     "price": 66.0,
-     "compare": 110.0,
-     "url": "https://fearofgod.com/products/essentials-womens-classic-knit-tank-125sp265101fw-vintage-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/125SP265101FW_WOMENS_CLASSIC_KNIT_TANK-VINTAGE_BLACK_1.jpg?v=1770750411&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Essentials Backpack",
-     "pct": 20,
-     "price": 128.0,
-     "compare": 160.0,
-     "url": "https://fearofgod.com/products/essentials-backpack-bp00027-off-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/3-4_0005_JULY_ESSENTIALS_FALL26_ECOMM_EASTPAK_L25_2656.jpg?v=1787763947&width=400",
-     "g": "M",
-     "c": "Bags"
-    },
-    {
-     "title": "Essentials Backpack",
-     "pct": 20,
-     "price": 128.0,
-     "compare": 160.0,
-     "url": "https://fearofgod.com/products/essentials-backpack-bp00027-cement-0",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/BP00027_ESSENTIALS_BACKPACK-CEMENT_1.jpg?v=1786722652&width=400",
-     "g": "M",
-     "c": "Bags"
-    },
-    {
-     "title": "Essentials Large Shell Bag",
-     "pct": 20,
-     "price": 128.0,
-     "compare": 160.0,
-     "url": "https://fearofgod.com/products/essentials-shell-bag-l-bp00029-off-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/BP00029_ESSENTIALS_SHELL_BAG-OFF_BLACK_1.jpg?v=1786722906&width=400",
-     "g": "M",
-     "c": "Bags"
-    },
-    {
-     "title": "Essentials Large Shell Bag",
-     "pct": 20,
-     "price": 128.0,
-     "compare": 160.0,
-     "url": "https://fearofgod.com/products/essentials-shell-bag-l-bp00029-cement",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/3-4_0003_JULY_ESSENTIALS_FALL26_ECOMM_EASTPAK_L26_2772V2.jpg?v=1787764326&width=400",
-     "g": "M",
-     "c": "Bags"
-    },
-    {
-     "title": "Essentials Shell Bag",
-     "pct": 20,
-     "price": 92.0,
-     "compare": 115.0,
-     "url": "https://fearofgod.com/products/essentials-shell-bag-bp00030-off-black",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/BP00030_ESSENTIALS_SHELL_BAG-OFF_BLACK_1.jpg?v=1786722961&width=400",
-     "g": "M",
-     "c": "Bags"
-    },
-    {
-     "title": "Essentials Shell Bag",
-     "pct": 20,
-     "price": 92.0,
-     "compare": 115.0,
-     "url": "https://fearofgod.com/products/essentials-shell-bag-bp00030-cement",
-     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/3-4_0001_JULY_ESSENTIALS_FALL26_ECOMM_EASTPAK_L28_2944.jpg?v=1787764363&width=400",
-     "g": "M",
-     "c": "Bags"
-    }
-   ]
-  },
-  {
    "brand": "Stine Goya",
    "domain": "www.stinegoya.com",
    "cat": "scandi",
    "currency": "DKK",
-   "checked": 281,
-   "on_sale": 194,
+   "checked": 280,
+   "on_sale": 193,
    "max_pct": 50,
    "median_pct": 50,
    "top": [
@@ -10647,12 +9935,714 @@
    ]
   },
   {
+   "brand": "Fear of God",
+   "domain": "fearofgod.com",
+   "cat": "street",
+   "currency": "USD",
+   "checked": 1136,
+   "on_sale": 171,
+   "max_pct": 50,
+   "median_pct": 50,
+   "top": [
+    {
+     "title": "NBA 90s Tee",
+     "pct": 50,
+     "price": 45.0,
+     "compare": 90.0,
+     "url": "https://fearofgod.com/products/essentials-nba-90s-tee-125nb252202f-cream-white",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/125NB252202F_NBA_90S_TEE-CREAM_WHITE_1.jpg?v=1763346974&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "NBA 90s Tee",
+     "pct": 50,
+     "price": 45.0,
+     "compare": 90.0,
+     "url": "https://fearofgod.com/products/essentials-nba-90s-tee-125nb252201f-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/125NB252201F_NBA_90S_TEE-BLACK_1.jpg?v=1763346884&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Essentials Hawks Tee",
+     "pct": 50,
+     "price": 35.0,
+     "compare": 70.0,
+     "url": "https://fearofgod.com/products/essentials-tops-s-s-tee-hawks-light-heather-grey-125al244109f",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/125AL244109F_ESSENTIALS_TEE_HAWKS-LIGHT_HEATHER_1.jpg?v=1738173787&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Essentials Grizzlies Tee",
+     "pct": 50,
+     "price": 35.0,
+     "compare": 70.0,
+     "url": "https://fearofgod.com/products/essentials-tops-s-s-tee-grizzlies-warm-heather-125al244103f",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/125AL244103F_ESSENTIALS_TEE_GRIZZLIES-WARM_HEATHER_1.jpg?v=1738173241&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Essentials Celtics Tee",
+     "pct": 50,
+     "price": 35.0,
+     "compare": 70.0,
+     "url": "https://fearofgod.com/products/essentials-nba-s-stee-celtics-warm-heather-125al244303f",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/125AL244303F_CELTICS_ESSENTIALS_TEE-WARM_HEATHER_1.jpg?v=1731638142&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Essentials FW25 Classic Tee",
+     "pct": 50,
+     "price": 35.0,
+     "compare": 70.0,
+     "url": "https://fearofgod.com/products/essentials-classic-short-sleeve-tee-125as254171f-vintage-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/A2_M45_2967_d859e000-fc70-44a7-976b-b6fea8d3358e.jpg?v=1764608502&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Essentials Sky Tee",
+     "pct": 50,
+     "price": 35.0,
+     "compare": 70.0,
+     "url": "https://fearofgod.com/products/essentials-nba-s-stee-sky-light-heather-125al244309f",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/125AL244309F_SKY_ESSENTIALS_TEE-LIGHT_HEATHER_1.jpg?v=1731966279&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Essentials Sparks Tee",
+     "pct": 50,
+     "price": 35.0,
+     "compare": 70.0,
+     "url": "https://fearofgod.com/products/essentials-nba-s-stee-sparks-warm-heather-125al244308f",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/12_bdab857d-cad0-476f-9016-5d5898449311.jpg?v=1738624234&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Essentials Sparks Hoodie",
+     "pct": 50,
+     "price": 75.0,
+     "compare": 150.0,
+     "url": "https://fearofgod.com/products/essentials-nba-pulloverhoodie-sparks-light-heather-192al246308f",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/10_865d1c24-ea92-4fc8-9f18-74b932941155.jpg?v=1738624202&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Essentials WNBA Tee",
+     "pct": 50,
+     "price": 35.0,
+     "compare": 70.0,
+     "url": "https://fearofgod.com/products/essentials-nba-s-stee-wnba-light-heather-125al244306f",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/125AL244306F_WNBA_ESSENTIALS_TEE-LIGHT_HEATHER_1.jpg?v=1731638235&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Base Layer Tank Top",
+     "pct": 50,
+     "price": 75.0,
+     "compare": 150.0,
+     "url": "https://fearofgod.com/products/lw-24-base-layer-tank-top-fg2lw50-5121rib-white",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW50-5121RIB-100-FRONT.jpg?v=1736293682&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Base Layer Tee",
+     "pct": 50,
+     "price": 87.5,
+     "compare": 175.0,
+     "url": "https://fearofgod.com/products/lw-24-base-layer-tee-fg2lw50-511rib-white",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW50-511RIB-100-FRONT.jpg?v=1736294666&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Jersey Lounge Tee",
+     "pct": 50,
+     "price": 125.0,
+     "compare": 250.0,
+     "url": "https://fearofgod.com/products/lw-24-jersey-tee-fg2lw50-510lsf-white",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW50-510LSF-100-FRONT.jpg?v=1736805329&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Printed Jersey Lounge Tee",
+     "pct": 50,
+     "price": 97.5,
+     "compare": 195.0,
+     "url": "https://fearofgod.com/products/lw-24-printed-jersey-tee-fg2lw50-5101lsf-white",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/241115_FEAROFGOD_Pre_FW25_S75_052-3-4Crops.jpg?v=1737072543&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Boxer Brief",
+     "pct": 50,
+     "price": 75.0,
+     "compare": 150.0,
+     "url": "https://fearofgod.com/products/lw-24-brief-fg2lw40-404rib-melange-mocha",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW40-404RIB-231-FRONT.jpg?v=1736793942&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Boxer Brief",
+     "pct": 50,
+     "price": 75.0,
+     "compare": 150.0,
+     "url": "https://fearofgod.com/products/lw-24-brief-fg2lw40-404rib-white",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW40-404RIB-100-FRONT.jpg?v=1736793770&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Base Layer Tank Top",
+     "pct": 50,
+     "price": 75.0,
+     "compare": 150.0,
+     "url": "https://fearofgod.com/products/lw-24-base-layer-tank-top-fg2lw50-5121rib-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/241115_FEAROFGOD_Pre_FW25_S76_018-3-4Crops.jpg?v=1737072612&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Base Layer Tee",
+     "pct": 50,
+     "price": 87.5,
+     "compare": 175.0,
+     "url": "https://fearofgod.com/products/lw-24-base-layer-tee-fg2lw50-511rib-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW50-511RIB-001-FRONT.jpg?v=1736294669&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Jersey Lounge Tee",
+     "pct": 50,
+     "price": 125.0,
+     "compare": 250.0,
+     "url": "https://fearofgod.com/products/lw-24-jersey-tee-fg2lw50-510lsf-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW50-510LSF-001-FRONT.jpg?v=1736805129&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Wool Cashmere V-Neck Lounge Tee",
+     "pct": 50,
+     "price": 600.0,
+     "compare": 1200.0,
+     "url": "https://fearofgod.com/products/lw-24-wool-cashmere-v-neck-tee-fg2lw50-508dwc-taupe",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW50-508DWC-225-FRONT.jpg?v=1736875559&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Jersey Lounge Short",
+     "pct": 50,
+     "price": 112.5,
+     "compare": 225.0,
+     "url": "https://fearofgod.com/products/lw-24-jersey-short-fg2lw40-408lsf-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW40-408LSF-001-FRONT.jpg?v=1736804829&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Wool Cashmere Lounge Pant",
+     "pct": 50,
+     "price": 600.0,
+     "compare": 1200.0,
+     "url": "https://fearofgod.com/products/lw-24-wool-cashmere-forum-pant-fg2lw40-406dwc-taupe",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW40-406DWC-225-FRONT.jpg?v=1736875238&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Boxer Brief",
+     "pct": 50,
+     "price": 75.0,
+     "compare": 150.0,
+     "url": "https://fearofgod.com/products/lw-24-brief-fg2lw40-404rib-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW40-404RIB-001-FRONT.jpg?v=1736793677&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Brief",
+     "pct": 50,
+     "price": 75.0,
+     "compare": 150.0,
+     "url": "https://fearofgod.com/products/lw-24-trunk-fg2lw40-403rib-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW40-403RIB-001-FRONTcopy.jpg?v=1737485596&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Knit Lounge Tee",
+     "pct": 50,
+     "price": 425.0,
+     "compare": 850.0,
+     "url": "https://fearofgod.com/products/lw-24-knit-tee-fg2lw20-209law-melange-mocha",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG2LW20-209LAW-231-FRONT.jpg?v=1736805982&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Womens Suede Ballerina",
+     "pct": 50,
+     "price": 345.0,
+     "compare": 690.0,
+     "url": "https://fearofgod.com/products/ballerina-fg980-9007sofs-dark-brown",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG980-9007SOFS-DARK_BROWN_1.jpg?v=1775668856&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Womens Viscose Oxford Worker Pants",
+     "pct": 50,
+     "price": 360.0,
+     "compare": 720.0,
+     "url": "https://fearofgod.com/products/worker-pants-fg9w65-656dvlo-brown",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG9W65-656DVLO_WORKER_PANTS-BROWN_1.jpg?v=1772058378&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Womens Wool Ripstop Drawstring Shorts",
+     "pct": 50,
+     "price": 300.0,
+     "compare": 600.0,
+     "url": "https://fearofgod.com/products/drawstring-shorts-fg9w65-655twr-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG9W65-655TWR_DRAWSTRING_SHORTS-BLACK_1.jpg?v=1775233193&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Womens Wool Ripstop Drawstring Pants",
+     "pct": 50,
+     "price": 425.0,
+     "compare": 850.0,
+     "url": "https://fearofgod.com/products/drawstring-pants-fg9w65-653twr-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG9W65-653TWR_DRAWSTRING_PANTS-BLACK_1.jpg?v=1775502249&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Womens Superfine Wool Twill Wide Leg Pants",
+     "pct": 50,
+     "price": 495.0,
+     "compare": 990.0,
+     "url": "https://fearofgod.com/products/wide-leg-pants-fg9w65-651sfwt-off-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0013_9CS26_WKL05_4892.jpg?v=1772667425&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Womens Viscose Slip Dress",
+     "pct": 50,
+     "price": 550.0,
+     "compare": 1100.0,
+     "url": "https://fearofgod.com/products/slip-dress-fg9w63-630wvv-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0026_9CS26_WL07_3752.jpg?v=1775233562&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Collarless Jacket",
+     "pct": 50,
+     "price": 675.0,
+     "compare": 1350.0,
+     "url": "https://fearofgod.com/products/collarless-jacket-fg9w62-624sfwt-off-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0012_9CS26_WKL05_4818.jpg?v=1775227889&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Womens Wool Ripstop Shawl Collar Jacket",
+     "pct": 50,
+     "price": 750.0,
+     "compare": 1500.0,
+     "url": "https://fearofgod.com/products/shawl-collar-jacket-fg9w62-621twr-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0017_9CS26_WKL10_2666.jpg?v=1772663374&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Womens Silk Stretch Tank Top",
+     "pct": 50,
+     "price": 245.0,
+     "compare": 490.0,
+     "url": "https://fearofgod.com/products/tank-top-fg9w60-606sscj-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/0030_9CS26_WL08_4116.jpg?v=1772663810&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Womens Superfine Wool Boat Neck Tee",
+     "pct": 50,
+     "price": 297.5,
+     "compare": 595.0,
+     "url": "https://fearofgod.com/products/boat-neck-t-shirt-fg9w60-605sfwt-off-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/FG9W60-605SFWT_BOAT_NECK_T-SHIRT-OFF_BLACK_1.jpg?v=1772664185&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Womens Storm Pant",
+     "pct": 40,
+     "price": 108.0,
+     "compare": 180.0,
+     "url": "https://fearofgod.com/products/essentials-womens-storm-pant-rw00378-vintage-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00378_WOMENS_STORM_PANT-VINTAGE_BLACK_1_0762da81-c605-4e63-80da-a180fb5134df.jpg?v=1781108857&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Ribbed Essential Tank",
+     "pct": 40,
+     "price": 36.0,
+     "compare": 60.0,
+     "url": "https://fearofgod.com/products/essentials-ribbed-essential-tank-rw00264-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00264_RIBBED_ESSENTIAL_TANK-IVORY_1.jpg?v=1780943795&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Cropped Panelled Polo",
+     "pct": 40,
+     "price": 75.0,
+     "compare": 125.0,
+     "url": "https://fearofgod.com/products/essentials-panelled-crop-polo-rw00284-seal-heather-iron-grey",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00284_PANELLED_CROP_POLO-SEAL_HEATHER_IRON_GREY_1.jpg?v=1780949627&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Cropped Panelled Polo",
+     "pct": 40,
+     "price": 75.0,
+     "compare": 125.0,
+     "url": "https://fearofgod.com/products/essentials-panelled-crop-polo-rw00284-iron-grey-heather-seal-heather",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00284_PANELLED_CROP_POLO-IRON_GREY_HEATHER_SEAL_HEATHER_1.jpg?v=1781111832&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Essentials Los Feliz",
+     "pct": 40,
+     "price": 90.0,
+     "compare": 150.0,
+     "url": "https://fearofgod.com/products/essentials-los-feliz-ess80a-300eva-overcast",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/EVA_ESSENTIALS_LOSFELIZFOOTWEAR_OVERCAST_1.jpg?v=1779810749&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Cropped Relaxed Panelled Hoodie",
+     "pct": 40,
+     "price": 96.0,
+     "compare": 160.0,
+     "url": "https://fearofgod.com/products/essentials-cropped-relaxed-panelled-hoodie-rw00283-seal-heather-iron-grey",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00283_CROPPED_RELAXED_PANELLED_HOODIE-SEAL_HEATHER_IRON_GREY_1.jpg?v=1781111669&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Cropped Relaxed Panelled Hoodie",
+     "pct": 40,
+     "price": 96.0,
+     "compare": 160.0,
+     "url": "https://fearofgod.com/products/essentials-cropped-relaxed-panelled-hoodie-rw00283-iron-grey-heather-seal-heather",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00283_0120_IRONGREYHEATHER_SEALHEATHER_4.jpg?v=1781205556&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Fleece Cargo Field Pant",
+     "pct": 40,
+     "price": 99.0,
+     "compare": 165.0,
+     "url": "https://fearofgod.com/products/essentials-cargo-field-pant-rw00287-iron-grey",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00287_CARGO_FIELD_PANT-IRON_GREY_1.jpg?v=1780949801&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Fleece Cargo Basketball Short",
+     "pct": 40,
+     "price": 84.0,
+     "compare": 140.0,
+     "url": "https://fearofgod.com/products/essentials-cargo-basketball-short-rw00288-moss",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/RW00288_CARGO_BASKETBALL_SHORT-MOSS_1.jpg?v=1781113476&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Fleece Cargo Basketball Short",
+     "pct": 40,
+     "price": 84.0,
+     "compare": 140.0,
+     "url": "https://fearofgod.com/products/essentials-cargo-basketball-short-rw00288-iron-grey",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/image_16.png?v=1781808216&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Essentials California 1.0",
+     "pct": 40,
+     "price": 90.0,
+     "compare": 150.0,
+     "url": "https://fearofgod.com/products/essentials-california-1-0-ess80a-100eva-mineral",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/ESS80A-100EVA_ESSENTIALS_CALIFORNIA_1.jpg?v=1782233886&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "NBA 9Fifty RC Snapback",
+     "pct": 40,
+     "price": 36.0,
+     "compare": 60.0,
+     "url": "https://fearofgod.com/products/essentials-fog-950-rc-33597-nbalog-blk-60891162",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/60891162_FOG_950_RC_33597_NBALOG_BLK-BLACK_1.jpg?v=1770932604&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "NBA 9Fifty RC Snapback",
+     "pct": 40,
+     "price": 36.0,
+     "compare": 60.0,
+     "url": "https://fearofgod.com/products/essentials-fog-950-rc-33597-nbalog-chw-60891161",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/60891161_FOG_950_RC_33597_NBALOG_CHW-CREAM_WHITE_1.jpg?v=1770932944&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Essentials Los Feliz",
+     "pct": 40,
+     "price": 90.0,
+     "compare": 150.0,
+     "url": "https://fearofgod.com/products/essentials-los-feliz-ess80a-300eva-almond",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/EVA_ESSENTIALS_LOSFELIZFOOTWEAR_ALMOND_1.jpg?v=1779810544&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Essentials Los Feliz",
+     "pct": 40,
+     "price": 90.0,
+     "compare": 150.0,
+     "url": "https://fearofgod.com/products/essentials-los-feliz-ess80a-300eva-clay",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/EVA_ESSENTIALS_LOSFELIZFOOTWEAR_CLAY_1.jpg?v=1779810666&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Essentials Los Feliz",
+     "pct": 40,
+     "price": 90.0,
+     "compare": 150.0,
+     "url": "https://fearofgod.com/products/essentials-los-feliz-ess80a-300eva-beige",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/EVA_ESSENTIALS_LOSFELIZFOOTWEAR_BEIGE_1.jpg?v=1779810635&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Essentials Los Feliz",
+     "pct": 40,
+     "price": 90.0,
+     "compare": 150.0,
+     "url": "https://fearofgod.com/products/essentials-los-feliz-ess80a-300eva-oyster",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/EVA_ESSENTIALS_LOSFELIZFOOTWEAR_OYSTER_1.jpg?v=1779810828&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Essentials California 1.0",
+     "pct": 40,
+     "price": 90.0,
+     "compare": 150.0,
+     "url": "https://fearofgod.com/products/essentials-california-1-0-ess80a-100eva-beige",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/ESS80A-100EVA_ESSENTIALS_CALIFORNIA_1.0-BEIGE_1.jpg?v=1779121481&width=400",
+     "g": "M",
+     "c": "Shoes"
+    },
+    {
+     "title": "Kids Training Flare Sweatpant",
+     "pct": 40,
+     "price": 81.0,
+     "compare": 135.0,
+     "url": "https://fearofgod.com/products/essentials-kids-training-flare-sweatpant-785sp263151k-faded-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/785SP263151K_KIDS_TRAINING_CLASSIC_FIT_SWEATPANT-FADED_BLACK_1.jpg?v=1772214805&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Kids Signature Flare Sweatpant",
+     "pct": 40,
+     "price": 81.0,
+     "compare": 135.0,
+     "url": "https://fearofgod.com/products/essentials-kids-signature-flare-sweatpant-785sp263041k-faded-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/785SP263041K_KIDS_SIGNATURE_FLARE_SWEATPANT-FADED_BLACK_1.jpg?v=1772225501&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Kids Classic Sweatpant",
+     "pct": 40,
+     "price": 72.0,
+     "compare": 120.0,
+     "url": "https://fearofgod.com/products/essentials-kids-classic-sweatpant-785sp263002k-vintage-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/785SP263002K_KIDS_CLASSIC_SWEATPANT-VINTAGE_BLACK_1.jpg?v=1772215079&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Kids Campus 90s Hoodie",
+     "pct": 40,
+     "price": 93.0,
+     "compare": 155.0,
+     "url": "https://fearofgod.com/products/essentials-kids-campus-90s-hoodie-785sp262751k-faded-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/785SP262751K_KIDS_CAMPUS_90S_HOODIE-FADED_BLACK_1.jpg?v=1772219320&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Kids Training 90s Hoodie",
+     "pct": 40,
+     "price": 93.0,
+     "compare": 155.0,
+     "url": "https://fearofgod.com/products/essentials-kids-training-90s-hoodie-785sp262421k-faded-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/785SP262421K_KIDS_TRAINING_90S_HOODIE-FADED_BLACK_1.jpg?v=1772218722&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Kids Classic Tee",
+     "pct": 40,
+     "price": 42.0,
+     "compare": 70.0,
+     "url": "https://fearofgod.com/products/essentials-kids-classic-short-sleeve-tee-785sp261473k-vintage-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/785SP261473K_KIDS_CLASSIC_SHORT_SLEEVE_TEE-VINTAGE_BLACK_1.jpg?v=1771518163&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Kids Classic Short Sleeve Tee",
+     "pct": 40,
+     "price": 42.0,
+     "compare": 70.0,
+     "url": "https://fearofgod.com/products/essentials-kids-classic-short-sleeve-tee-785sp261472k-bright-white",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/785SP261472K_KIDS_CLASSIC_SHORT_SLEEVE_TEE-BRIGHT_WHITE_1.jpg?v=1771462095&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Womens Rib Knit Bike Short",
+     "pct": 40,
+     "price": 60.0,
+     "compare": 100.0,
+     "url": "https://fearofgod.com/products/essentials-rib-knit-bike-short-192sp269041fw-vintage-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/192SP269041FW_RIB_KNIT_BIKE_SHORT-VINTAGE_BLACK_2.jpg?v=1770751412&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Womens Signature Rib Knit Fitted Short Sleeve Tee",
+     "pct": 40,
+     "price": 72.0,
+     "compare": 120.0,
+     "url": "https://fearofgod.com/products/essentials-womens-signature-rib-knit-fitted-short-sleeve-tee-192sp267691fw-vintage-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/192SP267691FW_WOMENS_SIGNATURE_RIB_KNIT_FITTED_SHORT_SLEEVE_TEE-VINTAGE_BLACK_1.jpg?v=1770750938&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Womens Signature Classic Flare Sweatpant",
+     "pct": 40,
+     "price": 93.0,
+     "compare": 155.0,
+     "url": "https://fearofgod.com/products/essentials-womens-signature-classic-fit-flare-sweatpant-130sp265081fw-faded-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/130SP265081FW_WOMENS_SIGNATURE_CLASSIC_FIT_FLARE_SWEATPANT-FADED_BLACK_1.jpg?v=1773077626&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Womens Classic Knit Tank",
+     "pct": 40,
+     "price": 66.0,
+     "compare": 110.0,
+     "url": "https://fearofgod.com/products/essentials-womens-classic-knit-tank-125sp265101fw-vintage-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/125SP265101FW_WOMENS_CLASSIC_KNIT_TANK-VINTAGE_BLACK_1.jpg?v=1770750411&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Essentials Backpack",
+     "pct": 20,
+     "price": 128.0,
+     "compare": 160.0,
+     "url": "https://fearofgod.com/products/essentials-backpack-bp00027-off-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/3-4_0005_JULY_ESSENTIALS_FALL26_ECOMM_EASTPAK_L25_2656.jpg?v=1787763947&width=400",
+     "g": "M",
+     "c": "Bags"
+    },
+    {
+     "title": "Essentials Backpack",
+     "pct": 20,
+     "price": 128.0,
+     "compare": 160.0,
+     "url": "https://fearofgod.com/products/essentials-backpack-bp00027-cement-0",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/BP00027_ESSENTIALS_BACKPACK-CEMENT_1.jpg?v=1786722652&width=400",
+     "g": "M",
+     "c": "Bags"
+    },
+    {
+     "title": "Essentials Large Shell Bag",
+     "pct": 20,
+     "price": 128.0,
+     "compare": 160.0,
+     "url": "https://fearofgod.com/products/essentials-shell-bag-l-bp00029-off-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/BP00029_ESSENTIALS_SHELL_BAG-OFF_BLACK_1.jpg?v=1786722906&width=400",
+     "g": "M",
+     "c": "Bags"
+    },
+    {
+     "title": "Essentials Shell Bag",
+     "pct": 20,
+     "price": 92.0,
+     "compare": 115.0,
+     "url": "https://fearofgod.com/products/essentials-shell-bag-bp00030-off-black",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/BP00030_ESSENTIALS_SHELL_BAG-OFF_BLACK_1.jpg?v=1786722961&width=400",
+     "g": "M",
+     "c": "Bags"
+    },
+    {
+     "title": "Essentials Shell Bag",
+     "pct": 20,
+     "price": 92.0,
+     "compare": 115.0,
+     "url": "https://fearofgod.com/products/essentials-shell-bag-bp00030-cement",
+     "img": "https://cdn.shopify.com/s/files/1/1003/3354/files/3-4_0001_JULY_ESSENTIALS_FALL26_ECOMM_EASTPAK_L28_2944.jpg?v=1787764363&width=400",
+     "g": "M",
+     "c": "Bags"
+    }
+   ]
+  },
+  {
    "brand": "Alo Yoga",
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 952,
-   "on_sale": 144,
+   "checked": 938,
+   "on_sale": 133,
    "max_pct": 41,
    "median_pct": 30,
    "top": [
@@ -10713,6 +10703,16 @@
      "compare": 68.0,
      "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-steel-grey",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05541_b1_s1_a1_1_m76.jpg?v=1734054623&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Alosoft Ribbed Revelation Tank - Botanical Green",
+     "pct": 41,
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-botanical-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05444_b1_s1_a4_1_m54.jpg?v=1724278313&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -10787,16 +10787,6 @@
      "c": "Accessories"
     },
     {
-     "title": "Love Knots Tie Scrunchie - Macadamia",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0225u-love-knots-tie-scrunchie-macadamia",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0225U_04831_b1_s1_a2.jpg?v=1747069003&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
      "title": "Unisex Half-Crew Throwback Sock - White/Seashell Blue",
      "pct": 32,
      "price": 23.0,
@@ -10827,6 +10817,26 @@
      "c": "Accessories"
     },
     {
+     "title": "Bead It Oversized Scrunchie - Neon Bubblegum",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-neon-bubblegum",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/a0494u_06279_b1_s1_a2.jpg?v=1751442448&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "4\" Alosoft High-Waist Heart Throb Short - Seashell Blue Heather/White",
+     "pct": 31,
+     "price": 58.0,
+     "compare": 84.0,
+     "url": "https://www.aloyoga.com/products/w6518r-alosoft-heart-throb-short-seashell-blue-heather-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6518R_06355_b1_s1_a6_m218.jpg?v=1749466690&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
      "title": "5\" Revival 2-in-1 Short - Burgundy Truffle/Black",
      "pct": 31,
      "price": 68.0,
@@ -10847,16 +10857,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Motivate Track Short - Spruce Green/White",
-     "pct": 31,
-     "price": 61.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/w6438r-motivate-track-short-spruce-green-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6438R_06045_b1_s1_a1_1_m54.jpg?v=1739240504&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
      "title": "7/8 High-Waist Airlift Legging - Sweet Pink",
      "pct": 31,
      "price": 93.0,
@@ -10864,26 +10864,6 @@
      "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-sweet-pink",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_05817_b1_s1_a1_1_m54.jpg?v=1736212471&width=400",
      "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "7\" Crinkle Nylon Excursion Cargo Short - Black",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/m6144r-7-crinkle-nylon-excursion-cargo-short-black-womens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6144R_01_b1_s1_a1_1_m161_e1028c90-d41e-4ff1-a75f-4ad575063c69.jpg?v=1718316258&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "7\" Crinkle Nylon Excursion Cargo Short - Black",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/m6144r-7-crinkle-nylon-excursion-cargo-short-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6144R_01_b1_s1_a1_1_m180_6f8303b9-db12-439a-9d43-041df7949f26.jpg?v=1747181502&width=400",
-     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -10897,14 +10877,24 @@
      "c": "Bottoms"
     },
     {
-     "title": "7/8 High-Waist Airlift Legging - Raisinette",
+     "title": "Airlift Double Trouble Bra - Black",
      "pct": 31,
-     "price": 93.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-raisinette",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_05601_b1_s1_a1_1_m54.jpg?v=1734054670&width=400",
+     "price": 47.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9620r-airlift-double-trouble-bra-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9782R_01_b1_s1_a2_dSP26_m191.jpg?v=1771617078&width=400",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Tops"
+    },
+    {
+     "title": "Washed Alosoft Crop Finesse Long Sleeve - Grey Sky Wash",
+     "pct": 31,
+     "price": 58.0,
+     "compare": 84.0,
+     "url": "https://www.aloyoga.com/products/w3930r-washed-alosoft-crop-finesse-long-sleeve-grey-sky-wash",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3930R_06024_b1_s1_a1_1_m233.jpg?v=1741298005&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "5\" Revival 2-in-1 Short - Espresso/Black",
@@ -10967,16 +10957,6 @@
      "c": "Tops"
     },
     {
-     "title": "All Day Tank - Espresso",
-     "pct": 21,
-     "price": 46.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/w2730r-all-day-tank-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2730R_04064_b1_s1_a1_1_m191.jpg?v=1734054626&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "Alosoft Spotlight Bra - Ballet Pink",
      "pct": 21,
      "price": 54.0,
@@ -11013,16 +10993,6 @@
      "compare": 68.0,
      "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-bright-red",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06662_b2_s1_a1_m190.jpg?v=1763958013&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft Back For More Tee - Brownstone",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06659_b1_s1_a2_m189.jpg?v=1762151435&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -11187,6 +11157,26 @@
      "c": "Tops"
     },
     {
+     "title": "Cropped Sport Star Tank - Black",
+     "pct": 21,
+     "price": 46.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/w2785r-cropped-sport-star-tank-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2785R_01_b1_s1_a1_m241.jpg?v=1745385536&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airbrush Real Bra Tank - Ballet Pink",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9587r-real-bra-tank-ballet-pink",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9587R_05602_b2_s1_a1_m203.jpg?v=1721935162&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
      "title": "Chill Hoodie - Brownstone",
      "pct": 20,
      "price": 94.0,
@@ -11255,6 +11245,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5210R_05438_b1_s3_a1_m180.jpg?v=1731968375&width=400",
      "g": "M",
      "c": "Bottoms"
+    },
+    {
+     "title": "Cotton Canvas Coaches Jacket - Burgundy",
+     "pct": 20,
+     "price": 182.0,
+     "compare": 228.0,
+     "url": "https://www.aloyoga.com/products/m4201r-cotton-canvas-coaches-jacket-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4201R_06465_b1_s1_a2_m243.jpg?v=1757968582&width=400",
+     "g": "M",
+     "c": "Outerwear"
     }
    ]
   },
@@ -11263,10 +11263,10 @@
    "domain": "www.hommegirls.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 210,
-   "on_sale": 120,
+   "checked": 216,
+   "on_sale": 126,
    "max_pct": 85,
-   "median_pct": 53,
+   "median_pct": 60,
    "top": [
     {
      "title": "Washed Canvas Workwear Jacket in Black",
@@ -11307,6 +11307,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/ChatGPTImageJul1_2026_03_07_50PM.png?v=1782934819&width=400",
      "g": "W",
      "c": "Outerwear"
+    },
+    {
+     "title": "Chambray Blue Front Back Cropped Shirt",
+     "pct": 81,
+     "price": 55.0,
+     "compare": 295.0,
+     "url": "https://www.hommegirls.com/products/chambray-blue-front-back-cropped-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/2023_HommeGirlsFW23_Look_9-00311.jpg?v=1719254937&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "Leather Flip Waist Mini Skirt with Belt",
@@ -11409,6 +11419,26 @@
      "c": "Tops"
     },
     {
+     "title": "Mini Shirtdress in Japanese Blue Stripe",
+     "pct": 79,
+     "price": 90.0,
+     "compare": 425.0,
+     "url": "https://www.hommegirls.com/products/mini-shirtdress-in-japanese-blue-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Japanesebluestripeshirtminidress.jpg?v=1746467989&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Mini Shirtdress in Raspberry Stripe",
+     "pct": 79,
+     "price": 90.0,
+     "compare": 425.0,
+     "url": "https://www.hommegirls.com/products/mini-shirtdress-in-japanese-blue-stripe-copy",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/050725_HOMMEGIRLS_CAPSULE7-52.jpg?v=1747410921&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
      "title": "Shearling Collar Workwear Jacket in Dark Navy",
      "pct": 79,
      "price": 190.0,
@@ -11429,6 +11459,46 @@
      "c": "Bottoms"
     },
     {
+     "title": "Shirt Tail Mini Skirt in Bold Blue Stripe",
+     "pct": 75,
+     "price": 48.0,
+     "compare": 195.0,
+     "url": "https://www.hommegirls.com/products/shirt-tail-mini-skirt-in-bold-blue-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Boldbluestripeskirt.jpg?v=1743521755&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Cropped Tie Back Shirt in Oxford Grey Stripe",
+     "pct": 75,
+     "price": 88.0,
+     "compare": 350.0,
+     "url": "https://www.hommegirls.com/products/cropped-tie-back-shirt-in-black-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BlackOxfordStripeHalfShirt-Back.jpg?v=1757016879&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "HG Tall Socks in Ivory",
+     "pct": 75,
+     "price": 19.0,
+     "compare": 75.0,
+     "url": "https://www.hommegirls.com/products/knee-high-socks-in-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/DressSocks_HGKN018_White-1_1d360989-85f1-4320-8933-f499754dd935.jpg?v=1773264942&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "HG Tall Socks in Black",
+     "pct": 75,
+     "price": 19.0,
+     "compare": 75.0,
+     "url": "https://www.hommegirls.com/products/knee-high-socks-in-black",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/DressSocks_HGKN018_Black-1_4da39a4d-f7d7-4ad8-af15-038c3c4c9993.jpg?v=1773264739&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
      "title": "Shirt Bomber Jacket in Yellow Stripe Oxford",
      "pct": 75,
      "price": 123.0,
@@ -11447,76 +11517,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/GreyStripeShirtbomber.jpg?v=1746467251&width=400",
      "g": "W",
      "c": "Outerwear"
-    },
-    {
-     "title": "Knit Stripe Polo in Blue Stripe",
-     "pct": 75,
-     "price": 124.0,
-     "compare": 495.0,
-     "url": "https://www.hommegirls.com/products/knit-stripe-polo-in-blue-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BlueBlackstripewoolpolo_40298798-bb03-4df2-993d-a8aa22b11b39.jpg?v=1753816712&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Sleeveless Layered Cropped Shirt in Yellow Oxford Stripe",
-     "pct": 75,
-     "price": 81.0,
-     "compare": 325.0,
-     "url": "https://www.hommegirls.com/products/sleeveless-layered-cropped-shirt-in-yellow-oxford-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Sleevelessyellowstripecropshirt.jpg?v=1746468157&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Waffle Knit Pullover in Black",
-     "pct": 75,
-     "price": 99.0,
-     "compare": 395.0,
-     "url": "https://www.hommegirls.com/products/waffle-knit-pullover-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/240531_HOMMEGIRLS_NYC4572.jpg?v=1734106011&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Waffle Knit Pullover in Cream",
-     "pct": 75,
-     "price": 99.0,
-     "compare": 395.0,
-     "url": "https://www.hommegirls.com/products/waffle-knit-pullover-in-cream",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/240531_HOMMEGIRLS_NYC4571.jpg?v=1734036478&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Washed Canvas Workwear Pant in Black",
-     "pct": 75,
-     "price": 80.0,
-     "compare": 320.0,
-     "url": "https://www.hommegirls.com/products/washed-canvas-workwear-pant-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BlackDenimPants-Front.jpg?v=1743521400&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Turtleneck in Burgundy",
-     "pct": 75,
-     "price": 106.0,
-     "compare": 425.0,
-     "url": "https://www.hommegirls.com/products/turtleneck-in-grey-copy",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Hommegirls_082624_ecomm875-2.jpg?v=1725394622&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Turtleneck in Grey",
-     "pct": 75,
-     "price": 106.0,
-     "compare": 425.0,
-     "url": "https://www.hommegirls.com/products/turtleneck-in-black-copy",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Hommegirls_082624_ecomm238-2.jpg?v=1725395314&width=400",
-     "g": "W",
-     "c": "Knitwear"
     },
     {
      "title": "HOMMEGIRLS X Fruit of the Loom Striped Cami Tank Top in Pink",
@@ -13890,7 +13890,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1132,
+   "checked": 1129,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -13945,7 +13945,7 @@
    "domain": "gallerydept.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 283,
+   "checked": 284,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
