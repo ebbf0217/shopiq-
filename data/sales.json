@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T10:07:41+00:00",
+ "fetched_at": "2026-12-26T17:42:13+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -1707,6 +1707,928 @@
    ]
   },
   {
+   "brand": "Billionaire Boys Club",
+   "domain": "bbcicecream.com",
+   "cat": "street",
+   "currency": "USD",
+   "checked": 1951,
+   "on_sale": 902,
+   "max_pct": 80,
+   "median_pct": 50,
+   "top": [
+    {
+     "title": "Kids Droid LS Knit",
+     "pct": 80,
+     "price": 12.0,
+     "compare": 60.0,
+     "url": "https://bbcicecream.com/products/droid-ls-knit-853-6303-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/FA25_FA1_853-6303-BLACK_FRONT_1.png?v=1755097116&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "UFO Tee",
+     "pct": 80,
+     "price": 17.0,
+     "compare": 85.0,
+     "url": "https://bbcicecream.com/products/ufo-ss-knit-851-6313-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/FA25_FA1_851-6313-BLACK_LAY-FRONT_1.png?v=1755097059&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Crystal Running Dog T-Shirt",
+     "pct": 80,
+     "price": 12.0,
+     "compare": 60.0,
+     "url": "https://bbcicecream.com/products/crystal-running-dog-t-shirt-ic25489-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC25489_BLACK_01.png?v=1763175645&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Cotton T-Shirt Helmet",
+     "pct": 80,
+     "price": 15.0,
+     "compare": 75.0,
+     "url": "https://bbcicecream.com/products/cotton-t-shirt-helmet-bbcjpex255t003-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H25_H2_BBCJPEX255T003-WHITE_FRONT_1.png?v=1764024219&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Overlay (Oversize) SS Knit",
+     "pct": 80,
+     "price": 19.0,
+     "compare": 95.0,
+     "url": "https://bbcicecream.com/products/overlay-oversize-ss-knit-451-8310-charcoal-art",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HO25_H1_451-8310-CHARCOALART_LAY-FRONT_1.png?v=1763061509&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Discovery Jersey LS Knit",
+     "pct": 80,
+     "price": 26.0,
+     "compare": 130.0,
+     "url": "https://bbcicecream.com/products/discovery-jersey-ls-knit-851-8310-rain-forest",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HO25_H1_851-8310-RAINFOREST_LAY-FRONT_1-1.png?v=1762797193&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Gems SS Tee",
+     "pct": 80,
+     "price": 14.0,
+     "compare": 70.0,
+     "url": "https://bbcicecream.com/products/gems-ss-tee-851-8209-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HO25_H1_851-8209-BLACK_LAY-FRONT_1.png?v=1762798766&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Club Long-Sleeve Shirt",
+     "pct": 80,
+     "price": 33.0,
+     "compare": 165.0,
+     "url": "https://bbcicecream.com/products/club-ls-woven-851-7601-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/FA25_F2_851-7601-BLACK_LAY-FRONT_1.png?v=1757355017&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Woodrow Pant",
+     "pct": 75,
+     "price": 44.0,
+     "compare": 175.0,
+     "url": "https://bbcicecream.com/products/woodrow-pant-461-7108-leaf-camo",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/Fall2_461-7108_LAY-FRONT_1.png?v=1790116148&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Cone Hat",
+     "pct": 75,
+     "price": 17.5,
+     "compare": 70.0,
+     "url": "https://bbcicecream.com/products/cone-hat-461-7801-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/Fall2_461-7801_LAY-FRONT_1.png?v=1790124774&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Helmet LS Knit",
+     "pct": 75,
+     "price": 31.5,
+     "compare": 125.0,
+     "url": "https://bbcicecream.com/products/helmet-ls-knit-461-7312-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/Fall2_461-7312_LAY-FRONT_1.png?v=1790122166&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Daily Double SS Knit",
+     "pct": 75,
+     "price": 29.0,
+     "compare": 115.0,
+     "url": "https://bbcicecream.com/products/daily-double-ss-knit-461-7311-heather-grey",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/Fall2_461-7311_LAY-FRONT_1.png?v=1790121189&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Kids Outside Hoodie",
+     "pct": 75,
+     "price": 26.5,
+     "compare": 105.0,
+     "url": "https://bbcicecream.com/products/outside-hoodie-863-6300-whisper-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5944.png?v=1788499002&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Kids Runner SS Polo",
+     "pct": 75,
+     "price": 24.0,
+     "compare": 95.0,
+     "url": "https://bbcicecream.com/products/runner-ss-polo-863-6302-navy-blazer",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5868.png?v=1788499181&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Kids Oak Pant",
+     "pct": 75,
+     "price": 41.5,
+     "compare": 165.0,
+     "url": "https://bbcicecream.com/products/oak-pant-863-6101-whisper-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5847.png?v=1788499482&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Lemon Pant",
+     "pct": 75,
+     "price": 41.5,
+     "compare": 165.0,
+     "url": "https://bbcicecream.com/products/lemon-pant-461-6107-antique-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/RP55_FA1_461-6107-ANTIQUEWHITE_LAY-FRONT_1.png?v=1785880551&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Mars Pant",
+     "pct": 75,
+     "price": 46.5,
+     "compare": 185.0,
+     "url": "https://bbcicecream.com/products/mars-pant-861-6108-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/RP55_FA1_861-6108-BLACK_LAY-FRONT_1.png?v=1785880215&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Deep Sky Jean",
+     "pct": 75,
+     "price": 59.0,
+     "compare": 235.0,
+     "url": "https://bbcicecream.com/products/deep-sky-jean-861-6100-ara",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/RP55_FA1_861-6100-ARA_LAY-FRONT_1.png?v=1785880266&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "KIDS F.C. SHORT",
+     "pct": 75,
+     "price": 36.5,
+     "compare": 145.0,
+     "url": "https://bbcicecream.com/products/f-c-short-863-3105-light-zephyr",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_863-3105-lightzephyr_LAY-FRONT_1.png?v=1782748001&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "KIDS CAPTAIN SHORT",
+     "pct": 75,
+     "price": 24.0,
+     "compare": 95.0,
+     "url": "https://bbcicecream.com/products/captain-short-863-3106-olympian-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_863-3106-olympianblue_LAY-FRONT_1.png?v=1782747915&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "KIDS LEGACY SHORT",
+     "pct": 75,
+     "price": 24.0,
+     "compare": 95.0,
+     "url": "https://bbcicecream.com/products/legacy-short-863-3103-fiery-red",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_863-3103-fieryred_LAY-FRONT_1.png?v=1782748244&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "KIDS COPA SS WOVEN",
+     "pct": 75,
+     "price": 32.5,
+     "compare": 130.0,
+     "url": "https://bbcicecream.com/products/copa-ss-woven-863-3600-whisper-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_863-3600-whisperwhite_LAY-FRONT_1.png?v=1782747979&width=400",
+     "g": "M",
+     "c": "Other"
+    },
+    {
+     "title": "KIDS CHANT SS POLO",
+     "pct": 75,
+     "price": 24.0,
+     "compare": 95.0,
+     "url": "https://bbcicecream.com/products/chant-ss-polo-863-3301-fiery-red",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_863-3301-fieryred_LAY-FRONT_1.png?v=1782747944&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "shave 1ce terry shorts",
+     "pct": 75,
+     "price": 32.5,
+     "compare": 130.0,
+     "url": "https://bbcicecream.com/products/shave-1ce-terry-shorts-461-4109-jet-set",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_461-4109-jetset_LAY-FRONT_1.png?v=1782232467&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "rays shorts",
+     "pct": 75,
+     "price": 34.0,
+     "compare": 135.0,
+     "url": "https://bbcicecream.com/products/rays-shorts-861-4103-jade-lime",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_861-4103-jadelime_LAY-FRONT_1.png?v=1782163518&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Womens Gazelle Bold",
+     "pct": 70,
+     "price": 36.0,
+     "compare": 120.0,
+     "url": "https://bbcicecream.com/products/gazelle-bold-w-ie1370-green-supcol-green",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IE1370_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1718387659&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Womens SL 72 OG",
+     "pct": 70,
+     "price": 30.0,
+     "compare": 100.0,
+     "url": "https://bbcicecream.com/products/sl-72-og-w-js3981-prebrn-cblack-crewht",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JS3981_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1761682820&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Womens Samba OG",
+     "pct": 70,
+     "price": 30.0,
+     "compare": 100.0,
+     "url": "https://bbcicecream.com/products/samba-og-w-js1362-crewht-silvio-gum3",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JS1362_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1761682151&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Womens Samba LT",
+     "pct": 70,
+     "price": 36.0,
+     "compare": 120.0,
+     "url": "https://bbcicecream.com/products/samba-lt-w-js3937-cblack-crewht-gum4",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JS3937_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1754514525&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Womens Handball Spezial",
+     "pct": 70,
+     "price": 33.0,
+     "compare": 110.0,
+     "url": "https://bbcicecream.com/products/handball-spezial-w-jr7351-bluglo-byello-goldmt",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JR7351_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1754513594&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Womens Handball Spezial",
+     "pct": 70,
+     "price": 33.0,
+     "compare": 110.0,
+     "url": "https://bbcicecream.com/products/handball-spezial-w-jh5658-skyrus-syello-lucpnk",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JH5658_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1744130438&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "crystal soft serve baby tee",
+     "pct": 65,
+     "price": 19.5,
+     "compare": 55.0,
+     "url": "https://bbcicecream.com/products/crystal-soft-serve-baby-tee-icww25317-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25317_BLACK_01_1400x_3fff7f9a-1a80-497d-b023-92772fc18d23.png?v=1770761687&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Womens Soft Serve Nylon Track Pant",
+     "pct": 60,
+     "price": 64.0,
+     "compare": 160.0,
+     "url": "https://bbcicecream.com/products/soft-serve-nylon-track-pant-icww25306-greypink",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25306_GREYPINK_01.png?v=1750975440&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Womens Cone Sweatpant",
+     "pct": 60,
+     "price": 56.0,
+     "compare": 140.0,
+     "url": "https://bbcicecream.com/products/cone-sweatpant-icww25312-navy",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25312_NAVY_01.png?v=1750975400&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Womens Beaded Running Dog Ribbed Vest Top",
+     "pct": 60,
+     "price": 28.0,
+     "compare": 70.0,
+     "url": "https://bbcicecream.com/products/beaded-running-dog-ribbed-vest-top-icww25319-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25319_BLACK_01.png?v=1750975323&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Motorhead SS Knit",
+     "pct": 40,
+     "price": 57.0,
+     "compare": 95.0,
+     "url": "https://bbcicecream.com/products/motorhead-ss-knit-461-7305-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/Fall2_461-7305_LAY-FRONT_1.png?v=1790120033&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Kids Helmet SS Tee",
+     "pct": 40,
+     "price": 27.0,
+     "compare": 45.0,
+     "url": "https://bbcicecream.com/products/helmet-ss-tee-863-6203-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5905.png?v=1788498897&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Kids Camo Curve SS Tee",
+     "pct": 40,
+     "price": 27.0,
+     "compare": 45.0,
+     "url": "https://bbcicecream.com/products/camo-curve-ss-tee-863-6202-persimmon",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5931.png?v=1788498938&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Blackberry SS Knit",
+     "pct": 40,
+     "price": 81.0,
+     "compare": 135.0,
+     "url": "https://bbcicecream.com/products/blackberry-ss-knit-461-6313-camo",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/RP55_FA1_461-6313-CAMO_LAY-FRONT_1.png?v=1785880384&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Merit Shorts",
+     "pct": 40,
+     "price": 96.0,
+     "compare": 160.0,
+     "url": "https://bbcicecream.com/products/merit-shorts-861-6109-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/RP55_FA1_861-6109-BLACK_LAY-FRONT_1.png?v=1785880188&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "KIDS UNIT 03 SS KNIT",
+     "pct": 40,
+     "price": 42.0,
+     "compare": 70.0,
+     "url": "https://bbcicecream.com/products/unit-03-ss-knit-863-3304-whisper-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_863-3304-whisperwhite_LAY-FRONT_1.png?v=1782748297&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "digi trucker hat",
+     "pct": 40,
+     "price": 42.0,
+     "compare": 70.0,
+     "url": "https://bbcicecream.com/products/digi-trucker-hat-861-4802-sesame",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_861-4802-sesame_TT-ANGLE_1.png?v=1782162365&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Cotton T-Shirt Billionaire Boys Club",
+     "pct": 40,
+     "price": 45.0,
+     "compare": 75.0,
+     "url": "https://bbcicecream.com/products/cotton-t-shirt-billionaire-boys-club-bbcjp261t005-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BBCJP261T005_BLACK_001_1024x1024_2x_7a70362e-c6a1-47f7-bf13-78782884c1f0.png?v=1778168947&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "yogurt hoodie",
+     "pct": 40,
+     "price": 99.0,
+     "compare": 165.0,
+     "url": "https://bbcicecream.com/products/yogurt-hoodie-461-3304-orchid",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICRP55-SUMMER1_461-3304-ORCHID_LAY-FRONT_1.png?v=1777660944&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Cotton T-Shirt Icecream",
+     "pct": 40,
+     "price": 45.0,
+     "compare": 75.0,
+     "url": "https://bbcicecream.com/products/cotton-t-shirt-icecream-icejp261t004-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICEJP261T004_BLACK_001_1024x1024_2x_ebcfc78c-01c7-45d8-9bbe-a0e5d4c56ee3.png?v=1776182848&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Side Mesh Nylon Cap",
+     "pct": 40,
+     "price": 42.0,
+     "compare": 70.0,
+     "url": "https://bbcicecream.com/products/side-mesh-nylon-cap-bbcjp261g003-navy",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BBCJP261G003_NAVY_001.png?v=1776186130&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "camo zip hoodie",
+     "pct": 40,
+     "price": 123.0,
+     "compare": 205.0,
+     "url": "https://bbcicecream.com/products/camo-zip-hoodie-861-2300-doeskin",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/861-2300_bb-camo-zip-hoodie_doeskin_0078.png?v=1774936795&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Overlay Camo Dad Cap",
+     "pct": 40,
+     "price": 54.0,
+     "compare": 90.0,
+     "url": "https://bbcicecream.com/products/overlay-camo-dad-cap-b26171-brown-camo",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BBC171f.png?v=1774288232&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Team Logo LS Tee",
+     "pct": 40,
+     "price": 48.0,
+     "compare": 80.0,
+     "url": "https://bbcicecream.com/products/team-logo-ls-tee-220-11-011-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/220-11-011_Team-Logo-LS-Tee_Black_0149.png?v=1773613196&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Kids Gradient Puff Print Arch Logo T-Shirt",
+     "pct": 40,
+     "price": 27.0,
+     "compare": 45.0,
+     "url": "https://bbcicecream.com/products/gradient-puff-print-arch-logo-t-shirt-bk26106-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BK26106_BLACK_01_18a94141-5b70-49d8-b793-5dec04301a3c.png?v=1771577819&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Kids Planet T-Shirt",
+     "pct": 40,
+     "price": 36.0,
+     "compare": 60.0,
+     "url": "https://bbcicecream.com/products/planet-t-shirt-bk26107-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BK26107_BLACK_01.png?v=1771576103&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Clarity Cargo Pants",
+     "pct": 40,
+     "price": 129.0,
+     "compare": 215.0,
+     "url": "https://bbcicecream.com/products/clarity-cargo-pants-461-1105-camo",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BBC002_0208.png?v=1771490142&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Nack Trucker Hat",
+     "pct": 40,
+     "price": 42.0,
+     "compare": 70.0,
+     "url": "https://bbcicecream.com/products/nack-trucker-hat-461-1801-camo",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BBC021_0320.png?v=1771486182&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "icecream quilted work jacket",
+     "pct": 40,
+     "price": 132.0,
+     "compare": 220.0,
+     "url": "https://bbcicecream.com/products/icecream-quilted-work-jacket-ic26185-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC26185_BLACK_01.png?v=1770074682&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "V-Neck Sports Jersey",
+     "pct": 40,
+     "price": 60.0,
+     "compare": 100.0,
+     "url": "https://bbcicecream.com/products/v-neck-sports-jersey-ic26127-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC26127_WHITE_01.png?v=1769722445&width=400",
+     "g": "M",
+     "c": "Other"
+    },
+    {
+     "title": "Cracked Ice Hockey Shirt",
+     "pct": 40,
+     "price": 69.0,
+     "compare": 115.0,
+     "url": "https://bbcicecream.com/products/cracked-ice-hockey-shirt-ic26121-grey",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC26121_GREY_012.png?v=1769723429&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "IC Cubs T-Shirt",
+     "pct": 40,
+     "price": 33.0,
+     "compare": 55.0,
+     "url": "https://bbcicecream.com/products/ic-cubs-t-shirt-ic26143-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC26143_BLACK_01.png?v=1769723194&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Gradient Snakeskin Running Dog Swim Shorts",
+     "pct": 40,
+     "price": 60.0,
+     "compare": 100.0,
+     "url": "https://bbcicecream.com/products/gradient-snakeskin-running-dog-swim-shorts-ic26113-green",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC26113_GREEN_01.png?v=1770074486&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Diamonds & Dollars Jumble T-Shirt",
+     "pct": 40,
+     "price": 54.0,
+     "compare": 90.0,
+     "url": "https://bbcicecream.com/products/diamonds-_-dollars-jumble-t-shirt-b26157-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/B26157_WHITE_01.png?v=1769461998&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Brain Dead LS Jersey",
+     "pct": 40,
+     "price": 48.0,
+     "compare": 80.0,
+     "url": "https://bbcicecream.com/products/brain-dead-ls-jersey-jy7958-black-eqtyel",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JY7958_1_APPAREL_Photography_FrontCenterView_transparent.png?v=1765999092&width=400",
+     "g": "M",
+     "c": "Other"
+    },
+    {
+     "title": "Womens Gazelle Lo Pro",
+     "pct": 40,
+     "price": 66.0,
+     "compare": 110.0,
+     "url": "https://bbcicecream.com/products/gazelle-lo-pro-w-jr5744-betsca-ftwwht-gum3",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JR5744_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1761589822&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Womens Samba LT",
+     "pct": 40,
+     "price": 72.0,
+     "compare": 120.0,
+     "url": "https://bbcicecream.com/products/samba-lt-w-jp6143-crewht-cblack-gum4",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JP6143_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1755721504&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Womens Soft Serve Contrast Vest Top",
+     "pct": 40,
+     "price": 33.0,
+     "compare": 55.0,
+     "url": "https://bbcicecream.com/products/soft-serve-contrast-vest-top-icww25320-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25320_BLACK_01.png?v=1750975302&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Womens Soft Serve Boxer Short",
+     "pct": 40,
+     "price": 36.0,
+     "compare": 60.0,
+     "url": "https://bbcicecream.com/products/soft-serve-boxer-short-icww25322-blue-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25322_BLUE_01.png?v=1750975234&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Womens NY Yankees Varsity Jacket",
+     "pct": 30,
+     "price": 420.0,
+     "compare": 600.0,
+     "url": "https://bbcicecream.com/products/womens-ny-yankees-varsity-jacket-130-41-009-navycream",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/yankees_drop_2_130-41-009-navy_cream_LAY-FRONT_1.png?v=1786129276&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Womens NY Yankees Denim Jorts",
+     "pct": 30,
+     "price": 112.0,
+     "compare": 160.0,
+     "url": "https://bbcicecream.com/products/womens-ny-yankees-denim-jorts-130-15-017-light-wash-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/yankees_drop_2_130-15-017-lightwashblue_LAY-FRONT_1.png?v=1786129672&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Womens Dallas Cowboys Space Cowgirl Baby Tee",
+     "pct": 30,
+     "price": 42.0,
+     "compare": 60.0,
+     "url": "https://bbcicecream.com/products/dallas-cowboys-space-cowgirl-baby-tee-130-10-079-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H25_H2_130-10-079_FRONT_1.png?v=1763662333&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Womens Dallas Cowboys Cropped Hoodie",
+     "pct": 30,
+     "price": 112.0,
+     "compare": 160.0,
+     "url": "https://bbcicecream.com/products/dallas-cowboys-cropped-hoodie-130-14-031-navy",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H25_H2_130-14-031_FRONT_1_ea426a9d-4e27-4653-ba21-7d5620cc06eb.png?v=1763662282&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Womens Dallas Cowboys Sweatshorts",
+     "pct": 30,
+     "price": 70.0,
+     "compare": 100.0,
+     "url": "https://bbcicecream.com/products/dallas-cowboys-sweatshorts-130-15-015-navy",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H25_H2_130-15-015_FRONT_1_0c3c1fd0-dd5f-42e5-8b02-e1bf2726462b.png?v=1763662286&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Womens Dallas Cowboys Cropped Tee",
+     "pct": 30,
+     "price": 42.0,
+     "compare": 60.0,
+     "url": "https://bbcicecream.com/products/dallas-cowboys-cropped-tee-130-10-078-heather-grey",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H25_H2_130-10-078_FRONT_1.png?v=1763662343&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Denim Jacket",
+     "pct": 25,
+     "price": 180.0,
+     "compare": 240.0,
+     "url": "https://bbcicecream.com/products/denim-jacket-iss6jk001db-dark-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/DSC00508_cb59163d-0fbb-4a1e-9841-251c2ca21294.png?v=1769706506&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Kids Chips Shorts",
+     "pct": 25,
+     "price": 63.75,
+     "compare": 85.0,
+     "url": "https://bbcicecream.com/products/chips-shorts-453-6103-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/FA25_FA1_453-6103-BLACK_FRONT_1.png?v=1755008009&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Starfield MIA Astro Tee",
+     "pct": 25,
+     "price": 45.0,
+     "compare": 60.0,
+     "url": "https://bbcicecream.com/products/starfield-mia-astro-tee-120-10-559-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/mia_01.png?v=1752007998&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Stripe LS Polo",
+     "pct": 20,
+     "price": 92.0,
+     "compare": 115.0,
+     "url": "https://bbcicecream.com/products/stripe-ls-polo-ic25s33-greenblue",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC25S33_BLUEGREEN_01_1400x_cc785ae1-fd01-43f2-b10b-18e46e458763.png?v=1774992529&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Space Camo Arch Logo T-Shirt",
+     "pct": 20,
+     "price": 72.0,
+     "compare": 90.0,
+     "url": "https://bbcicecream.com/products/space-camo-arch-logo-t-shirt-b25s51-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/B25S21_WHITE_01_1400x_d7474f38-60b5-4b5f-8356-9a8a34de99f0.png?v=1774992781&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Choc Chip Bucket Hat",
+     "pct": 20,
+     "price": 56.0,
+     "compare": 70.0,
+     "url": "https://bbcicecream.com/products/choc-chip-bucket-hat-ic26153-camo",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC26153_CAMO_01.png?v=1774991670&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Script Spray Fade Dad Cap",
+     "pct": 20,
+     "price": 72.0,
+     "compare": 90.0,
+     "url": "https://bbcicecream.com/products/script-spray-fade-dad-cap-b26174-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/B26174_BLACK_01.png?v=1774292116&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Diamonds & Dollars Socks",
+     "pct": 20,
+     "price": 28.0,
+     "compare": 35.0,
+     "url": "https://bbcicecream.com/products/diamonds-_-dollars-socks-b25464-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/B25464_WHITE_01_992ffd6f-678d-4400-b3ba-e5243f146c7c.png?v=1774287741&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Kids Space Camo Arch Logo T-Shirt",
+     "pct": 20,
+     "price": 48.0,
+     "compare": 60.0,
+     "url": "https://bbcicecream.com/products/space-camo-arch-logo-t-shirt-bk26105-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BK26105_WHITE_01.png?v=1771576026&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Cones & Bones Marl Socks",
+     "pct": 20,
+     "price": 16.0,
+     "compare": 20.0,
+     "url": "https://bbcicecream.com/products/cones-_-bones-marl-socks-ic25456-grey",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC25456_charcoal_01.png?v=1770766371&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Tree Camo LS T-Shirt",
+     "pct": 20,
+     "price": 52.0,
+     "compare": 65.0,
+     "url": "https://bbcicecream.com/products/tree-camo-ls-t-shirt-ic26139-blue",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC26139_BLUE_01.png?v=1769723346&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "IC Services T-Shirt",
+     "pct": 20,
+     "price": 44.0,
+     "compare": 55.0,
+     "url": "https://bbcicecream.com/products/ic-services-t-shirt-ic26141-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC26141_BLACK_01_f9c1155f-c6ac-4116-b73f-5408eb0ad05d.png?v=1770074881&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Crystal Running Dog T-Shirt",
+     "pct": 20,
+     "price": 48.0,
+     "compare": 60.0,
+     "url": "https://bbcicecream.com/products/crystal-running-dog-t-shirt-ic26178-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC26178_WHITE_01.png?v=1770074774&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Diamonds & Dollars Jumble T-Shirt",
+     "pct": 20,
+     "price": 72.0,
+     "compare": 90.0,
+     "url": "https://bbcicecream.com/products/diamonds-_-dollars-jumble-t-shirt-b26157-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/B26157_BLACK_01_e4b0262f-c0a7-41a4-be53-0ab55faef43f.png?v=1769462919&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Damaged Cotton LS T-Shirt Icecream",
+     "pct": 20,
+     "price": 72.0,
+     "compare": 90.0,
+     "url": "https://bbcicecream.com/products/damaged-cotton-ls-t-shirt-icecream-icejp253k006-black1",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H25_H2_ICEJP253K006-BLK1_FRONT_1.png?v=1764027387&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Cotton T-Shirt IC",
+     "pct": 20,
+     "price": 60.0,
+     "compare": 75.0,
+     "url": "https://bbcicecream.com/products/cotton-t-shirt-ic-icejpex255t001-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H25_H2_ICEJPEX255T001-BLACK_FRONT_1.png?v=1764024642&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Cotton T-Shirt Arch Logo",
+     "pct": 20,
+     "price": 60.0,
+     "compare": 75.0,
+     "url": "https://bbcicecream.com/products/cotton-t-shirt-arch-logo-bbcjpex255t004-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H25_H2_BBCJPEX255T004-WHITE_FRONT_1.png?v=1764021940&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Embroidered Logo Cotton T-Shirt Running Dog",
+     "pct": 20,
+     "price": 56.0,
+     "compare": 70.0,
+     "url": "https://bbcicecream.com/products/embroidered-logo-cotton-t-shirt-running-dog-icejp253t005-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICEJP253T005_BLACK_001.png?v=1754948597&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Easy Shorts",
+     "pct": 20,
+     "price": 124.0,
+     "compare": 155.0,
+     "url": "https://bbcicecream.com/products/easy-shorts-icejp253p004-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICEJP253P004_IVORY_001.png?v=1754947380&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Hat",
+     "pct": 20,
+     "price": 60.0,
+     "compare": 75.0,
+     "url": "https://bbcicecream.com/products/hat-icejp253g002-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICEJP253G002_IVORY_003.png?v=1754947066&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Track Pants",
+     "pct": 20,
+     "price": 148.0,
+     "compare": 185.0,
+     "url": "https://bbcicecream.com/products/track-pants-bbcjp253p002-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BBCJP253P002_BLACK_001_1024x1024_2x_403a6728-4ec7-446a-88dc-547f7ad88c6b.png?v=1759519749&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    }
+   ]
+  },
+  {
    "brand": "TOTEME",
    "domain": "www.toteme.com",
    "cat": "scandi",
@@ -2223,8 +3145,8 @@
    "domain": "www.staud.clothing",
    "cat": "american",
    "currency": "USD",
-   "checked": 1928,
-   "on_sale": 656,
+   "checked": 1929,
+   "on_sale": 657,
    "max_pct": 75,
    "median_pct": 30,
    "top": [
@@ -2489,6 +3411,16 @@
      "c": "Accessories"
     },
     {
+     "title": "Knack Pant | Red Rose",
+     "pct": 40,
+     "price": 135.0,
+     "compare": 225.0,
+     "url": "https://www.staud.clothing/products/knack-pant-red-rose-102026",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/143-R24S1146PT_RED_0487_web_88969b46-a2ec-4916-90d1-feadc7f8503e.jpg?v=1789706242&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
      "title": "Tommy Beaded Bag | Spring Day",
      "pct": 40,
      "price": 210.0,
@@ -2719,16 +3651,6 @@
      "c": "Dresses"
     },
     {
-     "title": "Nia Dress | Sprout",
-     "pct": 40,
-     "price": 297.0,
-     "compare": 495.0,
-     "url": "https://www.staud.clothing/products/nia-dress-sprout",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8435246497965_nia-dress-sprout_65b470c5-8319-4851-bc87-344a5d21b919.jpg?v=1790031120&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
      "title": "Wally Flat Ankle Boot | Espresso",
      "pct": 20,
      "price": 316.0,
@@ -2845,8 +3767,8 @@
    "domain": "www.faithfullthebrand.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 819,
-   "on_sale": 647,
+   "checked": 817,
+   "on_sale": 645,
    "max_pct": 80,
    "median_pct": 60,
    "top": [
@@ -3443,874 +4365,914 @@
    ]
   },
   {
-   "brand": "Billionaire Boys Club",
-   "domain": "bbcicecream.com",
-   "cat": "street",
+   "brand": "Aimé Leon Dore",
+   "domain": "www.aimeleondore.com",
+   "cat": "american",
    "currency": "USD",
-   "checked": 1951,
-   "on_sale": 599,
-   "max_pct": 70,
-   "median_pct": 50,
+   "checked": 1151,
+   "on_sale": 617,
+   "max_pct": 60,
+   "median_pct": 40,
    "top": [
     {
-     "title": "Diamonds & Dollars Check Padded Overshirt",
-     "pct": 70,
-     "price": 99.0,
-     "compare": 330.0,
-     "url": "https://bbcicecream.com/products/diamonds-_-dollars-check-padded-overshirt-b25415-multi-check",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/B25415_MULTI_01.png?v=1760979403&width=400",
+     "title": "Nullam",
+     "pct": 60,
+     "price": 600.0,
+     "compare": 1500.0,
+     "url": "https://www.aimeleondore.com/products/nullam",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/SQUARE_HATS__0022_Aime_FW22_Vintage_Accesories_59.jpg?v=1734379705&width=400",
      "g": "M",
-     "c": "Tops"
+     "c": "Accessories"
     },
     {
-     "title": "Kids Bears SS Tee",
-     "pct": 60,
-     "price": 18.0,
-     "compare": 45.0,
-     "url": "https://bbcicecream.com/products/bears-ss-tee-863-6201-treetop",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5925.png?v=1788498755&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Kids Runner SS Polo",
-     "pct": 60,
-     "price": 38.0,
-     "compare": 95.0,
-     "url": "https://bbcicecream.com/products/runner-ss-polo-863-6302-navy-blazer",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5868.png?v=1788499181&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Kids Oak Pant",
-     "pct": 60,
-     "price": 66.0,
-     "compare": 165.0,
-     "url": "https://bbcicecream.com/products/oak-pant-863-6101-whisper-white",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5847.png?v=1788499482&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Mars Pant",
-     "pct": 60,
-     "price": 74.0,
-     "compare": 185.0,
-     "url": "https://bbcicecream.com/products/mars-pant-861-6108-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/RP55_FA1_861-6108-BLACK_LAY-FRONT_1.png?v=1785880215&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Kids Scholar Pants",
-     "pct": 60,
-     "price": 58.0,
-     "compare": 145.0,
-     "url": "https://bbcicecream.com/products/scholar-pants-853-8100-inca-gold",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BBC069_0361_9d82d01b-ecf4-4de2-b7d3-16ef60b3f630.png?v=1783373729&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "KIDS CAPTAIN SHORT",
-     "pct": 60,
-     "price": 38.0,
-     "compare": 95.0,
-     "url": "https://bbcicecream.com/products/captain-short-863-3106-olympian-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_863-3106-olympianblue_LAY-FRONT_1.png?v=1782747915&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "KIDS LEGACY SHORT",
-     "pct": 60,
-     "price": 38.0,
-     "compare": 95.0,
-     "url": "https://bbcicecream.com/products/legacy-short-863-3103-fiery-red",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_863-3103-fieryred_LAY-FRONT_1.png?v=1782748244&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "KIDS CHANT SS POLO",
-     "pct": 60,
-     "price": 38.0,
-     "compare": 95.0,
-     "url": "https://bbcicecream.com/products/chant-ss-polo-863-3301-fiery-red",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_863-3301-fieryred_LAY-FRONT_1.png?v=1782747944&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "popsicle nylon shorts",
-     "pct": 60,
-     "price": 56.0,
-     "compare": 140.0,
-     "url": "https://bbcicecream.com/products/popsicle-nylon-shorts-461-4108-sycamore",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_461-4108-sycamore_LAY-FRONT_1.png?v=1782232526&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Kids Maintenance SS Tee",
-     "pct": 60,
-     "price": 18.0,
-     "compare": 45.0,
-     "url": "https://bbcicecream.com/products/maintenance-ss-tee-853-6204-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/FA25_FA1_853-6204-BLACK_FRONT_1_6dfe8454-1894-4931-842a-01d283df0208.png?v=1755192558&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Kids Droid LS Knit",
-     "pct": 60,
-     "price": 24.0,
-     "compare": 60.0,
-     "url": "https://bbcicecream.com/products/droid-ls-knit-853-6303-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/FA25_FA1_853-6303-BLACK_FRONT_1.png?v=1755097116&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "UFO Tee",
-     "pct": 60,
-     "price": 34.0,
-     "compare": 85.0,
-     "url": "https://bbcicecream.com/products/ufo-ss-knit-851-6313-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/FA25_FA1_851-6313-BLACK_LAY-FRONT_1.png?v=1755097059&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Vertical Jumbo Running Dog Popover Hood",
-     "pct": 60,
-     "price": 60.0,
-     "compare": 150.0,
-     "url": "https://bbcicecream.com/products/vertical-jumbo-running-dog-popover-hood-ic25133-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC25133_BLACK_01.png?v=1736352646&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Hooded Bomber Jacket",
-     "pct": 60,
-     "price": 132.0,
-     "compare": 330.0,
-     "url": "https://bbcicecream.com/products/hooded-bomber-jacket-ic25103-navy",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC25103_NAVY_01.png?v=1736357724&width=400",
+     "title": "ALD Golf Piqué Full Zip Sweater",
+     "pct": 50,
+     "price": 138.0,
+     "compare": 275.0,
+     "url": "https://www.aimeleondore.com/products/ald-golf-pique-full-zip-sweater-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore69e142cb5c8d2769e142cb5caad.6014518469e142cb5caad.jpg?v=1776445428&width=400",
      "g": "M",
      "c": "Outerwear"
     },
     {
-     "title": "Embroidered Logo Hoodie",
-     "pct": 60,
-     "price": 64.0,
-     "compare": 160.0,
-     "url": "https://bbcicecream.com/products/embroidered-logo-hoodie-120-14-178-sand",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/MG_0401_79e5975e-f005-45c4-a9e7-f15c25803b18.png?v=1727470043&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Flying Logo Tee",
-     "pct": 60,
-     "price": 24.0,
-     "compare": 60.0,
-     "url": "https://bbcicecream.com/products/embroidered-logo-tee-120-10-485-sand",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/MG_0403.png?v=1727469727&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Seeing Cones Tee",
-     "pct": 60,
-     "price": 24.0,
-     "compare": 60.0,
-     "url": "https://bbcicecream.com/products/seeing-cones-ss-tee-441-9205-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H24_H2_441-9205-BLACK_LAY-FRONT_1.png?v=1733422399&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Coneman Sweatshirt",
-     "pct": 60,
-     "price": 38.0,
-     "compare": 95.0,
-     "url": "https://bbcicecream.com/products/coneman-sweatshirt-441-8314-antique-white",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H24_H1_441-8314-ANTIQUEWHITE_LAY-FRONT_1.png?v=1730223166&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Shooting Star Sweatshirt",
-     "pct": 60,
-     "price": 66.0,
-     "compare": 165.0,
-     "url": "https://bbcicecream.com/products/shooting-star-sweatshirt-841-8301-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H24_H1_841-8301-BLACK_LAY-FRONT_1.png?v=1730221301&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Embroidered Logo Sweatpant",
-     "pct": 60,
-     "price": 52.0,
-     "compare": 130.0,
-     "url": "https://bbcicecream.com/products/embroidered-logo-sweatpant-120-15-014-forest-green",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/MG_0412_12green.png?v=1727791156&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Mountain Cycling Top",
-     "pct": 60,
-     "price": 84.0,
-     "compare": 210.0,
-     "url": "https://bbcicecream.com/products/mountain-cycling-top-b24458-multi",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/B24458_MULTI_01.png?v=1730838975&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Embroidered Logo Sweatpant",
-     "pct": 60,
-     "price": 52.0,
-     "compare": 130.0,
-     "url": "https://bbcicecream.com/products/embroidered-logo-sweatpant-120-15-014-sand",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/MG_0412_1_53c20262-6be6-43b6-aa95-70b9c746a16c.png?v=1727804369&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "rays shorts",
-     "pct": 60,
-     "price": 54.0,
-     "compare": 135.0,
-     "url": "https://bbcicecream.com/products/rays-shorts-861-4103-jade-lime",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_861-4103-jadelime_LAY-FRONT_1.png?v=1782163518&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "camo cargo shorts",
-     "pct": 60,
-     "price": 74.0,
-     "compare": 185.0,
-     "url": "https://bbcicecream.com/products/camo-cargo-shorts-861-4106-sesame",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_861-4106-sesame_LAY-FRONT_1.png?v=1782162163&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Womens Soft Serve Nylon Track Pant",
-     "pct": 60,
-     "price": 64.0,
-     "compare": 160.0,
-     "url": "https://bbcicecream.com/products/soft-serve-nylon-track-pant-icww25306-greypink",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25306_GREYPINK_01.png?v=1750975440&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Womens Cone Sweatpant",
-     "pct": 60,
-     "price": 56.0,
-     "compare": 140.0,
-     "url": "https://bbcicecream.com/products/cone-sweatpant-icww25312-navy",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25312_NAVY_01.png?v=1750975400&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Womens Beaded Running Dog Ribbed Vest Top",
-     "pct": 60,
-     "price": 28.0,
-     "compare": 70.0,
-     "url": "https://bbcicecream.com/products/beaded-running-dog-ribbed-vest-top-icww25319-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25319_BLACK_01.png?v=1750975323&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "crystal soft serve baby tee",
+     "title": "Officer Pant",
      "pct": 50,
-     "price": 27.5,
-     "compare": 55.0,
-     "url": "https://bbcicecream.com/products/crystal-soft-serve-baby-tee-icww25317-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25317_BLACK_01_1400x_3fff7f9a-1a80-497d-b023-92772fc18d23.png?v=1770761687&width=400",
-     "g": "W",
+     "price": 148.0,
+     "compare": 295.0,
+     "url": "https://www.aimeleondore.com/products/officer-pant-2",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore69a9d191d025e269a9d191d079a.4444846469a9d191d079a.jpg?v=1772819004&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Brass Card Case",
+     "pct": 50,
+     "price": 98.0,
+     "compare": 195.0,
+     "url": "https://www.aimeleondore.com/products/brass-card-case",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore68a4c34963b39468a4c3496428f.2734854968a4c3496428f.jpg?v=1755637393&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Knit Pocket Crewneck Sweater",
+     "pct": 50,
+     "price": 175.0,
+     "compare": 350.0,
+     "url": "https://www.aimeleondore.com/products/knit-pocket-crewneck-sweater-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6a7c9cb95215f96a7c9cb9522e7.392365596a7c9cb9522e7.jpg?v=1786569934&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Knit Pocket Crewneck Sweater",
+     "pct": 50,
+     "price": 175.0,
+     "compare": 350.0,
+     "url": "https://www.aimeleondore.com/products/knit-pocket-crewneck-sweater",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6a7c9cb94624466a7c9cb9463a2.626211916a7c9cb9463a2.jpg?v=1786569926&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Chainstitch '86 Half Zip Pullover",
+     "pct": 50,
+     "price": 150.0,
+     "compare": 300.0,
+     "url": "https://www.aimeleondore.com/products/chainstitch-86-half-zip-pullover",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6abff3fd6cc2246abff3fd6ce09.130490156abff3fd6ce09.jpg?v=1790973940&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Chainstitch '86 Half Zip Pullover",
+     "pct": 50,
+     "price": 150.0,
+     "compare": 300.0,
+     "url": "https://www.aimeleondore.com/products/chainstitch-86-half-zip-pullover-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6abff3fd7722006abff3fd773ae.836947916abff3fd773ae.jpg?v=1790973949&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Fleece Performance Hoodie",
+     "pct": 50,
+     "price": 140.0,
+     "compare": 280.0,
+     "url": "https://www.aimeleondore.com/products/fleece-performance-hoodie-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6abff08e923f686abff08e9261a.139242086abff08e9261a.jpg?v=1790974575&width=400",
+     "g": "M",
      "c": "Tops"
     },
     {
-     "title": "Womens Crystal Zip Through Hood",
+     "title": "Fleece Performance Hoodie",
+     "pct": 50,
+     "price": 140.0,
+     "compare": 280.0,
+     "url": "https://www.aimeleondore.com/products/fleece-performance-hoodie",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6abff08e81cf896abff08e81f0e.831421416abff08e81f0e.jpg?v=1790974567&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Shearling Earflap Hat",
      "pct": 50,
      "price": 80.0,
      "compare": 160.0,
-     "url": "https://bbcicecream.com/products/crystal-zip-through-hood-icww26110-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW26110_BLACK_01.png?v=1770077917&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Womens Samba LT",
-     "pct": 50,
-     "price": 60.0,
-     "compare": 120.0,
-     "url": "https://bbcicecream.com/products/samba-lt-w-js3937-cblack-crewht-gum4",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JS3937_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1754514525&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Womens Handball Spezial",
-     "pct": 50,
-     "price": 55.0,
-     "compare": 110.0,
-     "url": "https://bbcicecream.com/products/handball-spezial-w-jh5658-skyrus-syello-lucpnk",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JH5658_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1744130438&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Motorhead SS Knit",
-     "pct": 40,
-     "price": 57.0,
-     "compare": 95.0,
-     "url": "https://bbcicecream.com/products/motorhead-ss-knit-461-7305-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/Fall2_461-7305_LAY-FRONT_1.png?v=1790120033&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Leaflet SS Knit",
-     "pct": 40,
-     "price": 57.0,
-     "compare": 95.0,
-     "url": "https://bbcicecream.com/products/leaflet-ss-knit-461-7304-leaf-camo",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/Fall2_461-7304_LAY-FRONT_1.png?v=1790118803&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Bet SS Polo",
-     "pct": 40,
-     "price": 78.0,
-     "compare": 130.0,
-     "url": "https://bbcicecream.com/products/bet-ss-polo-461-7313-slate-rose",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/Fall2_461-7313_LAY-FRONT_1.png?v=1790122290&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Celestial Pant",
-     "pct": 40,
-     "price": 111.0,
-     "compare": 185.0,
-     "url": "https://bbcicecream.com/products/celestial-pant-861-7101-duffel-bag",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/Fall2_861-7101_LAY-FRONT_1.png?v=1789664935&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Presence SS Knit (Boxy Fit)",
-     "pct": 40,
-     "price": 57.0,
-     "compare": 95.0,
-     "url": "https://bbcicecream.com/products/presence-ss-knit-boxy-fit-861-7302-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/Fall2_861-7302_LAY-FRONT_1.png?v=1789678542&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Kids Kiri LS Polo",
-     "pct": 40,
-     "price": 66.0,
-     "compare": 110.0,
-     "url": "https://bbcicecream.com/products/kiri-ls-polo-863-6303-navy-blazer",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5860.png?v=1788498713&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Kids Dirt LS Knit",
-     "pct": 40,
-     "price": 57.0,
-     "compare": 95.0,
-     "url": "https://bbcicecream.com/products/dirt-ls-knit-863-6304-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5956.png?v=1788498793&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Kids Helmet SS Tee",
-     "pct": 40,
-     "price": 27.0,
-     "compare": 45.0,
-     "url": "https://bbcicecream.com/products/helmet-ss-tee-863-6203-white",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5905.png?v=1788498897&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Kids Camo Curve SS Tee",
-     "pct": 40,
-     "price": 27.0,
-     "compare": 45.0,
-     "url": "https://bbcicecream.com/products/camo-curve-ss-tee-863-6202-persimmon",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5931.png?v=1788498938&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Kids Storm Jacket",
-     "pct": 40,
-     "price": 135.0,
-     "compare": 225.0,
-     "url": "https://bbcicecream.com/products/storm-jacket-863-6400-ursa",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IMG_5994.png?v=1788499628&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Lime Jacket",
-     "pct": 40,
-     "price": 111.0,
-     "compare": 185.0,
-     "url": "https://bbcicecream.com/products/lime-jacket-461-6400-antique-white",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/RP55_FA1_461-6400-ANTIQUEWHITE_LAY-FRONT_1.png?v=1785880362&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Citrus Cargo Pant",
-     "pct": 40,
-     "price": 129.0,
-     "compare": 215.0,
-     "url": "https://bbcicecream.com/products/citrus-cargo-pant-461-6106-camo",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/RP55_FA1_461-6106-CAMO_LAY-FRONT_1.png?v=1785880580&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Blackberry SS Knit",
-     "pct": 40,
-     "price": 81.0,
-     "compare": 135.0,
-     "url": "https://bbcicecream.com/products/blackberry-ss-knit-461-6313-camo",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/RP55_FA1_461-6313-CAMO_LAY-FRONT_1.png?v=1785880384&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Merit Shorts",
-     "pct": 40,
-     "price": 96.0,
-     "compare": 160.0,
-     "url": "https://bbcicecream.com/products/merit-shorts-861-6109-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/RP55_FA1_861-6109-BLACK_LAY-FRONT_1.png?v=1785880188&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "KIDS UNIT 03 SS KNIT",
-     "pct": 40,
-     "price": 42.0,
-     "compare": 70.0,
-     "url": "https://bbcicecream.com/products/unit-03-ss-knit-863-3304-whisper-white",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_863-3304-whisperwhite_LAY-FRONT_1.png?v=1782748297&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Puzzle Game! SS Tee",
-     "pct": 40,
-     "price": 36.0,
-     "compare": 60.0,
-     "url": "https://bbcicecream.com/products/puzzle-game_-ss-tee-220-10-160-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_220-10-160-black_LAY-FRONT_1.png?v=1782769734&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "KIDS FINALS 03 SS KNIT",
-     "pct": 40,
-     "price": 42.0,
-     "compare": 70.0,
-     "url": "https://bbcicecream.com/products/finals-03-ss-knit-863-3305-whisper-white",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_863-3305-whisperwhite_LAY-FRONT_1.png?v=1782748049&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "boldy ss tee",
-     "pct": 40,
-     "price": 42.0,
-     "compare": 70.0,
-     "url": "https://bbcicecream.com/products/boldy-ss-tee-461-4208-white",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_461-4208-white_LAY-FRONT_1.png?v=1782232396&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Womens Gazelle Bold",
-     "pct": 40,
-     "price": 72.0,
-     "compare": 120.0,
-     "url": "https://bbcicecream.com/products/gazelle-bold-w-ie1370-green-supcol-green",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IE1370_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1718387659&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "spaceship ss tee",
-     "pct": 40,
-     "price": 42.0,
-     "compare": 70.0,
-     "url": "https://bbcicecream.com/products/spaceship-ss-tee-861-4207-jade-lime",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_861-4207-jadelime_LAY-FRONT_1.png?v=1782164227&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "digi trucker hat",
-     "pct": 40,
-     "price": 42.0,
-     "compare": 70.0,
-     "url": "https://bbcicecream.com/products/digi-trucker-hat-861-4802-sesame",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_861-4802-sesame_TT-ANGLE_1.png?v=1782162365&width=400",
+     "url": "https://www.aimeleondore.com/products/shearling-earflap-hat",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6abfdceda20de26abfdceda2279.139331196abfdceda2279.jpg?v=1790975189&width=400",
      "g": "M",
      "c": "Accessories"
     },
     {
-     "title": "miami ss knit",
-     "pct": 40,
-     "price": 48.0,
+     "title": "Wool Varsity Logo Hat",
+     "pct": 50,
+     "price": 45.0,
+     "compare": 90.0,
+     "url": "https://www.aimeleondore.com/products/wool-varsity-logo-hat",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6abfe02578fa906abfe02579123.418304026abfe02579123.jpg?v=1790975281&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Wool Varsity Logo Hat",
+     "pct": 50,
+     "price": 45.0,
+     "compare": 90.0,
+     "url": "https://www.aimeleondore.com/products/wool-varsity-logo-hat-2",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6abfe025a6ab676abfe025a6c3a.367406266abfe025a6c3a.jpg?v=1790975297&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Fleece Lined Earflap Hat",
+     "pct": 50,
+     "price": 50.0,
+     "compare": 100.0,
+     "url": "https://www.aimeleondore.com/products/fleece-lined-earflap-hat-2",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6ac00bd54db1d46ac00bd54dc5d.359150046ac00bd54dc5d.jpg?v=1790975344&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Fleece Lined Earflap Hat",
+     "pct": 50,
+     "price": 50.0,
+     "compare": 100.0,
+     "url": "https://www.aimeleondore.com/products/fleece-lined-earflap-hat-3",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6ac00bd55652b16ac00bd5566bc.972086646ac00bd5566bc.jpg?v=1790975351&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Fox Fur Hood",
+     "pct": 50,
+     "price": 98.0,
+     "compare": 195.0,
+     "url": "https://www.aimeleondore.com/products/fox-fur-hood-2",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6ac00c9edae5966ac00c9edb09a.920254166ac00c9edb09a.jpg?v=1790975832&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Fox Fur Hood",
+     "pct": 50,
+     "price": 98.0,
+     "compare": 195.0,
+     "url": "https://www.aimeleondore.com/products/fox-fur-hood-3",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6ac00c9eed9f576ac00c9eedbff.919580136ac00c9eedbff.jpg?v=1790975840&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Large Corduroy Unisphere Tote Bag",
+     "pct": 50,
+     "price": 90.0,
+     "compare": 180.0,
+     "url": "https://www.aimeleondore.com/products/large-corduroy-unisphere-tote-bag-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6abfdb6369cfa36abfdb6369efc.445014236abfdb6369efc.jpg?v=1790976124&width=400",
+     "g": "M",
+     "c": "Bags"
+    },
+    {
+     "title": "Large Corduroy Unisphere Tote Bag",
+     "pct": 50,
+     "price": 90.0,
+     "compare": 180.0,
+     "url": "https://www.aimeleondore.com/products/large-corduroy-unisphere-tote-bag",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6abfdb635917996abfdb63593d4.834967706abfdb63593d4.jpg?v=1790976116&width=400",
+     "g": "M",
+     "c": "Bags"
+    },
+    {
+     "title": "Mini Corduroy Unisphere Tote Bag",
+     "pct": 50,
+     "price": 75.0,
+     "compare": 150.0,
+     "url": "https://www.aimeleondore.com/products/mini-corduroy-unisphere-tote-bag",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6abfdbb0a3cc636abfdbb0a3e5d.139131806abfdbb0a3e5d.jpg?v=1790976160&width=400",
+     "g": "M",
+     "c": "Bags"
+    },
+    {
+     "title": "Mini Corduroy Unisphere Tote Bag",
+     "pct": 50,
+     "price": 75.0,
+     "compare": 150.0,
+     "url": "https://www.aimeleondore.com/products/mini-corduroy-unisphere-tote-bag-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6abfdbb0c0b6c06abfdbb0c0cf5.596164196abfdbb0c0cf5.jpg?v=1790976167&width=400",
+     "g": "M",
+     "c": "Bags"
+    },
+    {
+     "title": "Fleece   Balaclava",
+     "pct": 50,
+     "price": 45.0,
+     "compare": 90.0,
+     "url": "https://www.aimeleondore.com/products/fleece-balaclava",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6ac007781a93086ac007781ab13.097203406ac007781ab13.jpg?v=1790976535&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Fleece   Balaclava",
+     "pct": 50,
+     "price": 45.0,
+     "compare": 90.0,
+     "url": "https://www.aimeleondore.com/products/fleece-balaclava-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6ac007783f12576ac007783f2ce.853242926ac007783f2ce.jpg?v=1790976542&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "ALD / New Era Yankees Retro    Fit Hat",
+     "pct": 50,
+     "price": 40.0,
      "compare": 80.0,
-     "url": "https://bbcicecream.com/products/miami-ss-knit-861-4307-whisper-white",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_861-4307-whisperwhite_LAY-FRONT_1.png?v=1782162866&width=400",
+     "url": "https://www.aimeleondore.com/products/ald-new-era-yankees-retro-fit-hat-3",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6abfdc63112f736abfdc631149d.316843486abfdc631149d.jpg?v=1790976722&width=400",
      "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "IC Trusted Flavor SS Tee",
-     "pct": 40,
-     "price": 39.0,
-     "compare": 65.0,
-     "url": "https://bbcicecream.com/products/ic-trusted-flavor-ls-tee-220-11-013-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/SUMMER2_220-11-013-black_LAY-FRONT_1.png?v=1782769996&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Cotton T-Shirt Billionaire Boys Club",
-     "pct": 40,
-     "price": 45.0,
-     "compare": 75.0,
-     "url": "https://bbcicecream.com/products/cotton-t-shirt-billionaire-boys-club-bbcjp261t005-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BBCJP261T005_BLACK_001_1024x1024_2x_7a70362e-c6a1-47f7-bf13-78782884c1f0.png?v=1778168947&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "drippy quilted work jacket",
-     "pct": 40,
-     "price": 132.0,
-     "compare": 220.0,
-     "url": "https://bbcicecream.com/products/drippy-quilted-work-jacket-icou26204-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICOU26204_BLACK_01.png?v=1777997898&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Womens SL 72 OG",
-     "pct": 40,
-     "price": 60.0,
-     "compare": 100.0,
-     "url": "https://bbcicecream.com/products/sl-72-og-w-js3981-prebrn-cblack-crewht",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JS3981_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1761682820&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Womens Samba OG",
-     "pct": 40,
-     "price": 60.0,
-     "compare": 100.0,
-     "url": "https://bbcicecream.com/products/samba-og-w-js1362-crewht-silvio-gum3",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JS1362_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1761682151&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Womens Gazelle Lo Pro",
-     "pct": 40,
-     "price": 66.0,
-     "compare": 110.0,
-     "url": "https://bbcicecream.com/products/gazelle-lo-pro-w-jr5744-betsca-ftwwht-gum3",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JR5744_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1761589822&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Womens Samba LT",
-     "pct": 40,
-     "price": 72.0,
-     "compare": 120.0,
-     "url": "https://bbcicecream.com/products/samba-lt-w-jp6143-crewht-cblack-gum4",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JP6143_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1755721504&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Womens Handball Spezial",
-     "pct": 40,
-     "price": 66.0,
-     "compare": 110.0,
-     "url": "https://bbcicecream.com/products/handball-spezial-w-jr7351-bluglo-byello-goldmt",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JR7351_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1754513594&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Womens Soft Serve Contrast Vest Top",
-     "pct": 40,
-     "price": 33.0,
-     "compare": 55.0,
-     "url": "https://bbcicecream.com/products/soft-serve-contrast-vest-top-icww25320-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25320_BLACK_01.png?v=1750975302&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Womens Soft Serve Boxer Short",
-     "pct": 40,
-     "price": 36.0,
-     "compare": 60.0,
-     "url": "https://bbcicecream.com/products/soft-serve-boxer-short-icww25322-blue-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICWW25322_BLUE_01.png?v=1750975234&width=400",
-     "g": "W",
      "c": "Accessories"
     },
     {
-     "title": "Womens Samba OG",
-     "pct": 30,
-     "price": 70.0,
-     "compare": 100.0,
-     "url": "https://bbcicecream.com/products/samba-og-w-jr8848-crewht-crewht-cgreen",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/JR8848_1_FOOTWEAR_Photography_SideLateralCenterView_transparent.png?v=1761588672&width=400",
+     "title": "ALD / New Era Mets Retro    Fit Hat",
+     "pct": 50,
+     "price": 40.0,
+     "compare": 80.0,
+     "url": "https://www.aimeleondore.com/products/ald-new-era-mets-retro-fit-hat-3",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6abfdc91c5c2116abfdc91c5d7a.009570546abfdc91c5d7a.jpg?v=1790976740&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Lightweight Pleated Cotton Trouser",
+     "pct": 50,
+     "price": 198.0,
+     "compare": 395.0,
+     "url": "https://www.aimeleondore.com/products/lightweighted-pleated-cotton-trouser-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6a1604a7d3afa06a1604a7d3d25.670423646a1604a7d3d25.jpg?v=1779909231&width=400",
      "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Denim Jacket",
-     "pct": 25,
-     "price": 180.0,
-     "compare": 240.0,
-     "url": "https://bbcicecream.com/products/denim-jacket-iss6jk001db-dark-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/DSC00508_cb59163d-0fbb-4a1e-9841-251c2ca21294.png?v=1769706506&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Kids Chips Shorts",
-     "pct": 25,
-     "price": 63.75,
-     "compare": 85.0,
-     "url": "https://bbcicecream.com/products/chips-shorts-453-6103-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/FA25_FA1_453-6103-BLACK_FRONT_1.png?v=1755008009&width=400",
-     "g": "M",
      "c": "Bottoms"
     },
     {
-     "title": "Starfield MIA Astro Tee",
-     "pct": 25,
-     "price": 45.0,
-     "compare": 60.0,
-     "url": "https://bbcicecream.com/products/starfield-mia-astro-tee-120-10-559-white",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/mia_01.png?v=1752007998&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Stripe LS Polo",
-     "pct": 20,
-     "price": 92.0,
-     "compare": 115.0,
-     "url": "https://bbcicecream.com/products/stripe-ls-polo-ic25s33-greenblue",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC25S33_BLUEGREEN_01_1400x_cc785ae1-fd01-43f2-b10b-18e46e458763.png?v=1774992529&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Space Camo Arch Logo T-Shirt",
-     "pct": 20,
-     "price": 72.0,
-     "compare": 90.0,
-     "url": "https://bbcicecream.com/products/space-camo-arch-logo-t-shirt-b25s51-white",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/B25S21_WHITE_01_1400x_d7474f38-60b5-4b5f-8356-9a8a34de99f0.png?v=1774992781&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Choc Chip Bucket Hat",
-     "pct": 20,
-     "price": 56.0,
-     "compare": 70.0,
-     "url": "https://bbcicecream.com/products/choc-chip-bucket-hat-ic26153-camo",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC26153_CAMO_01.png?v=1774991670&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Script Spray Fade Dad Cap",
-     "pct": 20,
-     "price": 72.0,
-     "compare": 90.0,
-     "url": "https://bbcicecream.com/products/script-spray-fade-dad-cap-b26174-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/B26174_BLACK_01.png?v=1774292116&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Diamonds & Dollars Socks",
-     "pct": 20,
-     "price": 28.0,
-     "compare": 35.0,
-     "url": "https://bbcicecream.com/products/diamonds-_-dollars-socks-b25464-white",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/B25464_WHITE_01_992ffd6f-678d-4400-b3ba-e5243f146c7c.png?v=1774287741&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Kids Space Camo Arch Logo T-Shirt",
-     "pct": 20,
-     "price": 48.0,
-     "compare": 60.0,
-     "url": "https://bbcicecream.com/products/space-camo-arch-logo-t-shirt-bk26105-white",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BK26105_WHITE_01.png?v=1771576026&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Cones & Bones Marl Socks",
-     "pct": 20,
-     "price": 16.0,
-     "compare": 20.0,
-     "url": "https://bbcicecream.com/products/cones-_-bones-marl-socks-ic25456-grey",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC25456_charcoal_01.png?v=1770766371&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Tree Camo LS T-Shirt",
-     "pct": 20,
-     "price": 52.0,
-     "compare": 65.0,
-     "url": "https://bbcicecream.com/products/tree-camo-ls-t-shirt-ic26139-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC26139_BLUE_01.png?v=1769723346&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "IC Services T-Shirt",
-     "pct": 20,
-     "price": 44.0,
-     "compare": 55.0,
-     "url": "https://bbcicecream.com/products/ic-services-t-shirt-ic26141-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC26141_BLACK_01_f9c1155f-c6ac-4116-b73f-5408eb0ad05d.png?v=1770074881&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Crystal Running Dog T-Shirt",
-     "pct": 20,
-     "price": 48.0,
-     "compare": 60.0,
-     "url": "https://bbcicecream.com/products/crystal-running-dog-t-shirt-ic26178-white",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/IC26178_WHITE_01.png?v=1770074774&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Diamonds & Dollars Jumble T-Shirt",
-     "pct": 20,
-     "price": 72.0,
-     "compare": 90.0,
-     "url": "https://bbcicecream.com/products/diamonds-_-dollars-jumble-t-shirt-b26157-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/B26157_BLACK_01_e4b0262f-c0a7-41a4-be53-0ab55faef43f.png?v=1769462919&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Damaged Cotton LS T-Shirt Icecream",
-     "pct": 20,
-     "price": 72.0,
-     "compare": 90.0,
-     "url": "https://bbcicecream.com/products/damaged-cotton-ls-t-shirt-icecream-icejp253k006-black1",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H25_H2_ICEJP253K006-BLK1_FRONT_1.png?v=1764027387&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Cotton T-Shirt IC",
-     "pct": 20,
-     "price": 60.0,
-     "compare": 75.0,
-     "url": "https://bbcicecream.com/products/cotton-t-shirt-ic-icejpex255t001-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H25_H2_ICEJPEX255T001-BLACK_FRONT_1.png?v=1764024642&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Cotton T-Shirt Arch Logo",
-     "pct": 20,
-     "price": 60.0,
-     "compare": 75.0,
-     "url": "https://bbcicecream.com/products/cotton-t-shirt-arch-logo-bbcjpex255t004-white",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/H25_H2_BBCJPEX255T004-WHITE_FRONT_1.png?v=1764021940&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Embroidered Logo Cotton T-Shirt Running Dog",
-     "pct": 20,
-     "price": 56.0,
-     "compare": 70.0,
-     "url": "https://bbcicecream.com/products/embroidered-logo-cotton-t-shirt-running-dog-icejp253t005-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICEJP253T005_BLACK_001.png?v=1754948597&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Easy Shorts",
-     "pct": 20,
-     "price": 124.0,
-     "compare": 155.0,
-     "url": "https://bbcicecream.com/products/easy-shorts-icejp253p004-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICEJP253P004_IVORY_001.png?v=1754947380&width=400",
-     "g": "M",
+     "title": "Lightweight Pleated Cotton Trouser",
+     "pct": 50,
+     "price": 198.0,
+     "compare": 395.0,
+     "url": "https://www.aimeleondore.com/products/lightweighted-pleated-cotton-trouser",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6a1604a80ab9c86a1604a80ada8.936232586a1604a80ada8.jpg?v=1779909223&width=400",
+     "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Hat",
-     "pct": 20,
-     "price": 60.0,
-     "compare": 75.0,
-     "url": "https://bbcicecream.com/products/hat-icejp253g002-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/ICEJP253G002_IVORY_003.png?v=1754947066&width=400",
-     "g": "M",
-     "c": "Accessories"
+     "title": "Drawstring Cotton Blend Suit Trouser",
+     "pct": 50,
+     "price": 298.0,
+     "compare": 595.0,
+     "url": "https://www.aimeleondore.com/products/drawstring-cotton-blend-suit-trouser",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6a1604e7d8e2536a1604e7d9091.067230466a1604e7d9091.jpg?v=1779909132&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
-     "title": "Track Pants",
-     "pct": 20,
+     "title": "Double-Breasted Unconstructed Blazer",
+     "pct": 50,
+     "price": 498.0,
+     "compare": 995.0,
+     "url": "https://www.aimeleondore.com/products/double-breasted-unconstructed-blazer",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6a1604812286e66a16048122ac6.997160486a16048122ac6.jpg?v=1779909105&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Linen Trench Coat",
+     "pct": 50,
+     "price": 648.0,
+     "compare": 1295.0,
+     "url": "https://www.aimeleondore.com/products/linen-trench-coat",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6a16040ebdc5336a16040ebde3f.775612666a16040ebde3f.jpg?v=1779909083&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Linen Knit Crewneck Sweater",
+     "pct": 50,
      "price": 148.0,
-     "compare": 185.0,
-     "url": "https://bbcicecream.com/products/track-pants-bbcjp253p002-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/BBCJP253P002_BLACK_001_1024x1024_2x_403a6728-4ec7-446a-88dc-547f7ad88c6b.png?v=1759519749&width=400",
+     "compare": 295.0,
+     "url": "https://www.aimeleondore.com/products/linen-knit-crewneck-sweater-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6a160207cd2b596a160207cda62.996310596a160207cda62.jpg?v=1779908819&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Linen Knit Crewneck Sweater",
+     "pct": 50,
+     "price": 148.0,
+     "compare": 295.0,
+     "url": "https://www.aimeleondore.com/products/linen-knit-crewneck-sweater",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6a1602080722066a160208073cd.989604966a160208073cd.jpg?v=1779908811&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "ALD Golf Performance Sport Hat",
+     "pct": 49,
+     "price": 38.0,
+     "compare": 75.0,
+     "url": "https://www.aimeleondore.com/products/ald-golf-performance-sport-hat-2",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore69e1085852ba1069e1085852e40.5583582969e1085852e40.jpg?v=1776445839&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Nylon Crusher Hat",
+     "pct": 49,
+     "price": 38.0,
+     "compare": 75.0,
+     "url": "https://www.aimeleondore.com/products/nylon-crusher-hat-12",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore69c16ae44c11f769c16ae44c24b.5737249369c16ae44c24b.jpg?v=1774287746&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Nylon Crusher Hat",
+     "pct": 49,
+     "price": 38.0,
+     "compare": 75.0,
+     "url": "https://www.aimeleondore.com/products/nylon-crusher-hat-11",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore69bd785165b04969bd785165c63.5951218169bd785165c63.jpg?v=1774038740&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Sun Faded Unisphere Tee",
+     "pct": 49,
+     "price": 43.0,
+     "compare": 85.0,
+     "url": "https://www.aimeleondore.com/products/sun-faded-unisphere-tee-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore69bd943521fc2069bd943522203.0200218169bd943522203.jpg?v=1774038474&width=400",
      "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Sun Faded Unisphere Tee",
+     "pct": 49,
+     "price": 43.0,
+     "compare": 85.0,
+     "url": "https://www.aimeleondore.com/products/sun-faded-unisphere-tee",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore69bd94350015a369bd94350034c.3950596269bd94350034c.jpg?v=1774038466&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Washed Chino Hat",
+     "pct": 49,
+     "price": 38.0,
+     "compare": 75.0,
+     "url": "https://www.aimeleondore.com/products/washed-chino-hat-5",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore698e56f3e14d55698e56f3e15eb.36098828698e56f3e15eb.jpg?v=1771001077&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "ALD / New Era Yankees Beanie",
+     "pct": 49,
+     "price": 43.0,
+     "compare": 85.0,
+     "url": "https://www.aimeleondore.com/products/ald-new-era-yankees-beanie",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6abfdf66c673836abfdf66c68e9.210867576abfdf66c68e9.jpg?v=1790976577&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "ALD / New Era Mets Beanie",
+     "pct": 49,
+     "price": 43.0,
+     "compare": 85.0,
+     "url": "https://www.aimeleondore.com/products/ald-new-era-mets-beanie",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6abfdf9e4bd0106abfdf9e4be71.794539706abfdf9e4be71.jpg?v=1790976603&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "ALD / New Era Dodgers Beanie",
+     "pct": 49,
+     "price": 43.0,
+     "compare": 85.0,
+     "url": "https://www.aimeleondore.com/products/ald-new-era-dodgers-beanie",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6abfdf3f5b6cb06abfdf3f5b871.242939776abfdf3f5b871.jpg?v=1790976632&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Logo Biker Short",
+     "pct": 49,
+     "price": 48.0,
+     "compare": 95.0,
+     "url": "https://www.aimeleondore.com/products/logo-biker-short-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6a1610b456e6306a1610b457051.026740706a1610b457051.jpg?v=1779908526&width=400",
+     "g": "W",
      "c": "Bottoms"
+    },
+    {
+     "title": "Logo Biker Short",
+     "pct": 49,
+     "price": 48.0,
+     "compare": 95.0,
+     "url": "https://www.aimeleondore.com/products/logo-biker-short",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6a1610b433a8836a1610b433c34.256733256a1610b433c34.jpg?v=1779908518&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Embroidered Logo Tee",
+     "pct": 49,
+     "price": 43.0,
+     "compare": 85.0,
+     "url": "https://www.aimeleondore.com/products/embroidered-logo-tee-14",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore698e5d7ef3b0d4698e5d7ef3cda.79416138698e5d7ef3cda.jpg?v=1771000645&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Stacked Logo Tee",
+     "pct": 49,
+     "price": 43.0,
+     "compare": 85.0,
+     "url": "https://www.aimeleondore.com/products/stacked-logo-tee-9",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore698e5f1eadb023698e5f1eadd5e.32743182698e5f1eadd5e.jpg?v=1771000546&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Embroidered Logo Tee",
+     "pct": 49,
+     "price": 43.0,
+     "compare": 85.0,
+     "url": "https://www.aimeleondore.com/products/embroidered-logo-tee-15",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore698e5d7ee29e10698e5d7ee2bc6.65974632698e5d7ee2bc6.jpg?v=1771000655&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Washed Chino Hat",
+     "pct": 49,
+     "price": 38.0,
+     "compare": 75.0,
+     "url": "https://www.aimeleondore.com/products/washed-chino-hat-6",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore698e56f4093051698e56f409458.26660873698e56f409458.jpg?v=1771001083&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Textile Patterned Bud Vase",
+     "pct": 49,
+     "price": 43.0,
+     "compare": 85.0,
+     "url": "https://www.aimeleondore.com/products/textile-patterned-bud-vase",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore698e5b6322c074698e5b6322ce9.73764877698e5b6322ce9.jpg?v=1771001580&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Crest Catchall",
+     "pct": 49,
+     "price": 38.0,
+     "compare": 75.0,
+     "url": "https://www.aimeleondore.com/products/crest-catchall",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore698e5b72779664698e5b7277a68.69124863698e5b7277a68.jpg?v=1771001646&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Textile Patterned Vase",
+     "pct": 49,
+     "price": 48.0,
+     "compare": 95.0,
+     "url": "https://www.aimeleondore.com/products/textile-patterned-vase",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore698e5b36d47f71698e5b36d4911.99987952698e5b36d4911.jpg?v=1771001612&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Fassianos \"Friendship\" Card Box",
+     "pct": 49,
+     "price": 38.0,
+     "compare": 75.0,
+     "url": "https://www.aimeleondore.com/products/fassianos-friendship-card-box",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore698e5af84bd709698e5af84beb7.50430131698e5af84beb7.jpg?v=1771001867&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Washed Chino Hat",
+     "pct": 49,
+     "price": 38.0,
+     "compare": 75.0,
+     "url": "https://www.aimeleondore.com/products/washed-chino-hat-7",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore698e56f3f3e527698e56f3f3fe7.40376506698e56f3f3fe7.jpg?v=1771011947&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Stacked Logo Tee",
+     "pct": 49,
+     "price": 43.0,
+     "compare": 85.0,
+     "url": "https://www.aimeleondore.com/products/stacked-logo-tee-10",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore698e5f1e8cad49698e5f1e8cc5b.74843366698e5f1e8cc5b.jpg?v=1771011164&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Denim Script Hat",
+     "pct": 49,
+     "price": 38.0,
+     "compare": 75.0,
+     "url": "https://www.aimeleondore.com/products/denim-script-hat-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore69a9bd0055f1d469a9bd0056111.5373882969a9bd0056111.jpg?v=1772819628&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Denim Script Hat",
+     "pct": 49,
+     "price": 38.0,
+     "compare": 75.0,
+     "url": "https://www.aimeleondore.com/products/denim-script-hat",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore69a9bd006100a469a9bd00611bc.4492055669a9bd00611bc.jpg?v=1772819622&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Sun Faded Unisphere Tee",
+     "pct": 49,
+     "price": 43.0,
+     "compare": 85.0,
+     "url": "https://www.aimeleondore.com/products/sun-faded-unisphere-tee-2",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore69bd9434deb6f369bd9434ded3c.9726885469bd9434ded3c.jpg?v=1774038481&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Vintage Micro Logo Hat",
+     "pct": 49,
+     "price": 38.0,
+     "compare": 75.0,
+     "url": "https://www.aimeleondore.com/products/vintage-micro-logo-hat",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore69c16aa5af6bf069c16aa5af89a.7603400369c16aa5af89a.jpg?v=1774287646&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Monogram Cashwool Scarf",
+     "pct": 40,
+     "price": 150.0,
+     "compare": 250.0,
+     "url": "https://www.aimeleondore.com/products/monogram-cashwool-scarf",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6af761d2d471976af761d2d48e5.279789836af761d2d48e5.jpg?v=1794599827&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Boiled Wool Letterman Sweater",
+     "pct": 40,
+     "price": 270.0,
+     "compare": 450.0,
+     "url": "https://www.aimeleondore.com/products/boiled-wool-letterman-sweater",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6adb9b6e9ad1986adb9b6e9aefa.252218036adb9b6e9aefa.jpg?v=1792780612&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Striped Tailored Maxi Skirt",
+     "pct": 40,
+     "price": 300.0,
+     "compare": 500.0,
+     "url": "https://www.aimeleondore.com/products/striped-tailored-maxi-skirt",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6ada5f07df86f86ada5f07dfacb.033653216ada5f07dfacb.jpg?v=1792780583&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Wool Cashmere Jacquard Cardigan",
+     "pct": 40,
+     "price": 210.0,
+     "compare": 350.0,
+     "url": "https://www.aimeleondore.com/products/wool-cashmere-jacquard-cardigan",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6ada5dcbd3d0016ada5dcbd47f0.200412046ada5dcbd47f0.jpg?v=1792780638&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Wool Cashmere Jacquard Shell",
+     "pct": 40,
+     "price": 150.0,
+     "compare": 250.0,
+     "url": "https://www.aimeleondore.com/products/wool-cashmere-jacquard-shell",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6adb9c2a7c93d96adb9c2a7cbde.857278216adb9c2a7cbde.jpg?v=1792780665&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Poros Jacquard Pullover",
+     "pct": 40,
+     "price": 270.0,
+     "compare": 450.0,
+     "url": "https://www.aimeleondore.com/products/poros-jacquard-pullover",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6ada5df64eae896ada5df64ecb0.706255936ada5df64ecb0.jpg?v=1792780695&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Crest Long-Sleeve Fleece Tee",
+     "pct": 40,
+     "price": 105.0,
+     "compare": 175.0,
+     "url": "https://www.aimeleondore.com/products/crest-long-sleeve-fleece-tee",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6adba2153e02e56adba2153e2a0.516989156adba2153e2a0.jpg?v=1792780750&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Crest Long-Sleeve Fleece Tee",
+     "pct": 40,
+     "price": 105.0,
+     "compare": 175.0,
+     "url": "https://www.aimeleondore.com/products/crest-long-sleeve-fleece-tee-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6adba21563cd506adba21563f2f.490016566adba21563f2f.jpg?v=1792780757&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "ALD / New Balance SONNY NY Logo Hat",
+     "pct": 29,
+     "price": 53.0,
+     "compare": 75.0,
+     "url": "https://www.aimeleondore.com/products/ald-new-balance-sonny-ny-logo-hat",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6ae8bfe72aec446ae8bfe72b18c.958969986ae8bfe72b18c.jpg?v=1793639314&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Saint George Graphic Tee",
+     "pct": 29,
+     "price": 60.0,
+     "compare": 85.0,
+     "url": "https://www.aimeleondore.com/products/saint-george-graphic-tee",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore69ce975d388c0669ce975d38a6e.2981876769ce975d38a6e.jpg?v=1775231755&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Saint George Graphic Tee",
+     "pct": 29,
+     "price": 60.0,
+     "compare": 85.0,
+     "url": "https://www.aimeleondore.com/products/saint-george-graphic-tee-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore69d3e254567d7169d3e25456991.5008405369d3e25456991.jpg?v=1775494060&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Aimé Tour Graphic Tee",
+     "pct": 29,
+     "price": 67.0,
+     "compare": 95.0,
+     "url": "https://www.aimeleondore.com/products/aime-tour-graphic-tee",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6a7c9a266e45866a7c9a266e5be.913816226a7c9a266e5be.jpg?v=1786570768&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Saint George Slub Pocket Tee",
+     "pct": 29,
+     "price": 67.0,
+     "compare": 95.0,
+     "url": "https://www.aimeleondore.com/products/saint-george-slub-pocket-tee",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6a7c9abdbf36156a7c9abdbf4b9.058760316a7c9abdbf4b9.jpg?v=1786570805&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Aimé Tour Graphic Tee",
+     "pct": 29,
+     "price": 67.0,
+     "compare": 95.0,
+     "url": "https://www.aimeleondore.com/products/aime-tour-graphic-tee-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6a7c9a26795c236a7c9a2679758.858266496a7c9a2679758.jpg?v=1786570776&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Saint George Slub Pocket Tee",
+     "pct": 29,
+     "price": 67.0,
+     "compare": 95.0,
+     "url": "https://www.aimeleondore.com/products/saint-george-slub-pocket-tee-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore6a7c9abdc924976a7c9abdc9387.171661906a7c9abdc9387.jpg?v=1786570812&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Long-Sleeve Unisphere Tee",
+     "pct": 29,
+     "price": 67.0,
+     "compare": 95.0,
+     "url": "https://www.aimeleondore.com/products/long-sleeve-unisphere-tee-3",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore67bcfa8bf0688767bcfa8bf1bf2.7053979167bcfa8bf1bf2.jpg?v=1740496437&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Long-Sleeve Unisphere Tee",
+     "pct": 29,
+     "price": 67.0,
+     "compare": 95.0,
+     "url": "https://www.aimeleondore.com/products/long-sleeve-unisphere-tee-2",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore67bcfa8bd795b167bcfa8bd7cfb.7589098867bcfa8bd7cfb.jpg?v=1740496426&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Long-Sleeve Unisphere Tee",
+     "pct": 29,
+     "price": 67.0,
+     "compare": 95.0,
+     "url": "https://www.aimeleondore.com/products/long-sleeve-unisphere-tee-4",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore67bcfa8c34555367bcfa8c34934.3694203367bcfa8c34934.jpg?v=1740496448&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Long-Sleeve Unisphere Tee",
+     "pct": 29,
+     "price": 67.0,
+     "compare": 95.0,
+     "url": "https://www.aimeleondore.com/products/long-sleeve-unisphere-tee-5",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore67bcfa8c1981d667bcfa8c19c0e.0817438467bcfa8c19c0e.jpg?v=1740612124&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Hardcover Sketchbook",
+     "pct": 29,
+     "price": 32.0,
+     "compare": 45.0,
+     "url": "https://www.aimeleondore.com/products/hardcover-sketchbook",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/products/AimeLeonDore620fe7204f8bf3620fe7204fb3d.33027556620fe7204fb3d.jpg?v=1645221800&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Notebook 3-Pack",
+     "pct": 28,
+     "price": 18.0,
+     "compare": 25.0,
+     "url": "https://www.aimeleondore.com/products/notebook-3-pack-1",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore65f9faea0f6cf465f9faea0fa2d.8133979765f9faea0fa2d.jpg?v=1710881587&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Pencil 5 Pack",
+     "pct": 27,
+     "price": 11.0,
+     "compare": 15.0,
+     "url": "https://www.aimeleondore.com/products/pencil-5-pack",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/products/SQR__0101_ACCESORIES__0004_Aime_SS22_Drop1_Accesories_R2_018.jpg?v=1645713760&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Small Sketch Pad",
+     "pct": 27,
+     "price": 11.0,
+     "compare": 15.0,
+     "url": "https://www.aimeleondore.com/products/small-sketch-pad-2",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/products/ACCESORIES__0002_Aime_SS22_Drop1_Details_extra_083.jpg?v=1645702995&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Sharpie 5 Pack",
+     "pct": 27,
+     "price": 11.0,
+     "compare": 15.0,
+     "url": "https://www.aimeleondore.com/products/sharpie-5-pack",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/products/SQR__0105_ACCESORIES__0000_Aime_SS22_Drop1_Accesories_R2_022.jpg?v=1645713749&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Small Sketch Pad",
+     "pct": 27,
+     "price": 11.0,
+     "compare": 15.0,
+     "url": "https://www.aimeleondore.com/products/small-sketch-pad-3",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/products/ACCESORIES__0003_Aime_SS22_Drop1_Details_extra_082.jpg?v=1645703006&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "ALD / New Balance Gator",
+     "pct": 25,
+     "price": 98.0,
+     "compare": 130.0,
+     "url": "https://www.aimeleondore.com/products/ald-new-balance-gator",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore69fb89961b1e5769fb89961b35b.9512303269fb89961b35b.jpg?v=1778255068&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "ALD  / New Balance Made in USA 1300",
+     "pct": 25,
+     "price": 165.0,
+     "compare": 220.0,
+     "url": "https://www.aimeleondore.com/products/ald-new-balance-1300",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore69bd91ee15eb8169bd91ee1609c.1396717069bd91ee1609c.jpg?v=1774037758&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "ALD / New Balance        RC56",
+     "pct": 25,
+     "price": 124.0,
+     "compare": 165.0,
+     "url": "https://www.aimeleondore.com/products/ald-new-balance-rc56-7",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore698e1c0e2d6748698e1c0e2d82b.94854480698e1c0e2d82b.jpg?v=1771002302&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "ALD / New Balance        RC56",
+     "pct": 25,
+     "price": 124.0,
+     "compare": 165.0,
+     "url": "https://www.aimeleondore.com/products/ald-new-balance-rc56-6",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore698e1c0e581596698e1c0e5832a.50349386698e1c0e5832a.jpg?v=1771002293&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "ALD / New Balance Made in UK    991",
+     "pct": 25,
+     "price": 210.0,
+     "compare": 280.0,
+     "url": "https://www.aimeleondore.com/products/ald-new-balance-made-in-uk-994",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/NB25FS009_CELERY_-19-48copy.jpg?v=1765918985&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "ALD / New Balance Made in UK    991",
+     "pct": 25,
+     "price": 210.0,
+     "compare": 280.0,
+     "url": "https://www.aimeleondore.com/products/ald-new-balance-made-in-uk-993",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/NB25FS009_CHOCOLATE_-14-06copy.jpg?v=1765919004&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "ALD / New Balance   RC56",
+     "pct": 25,
+     "price": 124.0,
+     "compare": 165.0,
+     "url": "https://www.aimeleondore.com/products/ald-new-balance-rc56-5",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore68ffcf0bbac7f468ffcf0bbb014.1394390568ffcf0bbb014.jpg?v=1761596900&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "ALD / New Balance   RC56",
+     "pct": 25,
+     "price": 124.0,
+     "compare": 165.0,
+     "url": "https://www.aimeleondore.com/products/ald-new-balance-rc56-3",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore68ffcf0c23442368ffcf0c23753.1699502468ffcf0c23753.jpg?v=1761596882&width=400",
+     "g": "U",
+     "c": "Shoes"
     }
    ]
   },
@@ -7567,688 +8529,6 @@
    ]
   },
   {
-   "brand": "Alo Yoga",
-   "domain": "www.aloyoga.com",
-   "cat": "active",
-   "currency": "USD",
-   "checked": 1188,
-   "on_sale": 234,
-   "max_pct": 75,
-   "median_pct": 31,
-   "top": [
-    {
-     "title": "Triumph Long Sleeve Tee - Grey Heather",
-     "pct": 75,
-     "price": 17.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m3079r-triumph-long-sleeve-tee-grey-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/M3079R_01502_b1_s4_a1_1_M17.jpg?v=1605586298&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Seamless Cable Knit Long Sleeve Top - Black",
-     "pct": 60,
-     "price": 35.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/w3675r-seamless-cable-knit-long-sleeve-top-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W3675R_01_b1_s1_a1_1_m89.jpg?v=1677276402&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airmesh Venus Bralette - Pink Summer Crush",
-     "pct": 42,
-     "price": 28.0,
-     "compare": 48.0,
-     "url": "https://www.aloyoga.com/products/w9514r-airmesh-venus-bralette-pink-summer-crush",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9514R_05443_b1_s1_a1_1_m18.jpg?v=1724267363&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airmesh Venus Bralette - Soft Mulberry",
-     "pct": 42,
-     "price": 28.0,
-     "compare": 48.0,
-     "url": "https://www.aloyoga.com/products/w9514r-airmesh-venus-bralette-soft-mulberry",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9514R_05276_b1_s1_a1_1_m18.jpg?v=1704254573&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Conquer Reform Crewneck Short Sleeve - Chestnut",
-     "pct": 41,
-     "price": 46.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-chestnut",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_03500_b1_s1_a1_1_m93.jpg?v=1720628038&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Charmed Tennis Dress - Magenta Crush",
-     "pct": 41,
-     "price": 70.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/w8141r-charmed-tennis-dress-magenta-crush",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W8141R_04355_b1_s1_a1_1_m100.jpg?v=1654558256&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Conquer Reform Long Sleeve With Hood - Woodrose",
-     "pct": 41,
-     "price": 64.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/m3199r-conquer-reform-long-sleeve-with-hood-woodrose",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3199R_03814_b1_s3_a1_1_m110.jpg?v=1709852440&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Airlift Fly Dress - Black",
-     "pct": 41,
-     "price": 76.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/w8155r-airlift-fly-dress-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8155R_01_b1_s1_a1_1_m91.jpg?v=1731181534&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Goddess Ribbed Go-To Dress - Ivory",
-     "pct": 41,
-     "price": 64.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/w8207r-goddess-ribbed-go-to-dress-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8207R_03299_b1_s1_a1_1_m76.jpg?v=1698428314&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Alosoft Courtside Tennis Dress - Lilac Blue",
-     "pct": 41,
-     "price": 70.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/w8176r-alosoft-courtside-tennis-dress-lilac-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8176R_05135_b1_s1_a1_1_m54.jpg?v=1708648685&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Alosoft Head Start Dress - Black",
-     "pct": 41,
-     "price": 64.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/w8261r-alosoft-head-start-dress-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8261R_01_b1_s1_a1_dSP26_m18.jpg?v=1771614617&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Playmaker Dolphin Short - Pink Summer Crush",
-     "pct": 41,
-     "price": 46.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6405r-playmaker-dolphin-short-pink-summer-crush",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6405R_05443_b1_s1_a4_1_m174.jpg?v=1724774992&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Blaze Trouser Pant - Black",
-     "pct": 41,
-     "price": 94.0,
-     "compare": 158.0,
-     "url": "https://www.aloyoga.com/products/w51206r-blaze-trouser-pant-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W51206R_01_b1_s1_a1_1_m89.jpg?v=1677274158&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft Head Start Bra - Athletic Heather Grey",
-     "pct": 41,
-     "price": 40.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9744r-alosoft-head-start-bra-athletic-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9744R_02910_b1_s1_a3_1_m184.jpg?v=1724271114&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Alosoft Head Start Bra - Gravel",
-     "pct": 41,
-     "price": 40.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9744r-alosoft-head-start-bra-gravel",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9744R_05438_b1_s1_a3_1_m191.jpg?v=1724271134&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Alosoft Ribbed Revelation Tank - Steel Grey",
-     "pct": 41,
-     "price": 40.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05541_b1_s1_a1_1_m76.jpg?v=1734054623&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Alosoft Ribbed Revelation Tank - Botanical Green",
-     "pct": 41,
-     "price": 40.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-botanical-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05444_b1_s1_a4_1_m54.jpg?v=1724278313&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Sherpa Snow Angel Puffer - Black",
-     "pct": 40,
-     "price": 136.0,
-     "compare": 228.0,
-     "url": "https://www.aloyoga.com/products/w4473r-sherpa-snow-angel-puffer-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4473R_01_b1_s1_a1_1_m18.jpg?v=1693338404&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Denim Knit High-Waist Flare Pant - Steel Grey/Anthracite",
-     "pct": 40,
-     "price": 118.0,
-     "compare": 198.0,
-     "url": "https://www.aloyoga.com/products/w51415r-denim-knit-high-waist-flare-pant-steel-grey-anthracite",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51415R_05700_b1_s1_a1_1_m91.jpg?v=1734054741&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "7/8 High-Waist Airlift Legging - Pink Summer Crush",
-     "pct": 40,
-     "price": 80.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-pink-summer-crush",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5766R_05443_b1_s1_a1_1_m54_53581d6b-bf03-4cf0-916b-994602d3d62d.jpg?v=1723765106&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Airbrush Invisible Thong - Cinnamon Brown",
-     "pct": 32,
-     "price": 19.0,
-     "compare": 28.0,
-     "url": "https://www.aloyoga.com/products/a0082w-airbrush-invisible-thong-cinnamon-brown",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/A0082W_04455_b1_s1_a1_1_m18.jpg?v=1662429492&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Airlift Headband - Candy Red",
-     "pct": 32,
-     "price": 26.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0054u-airlift-headband-candy-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0054U_06281_b1_s1_a1.jpg?v=1745376016&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Unisex Throwback Sock - Oatmeal Heather/Charcoal Green",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0357u-unisex-throwback-sock-oatmeal-heather-charcoal-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0357U_06470_b1_s1_a1.jpg?v=1737056125&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Sheer Glow Bra - Seashell Blue",
-     "pct": 32,
-     "price": 30.0,
-     "compare": 44.0,
-     "url": "https://www.aloyoga.com/products/w9760r-sheer-glow-bra-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9760R_05442_b2_s1_a1_m18.jpg?v=1749541900&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Sheer Glow Bra - Taupe",
-     "pct": 32,
-     "price": 30.0,
-     "compare": 44.0,
-     "url": "https://www.aloyoga.com/products/w9760r-sheer-glow-bra-taupe",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9760R_04481_b2_s1_a1_m191.jpg?v=1750654977&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Bead It Oversized Scrunchie - Eclipse Blue",
-     "pct": 32,
-     "price": 26.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-eclipse-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_05600_b1_s1_a1.jpg?v=1734054619&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Unisex Half-Crew Throwback Sock - White/Candy Red",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-white-candy-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_06281_b1_s1_a3.jpg?v=1746032317&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "5\" Revival 2-in-1 Short - Burgundy Truffle/Black",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/m6114r-5-revival-2-in-1-short-burgundy-truffle-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6114R_05838_b1_s1_a1_1_m226.jpg?v=1734454904&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "7\" Conquer React Performance Short - Mushroom",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_05498_b1_s1_a1_1_m221.jpg?v=1739238540&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "7\" Crinkle Nylon Excursion Cargo Short - Black",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/m6144r-7-crinkle-nylon-excursion-cargo-short-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6144R_01_b1_s1_a1_1_m180_6f8303b9-db12-439a-9d43-041df7949f26.jpg?v=1747181502&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "7\" Conquer React Performance Short - Winter Ivy",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m6131r-7-conquer-react-performance-short-winter-ivy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6131R_05819_b1_s1_a1_1_m180.jpg?v=1732566909&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Coastal Terry Button Up - Black",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/m1235r-coastal-terry-button-up-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1235R_01_b1_s1_a1_1_m221.jpg?v=1759331491&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cargo Ripstop Trouser - Black",
-     "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_01_b1_s1_a1_1_m214.jpg?v=1747865224&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "5\" Revival 2-in-1 Short - Espresso/Black",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/m6114r-5-revival-2-in-1-short-espresso-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6114R_04101_b1_s3_a1_m180.jpg?v=1732040629&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cargo Ripstop Trouser - Espresso",
-     "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_04064_b1_s1_a2_m180.jpg?v=1760118365&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Unisex Half-Crew Scrunch Sock - Bright Red",
-     "pct": 22,
-     "price": 25.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0838u-unisex-half-crew-scrunch-sock-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0838U_06662_b1_s1_a1.jpg?v=1763637801&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Unisex Half-Crew Understated Sock - Bright Red",
-     "pct": 22,
-     "price": 25.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0649u-unisex-half-crew-understated-sock-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0649U_06662_b1_s1_a3.jpg?v=1787093172&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Match Point Short - Pink Wild Rose",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w6334r-match-point-short-pink-wild-rose",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_06463_b2_s1_a1_m240.jpg?v=1753432137&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Asymmetric Sheer Glow Long Sleeve - Black",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w3825r-asymmetric-sheer-glow-long-sleeve-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3825R_01_b1_s1_a1_1_m191.jpg?v=1719509651&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Conquer Reform Crewneck Short Sleeve - Clover Green",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-clover-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_06663_b1_s1_a2_m198.jpg?v=1775153832&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "All Day Tank - Espresso",
-     "pct": 21,
-     "price": 46.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/w2730r-all-day-tank-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2730R_04064_b1_s1_a1_1_m191.jpg?v=1734054626&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airlift Headband - Clover Green",
-     "pct": 21,
-     "price": 30.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0054u-airlift-headband-clover-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0054U_06663_b1_s1_a3.jpg?v=1762859226&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Conquer Reform Crewneck Short Sleeve - Green Olive",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-green-olive",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_06464_b2_s1_a1_m245.jpg?v=1757355949&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Splendor Bra - Candlelight Yellow/White",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9351rg-splendor-bra-candlelight-yellow-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9351RG_0997_b2_s1_a1_m177.jpg?v=1766050677&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Conquer Muscle Tank - Eclipse Blue",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m2066r-conquer-muscle-tank-eclipse-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M2066R_05600_b1_s1_a1_1_m203.jpg?v=1734054636&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Airlift Headband - Bright Red",
-     "pct": 21,
-     "price": 30.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0054u-airlift-headband-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0054U_06662_b1_s1_a3.jpg?v=1763743612&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Core Hooded Runner - Italian Plum",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/m3156r-core-hooded-runner-italian-plum",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3156R_05603_b1_s1_a1_1_m198_ba7b589a-48b5-4d36-8523-41191f031d3f.jpg?v=1734054735&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Alosoft Spotlight Bra - Ballet Pink",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9774r-alosoft-spotlight-bra-ballet-pink",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9774R_05602_b1_s1_a1_1_m191.jpg?v=1720665970&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airlift Mesh Darling Bra - Black",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w9827r-airlift-mesh-darling-bra-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9827R_01_b1_s1_a2_m191.jpg?v=1752491555&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Women's Strappy Siren Grip Sock - Burgundy",
-     "pct": 21,
-     "price": 38.0,
-     "compare": 48.0,
-     "url": "https://www.aloyoga.com/products/a0411w-womens-strpy-siren-grip-sock-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0411W_06465_b1_s1_a1.jpg?v=1757416385&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Alosoft Back For More Tee - Bright Red",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06662_b2_s1_a1_m190.jpg?v=1763958013&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft Back For More Tee - Brownstone",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06659_b1_s1_a2_m189.jpg?v=1762151435&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Ribbed Modal Long Sleeve - Brownstone",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w3903r-ribbed-modal-long-sleeve-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3903R_06659_b1_s1_a3_m207.jpg?v=1762151841&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Aspire Tank - Bluestone/White",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-bluestone-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_06514_b1_s1_a2_m207.jpg?v=1759983111&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Love Knots Tie Scrunchie - Pink Wild Rose",
-     "pct": 21,
-     "price": 27.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0225u-love-knots-tie-scrunchie-pink-wild-rose",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0225U_06463_b1_s1_a2.jpg?v=1753850565&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Conquer Reform Crewneck Short Sleeve - Brownstone",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_06659_b2_s1_a1_m214.jpg?v=1763420579&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Triumph Raglan Tee - Lunar Grey",
-     "pct": 21,
-     "price": 46.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/m1133r-triumph-raglan-tee-lunar-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1133R_06461_b1_s1_a4_m180_77125dbc-2777-4181-996f-33f3b8f43011.jpg?v=1755211725&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Rhythm Scrunchie - Brownstone",
-     "pct": 21,
-     "price": 38.0,
-     "compare": 48.0,
-     "url": "https://www.aloyoga.com/products/a0851u-airlift-rhythm-scrunchie-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0851U_06659_b1_s1_a1.jpg?v=1762150365&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Women's Pulse Grip Sock - Pink Wild Rose",
-     "pct": 21,
-     "price": 30.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0485w-womens-pulse-grip-sock-pink-wild-rose",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0485W_06463_b1_s1_a3.jpg?v=1753850752&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Women's Pivot Barre Sock - Bright Red",
-     "pct": 21,
-     "price": 30.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0094w-womens-pivot-barre-sock-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0094W_06662_b1_s1_a1.jpg?v=1763664705&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Conquer Reform Long Sleeve With Hood - Eclipse Blue",
-     "pct": 20,
-     "price": 86.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/m3199r-conquer-reform-long-sleeve-with-hood-eclipse-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3199R_05600_b1_s1_a1_1_m198.jpg?v=1734054637&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Chill Hoodie - Brownstone",
-     "pct": 20,
-     "price": 94.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/m3210r-chill-hoodie-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3210R_06659_b1_s1_a2_m198.jpg?v=1762933540&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "7\" Repetition Pro Short - Lunar Grey",
-     "pct": 20,
-     "price": 78.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/m6174r-7-repetition-pro-short-lunar-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6174R_06461_b1_s1_a7_m221.jpg?v=1756231818&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Stretch Woven Street Puffer - Fog",
-     "pct": 20,
-     "price": 182.0,
-     "compare": 228.0,
-     "url": "https://www.aloyoga.com/products/m4134r-stretch-woven-street-puffer-fog",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4134R_05134_b1_s3_a1_1_m93.jpg?v=1697865000&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Waffle Lounge Hoodie - Clover Green",
-     "pct": 20,
-     "price": 118.0,
-     "compare": 148.0,
-     "url": "https://www.aloyoga.com/products/m3311r-waffle-lounge-hoodie-clover-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3311R_06663_b1_s1_a1_m214_208f3581-45de-49c1-9e23-433c7cd87a93.jpg?v=1765999693&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Light Weight Takeaway Track Pullover - Burgundy",
-     "pct": 20,
-     "price": 118.0,
-     "compare": 148.0,
-     "url": "https://www.aloyoga.com/products/m3259r-light-weight-takeaway-track-pullover-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3259R_06465_b1_s1_a1_m253_8b7bd98e-ca00-4a0f-98e7-b00b54ad1750.jpg?v=1766783062&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Light Weight Takeaway Track Pullover - Lunar Grey",
-     "pct": 20,
-     "price": 118.0,
-     "compare": 148.0,
-     "url": "https://www.aloyoga.com/products/m3259r-light-weight-takeaway-track-pullover-lunar-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3259R_06401_b1_s1_a1_m180_24a790ff-6cee-4c53-80b4-ba2c1644b3e7.jpg?v=1766782980&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    }
-   ]
-  },
-  {
    "brand": "Fear of God",
    "domain": "fearofgod.com",
    "cat": "street",
@@ -8965,8 +9245,8 @@
    "domain": "www.stinegoya.com",
    "cat": "scandi",
    "currency": "DKK",
-   "checked": 282,
-   "on_sale": 195,
+   "checked": 281,
+   "on_sale": 194,
    "max_pct": 50,
    "median_pct": 50,
    "top": [
@@ -9720,7 +10000,7 @@
    "cat": "american",
    "currency": "USD",
    "checked": 328,
-   "on_sale": 171,
+   "on_sale": 172,
    "max_pct": 60,
    "median_pct": 30,
    "top": [
@@ -10105,12 +10385,12 @@
      "c": "Shoes"
     },
     {
-     "title": "Men's Cruiser Slip On - Deep Navy (Natural White Sole)",
+     "title": "Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole)",
      "pct": 30,
-     "price": 70.0,
-     "compare": 100.0,
-     "url": "https://www.allbirds.com/products/mens-cruiser-slip-on",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12504_26Q1_Cruiser-Slip-On-Deep-Navy-Natural-White-Sole_PDP_LEFT.png?v=1768947157&width=400",
+     "price": 77.0,
+     "compare": 110.0,
+     "url": "https://www.allbirds.com/products/mens-runner-nz-jersey-light-grey-syrah",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12548_26Q1_Runner-NZ-Jersey-Light-Grey-Syrah-Bizzard-Sole_PDP_LEFT.png?v=1774551568&width=400",
      "g": "M",
      "c": "Shoes"
     },
@@ -10367,39 +10647,671 @@
    ]
   },
   {
-   "brand": "HOMMEGIRLS",
-   "domain": "www.hommegirls.com",
-   "cat": "american",
+   "brand": "Alo Yoga",
+   "domain": "www.aloyoga.com",
+   "cat": "active",
    "currency": "USD",
-   "checked": 205,
-   "on_sale": 114,
-   "max_pct": 75,
-   "median_pct": 50,
+   "checked": 952,
+   "on_sale": 144,
+   "max_pct": 41,
+   "median_pct": 30,
    "top": [
     {
-     "title": "Mac Coat with Removal Shearling Collar",
-     "pct": 75,
-     "price": 474.0,
-     "compare": 1895.0,
-     "url": "https://www.hommegirls.com/products/mac-coat-with-shearling-collar-in-check-plaid",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/MacCoatwithShearlingCollarinCheckPlaid-Front.jpg?v=1769772941&width=400",
-     "g": "W",
-     "c": "Outerwear"
+     "title": "Conquer Reform Long Sleeve With Hood - Woodrose",
+     "pct": 41,
+     "price": 64.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/m3199r-conquer-reform-long-sleeve-with-hood-woodrose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3199R_03814_b1_s3_a1_1_m110.jpg?v=1709852440&width=400",
+     "g": "M",
+     "c": "Tops"
     },
     {
-     "title": "Pajama Pant in Yellow Blue Stripe",
-     "pct": 75,
-     "price": 63.0,
-     "compare": 250.0,
-     "url": "https://www.hommegirls.com/products/pajama-pant-in-yellow-blue-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BlueyellowstripePJpant_61cd2a7f-ea13-4e8a-8fe6-cc6e20fdb5df.jpg?v=1769772811&width=400",
+     "title": "Airlift Fly Dress - Black",
+     "pct": 41,
+     "price": 76.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/w8155r-airlift-fly-dress-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8155R_01_b1_s1_a1_1_m91.jpg?v=1731181534&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Alosoft Head Start Dress - Black",
+     "pct": 41,
+     "price": 64.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/w8261r-alosoft-head-start-dress-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8261R_01_b1_s1_a1_dSP26_m18.jpg?v=1771614617&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Alosoft Head Start Bra - Athletic Heather Grey",
+     "pct": 41,
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9744r-alosoft-head-start-bra-athletic-heather-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9744R_02910_b1_s1_a3_1_m184.jpg?v=1724271114&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Alosoft Head Start Bra - Gravel",
+     "pct": 41,
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9744r-alosoft-head-start-bra-gravel",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9744R_05438_b1_s1_a3_1_m191.jpg?v=1724271134&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Alosoft Ribbed Revelation Tank - Steel Grey",
+     "pct": 41,
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-steel-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05541_b1_s1_a1_1_m76.jpg?v=1734054623&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Sheer Glow Bra - Seashell Blue",
+     "pct": 32,
+     "price": 30.0,
+     "compare": 44.0,
+     "url": "https://www.aloyoga.com/products/w9760r-sheer-glow-bra-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9760R_05442_b2_s1_a1_m18.jpg?v=1749541900&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Sheer Glow Bra - Taupe",
+     "pct": 32,
+     "price": 30.0,
+     "compare": 44.0,
+     "url": "https://www.aloyoga.com/products/w9760r-sheer-glow-bra-taupe",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9760R_04481_b2_s1_a1_m191.jpg?v=1750654977&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Bead It Oversized Scrunchie - Eclipse Blue",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-eclipse-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_05600_b1_s1_a1.jpg?v=1734054619&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Unisex Half-Crew Throwback Sock - White/Candy Red",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-white-candy-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_06281_b1_s1_a3.jpg?v=1746032317&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Fresh Mini Scrunchie 3-Pack - Seashell Blue/Navy/White",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0290u-fresh-mini-scrunchie-3-pack-seashell-blue-navy-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0290U_06378_b1_s1_a3.jpg?v=1749763998&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Fresh Mini Scrunchie 3-Pack - Candy Red/Black/White",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0290u-fresh-mini-scrunchie-3-pack-candy-red-black-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0290U_06642_b1_s1_a2.jpg?v=1745387084&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Alosoft Headband - Spearmint",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0370u-alosoft-headband-spearmint",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0370U_06326_b1_s1_a1.jpg?v=1747819069&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Love Knots Tie Scrunchie - Macadamia",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0225u-love-knots-tie-scrunchie-macadamia",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0225U_04831_b1_s1_a2.jpg?v=1747069003&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Unisex Half-Crew Throwback Sock - White/Seashell Blue",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-white-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_05506_b1_s1_a1_1.jpg?v=1715967967&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Micro Plisse Oversize Scrunchie - Oat Milk",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0742u-micro-plisse-oversize-scrunchie-oat-milk",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0742U_05850_b1_s1_a3_1_m54.jpg?v=1734370919&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Bead It Oversized Scrunchie - Spearmint",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-spearmint",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_06326_b1_s1_a2_m.jpg?v=1747803185&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "5\" Revival 2-in-1 Short - Burgundy Truffle/Black",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/m6114r-5-revival-2-in-1-short-burgundy-truffle-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6114R_05838_b1_s1_a1_1_m226.jpg?v=1734454904&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "5\" Airbrush High-Waist Biker Short - Spearmint",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6311r-5-airbrush-high-waist-biker-short-spearmint",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6311R_06326_b1_s1_a4_m91.jpg?v=1747850687&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
+     "title": "Motivate Track Short - Spruce Green/White",
+     "pct": 31,
+     "price": 61.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/w6438r-motivate-track-short-spruce-green-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6438R_06045_b1_s1_a1_1_m54.jpg?v=1739240504&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7/8 High-Waist Airlift Legging - Sweet Pink",
+     "pct": 31,
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-sweet-pink",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_05817_b1_s1_a1_1_m54.jpg?v=1736212471&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7\" Crinkle Nylon Excursion Cargo Short - Black",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/m6144r-7-crinkle-nylon-excursion-cargo-short-black-womens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6144R_01_b1_s1_a1_1_m161_e1028c90-d41e-4ff1-a75f-4ad575063c69.jpg?v=1718316258&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7\" Crinkle Nylon Excursion Cargo Short - Black",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/m6144r-7-crinkle-nylon-excursion-cargo-short-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6144R_01_b1_s1_a1_1_m180_6f8303b9-db12-439a-9d43-041df7949f26.jpg?v=1747181502&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airlift Winter Warm High-Waist Legging - Cosmic Grey",
+     "pct": 31,
+     "price": 100.0,
+     "compare": 144.0,
+     "url": "https://www.aloyoga.com/products/w51220r-warm-airlift-high-waist-legging-cosmic-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8192R_04681_b1_s1_a1_1_m54_67929118-e803-452a-a26a-a99874d8b94e.jpg?v=1709747008&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "7/8 High-Waist Airlift Legging - Raisinette",
+     "pct": 31,
+     "price": 93.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-raisinette",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_05601_b1_s1_a1_1_m54.jpg?v=1734054670&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "5\" Revival 2-in-1 Short - Espresso/Black",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/m6114r-5-revival-2-in-1-short-espresso-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6114R_04101_b1_s3_a1_m180.jpg?v=1732040629&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Cargo Ripstop Trouser - Espresso",
+     "pct": 31,
+     "price": 82.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-espresso",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_04064_b1_s1_a2_m180.jpg?v=1760118365&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Takeaway Track Pant - Limestone",
+     "pct": 30,
+     "price": 103.0,
+     "compare": 148.0,
+     "url": "https://www.aloyoga.com/products/m5172r-takeaway-track-pant-limestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5172R_04457_b1_s1_a1_m214.jpg?v=1746504008&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Unisex Half-Crew Scrunch Sock - Bright Red",
+     "pct": 22,
+     "price": 25.0,
+     "compare": 32.0,
+     "url": "https://www.aloyoga.com/products/a0838u-unisex-half-crew-scrunch-sock-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0838U_06662_b1_s1_a1.jpg?v=1763637801&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Unisex Half-Crew Understated Sock - Bright Red",
+     "pct": 22,
+     "price": 25.0,
+     "compare": 32.0,
+     "url": "https://www.aloyoga.com/products/a0649u-unisex-half-crew-understated-sock-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0649U_06662_b1_s1_a3.jpg?v=1787093172&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Cropped Sport Star Tank - White",
+     "pct": 21,
+     "price": 46.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/w2785r-cropped-sport-star-tank-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2785R_00_b1_s1_a4_m241.jpg?v=1745867127&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "All Day Tank - Espresso",
+     "pct": 21,
+     "price": 46.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/w2730r-all-day-tank-espresso",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2730R_04064_b1_s1_a1_1_m191.jpg?v=1734054626&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Alosoft Spotlight Bra - Ballet Pink",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9774r-alosoft-spotlight-bra-ballet-pink",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9774R_05602_b1_s1_a1_1_m191.jpg?v=1720665970&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airlift Mesh Darling Bra - Black",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9827r-airlift-mesh-darling-bra-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9827R_01_b1_s1_a2_m191.jpg?v=1752491555&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Women's Strappy Siren Grip Sock - Burgundy",
+     "pct": 21,
+     "price": 38.0,
+     "compare": 48.0,
+     "url": "https://www.aloyoga.com/products/a0411w-womens-strpy-siren-grip-sock-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0411W_06465_b1_s1_a1.jpg?v=1757416385&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Alosoft Back For More Tee - Bright Red",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06662_b2_s1_a1_m190.jpg?v=1763958013&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Alosoft Back For More Tee - Brownstone",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06659_b1_s1_a2_m189.jpg?v=1762151435&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Ribbed Modal Long Sleeve - Brownstone",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w3903r-ribbed-modal-long-sleeve-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3903R_06659_b1_s1_a3_m207.jpg?v=1762151841&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Aspire Tank - Bluestone/White",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-bluestone-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_06514_b1_s1_a2_m207.jpg?v=1759983111&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Love Knots Tie Scrunchie - Pink Wild Rose",
+     "pct": 21,
+     "price": 27.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0225u-love-knots-tie-scrunchie-pink-wild-rose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0225U_06463_b1_s1_a2.jpg?v=1753850565&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Conquer Reform Crewneck Short Sleeve - Brownstone",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_06659_b2_s1_a1_m214.jpg?v=1763420579&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Triumph Raglan Tee - Lunar Grey",
+     "pct": 21,
+     "price": 46.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/m1133r-triumph-raglan-tee-lunar-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1133R_06461_b1_s1_a4_m180_77125dbc-2777-4181-996f-33f3b8f43011.jpg?v=1755211725&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airlift Rhythm Scrunchie - Brownstone",
+     "pct": 21,
+     "price": 38.0,
+     "compare": 48.0,
+     "url": "https://www.aloyoga.com/products/a0851u-airlift-rhythm-scrunchie-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0851U_06659_b1_s1_a1.jpg?v=1762150365&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Women's Pulse Grip Sock - Pink Wild Rose",
+     "pct": 21,
+     "price": 30.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0485w-womens-pulse-grip-sock-pink-wild-rose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0485W_06463_b1_s1_a3.jpg?v=1753850752&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Women's Pivot Barre Sock - Bright Red",
+     "pct": 21,
+     "price": 30.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0094w-womens-pivot-barre-sock-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0094W_06662_b1_s1_a1.jpg?v=1763664705&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "High-Waist Socialite Short - Candlelight Yellow",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6522r-high-waist-socialite-short-candlelight-yellow",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6522R_06645_b2_s1_a1_m190.jpg?v=1766052162&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "ALO Softsculpt Precision Bra - Green Olive",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9858r-alo-softsculpt-precision-bra-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9858R_06464_b1_s1_a3_m191_47613da3-e720-4e5e-966b-5d47c89aff47.jpg?v=1757007628&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Ribbed En Pointe Tank - Burgundy",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9777r-ribbed-en-pointe-tank-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9777R_06465_b1_s1_a1_m54_bb5ce3b3-7bef-4a0d-9783-36bbbd518eb3.jpg?v=1757623665&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Wild Thing Bra - Pink Wild Rose",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9609r-wild-thing-bra-pink-wild-rose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9609R_06463_b1_s1_a4_m191.jpg?v=1753710887&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airlift Intrigue Bra - Pink Wild Rose",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-pink-wild-rose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9557R_06463_b2_s1_a1_m143.jpg?v=1753429014&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airbrush Streamlined Bra Tank - Pink Wild Rose/White",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9538r-airbrush-streamlined-bra-tank-pink-wild-rose-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9538R_06515_b2_s1_a1_m143.jpg?v=1753424698&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Splendor Bra - Lunar Grey/White",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9351rg-splendor-bra-lunar-grey-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9351RG_06513_b1_s1_a2_m18.jpg?v=1754633478&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Goddess Ribbed Go-To Tank - Green Olive",
+     "pct": 21,
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w2737r-goddess-ribbed-go-to-tank-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2737R_06464_b2_s1_a1_m54_a9443bf7-3daa-42bd-a0c4-53ec118123d9.jpg?v=1756405761&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Chill Hoodie - Brownstone",
+     "pct": 20,
+     "price": 94.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m3210r-chill-hoodie-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3210R_06659_b1_s1_a2_m198.jpg?v=1762933540&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "7\" Repetition Pro Short - Lunar Grey",
+     "pct": 20,
+     "price": 78.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/m6174r-7-repetition-pro-short-lunar-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6174R_06461_b1_s1_a7_m221.jpg?v=1756231818&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Stretch Woven Street Puffer - Fog",
+     "pct": 20,
+     "price": 182.0,
+     "compare": 228.0,
+     "url": "https://www.aloyoga.com/products/m4134r-stretch-woven-street-puffer-fog",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4134R_05134_b1_s3_a1_1_m93.jpg?v=1697865000&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Waffle Lounge Hoodie - Clover Green",
+     "pct": 20,
+     "price": 118.0,
+     "compare": 148.0,
+     "url": "https://www.aloyoga.com/products/m3311r-waffle-lounge-hoodie-clover-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3311R_06663_b1_s1_a1_m214_208f3581-45de-49c1-9e23-433c7cd87a93.jpg?v=1765999693&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Light Weight Takeaway Track Pullover - Burgundy",
+     "pct": 20,
+     "price": 118.0,
+     "compare": 148.0,
+     "url": "https://www.aloyoga.com/products/m3259r-light-weight-takeaway-track-pullover-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3259R_06465_b1_s1_a1_m253_8b7bd98e-ca00-4a0f-98e7-b00b54ad1750.jpg?v=1766783062&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Light Weight Takeaway Track Pullover - Lunar Grey",
+     "pct": 20,
+     "price": 118.0,
+     "compare": 148.0,
+     "url": "https://www.aloyoga.com/products/m3259r-light-weight-takeaway-track-pullover-lunar-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3259R_06401_b1_s1_a1_m180_24a790ff-6cee-4c53-80b4-ba2c1644b3e7.jpg?v=1766782980&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Domain Rib Knit Sweatpant - Gravel",
+     "pct": 20,
+     "price": 134.0,
+     "compare": 168.0,
+     "url": "https://www.aloyoga.com/products/m5210r-domain-rib-knit-sweatpant-gravel",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5210R_05438_b1_s3_a1_m180.jpg?v=1731968375&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    }
+   ]
+  },
+  {
+   "brand": "HOMMEGIRLS",
+   "domain": "www.hommegirls.com",
+   "cat": "american",
+   "currency": "USD",
+   "checked": 210,
+   "on_sale": 120,
+   "max_pct": 85,
+   "median_pct": 53,
+   "top": [
+    {
+     "title": "Washed Canvas Workwear Jacket in Black",
+     "pct": 85,
+     "price": 90.0,
+     "compare": 595.0,
+     "url": "https://www.hommegirls.com/products/washed-canvas-workwear-jacket-in-black",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BlackDenimJacket-Front.jpg?v=1743452570&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Denim Workwear Jacket",
+     "pct": 85,
+     "price": 90.0,
+     "compare": 595.0,
+     "url": "https://www.hommegirls.com/products/washed-canvas-work-wear-jacket-in-blue-denim",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Hommegirls_082624_ecomm503-2.jpg?v=1725393781&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Shirting Rugby in Black White Combo",
+     "pct": 84,
+     "price": 90.0,
+     "compare": 550.0,
+     "url": "https://www.hommegirls.com/products/shirting-rugby-in-black-white-combo",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Greystriperugbyshirt.jpg?v=1769772986&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Down Jacket in Check Plaid",
+     "pct": 83,
+     "price": 250.0,
+     "compare": 1495.0,
+     "url": "https://www.hommegirls.com/products/down-coat-in-check-plaid",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/ChatGPTImageJul1_2026_03_07_50PM.png?v=1782934819&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
      "title": "Leather Flip Waist Mini Skirt with Belt",
-     "pct": 75,
-     "price": 324.0,
+     "pct": 81,
+     "price": 250.0,
      "compare": 1295.0,
      "url": "https://www.hommegirls.com/products/leather-flip-waist-mini-skirt-with-belt",
      "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Leatherflipwaistminiskirt.jpg?v=1769773014&width=400",
@@ -10408,8 +11320,8 @@
     },
     {
      "title": "Mullet Shirt in Lavender Stripe",
-     "pct": 75,
-     "price": 88.0,
+     "pct": 81,
+     "price": 65.0,
      "compare": 350.0,
      "url": "https://www.hommegirls.com/products/mullet-shirt-in-coral-oxford-stripe",
      "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/LavenderStripeHalfShirt-Front.jpg?v=1756921570&width=400",
@@ -10418,8 +11330,8 @@
     },
     {
      "title": "Mullet Shirt in White Stripe",
-     "pct": 75,
-     "price": 88.0,
+     "pct": 81,
+     "price": 65.0,
      "compare": 350.0,
      "url": "https://www.hommegirls.com/products/mullet-shirt-in-white-japanese-stripe",
      "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Doublelayerwhitestripeshirt_112e4622-548f-4c3b-8408-298523116487.jpg?v=1753816756&width=400",
@@ -10428,8 +11340,8 @@
     },
     {
      "title": "Mullet Shirt in Yellow Blue Stripe",
-     "pct": 75,
-     "price": 88.0,
+     "pct": 81,
+     "price": 65.0,
      "compare": 350.0,
      "url": "https://www.hommegirls.com/products/mullet-shirt-in-yellow-blue-stripe",
      "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Doublelayerblueyellowstripeshirt.jpg?v=1769774552&width=400",
@@ -10437,9 +11349,69 @@
      "c": "Tops"
     },
     {
+     "title": "Flip Waist Pant with Belt in Check Plaid",
+     "pct": 81,
+     "price": 150.0,
+     "compare": 795.0,
+     "url": "https://www.hommegirls.com/products/flip-waist-pant-with-belt-in-check-plaid",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Plaidcheckflipwaistpant-Front.jpg?v=1769773062&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Mac Coat with Removal Shearling Collar",
+     "pct": 80,
+     "price": 375.0,
+     "compare": 1895.0,
+     "url": "https://www.hommegirls.com/products/mac-coat-with-shearling-collar-in-check-plaid",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/MacCoatwithShearlingCollarinCheckPlaid-Front.jpg?v=1769772941&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Pajama Pant in Yellow Blue Stripe",
+     "pct": 80,
+     "price": 50.0,
+     "compare": 250.0,
+     "url": "https://www.hommegirls.com/products/pajama-pant-in-yellow-blue-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BlueyellowstripePJpant_61cd2a7f-ea13-4e8a-8fe6-cc6e20fdb5df.jpg?v=1769772811&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Pajama Pant in White Stripe",
+     "pct": 80,
+     "price": 50.0,
+     "compare": 250.0,
+     "url": "https://www.hommegirls.com/products/pajama-pant-in-white-japanese-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/WhitestripePJpant.jpg?v=1753972949&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Big Pant with Belt in Khaki",
+     "pct": 80,
+     "price": 120.0,
+     "compare": 595.0,
+     "url": "https://www.hommegirls.com/products/big-pant-with-belt-in-khaki",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/050725_HOMMEGIRLS_CAPSULE7-12.jpg?v=1747408311&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Super Cropped Shirt in Bold Blue Stripe",
+     "pct": 80,
+     "price": 65.0,
+     "compare": 325.0,
+     "url": "https://www.hommegirls.com/products/super-cropped-shirt-in-bold-blue-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/CroppedBoldBlueStripeShirt.jpg?v=1743522172&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
      "title": "Shearling Collar Workwear Jacket in Dark Navy",
-     "pct": 75,
-     "price": 224.0,
+     "pct": 79,
+     "price": 190.0,
      "compare": 895.0,
      "url": "https://www.hommegirls.com/products/shearling-collar-workwear-jacket-in-navy",
      "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BlueWorkcoat-Frontcopy2.jpg?v=1757019975&width=400",
@@ -10447,12 +11419,32 @@
      "c": "Outerwear"
     },
     {
-     "title": "Down Jacket in Check Plaid",
+     "title": "Flip Waist Mini Skirt with Belt in Check Plaid",
+     "pct": 79,
+     "price": 125.0,
+     "compare": 595.0,
+     "url": "https://www.hommegirls.com/products/flip-waist-mini-skirt-with-belt-in-check-plaid-copy",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Plaidcheckflipwaistminiskirt.jpg?v=1753816938&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Shirt Bomber Jacket in Yellow Stripe Oxford",
      "pct": 75,
-     "price": 374.0,
-     "compare": 1495.0,
-     "url": "https://www.hommegirls.com/products/down-coat-in-check-plaid",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/ChatGPTImageJul1_2026_03_07_50PM.png?v=1782934819&width=400",
+     "price": 123.0,
+     "compare": 495.0,
+     "url": "https://www.hommegirls.com/products/shirt-bomber-jacket-in-yellow-stripe-oxford",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/050725_HOMMEGIRLS_CAPSULE7-59_86b739a9-99c9-437f-b1bb-2fe282fa4276.jpg?v=1746735207&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Shirt Bomber Jacket in Grey Stripe Oxford",
+     "pct": 75,
+     "price": 123.0,
+     "compare": 495.0,
+     "url": "https://www.hommegirls.com/products/shirt-bomber-jacket-in-black-stripe-oxford",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/GreyStripeShirtbomber.jpg?v=1746467251&width=400",
      "g": "W",
      "c": "Outerwear"
     },
@@ -10507,16 +11499,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Washed Canvas Workwear Jacket in Black",
-     "pct": 75,
-     "price": 149.0,
-     "compare": 595.0,
-     "url": "https://www.hommegirls.com/products/washed-canvas-workwear-jacket-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BlackDenimJacket-Front.jpg?v=1743452570&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
      "title": "Turtleneck in Burgundy",
      "pct": 75,
      "price": 106.0,
@@ -10535,96 +11517,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Hommegirls_082624_ecomm238-2.jpg?v=1725395314&width=400",
      "g": "W",
      "c": "Knitwear"
-    },
-    {
-     "title": "Turtleneck in Black",
-     "pct": 75,
-     "price": 106.0,
-     "compare": 425.0,
-     "url": "https://www.hommegirls.com/products/turtleneck-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Hommegirls_082624_ecomm850-2_8426bad2-e5a9-4f6d-9907-16e9cb616014.jpg?v=1725394562&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Denim Workwear Pant",
-     "pct": 75,
-     "price": 80.0,
-     "compare": 320.0,
-     "url": "https://www.hommegirls.com/products/washed-canvas-work-wear-pant-in-denim",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/240408_HOMMEGIRLS_STILL_LIFE_NYC1128.jpg?v=1716232409&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Denim Workwear Jacket",
-     "pct": 75,
-     "price": 149.0,
-     "compare": 595.0,
-     "url": "https://www.hommegirls.com/products/washed-canvas-work-wear-jacket-in-blue-denim",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Hommegirls_082624_ecomm503-2.jpg?v=1725393781&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Knit Polo in Dove Grey",
-     "pct": 75,
-     "price": 106.0,
-     "compare": 425.0,
-     "url": "https://www.hommegirls.com/products/knit-polo-in-dove-gray",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/240401_HOMMEGIRLS_NYC0728.jpg?v=1712692926&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Pajama Pants in Classic Stripe",
-     "pct": 75,
-     "price": 63.0,
-     "compare": 250.0,
-     "url": "https://www.hommegirls.com/products/pajama-pants-in-classic-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/240401_HOMMEGIRLS_NYC0370.jpg?v=1712692453&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Knit Polo in Baby Blue",
-     "pct": 75,
-     "price": 106.0,
-     "compare": 425.0,
-     "url": "https://www.hommegirls.com/products/knit-polo",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/240401_HOMMEGIRLS_NYC0856.jpg?v=1712693163&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Boxer N.2 in Yellow Stripe",
-     "pct": 75,
-     "price": 31.0,
-     "compare": 125.0,
-     "url": "https://www.hommegirls.com/products/copy-of-boxer-n-2-multiblue-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/YellowStripeBoxers.jpg?v=1743522847&width=400",
-     "g": "W",
-     "c": "Other"
-    },
-    {
-     "title": "Boxer N.2 in Multi Blue Stripe",
-     "pct": 75,
-     "price": 31.0,
-     "compare": 125.0,
-     "url": "https://www.hommegirls.com/products/boxer2",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/HG-47413.jpg?v=1732562322&width=400",
-     "g": "W",
-     "c": "Other"
-    },
-    {
-     "title": "Dress Socks in Black",
-     "pct": 75,
-     "price": 14.0,
-     "compare": 55.0,
-     "url": "https://www.hommegirls.com/products/dress-socks-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/DressSocks_HGKN020_Black-1.jpg?v=1773167939&width=400",
-     "g": "W",
-     "c": "Accessories"
     },
     {
      "title": "HOMMEGIRLS X Fruit of the Loom Striped Cami Tank Top in Pink",
@@ -12449,7 +13341,7 @@
    "domain": "kingspider.co",
    "cat": "street",
    "currency": "USD",
-   "checked": 922,
+   "checked": 926,
    "on_sale": 57,
    "max_pct": 59,
    "median_pct": 50,
@@ -12998,18 +13890,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1135,
-   "on_sale": 0,
-   "max_pct": 0,
-   "median_pct": 0,
-   "top": []
-  },
-  {
-   "brand": "Aimé Leon Dore",
-   "domain": "www.aimeleondore.com",
-   "cat": "american",
-   "currency": "USD",
-   "checked": 1134,
+   "checked": 1132,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -13091,20 +13972,10 @@
    "max_pct": 0,
    "median_pct": 0,
    "top": []
-  },
-  {
-   "brand": "Awake NY",
-   "domain": "awakenyclothing.com",
-   "cat": "street",
-   "currency": "USD",
-   "checked": 243,
-   "on_sale": 0,
-   "max_pct": 0,
-   "median_pct": 0,
-   "top": []
   }
  ],
  "failed": [
+  "awakenyclothing.com",
   "www.abercrombie.com"
  ]
 }
