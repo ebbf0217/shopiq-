@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T18:45:01+00:00",
+ "fetched_at": "2026-12-26T01:14:22+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -10,14 +10,24 @@
    "collection": "https://www.aloyoga.com/collections/new-arrivals",
    "items": [
     {
-     "title": "Seamless Ribbed Favorite Onesie - Navy",
-     "price": 128.0,
+     "title": "Suit Up Trouser (Long) - Olive Tree",
+     "price": 148.0,
      "compare": null,
-     "type": "Women:One Piece:Onesies",
-     "url": "https://www.aloyoga.com/products/w8256r-seamless-ribbed-favorite-onesie-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8256R_03842_b1_s1_a1_m191.jpg?v=1752526210&width=400",
+     "type": "Women:Bottoms:Pants",
+     "url": "https://www.aloyoga.com/products/w54187r-suit-up-trouser-long-olive-tree",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54187R_05279_b1_s1_a2_dSP26_m125.jpg?v=1770927600&width=400",
      "g": "W",
-     "c": "Swim"
+     "c": "Bottoms"
+    },
+    {
+     "title": "7\" Micro Waffle Fast Break Short - Athletic Heather Grey",
+     "price": 88.0,
+     "compare": null,
+     "type": "Men:Bottoms:Shorts",
+     "url": "https://www.aloyoga.com/products/m6127r-7-micro-waffle-fast-break-short-athletic-heather-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6127R_02910_b1_s1_a1_1_m93.jpg?v=1707523675&width=400",
+     "g": "M",
+     "c": "Bottoms"
     },
     {
      "title": "7\" Circuit Short - Navy",
@@ -50,36 +60,6 @@
      "c": "Tops"
     },
     {
-     "title": "Mixmatch Rugby Sweatshirt - Black",
-     "price": 108.0,
-     "compare": null,
-     "type": "Women:Outerwear:Coverups:Pullovers",
-     "url": "https://www.aloyoga.com/products/m3233r-mixmatch-rugby-sweatshirt-black-womens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3233R_01_b1_s1_a1_1_m54.jpg?v=1705086045&width=400",
-     "g": "U",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Mixmatch Rugby Sweatshirt - Black",
-     "price": 108.0,
-     "compare": null,
-     "type": "Men:Outerwear:Coverups:Pullovers",
-     "url": "https://www.aloyoga.com/products/m3233r-mixmatch-rugby-sweatshirt-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3233R_01_b1_s3_a1_1_m93.jpg?v=1705085924&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Seamless Chosen Tank - Black",
-     "price": 54.0,
-     "compare": null,
-     "type": "Women:Tops:Tanks",
-     "url": "https://www.aloyoga.com/products/w2741r-seamless-chosen-tank-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2741R_01_b1_s1_a1_1_m18.jpg?v=1717193619&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "Airlift Double Trouble Bra - Black",
      "price": 47.0,
      "compare": 68.0,
@@ -98,16 +78,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3349R_01_b1_s1_a1_dFA26_m245.jpg?v=1788855347&width=400",
      "g": "U",
      "c": "Outerwear"
-    },
-    {
-     "title": "7\" Micro Waffle Fast Break Short - Athletic Heather Grey",
-     "price": 88.0,
-     "compare": null,
-     "type": "Men:Bottoms:Shorts",
-     "url": "https://www.aloyoga.com/products/m6127r-7-micro-waffle-fast-break-short-athletic-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6127R_02910_b1_s1_a1_1_m93.jpg?v=1707523675&width=400",
-     "g": "M",
-     "c": "Bottoms"
     },
     {
      "title": "ALO Mini Voyage - Gravel Leather",
@@ -130,26 +100,6 @@
      "c": "Bags"
     },
     {
-     "title": "Sweater Knit Unwind Long Sleeve - Espresso",
-     "price": 138.0,
-     "compare": null,
-     "type": "Women:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/w31030r-sweater-knit-unwind-long-sleeve-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W31030R_04064_b1_s1_a4_dSP26_m241.jpg?v=1769148578&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airlift A-List Onesie - Burgundy Truffle",
-     "price": 103.0,
-     "compare": 148.0,
-     "type": "Women:One Piece:Onesies",
-     "url": "https://www.aloyoga.com/products/w8283r-airlift-a-list-onesie-burgundy-truffle",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8283R_05815_b1_s1_a1_m54.jpg?v=1769643535&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
      "title": "Cropped 1/4 Zip Alumni Pullover - Sunshine",
      "price": 128.0,
      "compare": null,
@@ -168,6 +118,56 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6488R_06081_b2_s1_a1_1_m191.jpg?v=1747163452&width=400",
      "g": "W",
      "c": "Bottoms"
+    },
+    {
+     "title": "Alosoft Molded Showcase Bra - Black",
+     "price": 68.0,
+     "compare": null,
+     "type": "Women:Bras",
+     "url": "https://www.aloyoga.com/products/w9653r-alosoft-molded-showcase-bra-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9653R_01_b1_s1_a1_dSU26_m246.jpg?v=1776964730&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Washed Alosoft Crop Finesse Long Sleeve - Grey Sky Wash",
+     "price": 58.0,
+     "compare": 84.0,
+     "type": "Women:Tops:Long Sleeves",
+     "url": "https://www.aloyoga.com/products/w3930r-washed-alosoft-crop-finesse-long-sleeve-grey-sky-wash",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3930R_06024_b1_s1_a1_1_m233.jpg?v=1741298005&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airmesh Venus Bralette - Pink Summer Crush",
+     "price": 28.0,
+     "compare": 48.0,
+     "type": "Women:Bras",
+     "url": "https://www.aloyoga.com/products/w9514r-airmesh-venus-bralette-pink-summer-crush",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9514R_05443_b1_s1_a1_1_m18.jpg?v=1724267363&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Seamless Ribbed Favorite Bra Tank - Eclipse Blue",
+     "price": 58.0,
+     "compare": 84.0,
+     "type": "Women:Tops:Tanks",
+     "url": "https://www.aloyoga.com/products/w9616r-seamless-ribbed-favorite-bra-tank-eclipse-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9616R_05600_b1_s1_a3_1_m191.jpg?v=1736271372&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Performance Conquer Headband - Pink Marshmallow",
+     "price": 34.0,
+     "compare": null,
+     "type": "Women:Accessories:Hair Management:Headbands",
+     "url": "https://www.aloyoga.com/products/a0518u-performance-conquer-headband-pink-marshmallow",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0518U_08196_b1_s1_a1_dFA26_jpg.jpg?v=1785075104&width=400",
+     "g": "U",
+     "c": "Accessories"
     },
     {
      "title": "Faux Suede Downtime Short Sleeve - Bone",
@@ -688,36 +688,6 @@
      "c": "Accessories"
     },
     {
-     "title": "Tied A-Line Dress - Polka",
-     "price": 2499.0,
-     "compare": null,
-     "type": "Dress",
-     "url": "https://www.stinegoya.com/products/tied-a-line-dress-dress-polka",
-     "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Tied_A-Line_Dress-Dress-SG-AW26-D324-2069-Polka.jpg?v=1797277917&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Wrapped Neck Midi Dress - Twist Of Green",
-     "price": 2299.0,
-     "compare": null,
-     "type": "Dress",
-     "url": "https://www.stinegoya.com/products/wrapped-neck-midi-dress-dress-twist-of-green",
-     "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Wrapped_Neck_Midi_Dress-Dress-SG-AW26-D323-2546-Twist_Of_Green.jpg?v=1796060555&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Casual Classic Buttondown - Ephemeral Bloom",
-     "price": 2299.0,
-     "compare": null,
-     "type": "Top",
-     "url": "https://www.stinegoya.com/products/casual-classic-buttondown-top-ephemeral-bloom",
-     "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Casual_Classic_Buttondown-Top-SG-AW26-T276-2547-Ephemeral_Bloom.jpg?v=1796060531&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "Collared Cropped Bomber - Rose Embroidery",
      "price": 2899.0,
      "compare": null,
@@ -906,6 +876,36 @@
      "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Barrel_Fit_Pants-Pants-SG-PS27-P212-2453-Rose_Embroidery.jpg?v=1792590865&width=400",
      "g": "W",
      "c": "Bottoms"
+    },
+    {
+     "title": "Straight Cropped Pants - Wallpaper",
+     "price": 1999.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.stinegoya.com/products/straight-cropped-pants-pants-wallpaper",
+     "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Straight_Cropped_Pants-Pants-SG-PS27-P209-2579-Wallpaper.jpg?v=1792590849&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Casual Zipper Jacket - Sketch Of A Rose",
+     "price": 2499.0,
+     "compare": null,
+     "type": "Outerwear",
+     "url": "https://www.stinegoya.com/products/casual-zipper-jacket-outerwear-sketch-of-a-rose",
+     "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Casual_Zipper_Jacket-Outerwear-SG-PS27-O044-2412-Sketch_Of_A_Rose.jpg?v=1792590834&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Bell Sleeve Coat - Crosschecks",
+     "price": 3699.0,
+     "compare": null,
+     "type": "Outerwear",
+     "url": "https://www.stinegoya.com/products/bell-sleeve-coat-outerwear-crosschecks",
+     "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Bell_Sleeve_Coat-Outerwear-SG-PS27-O027-1499-Crosschecks.jpg?v=1792590819&width=400",
+     "g": "W",
+     "c": "Outerwear"
     }
    ]
   },
@@ -3241,26 +3241,6 @@
      "c": "Dresses"
     },
     {
-     "title": "Maude Shoulder Bag | Syrah",
-     "price": 277.0,
-     "compare": 395.0,
-     "type": "FASHION CORE HANDBAGS",
-     "url": "https://www.staud.clothing/products/maude-shoulder-bag-syrah",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_MAUDESHOULDERBAG_SYRAH_ECOMM_1_6590f3c2-c4ce-4d34-9628-a2d4ba129b22.jpg?v=1788310525&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Maude Shoulder Bag | Cream",
-     "price": 277.0,
-     "compare": 395.0,
-     "type": "FASHION HANDBAGS",
-     "url": "https://www.staud.clothing/products/maude-shoulder-bag-cream",
-     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/STAUD_MAUDESHOULDERBAG_CREAM_ECOM_1_edit.jpg?v=1749781495&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
      "title": "Sedona Cashmere Relaxed Crew | Chicken Fingers",
      "price": 495.0,
      "compare": null,
@@ -3359,6 +3339,26 @@
      "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/F26F5043BG-SEF-36_1.jpg?v=1784084497&width=400",
      "g": "W",
      "c": "Shoes"
+    },
+    {
+     "title": "Reannah Silk Skirt | Glasswork Multi",
+     "price": 298.0,
+     "compare": 425.0,
+     "type": "SKIRTS",
+     "url": "https://www.staud.clothing/products/reannah-silk-skirt-glasswork-multi",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/8651717968045_reannah-silk-skirt-glasswork-multi_97f599eb-d71e-449e-a42c-4e491c2f2a96.jpg?v=1790030737&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Athena Silk Dress | Tapestry Rose",
+     "price": 347.0,
+     "compare": 495.0,
+     "type": "DRESSES",
+     "url": "https://www.staud.clothing/products/athena-silk-dress-tapestry-rose",
+     "img": "https://cdn.shopify.com/s/files/1/1689/2633/files/athena-silk-dress-tapestry-rose_crop_3e55c7a1-cb83-4355-b0c9-64100ae4ca7f.jpg?v=1785785352&width=400",
+     "g": "W",
+     "c": "Dresses"
     }
    ]
   },
@@ -6509,16 +6509,6 @@
      "c": "Dresses"
     },
     {
-     "title": "Serephina Cotton Dress - Ciel",
-     "price": 275.0,
-     "compare": 550.0,
-     "type": "Dresses",
-     "url": "https://www.ullajohnson.com/products/serephina-ls-cotton-dress-ciel",
-     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/SerephinaCottonDress-Ciel.jpg?v=1794491789&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
      "title": "Lyria SL Cotton Dress - Ciel",
      "price": 225.0,
      "compare": 450.0,
@@ -6717,6 +6707,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_ValeriaSLFringeDress_PS270116_LUCENT_01_Main.jpg?v=1793179678&width=400",
      "g": "W",
      "c": "Dresses"
+    },
+    {
+     "title": "Freesia Gown - Noir",
+     "price": 1100.0,
+     "compare": null,
+     "type": "Dresses",
+     "url": "https://www.ullajohnson.com/products/freesia-sl-gown-noir",
+     "img": "https://cdn.shopify.com/s/files/1/0221/7797/2320/files/ULLAJOHNSON_FreesiaSLGown_PS270161_NOIR_01_MAIN.jpg?v=1790631017&width=400",
+     "g": "W",
+     "c": "Dresses"
     }
    ]
   },
@@ -6728,244 +6728,244 @@
    "collection": "https://www.loveshackfancy.com/collections/new-arrivals",
    "items": [
     {
-     "title": "Francie Wool Jacquard Pullover - SNOWFLAKE BLUE",
-     "price": 395.0,
-     "compare": null,
+     "title": "STATE x LoveShackFancy Floral Wellington Cabana Tote",
+     "price": 58.0,
+     "compare": 180.0,
+     "type": "Tote Bags",
+     "url": "https://www.loveshackfancy.com/products/wellington-cabana-tote-261i392450",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/20260311_SP26_STATE_Ecomm_SKomarovski__396-WILDFLOWER_BLUE.jpg?v=1776114544&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "STATE x LoveShackFancy Floral Graham XL Tote",
+     "price": 54.0,
+     "compare": 165.0,
+     "type": "Tote Bags",
+     "url": "https://www.loveshackfancy.com/products/graham-xl-tote-2661207456",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/20260311_SP26_STATE_Ecomm_SKomarovski__326-CONFETTI_BLOOM_WILDFLOWER_BLUE.jpg?v=1776114747&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Sweetheart Rosaline Terry Tote Bag",
+     "price": 75.0,
+     "compare": 125.0,
+     "type": "Tote Bags",
+     "url": "https://www.loveshackfancy.com/products/rosaline-tote-bag-la495-3328",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/ROSALINETOTEBAG-PINK_PEPPERMINT.jpg?v=1773333447&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Aribella Yacht Club Cardigan",
+     "price": 266.0,
+     "compare": 445.0,
      "type": "Sweaters",
-     "url": "https://www.loveshackfancy.com/products/francie-pullover-k2130-2950-color-snowflake-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/FRANCIE-PULLOVER-SNOWFLAKE-BLUE-K2130-2950-044.jpg?v=1761664741&width=400",
+     "url": "https://www.loveshackfancy.com/products/aribella-cardigan-k2260-3387",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/SEAGLASS_KISSPDP_38.jpg?v=1778080398&width=400",
      "g": "W",
      "c": "Knitwear"
     },
     {
-     "title": "Ellietta Tartan Ruffle Maxi Dress - NEAPOLITAN",
-     "price": 895.0,
-     "compare": null,
-     "type": "Maxi Dress",
-     "url": "https://www.loveshackfancy.com/products/ellietta-dress-d2956-2977-color-neapolitan",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/ELLIETTA-DRESS-NEAPOLITAN-D2956-2977-018.jpg?v=1761664524&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Sormina Tartan Cotton Top - MISTLETOE KISS",
-     "price": 225.0,
-     "compare": null,
-     "type": "Sleeveless Top",
-     "url": "https://www.loveshackfancy.com/products/sormina-top-t1457-2860-color-mistletoe-kiss",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/RUFFLE-MINI-SKIRT-MISTLETOE-KISS-LS002-2860-085_cd628c41-372a-41de-a145-e6f12c5aff2f.jpg?v=1761666599&width=400",
+     "title": "Tween Ditsy Floral Rubin Tee",
+     "price": 42.0,
+     "compare": 65.0,
+     "type": "Tween Tops",
+     "url": "https://www.loveshackfancy.com/products/rubin-tween-tee-gk296-3447",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/RUBINTWEENTEE-POLAROIDROSE-GK296-3447_002.jpg?v=1781713509&width=400",
      "g": "W",
      "c": "Tops"
     },
     {
-     "title": "Shantae Wool Fair Isle Cardigan - RED VELVET TRUFFLE",
-     "price": 395.0,
-     "compare": null,
-     "type": "Sweaters",
-     "url": "https://www.loveshackfancy.com/products/shantae-cardigan-k1749-2951-color-red-velvet-truffle",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/SHANTAE-CARDIGAN-RED-VELVET-TRUFFLE-K1749-2951-018.jpg?v=1761666539&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Ruffle Mini Tartan Skirt - MISTLETOE KISS",
-     "price": 245.0,
-     "compare": null,
-     "type": "Mini Skirt",
-     "url": "https://www.loveshackfancy.com/products/ruffle-mini-skirt-4-ls002-2860-color-mistletoe-kiss",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/RUFFLE-MINI-SKIRT-MISTLETOE-KISS-LS002-2860-076.jpg?v=1761666388&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Little Girls Wrenna Fair Isle Cardigan - RED VELVET TRUFFLE",
-     "price": 225.0,
-     "compare": null,
-     "type": "Little Girls Sweaters",
-     "url": "https://www.loveshackfancy.com/products/wrenna-cardigan-ck260-2951-color-red-velvet-truffle",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/WRENNA-CARDIGAN-RED-VELVET-TRUFFLE-GK136-2951-012.jpg?v=1765398942&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Tween Wrenna Fair Isle Cardigan - RED VELVET TRUFFLE",
-     "price": 225.0,
-     "compare": null,
-     "type": "Tween Sweaters",
-     "url": "https://www.loveshackfancy.com/products/wrenna-tween-cardigan-gk260-2951-color-red-velvet-truffle",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/WRENNA_CARDIGAN_-_Red_Velvet_Truffle.jpg?v=1765398942&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Taylis Satin Lace Maxi Dress - PINK NUDE",
-     "price": 595.0,
-     "compare": null,
-     "type": "Maxi Dress",
-     "url": "https://www.loveshackfancy.com/products/taylis-dress-d2990-2892-color-pink-nude",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/TAYLIS-DRESS-PINK-NUDE-D2990-2892-041.jpg?v=1761666713&width=400",
+     "title": "Niven Stretch Lace Midi Dress",
+     "price": 222.0,
+     "compare": 345.0,
+     "type": "Midi Dress",
+     "url": "https://www.loveshackfancy.com/products/niven-dress-k2373-3623",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/PDP-2026-08-24T103555.070black.jpg?v=1787582225&width=400",
      "g": "W",
      "c": "Dresses"
     },
     {
-     "title": "Tobin Tartan Pocket Square - MISTLETOE KISS",
-     "price": 35.0,
-     "compare": null,
-     "type": "Pocket Square",
-     "url": "https://www.loveshackfancy.com/products/tobin-pocket-square-la429-2860-color-mistletoe-kiss",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/TOBINPOCKETSQUARE-MistletoeKiss.jpg?v=1761674106&width=400",
+     "title": "Tween Billie Tartan Skirt",
+     "price": 38.0,
+     "compare": 125.0,
+     "type": "Tween Skirts",
+     "url": "https://www.loveshackfancy.com/products/billie-tween-skirt-gs079-2860",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/BILLIESKIRT_a566978c-30a6-4b95-99e1-d6a7f827d585-cherry-jubilee.jpg?v=1761762985&width=400",
      "g": "W",
-     "c": "Accessories"
+     "c": "Bottoms"
     },
     {
-     "title": "Boys Bastow Tartan Bowtie - MISTLETOE KISS",
-     "price": 35.0,
+     "title": "LoveShackFancy x Roller Rabbit Christmas Kid's Pajamas",
+     "price": 78.0,
      "compare": null,
-     "type": "Bow Tie",
-     "url": "https://www.loveshackfancy.com/products/bastow-bowtie-la427-2860-color-mistletoe-kiss",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/BASTOWBOWTIE-MistletoeKiss.jpg?v=1761673991&width=400",
+     "type": "Girls Pajamas",
+     "url": "https://www.loveshackfancy.com/products/kids-pajamas",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/KIDSPAJAMASMERRYBABYBOW-PINK-3.jpg?v=1794330889&width=400",
      "g": "W",
-     "c": "Accessories"
+     "c": "Other"
     },
     {
-     "title": "Ayisha Tartan Hair Bow - MISTLETOE KISS",
-     "price": 65.0,
-     "compare": null,
-     "type": "Hair Clip",
-     "url": "https://www.loveshackfancy.com/products/ayisha-bow-la489-2860-color-mistletoe-kiss",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/AYISHABOW-MistletoeKiss.jpg?v=1761673949&width=400",
+     "title": "Liv Cotton Ruffled Heritage Dress",
+     "price": 98.0,
+     "compare": 395.0,
+     "type": "Mini Dress",
+     "url": "https://www.loveshackfancy.com/products/liv-dress-ld275-289",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/LIV-DRESS-ANTIQUE-WHITE-LD275-289-061_2af40b6b-18c9-4908-b081-a8e8e42a0f48.jpg?v=1745249956&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Girls Lumi Embellished Bow Fleece Pullover",
+     "price": 70.0,
+     "compare": 175.0,
+     "type": "Girls Sweaters",
+     "url": "https://www.loveshackfancy.com/products/lumi-pullover-gk141-2828",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/LUMI-PULLOVER-WISTFUL-PINK-GK141-2828-008.jpg?v=1756835336&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Tween Rhiannon Striped Floral Dress",
+     "price": 116.0,
+     "compare": 195.0,
+     "type": "Tween Dresses",
+     "url": "https://www.loveshackfancy.com/products/rhiannon-tween-dress-gd248-3357",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/RHIANNONTWEENDRESS-SKYMIST-GD248-3357_006.jpg?v=1777910140&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Susanna Chow Fox Fur Ear Muffs",
+     "price": 75.0,
+     "compare": 150.0,
+     "type": "Cold Weather Essentials",
+     "url": "https://www.loveshackfancy.com/products/susanna-chow-fox-fur-ear-muffs-sc006",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/PDP_3pink.jpg?v=1762200041&width=400",
      "g": "W",
      "c": "Shoes"
     },
     {
-     "title": "Lilly Alpaca-Blend Bow Cardigan - MIDNIGHT ICE",
-     "price": 445.0,
-     "compare": null,
-     "type": "Sweaters",
-     "url": "https://www.loveshackfancy.com/products/lilly-cardigan-k2083-2983-color-midnight-ice",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/CIRCE-DRESS-BLACK-D2973-3089_LILLY-CARDIGAN-MIDNIGHT-ICE-K2083-2983_030.jpg?v=1763046881&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Ferra Sequin Stretch Knit Cardigan - BLACK",
-     "price": 395.0,
-     "compare": null,
-     "type": "Sweaters",
-     "url": "https://www.loveshackfancy.com/products/ferra-cardigan-k2081-2985-color-black",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/FERRA-CARDIGAN-BLACK-K2081-2985_SARAJANE-DRESS-BLACK-K2069-2985_019.jpg?v=1763046570&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Sarajane Sequin Stretch Knit Mini Dress - BLACK",
-     "price": 495.0,
-     "compare": null,
-     "type": "Mini Dress",
-     "url": "https://www.loveshackfancy.com/products/sarajane-dress-k2069-2985-color-black",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/FERRA-CARDIGAN-BLACK-K2081-2985_SARAJANE-DRESS-BLACK-K2069-2985_283.jpg?v=1763047140&width=400",
+     "title": "Delphi Fringe Lace Gown",
+     "price": 748.0,
+     "compare": 1495.0,
+     "type": "Maxi Dress",
+     "url": "https://www.loveshackfancy.com/products/delphi-dress-d3153-3477",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/DELPHI_DRESS-IVORY-D3153-3477_020.jpg?v=1771960744&width=400",
      "g": "W",
      "c": "Dresses"
     },
     {
-     "title": "Nia Cashmere Turtleneck Sweater - BROWN SUGAR",
-     "price": 595.0,
-     "compare": null,
-     "type": "Sweaters",
-     "url": "https://www.loveshackfancy.com/products/nia-turtleneck-k2072-2929-color-brown-sugar",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/NIA-TURTLENECK-BROWN-SUGAR-K2072-2929-067.jpg?v=1762796873&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Solbina Crystal Bow Cotton Mini Dress - WHITE",
-     "price": 395.0,
-     "compare": null,
-     "type": "Mini Dress",
-     "url": "https://www.loveshackfancy.com/products/solbina-dress-d2672-2990-color-white",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/SOLBINA-DRESS-WHITE-D2672-2990_030.jpg?v=1774923838&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
-     "title": "Adeanne Fitted Cashmere Cardigan - BROWN SUGAR",
-     "price": 425.0,
-     "compare": null,
-     "type": "Sweaters",
-     "url": "https://www.loveshackfancy.com/products/adeanne-cardigan-k1826-2929-color-brown-sugar",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/ADEANNECARDIGAN-BROWN_SUGAR.jpg?v=1762795872&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Enly Wool-Blend Wide Leg Pant - CREAM",
-     "price": 495.0,
-     "compare": null,
-     "type": "Trousers",
-     "url": "https://www.loveshackfancy.com/products/enly-pant-lp184-2925-color-cream",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/ENLY-PANT-CREAM-LP184-2925-008.jpg?v=1762803600&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Shayne Wool-Blend Bow-Embellished Blazer - CREAM",
-     "price": 765.0,
-     "compare": null,
-     "type": "Blazers",
-     "url": "https://www.loveshackfancy.com/products/shayne-jacket-lj884-2925-color-cream",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/SHAYNE-JACKET-CREAM-LJ884-2925-100.jpg?v=1762805241&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Adeanne Pastel Cashmere Cardigan - BLUE",
-     "price": 325.0,
-     "compare": null,
-     "type": "Sweaters",
-     "url": "https://www.loveshackfancy.com/products/adeanne-cardigan-k1826-3253-color-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/ADEANNECARDIGAN-Blue.jpg?v=1764877950&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Harbor Chantilly Lace-Trimmed Bikini - CHILLED BLUE",
-     "price": 195.0,
-     "compare": null,
-     "type": "Bikini Sets",
-     "url": "https://www.loveshackfancy.com/products/harbor-bikini-lw092-3026-color-chilled-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/HARBOR-BIKINI-CHILLED-BLUE-LW092-3026_CRISSY-DRESS-FROZEN-BLUE-D2994-3105_102.jpg?v=1764713451&width=400",
+     "title": "Tween Cherry Stripe Liorra Swimsuit",
+     "price": 49.0,
+     "compare": 85.0,
+     "type": "Tween Swim",
+     "url": "https://www.loveshackfancy.com/products/liorra-tween-swimsuit-gw279-3396",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/TWEENLIORRASWIMSUITpoppyred.jpg?v=1778258545&width=400",
      "g": "W",
      "c": "Swim"
     },
     {
-     "title": "Kimi Leggings - CHILLED BLUE",
-     "price": 135.0,
-     "compare": null,
-     "type": "Leggings",
-     "url": "https://www.loveshackfancy.com/products/kimi-leggings-k2103-2988-color-chilled-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/chilledblue20251125_RE26_Active_Editorial_MYelvington_124.jpg?v=1767801751&width=400",
+     "title": "Toby Silk Chiffon Maxi Dress",
+     "price": 769.0,
+     "compare": 1195.0,
+     "type": "Maxi Dress",
+     "url": "https://www.loveshackfancy.com/products/toby-dress-d3158-3558",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/PDP-2026-06-30T105745.525EAU_DE_NIL.jpg?v=1782832212&width=400",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Dresses"
     },
     {
-     "title": "Erza Bra - CHILLED BLUE",
-     "price": 125.0,
-     "compare": null,
-     "type": "Sports Bra",
-     "url": "https://www.loveshackfancy.com/products/erza-bra-k2104-2988-color-chilled-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/chilled_blue20251125_RE26_Active_Editorial_MYelvington_125.jpg?v=1767732218&width=400",
+     "title": "Mini Octavia Floral Patchwork Pouch",
+     "price": 48.0,
+     "compare": 95.0,
+     "type": "Cosmetic Bags",
+     "url": "https://www.loveshackfancy.com/products/mini-octavia-pouch-la474-3320",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/MINIOCTAVIAPOUCH-IVORY_CHAPPARAL.jpg?v=1770656108&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Tween Ditsy Floral Ken Top",
+     "price": 83.0,
+     "compare": 125.0,
+     "type": "Tween Tops",
+     "url": "https://www.loveshackfancy.com/products/ken-tween-top-gt120-3514",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/KENTWEENTOP-LEMONHAZE-GT120-3514_056_32f24b5c-af5b-4862-a081-ad2bf33540f7.jpg?v=1780335553&width=400",
      "g": "W",
      "c": "Tops"
     },
     {
-     "title": "Ergo Dress - CHILLED BLUE",
-     "price": 195.0,
-     "compare": null,
-     "type": "Active Dresses",
-     "url": "https://www.loveshackfancy.com/products/ergo-dress-k2107-2988-color-chilled-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/ERGO-DRESS-CHILLED-BLUE-K2107-2988_054.jpg?v=1767800390&width=400",
+     "title": "Story Cotton Maxi Dress",
+     "price": 357.0,
+     "compare": 595.0,
+     "type": "Maxi Dress",
+     "url": "https://www.loveshackfancy.com/products/story-dress-dresses",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/STORYDRESS-SKYMIST-D1175-3357_113.jpg?v=1777903187&width=400",
      "g": "W",
      "c": "Dresses"
+    },
+    {
+     "title": "Midnight Haze Polo PJ Short Set",
+     "price": 96.0,
+     "compare": 160.0,
+     "type": "Pajama Set",
+     "url": "https://www.loveshackfancy.com/products/midnight-haze-polo-short-set-li006",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/MIDNIGHTHAZESET-BARELYPINK-LI006_0131.jpg?v=1776455032&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Angie Upcycled Cotton Midi Dress",
+     "price": 139.0,
+     "compare": 395.0,
+     "type": "Midi Dress",
+     "url": "https://www.loveshackfancy.com/products/angie-dress-ld344-1592",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/ANGIEDRESS-PASSIONPINK-LD344-1592_0080.jpg?v=1752699649&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Sweet Dreams Eye Mask",
+     "price": 48.0,
+     "compare": 95.0,
+     "type": "Sleep Masks",
+     "url": "https://www.loveshackfancy.com/products/sweet-dreams-eye-mask-li009",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/SWEETDREAMSEYEMASK-BUBBLE_PINK.jpg?v=1776698021&width=400",
+     "g": "W",
+     "c": "Other"
+    },
+    {
+     "title": "Vesna Floral Mini Dress",
+     "price": 274.0,
+     "compare": 425.0,
+     "type": "Mini Dress",
+     "url": "https://www.loveshackfancy.com/products/vesna-dress",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/PDP-2026-12-22T100107.528INKWASH.jpg?v=1797955580&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Devella Floral Cotton Mini Dress",
+     "price": 252.0,
+     "compare": 395.0,
+     "type": "Mini Dress",
+     "url": "https://www.loveshackfancy.com/products/devella-dress",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/PDP-2026-12-25T151234.738ANTIQUE_VANILLA.jpg?v=1798229622&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Wrangler x LoveShackFancy Denim Jacket",
+     "price": 70.0,
+     "compare": 229.0,
+     "type": "Wrangler",
+     "url": "https://www.loveshackfancy.com/products/denim-jackets-1-112389927",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/DENIMJACKETS-LIGHTWASH.jpg?v=1785350717&width=400",
+     "g": "W",
+     "c": "Bottoms"
     }
    ]
   },
@@ -7729,7 +7729,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-curved-hem-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11007.578HGR_Pima-Curved-Hem-Tee_Heather-Grey_4943.jpg?v=1765851536&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11007.101DNY_SS_CURVED_HEM_PIMA_DRESS_NAVY_3495.jpg?v=1714080748&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7769,7 +7769,7 @@
      "compare": null,
      "type": "Coats",
      "url": "https://www.buckmason.com/products/felted-chore-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/MarledMapleFeltedChoreCoat.jpg?v=1790206533&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/featherstone_2.jpg?v=1787963346&width=400",
      "g": "M",
      "c": "Outerwear"
     },
@@ -7799,7 +7799,7 @@
      "compare": null,
      "type": "Shirts",
      "url": "https://www.buckmason.com/products/pacific-twill-flannel-one-pocket-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM13366.1767_PACIFICTWILLFLANNELBDSHIRT_HIGHDESERTSHADOWPLAID_82410_1.jpg?v=1790292514&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM13366.1769_PACIFICTWILLFLANNELBDSHIRT_BRICKMINICHECK_84131_1.jpg?v=1793734636&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -8159,7 +8159,7 @@
      "compare": null,
      "type": "Coats",
      "url": "https://www.buckmason.com/products/felted-wool-wrap-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW17247.403_FELTEDWOOLWRAPCOAT_CLOVE_35172.jpg?v=1787084368&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW17247.487_FELTEDWOOLWRAPCOAT_MARLEDOLIVE_60911-001_5.jpg?v=1789842456&width=400",
      "g": "W",
      "c": "Outerwear"
     },
