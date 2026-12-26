@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T01:14:22+00:00",
+ "fetched_at": "2026-12-26T10:07:41+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -10,164 +10,244 @@
    "collection": "https://www.aloyoga.com/collections/new-arrivals",
    "items": [
     {
-     "title": "Suit Up Trouser (Long) - Olive Tree",
-     "price": 148.0,
-     "compare": null,
+     "title": "Suit Up Trouser (Regular) - Steel Grey",
+     "price": 103.0,
+     "compare": 148.0,
      "type": "Women:Bottoms:Pants",
-     "url": "https://www.aloyoga.com/products/w54187r-suit-up-trouser-long-olive-tree",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54187R_05279_b1_s1_a2_dSP26_m125.jpg?v=1770927600&width=400",
+     "url": "https://www.aloyoga.com/products/w51432r-suit-up-trouser-regular-steel-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51432R_05541_b1_s1_a1_1_m177_2568244d-017b-40e3-aa2a-f6a7d1a560dc.jpg?v=1734052051&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "7\" Micro Waffle Fast Break Short - Athletic Heather Grey",
-     "price": 88.0,
-     "compare": null,
-     "type": "Men:Bottoms:Shorts",
-     "url": "https://www.aloyoga.com/products/m6127r-7-micro-waffle-fast-break-short-athletic-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6127R_02910_b1_s1_a1_1_m93.jpg?v=1707523675&width=400",
+     "title": "Conquer Reform Crewneck Short Sleeve - Chestnut",
+     "price": 46.0,
+     "compare": 78.0,
+     "type": "Men:Tops:Short Sleeves",
+     "url": "https://www.aloyoga.com/products/m1205r-conquer-reform-crewneck-short-sleeve-chestnut",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1205R_03500_b1_s1_a1_1_m93.jpg?v=1720628038&width=400",
      "g": "M",
      "c": "Bottoms"
     },
     {
-     "title": "7\" Circuit Short - Navy",
-     "price": 68.0,
+     "title": "Cropped Unify Jacket - Ivory",
+     "price": 218.0,
      "compare": null,
+     "type": "Women:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/w4584r-cropped-unify-jacket-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4584R_03299_b1_s1_a1_1_m91.jpg?v=1734054717&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Torrent Overshirt - Gravel",
+     "price": 148.0,
+     "compare": null,
+     "type": "Men:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/m3204r-torrent-overshirt-gravel-1",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3204R_05438_b1_s1_a1_1_m180_128836b3-75ff-4326-9e87-ce27f92813b7.jpg?v=1718754652&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Torrent Overshirt - Navy",
+     "price": 148.0,
+     "compare": null,
+     "type": "Men:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/m3204r-torrent-overshirt-navy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/M3204R_01347_b1_s3_a1_1_m108.jpg?v=1686672865&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Charmed Tennis Dress - Magenta Crush",
+     "price": 70.0,
+     "compare": 118.0,
+     "type": "Women:One Piece:Dresses",
+     "url": "https://www.aloyoga.com/products/w8141r-charmed-tennis-dress-magenta-crush",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W8141R_04355_b1_s1_a1_1_m100.jpg?v=1654558256&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "ALO Runner (Unisex) - Dune Grass",
+     "price": 195.0,
+     "compare": null,
+     "type": "Accessories:Shoes:Sneakers",
+     "url": "https://www.aloyoga.com/products/a0590u-alo-runner-dune-grass",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0590U_07947_b1_s1_a1_dSU26_4af07b0e-0b86-41bf-9842-826b8f42a814.jpg?v=1784659302&width=400",
+     "g": "U",
+     "c": "Shoes"
+    },
+    {
+     "title": "Goddess Ribbed First Pick Bra Tank - Black/White",
+     "price": 88.0,
+     "compare": null,
+     "type": "Women:Tops:Tanks",
+     "url": "https://www.aloyoga.com/products/w9960r-goddess-ribbed-first-pick-bra-tank-black-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9960R_06401_b2_s1_a1_dSU26_m241_06d29b2a-eb21-443b-9721-bb6d624ed9fe.jpg?v=1785175772&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Scholar Knit Cropped Full Zip Jacket - Green Olive",
+     "price": 150.0,
+     "compare": 188.0,
+     "type": "Women:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/w4601r-scholar-knit-cropped-full-zip-jacket-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4601R_06464_b1_s1_a2_m240_966363b4-ea1b-49a1-80b5-5c9e02fca2a4.jpg?v=1757435147&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "7/8 High-Waist Airlift Legging - Steel Grey",
+     "price": 93.0,
+     "compare": 134.0,
+     "type": "Women:Bottoms:Leggings",
+     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-steel-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_05541_b1_s1_a1_1_m191.jpg?v=1734373383&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Ribbed Sea Coast Long Sleeve Dress - Sweet Pink",
+     "price": 82.0,
+     "compare": 118.0,
+     "type": "Women:One Piece:Dresses",
+     "url": "https://www.aloyoga.com/products/w8287r-ribbed-sea-coast-long-sleeve-dress-sweet-pink",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8287R_05817_b2_s1_a1_1_m176.jpg?v=1736210628&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "5\" Revival 2-in-1 Short - Burgundy Truffle/Black",
+     "price": 68.0,
+     "compare": 98.0,
      "type": "Men:Bottoms:Shorts",
-     "url": "https://www.aloyoga.com/products/m6123r-7-circuit-short-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6123R_03842_b1_s3_a3_1_m93.jpg?v=1719963403&width=400",
-     "g": "U",
+     "url": "https://www.aloyoga.com/products/m6114r-5-revival-2-in-1-short-burgundy-truffle-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6114R_05838_b1_s1_a1_1_m226.jpg?v=1734454904&width=400",
+     "g": "M",
      "c": "Bottoms"
     },
     {
-     "title": "Alosoft Ribbed Revelation Tank - Ballet Pink",
-     "price": 54.0,
-     "compare": 68.0,
-     "type": "Women:Tops:Tanks",
-     "url": "https://www.aloyoga.com/products/w2760r-alosoft-ribbed-revelation-tank-ballet-pink",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05602_b1_s1_a3_dSP26_m18.jpg?v=1771612363&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Doubles Only Bra Tank - Ivory",
-     "price": 58.0,
-     "compare": 84.0,
-     "type": "Women:Tops:Tanks",
-     "url": "https://www.aloyoga.com/products/w9768r-doubles-only-bra-tank-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9768R_03299_b1_s1_a1_1_m18.jpg?v=1717801350&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airlift Double Trouble Bra - Black",
-     "price": 47.0,
-     "compare": 68.0,
-     "type": "Women:Bras",
-     "url": "https://www.aloyoga.com/products/w9620r-airlift-double-trouble-bra-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9782R_01_b1_s1_a2_dSP26_m191.jpg?v=1771617078&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Waffle Chenille Edition Hoodie - Black",
-     "price": 188.0,
-     "compare": null,
-     "type": "Men:Outerwear:Coverups:Hoodies",
-     "url": "https://www.aloyoga.com/products/m3349r-waffle-chenille-edition-hoodie-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3349R_01_b1_s1_a1_dFA26_m245.jpg?v=1788855347&width=400",
-     "g": "U",
-     "c": "Outerwear"
-    },
-    {
-     "title": "ALO Mini Voyage - Gravel Leather",
-     "price": 1200.0,
-     "compare": null,
-     "type": "Accessories:Luxury:Bag:Duffle",
-     "url": "https://www.aloyoga.com/products/a1055u-alo-mini-voyage-gravel-leather",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A1055U_05438_b1_s1_a1_dFA26.jpg?v=1788433147&width=400",
-     "g": "U",
-     "c": "Bags"
-    },
-    {
-     "title": "ALO Daily Voyage - Gravel Leather",
-     "price": 3300.0,
-     "compare": null,
-     "type": "Accessories:Luxury:Bag:Duffle",
-     "url": "https://www.aloyoga.com/products/a1048u-alo-daily-voyage-gravel-leather",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A1048U_05438_b1_s1_a1_dFA26.jpg?v=1788429017&width=400",
-     "g": "U",
-     "c": "Bags"
-    },
-    {
-     "title": "Cropped 1/4 Zip Alumni Pullover - Sunshine",
-     "price": 128.0,
-     "compare": null,
-     "type": "Women:Outerwear:Coverups:Pullovers",
-     "url": "https://www.aloyoga.com/products/w3660r-cropped-1-4-zip-alumni-pullover-sunshine",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1406R_0967_b2_s1_a1_dSP26_m190_d872e057-34cd-4a16-9431-49c9778e542f.jpg?v=1773830842&width=400",
+     "title": "Sherpa Snow Angel Puffer - Black",
+     "price": 136.0,
+     "compare": 228.0,
+     "type": "Women:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/w4473r-sherpa-snow-angel-puffer-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4473R_01_b1_s1_a1_1_m18.jpg?v=1693338404&width=400",
      "g": "W",
      "c": "Outerwear"
     },
     {
-     "title": "Washed Low Key Sweat Short - Cool Grey Wash",
-     "price": 54.0,
-     "compare": 78.0,
-     "type": "Women:Bottoms:Shorts",
-     "url": "https://www.aloyoga.com/products/w6488r-washed-low-key-sweat-short-cool-grey-wash",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6488R_06081_b2_s1_a1_1_m191.jpg?v=1747163452&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft Molded Showcase Bra - Black",
-     "price": 68.0,
+     "title": "Notable Beanie - Bamboo Green",
+     "price": 78.0,
      "compare": null,
-     "type": "Women:Bras",
-     "url": "https://www.aloyoga.com/products/w9653r-alosoft-molded-showcase-bra-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9653R_01_b1_s1_a1_dSU26_m246.jpg?v=1776964730&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Washed Alosoft Crop Finesse Long Sleeve - Grey Sky Wash",
-     "price": 58.0,
-     "compare": 84.0,
-     "type": "Women:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/w3930r-washed-alosoft-crop-finesse-long-sleeve-grey-sky-wash",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3930R_06024_b1_s1_a1_1_m233.jpg?v=1741298005&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airmesh Venus Bralette - Pink Summer Crush",
-     "price": 28.0,
-     "compare": 48.0,
-     "type": "Women:Bras",
-     "url": "https://www.aloyoga.com/products/w9514r-airmesh-venus-bralette-pink-summer-crush",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9514R_05443_b1_s1_a1_1_m18.jpg?v=1724267363&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Seamless Ribbed Favorite Bra Tank - Eclipse Blue",
-     "price": 58.0,
-     "compare": 84.0,
-     "type": "Women:Tops:Tanks",
-     "url": "https://www.aloyoga.com/products/w9616r-seamless-ribbed-favorite-bra-tank-eclipse-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9616R_05600_b1_s1_a3_1_m191.jpg?v=1736271372&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Performance Conquer Headband - Pink Marshmallow",
-     "price": 34.0,
-     "compare": null,
-     "type": "Women:Accessories:Hair Management:Headbands",
-     "url": "https://www.aloyoga.com/products/a0518u-performance-conquer-headband-pink-marshmallow",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0518U_08196_b1_s1_a1_dFA26_jpg.jpg?v=1785075104&width=400",
+     "type": "Men:Accessories:Cold Weather:Beanies",
+     "url": "https://www.aloyoga.com/products/a0499u-notable-beanie-bamboo-green-mens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0499U_08195_b1_s1_a243_1_dFA26.jpg?v=1790747866&width=400",
      "g": "U",
      "c": "Accessories"
+    },
+    {
+     "title": "Faux Shearling Snowfall Cropped Jacket - Java Brown",
+     "price": 268.0,
+     "compare": null,
+     "type": "Women:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/w4800r-faux-shearling-snowfall-cropped-jacket-java-brown",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4800R_08194_b1_s1_a20_dFA26_m143.jpg?v=1791398223&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Notable Beanie - Bamboo Green",
+     "price": 78.0,
+     "compare": null,
+     "type": "Accessories:Cold Weather:Beanies",
+     "url": "https://www.aloyoga.com/products/a0499u-notable-beanie-bamboo-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0499U_08195_b1_s1_a18_1_dFA26.jpg?v=1790747677&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Conquer Reform Long Sleeve With Hood - Woodrose",
+     "price": 64.0,
+     "compare": 108.0,
+     "type": "Men:Tops:Long Sleeves",
+     "url": "https://www.aloyoga.com/products/m3199r-conquer-reform-long-sleeve-with-hood-woodrose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3199R_03814_b1_s3_a1_1_m110.jpg?v=1709852440&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Airbrush Lock In Bra - White",
+     "price": 78.0,
+     "compare": null,
+     "type": "Women:Bras",
+     "url": "https://www.aloyoga.com/products/w9997r-airbrush-lock-in-bra-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9997R_05594_b1_s1_a1_dFA26_m191_63b0d5d4-4181-4f92-a0a8-4f8569e547bb.jpg?v=1786464349&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Cashmere Wool Harmony Full Zip Jacket - Java Brown Heather",
+     "price": 298.0,
+     "compare": null,
+     "type": "Women:Outerwear:Coverups:Pullovers",
+     "url": "https://www.aloyoga.com/products/w31101r-cashmere-wool-harmony-full-zip-jacket-java-brown-heather",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W31101R_08197_b1_s1_a40_dFA26_m161.jpg?v=1789616888&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Double Take Short Sleeve - Monument",
+     "price": 88.0,
+     "compare": null,
+     "type": "Men:Tops:Short Sleeves",
+     "url": "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-monument",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1224R_03497_b1_s1_a4_dFA26_m257.jpg?v=1784629143&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "ALO Classico Sandal - Black",
+     "price": 325.0,
+     "compare": null,
+     "type": "Accessories:Shoes:Slides",
+     "url": "https://www.aloyoga.com/products/a0919u-alo-classico-sandal-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0919U_01_b1_s1_a2_dSU26_f990f23f-c9b0-4888-96ce-b245a5cc3ea0.jpg?v=1781044033&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Serenity Wide Leg Sweatpant - Oatmeal Heather",
+     "price": 128.0,
+     "compare": null,
+     "type": "Women:Bottoms:Sweatpants",
+     "url": "https://www.aloyoga.com/products/w54162r-serenity-wide-leg-sweatpant-oatmeal-heather",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54162R_04357_b2_s1_a1_dSP26_m54.jpg?v=1772526507&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Cropped Unmatched Long Sleeve - Black",
+     "price": 128.0,
+     "compare": null,
+     "type": "Women:Tops:Long Sleeves",
+     "url": "https://www.aloyoga.com/products/w3962r-cropped-unmatched-long-sleeve-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3962R_01_b1_s1_a1_dSP26_m191.jpg?v=1775052076&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airbrush One And Done Onesie - Pink Wild Rose",
+     "price": 118.0,
+     "compare": 148.0,
+     "type": "Women:One Piece:Onesies",
+     "url": "https://www.aloyoga.com/products/w8295r-airbrush-one-and-done-onesie-pink-wild-rose",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8295R_06463_b2_s1_a1_m143.jpg?v=1753431083&width=400",
+     "g": "W",
+     "c": "Swim"
     },
     {
      "title": "Faux Suede Downtime Short Sleeve - Bone",
@@ -390,22 +470,22 @@
      "c": "Bottoms"
     },
     {
-     "title": "Textured Knit Long Sleeve Polo - Black",
-     "price": 148.0,
+     "title": "Repetition Pant - Anthracite",
+     "price": 128.0,
      "compare": null,
-     "type": "Men:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/m3310r-textured-knit-long-sleeve-polo-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3310R_01_b1_s1_a1_dFA26_m243_bdaedfba-f433-421b-a82a-6e976009ee52.jpg?v=1797284189&width=400",
+     "type": "Men:Bottoms:Pants",
+     "url": "https://www.aloyoga.com/products/m5230r-repetition-pant-anthracite",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5230R_02125_b1_s1_a4_dFA26_m214.jpg?v=1792429738&width=400",
      "g": "M",
-     "c": "Tops"
+     "c": "Bottoms"
     },
     {
-     "title": "Textured Knit Long Sleeve Polo - Ivory",
-     "price": 148.0,
+     "title": "Waffle Lounge Long Sleeve Crew - Anthracite",
+     "price": 138.0,
      "compare": null,
      "type": "Men:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/m3310r-textured-knit-long-sleeve-polo-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3310R_03299_b2_s1_a3_dFA26_m245.jpg?v=1790637011&width=400",
+     "url": "https://www.aloyoga.com/products/m3322r-waffle-lounge-long-sleeve-crew-anthracite",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3322R_02125_b1_s1_a4_dFA26_m245.jpg?v=1792428518&width=400",
      "g": "M",
      "c": "Tops"
     }
@@ -3868,244 +3948,244 @@
    "collection": "https://www.sportyandrich.com/collections/new-arrivals",
    "items": [
     {
-     "title": "Blondie Serif Logo Rugby Polo - Dark Navy/Ruby/White",
+     "title": "LA Hat - Faded Black/White",
+     "price": 80.0,
+     "compare": null,
+     "type": "Hat",
+     "url": "https://www.sportyandrich.com/products/la-hat-faded-black-ss25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/LAHATFADEDBLACK_WHITE-1.jpg?v=1741363001&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "LA Hat - Team Blue/White",
+     "price": 80.0,
+     "compare": null,
+     "type": "Hat",
+     "url": "https://www.sportyandrich.com/products/la-hat-team-blue-ss25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/LAHATPARISBLUE_WHITE-1.jpg?v=1741362980&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Bold Health Bottle - Team Blue",
+     "price": 70.0,
+     "compare": null,
+     "type": "Goodies",
+     "url": "https://www.sportyandrich.com/products/bold-health-bottle-paris-bluess25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/AC039622324BL67-3.jpg?v=1741624035&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Health is Wealth Bottle - White/Multi",
+     "price": 70.0,
+     "compare": null,
+     "type": "Goodies",
+     "url": "https://www.sportyandrich.com/products/health-is-wealth-bottle-white-french-sports-ss25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/HEALTHISWEALTHBOTTLEWHITE-1.jpg?v=1747150295&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Signature Logo Legging - Black/White",
+     "price": 125.0,
+     "compare": null,
+     "type": "Leggings",
+     "url": "https://www.sportyandrich.com/products/signature-logo-legging-black-core-collection-fw25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/SRHWCLEGGINGBLACK_WHITE-1.jpg?v=1756376264&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Signature Logo Legging - Heather Gray/Navy",
+     "price": 135.0,
+     "compare": null,
+     "type": "Leggings",
+     "url": "https://www.sportyandrich.com/products/signature-logo-legging-heather-gray-core-collection-fw25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/FW25-W315-1.jpg?v=1756375449&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Signature Embroidered Sweatpant - Black/White",
+     "price": 200.0,
+     "compare": null,
+     "type": "Sweatpants",
+     "url": "https://www.sportyandrich.com/products/signature-embroidered-sweatpant-black-core-collection-fw25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/SWEATPANTBLACK-1.jpg?v=1756203719&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Signature Embroidered Sweatpant - Heather Gray/Navy",
+     "price": 200.0,
+     "compare": null,
+     "type": "Sweatpants",
+     "url": "https://www.sportyandrich.com/products/signature-embroidered-sweatpant-heather-gray-core-collection-fw25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/SWEATPANTHEATHERGRAY-1.jpg?v=1756203663&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Signature Logo Embroidered Wide Sweatpant - Black/White",
+     "price": 205.0,
+     "compare": null,
+     "type": "Straight Leg Sweatpants",
+     "url": "https://www.sportyandrich.com/products/signature-logo-embroidered-wide-sweatpant-black-core-collection-fw25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/WIDESWEATPANTBLACK-1.jpg?v=1756203615&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Signature Logo Embroidered Wide Sweatpant - Navy/White",
+     "price": 205.0,
+     "compare": null,
+     "type": "Straight Leg Sweatpants",
+     "url": "https://www.sportyandrich.com/products/signature-logo-embroidered-wide-sweatpant-navy-core-collection-fw25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/SIGNATURELOGOEMBROIDEREDBALOONSWEATPANTDARKNAVY_WHITE-1.jpg?v=1756203585&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Signature Logo Embroidered Wide Sweatpant - Heather Gray/Navy",
+     "price": 205.0,
+     "compare": null,
+     "type": "Straight Leg Sweatpants",
+     "url": "https://www.sportyandrich.com/products/signature-logo-embroidered-wide-sweatpant-heather-gray-core-collection-fw25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/SIGNATURELOGOEMBROIDEREDSTRAIGHTSWEATPANTHEATHERGRAY-1.jpg?v=1756202355&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Signature Logo Embroidered Crewneck - Black/White",
      "price": 185.0,
      "compare": null,
-     "type": "Rugby Polo",
-     "url": "https://www.sportyandrich.com/products/blondie-serif-logo-rugby-polo-dark-navy-ruby-white-fw26-menswear-prep",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/01._Blondie_Serif_Logo_Rugby_Polo_-_Dark_Navy_Ruby_Gray_White_copie.png?v=1790074241&width=400",
+     "type": "Crewneck",
+     "url": "https://www.sportyandrich.com/products/signature-logo-embroidered-crewneck-black-core-collection-fw25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/CREWNECKBLACK-1.jpg?v=1756202268&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Signature Logo Embroidered Crewneck - Navy/White",
+     "price": 185.0,
+     "compare": null,
+     "type": "Crewneck",
+     "url": "https://www.sportyandrich.com/products/signature-logo-embroidered-crewneck-navy-core-collection-fw25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/SIGNATURELOGOEMBROIDEREDCREWNECKDARKNAVY_WHITE-1.jpg?v=1756202239&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Signature Logo Embroidered Crewneck - Heather Gray/Navy",
+     "price": 185.0,
+     "compare": null,
+     "type": "Crewneck",
+     "url": "https://www.sportyandrich.com/products/signature-logo-embroidered-crewneck-heather-gray-core-collection-fw25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/SIGNATURELOGOEMBROIDEREDCREWNECKHEATHERGRAY-1.jpg?v=1756201905&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Signature Logo Embroidered Zip Hoodie - Black/White",
+     "price": 220.0,
+     "compare": null,
+     "type": "Zipped Hoodie",
+     "url": "https://www.sportyandrich.com/products/signature-logo-embroidered-zip-hoodie-black-core-collection-fw25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/ZIPHOODIEBLACK-1.jpg?v=1756201871&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Signature Logo Embroidered Zip Hoodie - Navy/White",
+     "price": 220.0,
+     "compare": null,
+     "type": "Zipped Hoodie",
+     "url": "https://www.sportyandrich.com/products/signature-logo-embroidered-zip-hoodie-navy-core-collection-fw25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/SIGNATURELOGOEMBROIDEREDZIPHOODIEDARKNAVY_WHITE-1.jpg?v=1756201648&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Signature Logo Embroidered Zip Hoodie - Heather Gray/Navy",
+     "price": 220.0,
+     "compare": null,
+     "type": "Zipped Hoodie",
+     "url": "https://www.sportyandrich.com/products/signature-logo-embroidered-zip-hoodie-heather-gray-core-collection-fw25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/SIGNATURELOGOEMBROIDEREDZIPHOODIEHEATHERGRAY_DARKNAVY-1.jpg?v=1756201538&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Signature Logo Mini Sports Bra - Black/White",
+     "price": 125.0,
+     "compare": null,
+     "type": "Sports Bra",
+     "url": "https://www.sportyandrich.com/products/signature-logo-mini-sports-bra-black-core-collection-fw25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/SIGNATURELOGOMINISPORTSBRADARKNAVY_WHITE-1.jpg?v=1756374484&width=400",
      "g": "U",
      "c": "Tops"
     },
     {
-     "title": "Marcus Signature NY Wool Hat - Off White/Black",
+     "title": "Signature Logo Mini Sports Bra - Heather Gray",
+     "price": 100.0,
+     "compare": null,
+     "type": "Sports Bra",
+     "url": "https://www.sportyandrich.com/products/signature-logo-mini-sports-bra-heather-gray-core-collection-fw25",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/FW25-W307-1.jpg?v=1756374339&width=400",
+     "g": "U",
+     "c": "Tops"
+    },
+    {
+     "title": "Run Club Hat - White/Ruby/Navy",
      "price": 75.0,
      "compare": null,
-     "type": "5 Pannel Cap",
-     "url": "https://www.sportyandrich.com/products/marcus-signature-ny-wool-hat-off-white-black-fw26-rich-bitch",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/media_7c32d2eb-0dbd-4b3e-ba89-06516e24d1bf.jpg?v=1793374148&width=400",
+     "type": "Hats",
+     "url": "https://www.sportyandrich.com/products/run-club-hat-white-off-duty",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/RUNCLUBHATWHITE_RUBY_NAVY-1.jpg?v=1756988430&width=400",
      "g": "U",
      "c": "Accessories"
     },
     {
-     "title": "HB Spezial S&R - Collegiate Navy",
+     "title": "SRHWC Legging - Black/White",
      "price": 135.0,
      "compare": null,
-     "type": "Footwear",
-     "url": "https://www.sportyandrich.com/products/hb-spezial-sr-collegiate-navy-fw26",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/1-HBSpezialS_R-CollegiateNavycopie.jpg?v=1796039323&width=400",
-     "g": "U",
-     "c": "Shoes"
-    },
-    {
-     "title": "Nora Sporting Club Bottle - Faded Black",
-     "price": 65.0,
-     "compare": null,
-     "type": "Large bottle",
-     "url": "https://www.sportyandrich.com/products/nora-sporting-club-bottle-faded-black-fw26-90s-streetwear",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/SPORTINGCLUBBOTTLEFADEDBLACK_WHITE-1.jpg?v=1795031544&width=400",
+     "type": "Active Legging",
+     "url": "https://www.sportyandrich.com/products/srhwc-legging-black-off-duty",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/SRHWCLEGGINGBLACK_WHITE-1_c2fd5451-0927-42fc-9e40-d101120c3d9f.jpg?v=1756980486&width=400",
      "g": "U",
      "c": "Bottoms"
     },
     {
-     "title": "HB Spezial S&R - Crystal Sky",
-     "price": 135.0,
+     "title": "S&R Ivy Sweatpant - Heather Gray/Navy",
+     "price": 200.0,
      "compare": null,
-     "type": "Footwear",
-     "url": "https://www.sportyandrich.com/products/hb-spezial-sr-crystal-sky-fw26",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/1-HBSpezialS_R-CrystalSkycopie.jpg?v=1796039418&width=400",
-     "g": "U",
-     "c": "Shoes"
-    },
-    {
-     "title": "Maeve Signature NY Hat - White",
-     "price": 75.0,
-     "compare": null,
-     "type": "5 Pannel Cap",
-     "url": "https://www.sportyandrich.com/products/maeve-signature-ny-hat-white-fw26-90s-streetwear",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/SIGNATURENYHATWHITE_ARMYGREEN-1_7f2e1fc4-87c2-4468-9a44-df1d3b033b34.jpg?v=1795087977&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Pia Bold Logo Mini Sports Bra - Chalk",
-     "price": 95.0,
-     "compare": null,
-     "type": "Halter Bra",
-     "url": "https://www.sportyandrich.com/products/pia-bold-logo-mini-sports-bra-chalk-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/BOLDLOGOMINISPORTSBRACHALK_WHITE-1.jpg?v=1796250647&width=400",
-     "g": "U",
-     "c": "Tops"
-    },
-    {
-     "title": "Blaire Bold Logo Mini Biker Short - Chalk",
-     "price": 95.0,
-     "compare": null,
-     "type": "Mini Shorts",
-     "url": "https://www.sportyandrich.com/products/boo-bold-logo-mini-biker-short-chalk-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/BOLDLOGOMINIBIKERSHORTCHALK_WHITE-1.jpg?v=1796250458&width=400",
+     "type": "Sweatpants",
+     "url": "https://www.sportyandrich.com/products/s-r-ivy-sweatpant-heather-gray-off-duty",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/S_RIVYSWEATPANTHEATHERGRAY_DARKNAVY_WHITE-1.jpg?v=1756977030&width=400",
      "g": "U",
      "c": "Bottoms"
     },
     {
-     "title": "Bonnie Bold Logo Legging - Chalk",
-     "price": 135.0,
+     "title": "Run Club Crewneck - White/Ruby",
+     "price": 180.0,
      "compare": null,
-     "type": "Classic leggings",
-     "url": "https://www.sportyandrich.com/products/bonnie-bold-logo-legging-chalk-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/BOLDLOGOLEGGINGCHALK_WHITE-1.jpg?v=1796250583&width=400",
+     "type": "Crewneck",
+     "url": "https://www.sportyandrich.com/products/run-club-crewneck-white-off-duty",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/RUNCLUBCREWNECKWHITE_RUBY_NAVY-1.jpg?v=1756913616&width=400",
      "g": "U",
-     "c": "Bottoms"
+     "c": "Knitwear"
     },
     {
-     "title": "Blakely Bold Sports Wide Sweatpant - Chalk",
-     "price": 215.0,
+     "title": "BH Riding Club Crewneck - Faded Black/White",
+     "price": 180.0,
      "compare": null,
-     "type": "Wide Sweatpants",
-     "url": "https://www.sportyandrich.com/products/bold-sports-wide-sweatpant-chalk-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/BOLDSPORTSWIDESWEATPANTCHALK_WHITE-1.jpg?v=1796253176&width=400",
+     "type": "Crewneck",
+     "url": "https://www.sportyandrich.com/products/bh-riding-club-crewneck-faded-black-off-duty",
+     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/BHRIDINGCLUBCREWNECKFADEDBLACK_WHITE-1_f01799d5-3bfa-4898-a5b1-7f687585452b.jpg?v=1756913584&width=400",
      "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Dayan Bold Logo Lite Jacket - Chalk/White",
-     "price": 255.0,
-     "compare": null,
-     "type": "",
-     "url": "https://www.sportyandrich.com/products/dayan-bold-logo-lite-jacket-chalk-white-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/PackshotFW26.001_b885105a-76d4-4c64-ad32-02ce283b86c1.png?v=1796324675&width=400",
-     "g": "U",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Cameron Art Tshirt - Chalk",
-     "price": 85.0,
-     "compare": null,
-     "type": "Unisex T-Shirt",
-     "url": "https://www.sportyandrich.com/products/fema-art-tshirt-chalk-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/FW26-U177-1_a6543109-4282-45a0-a04c-7e5d961836c8.jpg?v=1796253335&width=400",
-     "g": "U",
-     "c": "Tops"
-    },
-    {
-     "title": "Emmy Bold Logo Crystal Zip Hoodie - Chalk",
-     "price": 245.0,
-     "compare": null,
-     "type": "Zipped Jacket",
-     "url": "https://www.sportyandrich.com/products/emmy-bold-logo-krystal-zip-hoodie-chalk-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/FW26-W277-1.jpg?v=1796255200&width=400",
-     "g": "U",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Bertille Bold Logo Crystal Jogger - Chalk",
-     "price": 235.0,
-     "compare": null,
-     "type": "Flared Sweatpants",
-     "url": "https://www.sportyandrich.com/products/bertille-bold-logo-krystal-jogger-chalk-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/FW26-W278-1.jpg?v=1796255161&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Venus Bold Logo Crystal Micro Tee - Dark Navy",
-     "price": 95.0,
-     "compare": null,
-     "type": "",
-     "url": "https://www.sportyandrich.com/products/venus-bold-logo-krystal-micro-tee-dark-navy-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/BOLDLOGOKRYSTALMICROTEEDARKNAVY-1.jpg?v=1796254804&width=400",
-     "g": "U",
-     "c": "Tops"
-    },
-    {
-     "title": "Benson Cargo Pants - Camo Off White",
-     "price": 245.0,
-     "compare": null,
-     "type": "",
-     "url": "https://www.sportyandrich.com/products/benson-cargo-pants-camo-off-white-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/CARGOPANTSCAMOOFFWHITE-1-Copie.jpg?v=1796748473&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Emmy Bold Logo Crystal Zip Hoodie - Carbon",
-     "price": 245.0,
-     "compare": null,
-     "type": "Zipped Jacket",
-     "url": "https://www.sportyandrich.com/products/emmy-bold-logo-krystal-zip-hoodie-carbon-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/FW26-W279-1.jpg?v=1796254954&width=400",
-     "g": "U",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Bertille Bold Logo Crystal Jogger - Carbon",
-     "price": 235.0,
-     "compare": null,
-     "type": "Flared Sweatpants",
-     "url": "https://www.sportyandrich.com/products/bertille-bold-logo-krystal-jogger-carbon-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/FW26-W280-1_60465dc6-3879-4994-85fa-150812a8f29d.jpg?v=1796255106&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Giselle Bold Logo Lite Vest - Dark Navy",
-     "price": 215.0,
-     "compare": null,
-     "type": "",
-     "url": "https://www.sportyandrich.com/products/giselle-bold-logo-lite-vest-dark-navy-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/FW26-W445-1.jpg?v=1796252017&width=400",
-     "g": "U",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Alix Bold Logo Lite Skirt - Dark Navy",
-     "price": 165.0,
-     "compare": null,
-     "type": "",
-     "url": "https://www.sportyandrich.com/products/alix-bold-logo-lite-skirt-dark-navy-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/ALIXBOLDLOGOLITESKIRTDARKNAVY-1_ce0429d1-df9e-4336-97bf-b727457fcaac.jpg?v=1796748388&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Emmy Bold Logo Crystal Zip Hoodie - Dark Navy",
-     "price": 245.0,
-     "compare": null,
-     "type": "Zipped Jacket",
-     "url": "https://www.sportyandrich.com/products/emmy-bold-logo-krystal-zip-hoodie-dark-navy-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/FW26-W275-1.jpg?v=1796748075&width=400",
-     "g": "U",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Bertille Bold Logo Crystal Jogger - Dark Navy",
-     "price": 235.0,
-     "compare": null,
-     "type": "Flared Sweatpants",
-     "url": "https://www.sportyandrich.com/products/bertille-bold-logo-krystal-jogger-dark-navy-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/FW26-W276-1.jpg?v=1796255441&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Florian Bold Logo Active Bra - Carbon",
-     "price": 135.0,
-     "compare": null,
-     "type": "",
-     "url": "https://www.sportyandrich.com/products/florian-bold-logo-active-bra-carbon-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/BOLDLOGOACTIVEBRACARBON_WHITE-1.jpg?v=1796250206&width=400",
-     "g": "U",
-     "c": "Tops"
-    },
-    {
-     "title": "Brooke Bold Logo Biker Short - Carbon",
-     "price": 105.0,
-     "compare": null,
-     "type": "Biker Shorts",
-     "url": "https://www.sportyandrich.com/products/brooke-bold-logo-biker-short-carbon-fw26-sporty-spice",
-     "img": "https://cdn.shopify.com/s/files/1/1567/4667/files/BOLDLOGOBIKERSHORTCARBON_WHITE-1.jpg?v=1796248592&width=400",
-     "g": "U",
-     "c": "Bottoms"
+     "c": "Knitwear"
     }
    ]
   },
@@ -7017,16 +7097,6 @@
      "c": "Dresses"
     },
     {
-     "title": "Claw Clip Brown Tortoise",
-     "price": 45.0,
-     "compare": null,
-     "type": "Hair Accessories",
-     "url": "https://www.faithfullthebrand.com/products/claw-clip-brown-tortoise",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S203-Claw-clip-26723-FaithfullTheBrand-D1-1855.jpg?v=1795674330&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
      "title": "Daria Mini Dress Blanca Stripe",
      "price": 290.0,
      "compare": null,
@@ -7215,6 +7285,16 @@
      "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S24-FF5656-CRM-26330-FaithfullTheBrand-D1-2401_c538c7b5-0cfa-4e14-97e0-a3d36d188bd4.jpg?v=1792982443&width=400",
      "g": "W",
      "c": "Bottoms"
+    },
+    {
+     "title": "Ceres One Piece Carob",
+     "price": 180.0,
+     "compare": null,
+     "type": "One-piece",
+     "url": "https://www.faithfullthebrand.com/products/ceres-one-piece-carob",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S159-FFS664-CAR-26330-FaithfullTheBrand-D2-0127_e55f81f6-aa63-463e-a994-ed27ea7bba21.jpg?v=1792982451&width=400",
+     "g": "W",
+     "c": "Swim"
     }
    ]
   },
@@ -7226,244 +7306,244 @@
    "collection": "https://www.hommegirls.com/collections/new",
    "items": [
     {
-     "title": "Dress Socks in Black",
-     "price": 16.0,
-     "compare": 55.0,
-     "type": "Socks",
-     "url": "https://www.hommegirls.com/products/dress-socks-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/DressSocks_HGKN020_Black-1.jpg?v=1773167939&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Chunky Knit Hoodie in Oat",
-     "price": 395.0,
-     "compare": null,
-     "type": "Sweater",
-     "url": "https://www.hommegirls.com/products/chunky-knit-hoodie-in-oat",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/HGKN014_Oat-Front_1.jpg?v=1782195972&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Chunky Knit Hoodie in Black",
-     "price": 395.0,
-     "compare": null,
-     "type": "Sweater",
-     "url": "https://www.hommegirls.com/products/chunky-knit-hoodie-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/HGKN014_Black-Front_1.jpg?v=1782196090&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Tux Shirt in Red Mini Stripe",
-     "price": 325.0,
-     "compare": null,
-     "type": "Shirt",
-     "url": "https://www.hommegirls.com/products/tux-shirt-in-red-mini-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/TUXSHIRT_HGSH084_REDMINISTRIPE-front.heic?v=1794431913&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Crew Cardigan in Heather Grey",
-     "price": 375.0,
-     "compare": null,
-     "type": "Sweater",
-     "url": "https://www.hommegirls.com/products/crew-cardigan-in-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/HGKN013_HEATHERGREY-Front_1.jpg?v=1782196287&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Leather Bomber with Shearling Collar in Dark Brown",
-     "price": 1500.0,
-     "compare": null,
-     "type": "Jacket",
-     "url": "https://www.hommegirls.com/products/leather-bomber-with-shearling-collar-in-dark-brown",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/HGJK026-Front.jpg?v=1782190765&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Mac Coat in Grey",
-     "price": 795.0,
-     "compare": null,
+     "title": "Mac Coat with Removal Shearling Collar",
+     "price": 474.0,
+     "compare": 1895.0,
      "type": "Coat",
-     "url": "https://www.hommegirls.com/products/mac-coat-in-grey",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/HGCT012_MILITARYGRAY-FrontREVcopy_1.jpg?v=1782234103&width=400",
+     "url": "https://www.hommegirls.com/products/mac-coat-with-shearling-collar-in-check-plaid",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/MacCoatwithShearlingCollarinCheckPlaid-Front.jpg?v=1769772941&width=400",
      "g": "W",
      "c": "Outerwear"
     },
     {
-     "title": "Leather Bomber in Dark Brown",
-     "price": 1500.0,
-     "compare": null,
-     "type": "Coat",
-     "url": "https://www.hommegirls.com/products/leather-bomber-in-dark-brown",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BrownLeatherBomber.jpg?v=1773332588&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Men's Blazer in Black",
-     "price": 750.0,
-     "compare": null,
-     "type": "Blazer",
-     "url": "https://www.hommegirls.com/products/hommegirls-original-peak-lapel-blazer",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BlackClassicBlazer-1.jpg?v=1773332517&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Tux Shirt in White",
-     "price": 325.0,
-     "compare": null,
-     "type": "Shirt",
-     "url": "https://www.hommegirls.com/products/tux-shirt-in-white",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/HGSH067_WHITE-Front.jpg?v=1782189959&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "HG N.2 Jeans in Stonewash",
-     "price": 325.0,
-     "compare": null,
+     "title": "Pajama Pant in Yellow Blue Stripe",
+     "price": 63.0,
+     "compare": 250.0,
      "type": "Pants",
-     "url": "https://www.hommegirls.com/products/hg-n-2-jeans-in-stonewash",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/HGDM002_STONEWASH-FrontREVcopy.jpg?v=1782201003&width=400",
+     "url": "https://www.hommegirls.com/products/pajama-pant-in-yellow-blue-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BlueyellowstripePJpant_61cd2a7f-ea13-4e8a-8fe6-cc6e20fdb5df.jpg?v=1769772811&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "HommeGirls NY Baseball Hat",
-     "price": 65.0,
-     "compare": null,
-     "type": "Hat",
-     "url": "https://www.hommegirls.com/products/hommegirls-ny-baseball-hat",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Hat02.jpg?v=1790206785&width=400",
+     "title": "Leather Flip Waist Mini Skirt with Belt",
+     "price": 324.0,
+     "compare": 1295.0,
+     "type": "Pants",
+     "url": "https://www.hommegirls.com/products/leather-flip-waist-mini-skirt-with-belt",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Leatherflipwaistminiskirt.jpg?v=1769773014&width=400",
      "g": "W",
-     "c": "Accessories"
+     "c": "Bottoms"
     },
     {
-     "title": "HommeGirls Baseball Hat",
-     "price": 65.0,
-     "compare": null,
-     "type": "Hat",
-     "url": "https://www.hommegirls.com/products/hommegirls-baseball-hat",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/HG_Hat_Black_02.jpg?v=1776966827&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Fruit of the Loom Sweats Set in Baby Pink",
-     "price": 175.0,
-     "compare": null,
-     "type": "Bundle",
-     "url": "https://www.hommegirls.com/products/fruit-of-the-loom-sweats-set",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/HGGG0090copy2.jpg?v=1796238521&width=400",
-     "g": "W",
-     "c": "Other"
-    },
-    {
-     "title": "Merch Sweatshirt in Navy & Magazine Set",
-     "price": 150.0,
-     "compare": null,
-     "type": "Bundle",
-     "url": "https://www.hommegirls.com/products/sweatshirt-merch-magazine-set-in-navy",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Navy_SW_2copy.jpg?v=1794427012&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Classic Shirt & Boxers Set in Chambray Blue",
-     "price": 325.0,
-     "compare": null,
-     "type": "Bundle",
-     "url": "https://www.hommegirls.com/products/classic-shirt-boxers-in-chambray-blue",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/PhotoNov052026_43352PM_1_1.jpg?v=1794330803&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Classic Shirt & Boxers Set in White",
-     "price": 325.0,
-     "compare": null,
-     "type": "Bundle",
-     "url": "https://www.hommegirls.com/products/classic-shirt-boxers",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/PhotoNov052026_41718PM_4.jpg?v=1794273843&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Intimates Set in Black",
-     "price": 125.0,
-     "compare": null,
-     "type": "Bundle",
-     "url": "https://www.hommegirls.com/products/undies-and-socks-bundle",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/PhotoNov052026_35713PM_1.jpg?v=1794273546&width=400",
-     "g": "W",
-     "c": "Other"
-    },
-    {
-     "title": "Cropped Shirt & Boxers Set In Stripe",
-     "price": 300.0,
-     "compare": null,
-     "type": "Bundle",
-     "url": "https://www.hommegirls.com/products/cropped-shirt-boxers-set-in-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/PhotoNov052026_42806PM.jpg?v=1794274081&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Merch Sweatshirt in Grey & Magazine Set",
-     "price": 150.0,
-     "compare": null,
-     "type": "Bundle",
-     "url": "https://www.hommegirls.com/products/merch-set",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Gray_SW_2copy.jpg?v=1794425008&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Merch Tee in White & Magazine Set",
-     "price": 125.0,
-     "compare": null,
-     "type": "Bundle",
-     "url": "https://www.hommegirls.com/products/tee-merch-set",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/White_T_2copy.jpg?v=1794410236&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Merch L/S Tee in Black & Magazine Set",
-     "price": 125.0,
-     "compare": null,
-     "type": "Bundle",
-     "url": "https://www.hommegirls.com/products/merch-l-s-tee-magazine-set-in-black",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Black_T_2REVcopy.jpg?v=1794427310&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Intimates Set in White",
-     "price": 125.0,
-     "compare": null,
-     "type": "Bundle",
-     "url": "https://www.hommegirls.com/products/intimates-and-socks-bundle-in-white",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/PhotoNov052026_41111PM_1_1.jpg?v=1794273991&width=400",
-     "g": "W",
-     "c": "Other"
-    },
-    {
-     "title": "Denim Shirt",
-     "price": 325.0,
-     "compare": null,
+     "title": "Mullet Shirt in Lavender Stripe",
+     "price": 88.0,
+     "compare": 350.0,
      "type": "Shirt",
-     "url": "https://www.hommegirls.com/products/denim-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/HGSH073_STONEWASH-FrontREVcopy.jpg?v=1782200832&width=400",
+     "url": "https://www.hommegirls.com/products/mullet-shirt-in-coral-oxford-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/LavenderStripeHalfShirt-Front.jpg?v=1756921570&width=400",
      "g": "W",
      "c": "Tops"
+    },
+    {
+     "title": "Mullet Shirt in White Stripe",
+     "price": 88.0,
+     "compare": 350.0,
+     "type": "Shirt",
+     "url": "https://www.hommegirls.com/products/mullet-shirt-in-white-japanese-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Doublelayerwhitestripeshirt_112e4622-548f-4c3b-8408-298523116487.jpg?v=1753816756&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Mullet Shirt in Yellow Blue Stripe",
+     "price": 88.0,
+     "compare": 350.0,
+     "type": "Shirt",
+     "url": "https://www.hommegirls.com/products/mullet-shirt-in-yellow-blue-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Doublelayerblueyellowstripeshirt.jpg?v=1769774552&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Shearling Collar Workwear Jacket in Dark Navy",
+     "price": 224.0,
+     "compare": 895.0,
+     "type": "Coat",
+     "url": "https://www.hommegirls.com/products/shearling-collar-workwear-jacket-in-navy",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BlueWorkcoat-Frontcopy2.jpg?v=1757019975&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Down Jacket in Check Plaid",
+     "price": 374.0,
+     "compare": 1495.0,
+     "type": "Coat",
+     "url": "https://www.hommegirls.com/products/down-coat-in-check-plaid",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/ChatGPTImageJul1_2026_03_07_50PM.png?v=1782934819&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Knit Stripe Polo in Blue Stripe",
+     "price": 124.0,
+     "compare": 495.0,
+     "type": "Sweater",
+     "url": "https://www.hommegirls.com/products/knit-stripe-polo-in-blue-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BlueBlackstripewoolpolo_40298798-bb03-4df2-993d-a8aa22b11b39.jpg?v=1753816712&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Sleeveless Layered Cropped Shirt in Yellow Oxford Stripe",
+     "price": 81.0,
+     "compare": 325.0,
+     "type": "Shirt",
+     "url": "https://www.hommegirls.com/products/sleeveless-layered-cropped-shirt-in-yellow-oxford-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Sleevelessyellowstripecropshirt.jpg?v=1746468157&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Waffle Knit Pullover in Black",
+     "price": 99.0,
+     "compare": 395.0,
+     "type": "Sweater",
+     "url": "https://www.hommegirls.com/products/waffle-knit-pullover-in-black",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/240531_HOMMEGIRLS_NYC4572.jpg?v=1734106011&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Waffle Knit Pullover in Cream",
+     "price": 99.0,
+     "compare": 395.0,
+     "type": "Sweater",
+     "url": "https://www.hommegirls.com/products/waffle-knit-pullover-in-cream",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/240531_HOMMEGIRLS_NYC4571.jpg?v=1734036478&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Washed Canvas Workwear Pant in Black",
+     "price": 80.0,
+     "compare": 320.0,
+     "type": "Pants",
+     "url": "https://www.hommegirls.com/products/washed-canvas-workwear-pant-in-black",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BlackDenimPants-Front.jpg?v=1743521400&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Washed Canvas Workwear Jacket in Black",
+     "price": 149.0,
+     "compare": 595.0,
+     "type": "Coat",
+     "url": "https://www.hommegirls.com/products/washed-canvas-workwear-jacket-in-black",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BlackDenimJacket-Front.jpg?v=1743452570&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Turtleneck in Burgundy",
+     "price": 106.0,
+     "compare": 425.0,
+     "type": "Sweater",
+     "url": "https://www.hommegirls.com/products/turtleneck-in-grey-copy",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Hommegirls_082624_ecomm875-2.jpg?v=1725394622&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Turtleneck in Grey",
+     "price": 106.0,
+     "compare": 425.0,
+     "type": "Sweater",
+     "url": "https://www.hommegirls.com/products/turtleneck-in-black-copy",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Hommegirls_082624_ecomm238-2.jpg?v=1725395314&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Turtleneck in Black",
+     "price": 106.0,
+     "compare": 425.0,
+     "type": "Sweater",
+     "url": "https://www.hommegirls.com/products/turtleneck-in-black",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Hommegirls_082624_ecomm850-2_8426bad2-e5a9-4f6d-9907-16e9cb616014.jpg?v=1725394562&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Denim Workwear Pant",
+     "price": 80.0,
+     "compare": 320.0,
+     "type": "Pants",
+     "url": "https://www.hommegirls.com/products/washed-canvas-work-wear-pant-in-denim",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/240408_HOMMEGIRLS_STILL_LIFE_NYC1128.jpg?v=1716232409&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Denim Workwear Jacket",
+     "price": 149.0,
+     "compare": 595.0,
+     "type": "Coat",
+     "url": "https://www.hommegirls.com/products/washed-canvas-work-wear-jacket-in-blue-denim",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Hommegirls_082624_ecomm503-2.jpg?v=1725393781&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Knit Polo in Dove Grey",
+     "price": 106.0,
+     "compare": 425.0,
+     "type": "Sweater",
+     "url": "https://www.hommegirls.com/products/knit-polo-in-dove-gray",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/240401_HOMMEGIRLS_NYC0728.jpg?v=1712692926&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Pajama Pants in Classic Stripe",
+     "price": 63.0,
+     "compare": 250.0,
+     "type": "Pants",
+     "url": "https://www.hommegirls.com/products/pajama-pants-in-classic-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/240401_HOMMEGIRLS_NYC0370.jpg?v=1712692453&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Knit Polo in Baby Blue",
+     "price": 106.0,
+     "compare": 425.0,
+     "type": "Sweater",
+     "url": "https://www.hommegirls.com/products/knit-polo",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/240401_HOMMEGIRLS_NYC0856.jpg?v=1712693163&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Rib Jersey Tights",
+     "price": 13.0,
+     "compare": 50.0,
+     "type": "",
+     "url": "https://www.hommegirls.com/products/rib-logo-legging",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/2023_HommeGirlsFW23_Look_9-00062.jpg?v=1696870740&width=400",
+     "g": "W",
+     "c": "Other"
+    },
+    {
+     "title": "Boxer N.2 in Yellow Stripe",
+     "price": 31.0,
+     "compare": 125.0,
+     "type": "Underwear",
+     "url": "https://www.hommegirls.com/products/copy-of-boxer-n-2-multiblue-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/YellowStripeBoxers.jpg?v=1743522847&width=400",
+     "g": "W",
+     "c": "Other"
     }
    ]
   },
@@ -10045,16 +10125,6 @@
      "c": "Knitwear"
     },
     {
-     "title": "The Mask",
-     "price": 70.0,
-     "compare": null,
-     "type": "Hats",
-     "url": "https://bbcicecream.com/products/the-mask-461-9804-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9804_LAY-FRONT_1.png?v=1797223474&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
      "title": "Frozen Metal LS Knit",
      "price": 85.0,
      "compare": null,
@@ -10099,8 +10169,8 @@
      "price": 150.0,
      "compare": null,
      "type": "Polos",
-     "url": "https://bbcicecream.com/products/rifby-ls-knit-461-9307-american-beauty",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9307_LAY-FRONT_1.png?v=1797221584&width=400",
+     "url": "https://bbcicecream.com/products/rifby-ls-knit-461-9307-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9307_LAY-FRONT_1_da4cd371-f849-4cba-af63-28eeb2cdc890.png?v=1797230836&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -10109,8 +10179,8 @@
      "price": 150.0,
      "compare": null,
      "type": "Polos",
-     "url": "https://bbcicecream.com/products/rifby-ls-knit-461-9307-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9307_LAY-FRONT_1_da4cd371-f849-4cba-af63-28eeb2cdc890.png?v=1797230836&width=400",
+     "url": "https://bbcicecream.com/products/rifby-ls-knit-461-9307-american-beauty",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9307_LAY-FRONT_1.png?v=1797221584&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -10243,6 +10313,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_861-9102_LAY-FRONT_1.png?v=1797213491&width=400",
      "g": "M",
      "c": "Bottoms"
+    },
+    {
+     "title": "Discovery LS Knit",
+     "price": 85.0,
+     "compare": null,
+     "type": "T-Shirts",
+     "url": "https://bbcicecream.com/products/discovery-ls-knit-861-9300-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_861-9300_LAY-FRONT_1.png?v=1797214189&width=400",
+     "g": "M",
+     "c": "Tops"
     }
    ]
   },
