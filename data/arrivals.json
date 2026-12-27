@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T05:51:45+00:00",
+ "fetched_at": "2026-12-27T13:25:46+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -10,222 +10,242 @@
    "collection": "https://www.aloyoga.com/collections/new-arrivals",
    "items": [
     {
-     "title": "Courchevel Cashmere Gloves - Ivory",
-     "price": 298.0,
-     "compare": null,
-     "type": "Accessories:Cold Weather:Gloves",
-     "url": "https://www.aloyoga.com/products/a0800up-courchevel-cashmere-gloves-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0800UP_03299_b1_s1_a2.jpg?v=1765827893&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Cashmere Fair Isle Alpine Babe Sweater - Oat Heather Multi",
-     "price": 388.0,
-     "compare": null,
-     "type": "Women:Outerwear:Coverups:Sweaters",
-     "url": "https://www.aloyoga.com/products/w31203p-cashmere-fair-isle-alpine-babe-sweater-oat-heather-multi",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W31203P_07391_b2_s1_a1_dWT26_m277.jpg?v=1795154436&width=400",
+     "title": "Cropped Double Take Hoodie - Black",
+     "price": 64.0,
+     "compare": 108.0,
+     "type": "Women:Outerwear:Coverups:Hoodies",
+     "url": "https://www.aloyoga.com/products/w3713r-cropped-double-take-hoodie-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3713R_01_b1_s1_a1_1_m89.jpg?v=1716398143&width=400",
      "g": "W",
      "c": "Outerwear"
     },
     {
-     "title": "5\" Airbrush Double Up Short - Black/White",
-     "price": 88.0,
+     "title": "ALO Softsculpt 7/8 Define Legging - Rich Bordeaux",
+     "price": 134.0,
      "compare": null,
-     "type": "Women:Bottoms:Shorts",
-     "url": "https://www.aloyoga.com/products/w6525r-5-airbrush-double-up-short-black-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6525R_06401_b1_s1_a1_m18.jpg?v=1752492720&width=400",
+     "type": "Women:Bottoms:Leggings",
+     "url": "https://www.aloyoga.com/products/w54599r-alo-softsculpt-7-8-define-legging-rich-bordeaux",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54599R_06547_b1_s1_a30_dFA26_m174.jpg?v=1791581216&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "5\" Airbrush Double Up Short - Navy/White",
-     "price": 88.0,
+     "title": "Men's Performance Tab Sock - White/Dove Grey",
+     "price": 18.0,
      "compare": null,
-     "type": "Women:Bottoms:Shorts",
-     "url": "https://www.aloyoga.com/products/w6525r-5-airbrush-double-up-short-navy-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6525R_04893_b2_s1_a1_dSP26_m125.jpg?v=1775845334&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Airbrush Double Up Bra - Black/White",
-     "price": 74.0,
-     "compare": null,
-     "type": "Women:Bras",
-     "url": "https://www.aloyoga.com/products/w9875r-airbrush-double-up-bra-black-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9875R_0100_b2_s1_a1_dSU26_m91.jpg?v=1777665602&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airbrush Double Up Bra - Navy/White",
-     "price": 74.0,
-     "compare": null,
-     "type": "Women:Bras",
-     "url": "https://www.aloyoga.com/products/w9875r-airbrush-double-up-bra-navy-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6525R_04893_b2_s1_a2_dSP26_m125.jpg?v=1776892668&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Ribbed Cropped Whisper Cardigan - White",
-     "price": 74.0,
-     "compare": null,
-     "type": "Women:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/w3587r-ribbed-cropped-whisper-cardigan-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3587R_00_b1_s1_a3_dSU26_m125.jpg?v=1781032776&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Ribbed Cropped Whisper Cardigan - Black",
-     "price": 74.0,
-     "compare": null,
-     "type": "Women:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/w3587r-ribbed-cropped-whisper-cardigan-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3587R_01_b2_s1_a5_dSU26_m191.jpg?v=1780610016&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Unisex Half-Crew Throwback Sock - White Heather/Grey",
-     "price": 34.0,
-     "compare": null,
-     "type": "Accessories:Socks",
-     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-white-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_06082_b1_s1_a1.jpg?v=1740662433&width=400",
-     "g": "U",
+     "type": "Men:Accessories:Socks",
+     "url": "https://www.aloyoga.com/products/a0068m-performance-tab-sock-white-dove-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/A0068M_02925-b1_a1.jpg?v=1625080834&width=400",
+     "g": "M",
      "c": "Accessories"
     },
     {
-     "title": "Accolade Straight Leg Sweatpant - White Heather",
-     "price": 138.0,
-     "compare": null,
-     "type": "Women:Bottoms:Sweatpants",
-     "url": "https://www.aloyoga.com/products/u5012rg-accolade-straight-leg-sweatpant-white-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U5012RG_10060_b1_s1_a2_dSU26_m246.jpg?v=1782933732&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Seamless Delight High Neck Bra - White Heather",
-     "price": 74.0,
-     "compare": null,
+     "title": "All Day Tank - Steel Grey",
+     "price": 40.0,
+     "compare": 58.0,
      "type": "Women:Tops:Tanks",
-     "url": "https://www.aloyoga.com/products/w9536r-seamless-delight-high-neck-bra-white-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9536R_10060_b2_s1_a1_dSU26_m191.jpg?v=1783356045&width=400",
+     "url": "https://www.aloyoga.com/products/w2730r-all-day-tank-steel-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2730R_05541_b1_s1_a5_1_m177_4c8bb374-e388-45f1-9789-c33160b15994.jpg?v=1734054619&width=400",
      "g": "W",
      "c": "Tops"
     },
     {
-     "title": "Bio NAD+ Recovery Eye Masks - 6 Pack",
-     "price": 55.0,
-     "compare": null,
-     "type": "Beauty:Skin",
-     "url": "https://www.aloyoga.com/products/b34ac1f-us-can-bio-nad-recovery-eye-masks-6-pk",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/B34AC1F_00_b1_s1_a143_dSU26.jpg?v=1781740748&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Airbrush Love Match Tennis Dress - White",
-     "price": 138.0,
-     "compare": null,
-     "type": "Women:One Piece:Dresses",
-     "url": "https://www.aloyoga.com/products/w8321r-airbrush-love-match-tennis-dress-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8321R_00_b1_s1_a1_dSU26_m177.jpg?v=1784063352&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Airbrush Love Match Tennis Dress - Black",
-     "price": 138.0,
-     "compare": null,
-     "type": "Women:One Piece:Dresses",
-     "url": "https://www.aloyoga.com/products/w8321r-airbrush-love-match-tennis-dress-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8321R_01_b1_s1_a2_dSU26_m246.jpg?v=1784063646&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Ribbed Delicate Lounge Tank - Black",
-     "price": 58.0,
-     "compare": null,
-     "type": "Women:Tops:Tanks",
-     "url": "https://www.aloyoga.com/products/w2791r-ribbed-delicate-lounge-tank-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2791R_01_b1_s1_a1_dSU26_m246.jpg?v=1784063874&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Ribbed Delicate Lounge Tank - Athletic Heather Grey",
-     "price": 58.0,
-     "compare": null,
-     "type": "Women:Tops:Tanks",
-     "url": "https://www.aloyoga.com/products/w2791r-ribbed-delicate-lounge-tank-athletic-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2791R_02910_b1_s1_a1_m143.jpg?v=1750702969&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Semi-Sheer Delicate Lounge Flare Pant (Regular) - Black",
-     "price": 128.0,
-     "compare": null,
-     "type": "Women:Bottoms:Pants",
-     "url": "https://www.aloyoga.com/products/w54211r-semi-sheer-delicate-lounge-flare-pant-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54211R_01_b1_s1_a1_m54.jpg?v=1750415030&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Semi-Sheer Delicate Lounge Flare Pant (Regular) - Athletic Heather Grey",
-     "price": 128.0,
-     "compare": null,
-     "type": "Women:Bottoms:Pants",
-     "url": "https://www.aloyoga.com/products/w54211r-semi-sheer-delicate-lounge-flare-pant-athletic-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54211R_02910_b1_s1_a5_m143.jpg?v=1750657337&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Ribbed Cropped Whisper Cardigan - Ivory",
-     "price": 74.0,
-     "compare": null,
-     "type": "Women:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/w3587r-ribbed-cropped-whisper-cardigan-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3587R_03299_b1_s1_a3_dSU26_m271.jpg?v=1784745681&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Aspire Tank - Espresso/White",
-     "price": 68.0,
-     "compare": null,
-     "type": "Women:Tops:Tanks",
-     "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-espresso-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_04064_b2_s1_a2_dSU26_m210.jpg?v=1794589517&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airbrush One And Done Onesie - Espresso",
+     "title": "High-Waist Pursuit Trouser (Regular) - Gravel",
      "price": 148.0,
      "compare": null,
-     "type": "Women:One Piece:Onesies",
-     "url": "https://www.aloyoga.com/products/w8295r-airbrush-one-and-done-onesie-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8295R_04064_b1_s1_a1_dSU26_m54.jpg?v=1784930028&width=400",
+     "type": "Women:Bottoms:Pants",
+     "url": "https://www.aloyoga.com/products/w51436r-high-waist-pursuit-trouser-regular-gravel",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51436R_05438_b1_s1_a1_dSP26_m191.jpg?v=1772832712&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Sherpa Edge Bomber - Java Brown",
+     "price": 228.0,
+     "compare": null,
+     "type": "Women:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/w4530r-sherpa-edge-bomber-java-brown",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4530R_08194_b2_s1_a1_dFA26_m18_1.jpg?v=1791353713&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Velvet Off-Duty Cap - Rich Bordeaux",
+     "price": 98.0,
+     "compare": null,
+     "type": "Accessories:Hats:Caps",
+     "url": "https://www.aloyoga.com/products/a0855u-velvet-off-duty-cap-rich-bordeaux",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0855U_06547_b1_s1_a2_dFA26_1.jpg?v=1791357868&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "7/8 High-Waist Airlift Legging - Raisinette",
+     "price": 93.0,
+     "compare": 134.0,
+     "type": "Women:Bottoms:Leggings",
+     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-raisinette",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_05601_b1_s1_a1_1_m54.jpg?v=1734054670&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airbrush Splendor Dress - Satsuma Breeze",
+     "price": 138.0,
+     "compare": null,
+     "type": "Women:One Piece:Dresses",
+     "url": "https://www.aloyoga.com/products/w8346r-airbrush-splendor-dress-satsuma-breeze",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8346R_07950_b1_s1_a2_dSU26_m177.jpg?v=1782206031&width=400",
      "g": "W",
      "c": "Swim"
     },
     {
-     "title": "ALO Softsculpt Foldover Flare Legging (Short) - Espresso",
+     "title": "Match Point Tennis Skirt - Dune Grass",
+     "price": 78.0,
+     "compare": null,
+     "type": "Women:Bottoms:Skirts",
+     "url": "https://www.aloyoga.com/products/w6240r-match-point-tennis-skirt-dune-grass",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6240R_07947_b2_s1_a2_dSU26_m18.jpg?v=1784743970&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Ribbed Sea Coast Long Sleeve - Light Cocoa",
+     "price": 74.0,
+     "compare": null,
+     "type": "Women:Tops:Long Sleeves",
+     "url": "https://www.aloyoga.com/products/w3781r-ribbed-sea-coast-long-sleeve-light-cocoa",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3781R_06206_b1_s1_a2_m18.jpg?v=1758528774&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Supernatural Sweater Dress - Black",
+     "price": 198.0,
+     "compare": null,
+     "type": "Women:One Piece:Dresses",
+     "url": "https://www.aloyoga.com/products/w8315r-supernatural-sweater-dress-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8315R_01_b1_s1_a1_m54.jpg?v=1746770055&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Extreme Cropped Pullover - Macadamia",
+     "price": 68.0,
+     "compare": 98.0,
+     "type": "Women:Outerwear:Coverups:Pullovers",
+     "url": "https://www.aloyoga.com/products/w3905r-extreme-cropped-pullover-macadamia",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3905R_04831_b1_s1_a1_m161.jpg?v=1748304002&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Alosoft Headband - Spearmint",
+     "price": 23.0,
+     "compare": 34.0,
+     "type": "Women:Accessories:Hair Management:Headbands",
+     "url": "https://www.aloyoga.com/products/a0370u-alosoft-headband-spearmint",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0370U_06326_b1_s1_a1.jpg?v=1747819069&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Gold Rush Puffer Vest - Toasted Almond",
+     "price": 131.0,
+     "compare": 188.0,
+     "type": "Women:Outerwear:Vests",
+     "url": "https://www.aloyoga.com/products/w4469r-gold-rush-puffer-vest-toasted-almond",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4469R_05131_b1_s1_a1_1_m91.jpg?v=1734054772&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Accolade Crew Neck Pullover - Oatmeal Heather",
+     "price": 138.0,
+     "compare": null,
+     "type": "Men:Outerwear:Coverups:Pullovers",
+     "url": "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-oatmeal-heather-mens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3031RG_04357_b1_s1_a2_dSP26_m257.jpg?v=1772448248&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Accolade Crew Neck Pullover - Oatmeal Heather",
+     "price": 138.0,
+     "compare": null,
+     "type": "Women:Outerwear:Coverups:Pullovers",
+     "url": "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-oatmeal-heather",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3031RG_04357_b2_s1_a1_dSP26_m54.jpg?v=1772527376&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Alosoft Back For More Tee - Brownstone",
+     "price": 54.0,
+     "compare": 68.0,
+     "type": "Women:Tops:Short Sleeves",
+     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06659_b1_s1_a2_m189.jpg?v=1762151435&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Chill Short - Burgundy Truffle",
+     "price": 54.0,
+     "compare": 78.0,
+     "type": "Women:Bottoms:Shorts",
+     "url": "https://www.aloyoga.com/products/m6122r-chill-short-burgundy-truffle-womens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_05815_b1_s1_a2_1_m230.jpg?v=1734455460&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Merino Wool Bucket Hat - Hazy Heather Grey",
+     "price": 68.0,
+     "compare": 98.0,
+     "type": "Accessories:Cold Weather:Hats",
+     "url": "https://www.aloyoga.com/products/a0711u-merino-wool-bucket-hat-hazy-heather-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0711U_06246_b1_s1_a2.jpg?v=1729298197&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Chill Short - Burgundy Truffle",
+     "price": 54.0,
+     "compare": 78.0,
+     "type": "Men:Bottoms:Shorts",
+     "url": "https://www.aloyoga.com/products/m6122r-chill-short-burgundy-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_05815_b1_s1_a1_1_m221.jpg?v=1734707454&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airbrush Invisible String Thong - Cinnamon Brown",
+     "price": 16.0,
+     "compare": 28.0,
+     "type": "Women:Accessories:Undergarments:Underwear",
+     "url": "https://www.aloyoga.com/products/a0096w-airbrush-invisible-string-thong-cinnamon-brown",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/A0096W_04455_b1_s1_a1_1_m100.jpg?v=1662429412&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Sweater Knit Unwind Long Sleeve - Plum Kiss",
+     "price": 110.0,
+     "compare": 138.0,
+     "type": "Women:Tops:Long Sleeves",
+     "url": "https://www.aloyoga.com/products/w31030r-sweater-knit-unwind-long-sleeve-plum-kiss",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W31030R_0965_b2_s1_a1_dSP26_m210.jpg?v=1769082491&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airlift Winter Warm High-Waist Legging - Rich Bordeaux",
      "price": 144.0,
      "compare": null,
      "type": "Women:Bottoms:Leggings",
-     "url": "https://www.aloyoga.com/products/w54324r-alo-softsculpt-7-8-foldover-flare-legging-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54324R_04064_b2_s1_a2_m18.jpg?v=1784833515&width=400",
+     "url": "https://www.aloyoga.com/products/w51220r-airlift-winter-warm-high-waist-legging-rich-bordeaux",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51220R_06547_b1_s1_a40_dFA26_m241.jpg?v=1791580277&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -456,16 +476,6 @@
      "type": "Men:Tops:Long Sleeves",
      "url": "https://www.aloyoga.com/products/m3322r-waffle-lounge-long-sleeve-crew-anthracite",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3322R_02125_b1_s1_a4_dFA26_m245.jpg?v=1792428518&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Textured Knit Long Sleeve Polo - Black",
-     "price": 148.0,
-     "compare": null,
-     "type": "Men:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/m3310r-textured-knit-long-sleeve-polo-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3310R_01_b1_s1_a1_dFA26_m243_bdaedfba-f433-421b-a82a-6e976009ee52.jpg?v=1797284189&width=400",
      "g": "M",
      "c": "Tops"
     }
@@ -4924,6 +4934,16 @@
    "collection": "https://www.everlane.com/collections/womens-new-arrivals",
    "items": [
     {
+     "title": "The Boxy Polo in Everyday Cotton | Dark Mahogany",
+     "price": 110.0,
+     "compare": 138.0,
+     "type": "Sweaters",
+     "url": "https://www.everlane.com/products/womens-cotton-boxy-polo-dark-mahogany",
+     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/a5d75bf7_8e09.jpg?v=1753411640&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
      "title": "The ReTrack Crewneck Sweatshirt | Earth Day Grey",
      "price": 29.0,
      "compare": 98.0,
@@ -5150,16 +5170,6 @@
      "type": "Sweaters",
      "url": "https://www.everlane.com/products/f-swtr-cty-crop-crew-brn",
      "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/2026-12-13_F-SWTR-CTY-CROP-CREW-BRN_01.jpg?v=1796236051&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Waffle Knit V-Neck Top | Coffee Bean",
-     "price": 68.0,
-     "compare": null,
-     "type": "Knit Tops",
-     "url": "https://www.everlane.com/products/f-t-wfk-bxy-hen-cffe",
-     "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/Reshoot_2026-12-20_F-T-WFK-BXY-HEN-CFFE_01.jpg?v=1797621699&width=400",
      "g": "W",
      "c": "Knitwear"
     },
@@ -7909,7 +7919,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-classic-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.101_PIMA-CLASSIC-TEE_GOLDEN-WHEAT_52059_1.jpg?v=1790403931&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.101_PIMA_CLASSIC_TEE_HEATH_VENICE_WASH_56048_1.jpg?v=1790403945&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7949,7 +7959,7 @@
      "compare": null,
      "type": "Shirts",
      "url": "https://www.buckmason.com/products/draped-twill-one-pocket-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/LOOK-21_BM13366.137NAT_NATURAL_DRAPED_TWILL_ONE_POCKET_SHIRT_668.jpg?v=1762804775&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM13366.137DNY_DRESS-NAVY-DRAPED-TWILL-ONE-POCKET-SHIRT_1657_1.jpg?v=1741818962&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -10045,16 +10055,6 @@
      "c": "Knitwear"
     },
     {
-     "title": "Frozen Metal LS Knit",
-     "price": 85.0,
-     "compare": null,
-     "type": "T-Shirts",
-     "url": "https://bbcicecream.com/products/frozen-metal-ls-knit-461-9305-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9305_LAY-FRONT_1.png?v=1797222668&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
      "title": "Running Dog Cap",
      "price": 70.0,
      "compare": null,
@@ -10063,6 +10063,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9805_TT-FRONT_1.png?v=1797222940&width=400",
      "g": "M",
      "c": "Accessories"
+    },
+    {
+     "title": "Frozen Metal LS Knit",
+     "price": 85.0,
+     "compare": null,
+     "type": "T-Shirts",
+     "url": "https://bbcicecream.com/products/frozen-metal-ls-knit-461-9305-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9305_LAY-FRONT_1.png?v=1797222668&width=400",
+     "g": "M",
+     "c": "Tops"
     },
     {
      "title": "Cones N Bones LS Knit",
@@ -10089,8 +10099,8 @@
      "price": 150.0,
      "compare": null,
      "type": "Polos",
-     "url": "https://bbcicecream.com/products/rifby-ls-knit-461-9307-american-beauty",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9307_LAY-FRONT_1.png?v=1797221584&width=400",
+     "url": "https://bbcicecream.com/products/rifby-ls-knit-461-9307-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9307_LAY-FRONT_1_da4cd371-f849-4cba-af63-28eeb2cdc890.png?v=1797230836&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -10099,8 +10109,8 @@
      "price": 150.0,
      "compare": null,
      "type": "Polos",
-     "url": "https://bbcicecream.com/products/rifby-ls-knit-461-9307-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9307_LAY-FRONT_1_da4cd371-f849-4cba-af63-28eeb2cdc890.png?v=1797230836&width=400",
+     "url": "https://bbcicecream.com/products/rifby-ls-knit-461-9307-american-beauty",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9307_LAY-FRONT_1.png?v=1797221584&width=400",
      "g": "M",
      "c": "Tops"
     },
