@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T11:39:12+00:00",
+ "fetched_at": "2026-12-28T22:32:42+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -8,7 +8,7 @@
    "cat": "american",
    "currency": "USD",
    "checked": 4998,
-   "on_sale": 4185,
+   "on_sale": 4180,
    "max_pct": 85,
    "median_pct": 60,
    "top": [
@@ -919,8 +919,8 @@
    "domain": "www.loveshackfancy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1975,
-   "on_sale": 966,
+   "checked": 1953,
+   "on_sale": 947,
    "max_pct": 86,
    "median_pct": 41,
    "top": [
@@ -1095,6 +1095,26 @@
      "c": "Dresses"
     },
     {
+     "title": "Sibelle Silk Ribbon Mini Dress",
+     "pct": 70,
+     "price": 150.0,
+     "compare": 495.0,
+     "url": "https://www.loveshackfancy.com/products/sibelle-dress-d2856-2692",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/SIBELLEDRESS-BLACK-D2856-2692_2999.jpg?v=1765895518&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Chessie Heritage Cotton Maxi Dress",
+     "pct": 70,
+     "price": 134.0,
+     "compare": 445.0,
+     "url": "https://www.loveshackfancy.com/products/chessie-dress-d1184-289h",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/CHESSIEDRESS-TRUEWHITE-002.jpg?v=1707324865&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
      "title": "Serevina Lace Printed Cotton Mini Skirt",
      "pct": 70,
      "price": 83.0,
@@ -1151,26 +1171,6 @@
      "compare": 135.0,
      "url": "https://www.loveshackfancy.com/products/violin-sweatpants-ck262-2995",
      "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/arcticblushviolinsweatpants_e2f775d2-7079-4450-bd12-693e5521654b.jpg?v=1761680288&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Meryl Rib Pointelle Mini Skirt",
-     "pct": 70,
-     "price": 104.0,
-     "compare": 345.0,
-     "url": "https://www.loveshackfancy.com/products/meryl-skirt-k2088-2967",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/MERYL-SKIRT-CANDY-APPLE-K2088-2967-026_0b7848b8-fecf-4dba-8a4b-a011cd7091dd.jpg?v=1761665843&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Ruffle Mini Tartan Skirt",
-     "pct": 70,
-     "price": 74.0,
-     "compare": 245.0,
-     "url": "https://www.loveshackfancy.com/products/ruffle-mini-skirt-4-ls002-2860",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/RUFFLE-MINI-SKIRT-CHERRY-JUBILEE-LS002-2860-058.jpg?v=1761666380&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -1243,16 +1243,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/Pantybabypink.jpg?v=1778704211&width=400",
      "g": "W",
      "c": "Bottoms"
-    },
-    {
-     "title": "Ty Sparkle Americana Pullover",
-     "pct": 49,
-     "price": 177.0,
-     "compare": 345.0,
-     "url": "https://www.loveshackfancy.com/products/ty-pullover-k1953-3382",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/TYPULLOVER-POPROCKET-K1953-3382_026.jpg?v=1777903152&width=400",
-     "g": "W",
-     "c": "Knitwear"
     },
     {
      "title": "Made With Liberty Fabrics Amrina Mini Skirt",
@@ -1425,6 +1415,16 @@
      "c": "Swim"
     },
     {
+     "title": "Made With Liberty Fabrics Esilda Maxi Dress",
+     "pct": 48,
+     "price": 255.0,
+     "compare": 495.0,
+     "url": "https://www.loveshackfancy.com/products/esilda-dress-1-d2245-3508",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/ESILDADRESS-CANDYGARDEN-D2245-3508_003.jpg?v=1777391285&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
      "title": "MR FANCY Kai Blue Floral Swim Shorts",
      "pct": 40,
      "price": 87.0,
@@ -1535,16 +1535,6 @@
      "c": "Bottoms"
     },
     {
-     "title": "Ciona Sequin Lace Gown",
-     "pct": 25,
-     "price": 972.0,
-     "compare": 1295.0,
-     "url": "https://www.loveshackfancy.com/products/ciona-dress-d2796-3242",
-     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/D2796-3242_CIONADRESS_PALEYELLOW_008.jpg?v=1774276816&width=400",
-     "g": "W",
-     "c": "Dresses"
-    },
-    {
      "title": "Charlize Cotton Mini Dress - BLUE FINCH",
      "pct": 25,
      "price": 259.0,
@@ -1643,6 +1633,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/FABIELLE_TOP_-_Hibiscus.jpg?v=1773870146&width=400",
      "g": "W",
      "c": "Tops"
+    },
+    {
+     "title": "LoveShackFancy X Hedley & Bennett Perennial Pink Apron",
+     "pct": 20,
+     "price": 96.0,
+     "compare": 120.0,
+     "url": "https://www.loveshackfancy.com/products/lsf-hedley-and-bennett-x-kitchen-apron-ctfcesspp",
+     "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/20250505_Hedley_Bennett_Ecomm_SKomarovski_APRON-PERENNIAL-PINK_009.jpg?v=1747684274&width=400",
+     "g": "W",
+     "c": "Other"
     },
     {
      "title": "Sweetheart Nacova Cotton Hoodie - PINK PEPPERMINT",
@@ -3757,8 +3757,8 @@
    "domain": "www.faithfullthebrand.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 811,
-   "on_sale": 639,
+   "checked": 808,
+   "on_sale": 636,
    "max_pct": 80,
    "median_pct": 60,
    "top": [
@@ -3771,16 +3771,6 @@
      "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S155-FF2730-WHT_-23401-FaithfullTheBrand-D4-0257.webp?v=1697188049&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "Ola One Piece Salsa - Final Sale",
-     "pct": 80,
-     "price": 39.0,
-     "compare": 199.0,
-     "url": "https://www.faithfullthebrand.com/products/ola-one-piece-salsa",
-     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S262-FFS419-SLS_-23401-FaithfullTheBrand-D2-0633.webp?v=1698790833&width=400",
-     "g": "W",
-     "c": "Swim"
     },
     {
      "title": "Jean Swim Top Terracotta Stripe - Final Sale",
@@ -4009,6 +3999,16 @@
      "compare": 180.0,
      "url": "https://www.faithfullthebrand.com/products/boe-tunic-top-sky-blue",
      "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S34-FF3069-SKB-24956-FaithfullTheBrand-D2-2644_76a94a48-aeb4-4084-8674-15b7f0c2b3c2.webp?v=1781922626&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Ostano Top Black - Final Sale",
+     "pct": 80,
+     "price": 28.0,
+     "compare": 140.0,
+     "url": "https://www.faithfullthebrand.com/products/ostano-top-black",
+     "img": "https://cdn.shopify.com/s/files/1/1130/9504/files/S27-FF3380-BLK-24401-FaithfullTheBrand-D3-2542.webp?v=1729148719&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -4359,7 +4359,7 @@
    "domain": "www.aimeleondore.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1132,
+   "checked": 1151,
    "on_sale": 598,
    "max_pct": 60,
    "median_pct": 40,
@@ -5709,6 +5709,928 @@
    ]
   },
   {
+   "brand": "Madhappy",
+   "domain": "madhappy.com",
+   "cat": "american",
+   "currency": "USD",
+   "checked": 1191,
+   "on_sale": 457,
+   "max_pct": 85,
+   "median_pct": 30,
+   "top": [
+    {
+     "title": "Spyder All Over Print Sublimated Quarter Zip",
+     "pct": 85,
+     "price": 24.0,
+     "compare": 160.0,
+     "url": "https://madhappy.com/products/spyder-all-over-print-sublimated-quarter-zip",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spyder-Sublimated-Quarter-Zip-Flat-Multi-01.jpg?v=1731357332&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Cotton Modal Ribbed Dress",
+     "pct": 85,
+     "price": 25.0,
+     "compare": 165.0,
+     "url": "https://madhappy.com/products/cotton-modal-ribbed-dress",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Winter-Classics-Cotton-Modal-Rib-Dress-Flat-Jet-01.jpg?v=1729530229&width=400",
+     "g": "W",
+     "c": "Dresses"
+    },
+    {
+     "title": "Cooper Striped Tee",
+     "pct": 85,
+     "price": 11.0,
+     "compare": 75.0,
+     "url": "https://madhappy.com/products/cooper-striped-jersey-tee",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spring-Collection-2-Striped-Jersey-Tee-Flat-Lavender-01.jpg?v=1711754650&width=400",
+     "g": "U",
+     "c": "Tops"
+    },
+    {
+     "title": "Fleece Short",
+     "pct": 85,
+     "price": 22.0,
+     "compare": 145.0,
+     "url": "https://madhappy.com/products/miami-exclusive-fleece-short",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/November-23-Cont8245.jpg?v=1701447906&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Panelled Snap Fleece Hoodie",
+     "pct": 85,
+     "price": 26.0,
+     "compare": 175.0,
+     "url": "https://madhappy.com/products/panelled-snap-fleece-hoodie",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-1-Paneled-Fleece-Snap-Hoodie-Flat-Navy-01.jpg?v=1694201136&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Cropped Panelled Shirt",
+     "pct": 85,
+     "price": 34.0,
+     "compare": 225.0,
+     "url": "https://madhappy.com/products/cropped-panelled-shirt",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Pre-Fall-Cropped-Panelled-Western-Shirt-Flat-Old-Blue-01.jpg?v=1697730108&width=400",
+     "g": "U",
+     "c": "Tops"
+    },
+    {
+     "title": "Summer Collection Mesh Short",
+     "pct": 85,
+     "price": 13.0,
+     "compare": 85.0,
+     "url": "https://madhappy.com/products/summer-collection-mesh-short",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/products/Madhappy-Summer-Collection-2022-Mesh-Short-Flat-Adriatic-Blue-01_67fbe81c-c87c-4d31-ad9c-2e23c7b2a57b.jpg?v=1662592312&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Summer Collection Knit Camper",
+     "pct": 85,
+     "price": 34.0,
+     "compare": 225.0,
+     "url": "https://madhappy.com/products/summer-collection-knit-camper",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/products/Madhappy-Summer-Collection-2022-Knit-Camper-Flat-Niagara-01_1a94bbfa-0db2-49aa-916d-cf8fc6daa3ff.jpg?v=1662592077&width=400",
+     "g": "U",
+     "c": "Tops"
+    },
+    {
+     "title": "Earth Day Organic Fleece Crewneck",
+     "pct": 85,
+     "price": 22.0,
+     "compare": 145.0,
+     "url": "https://madhappy.com/products/earth-day-organic-fleece-crewneck",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/products/Madhappy-Earthday-Organic-Fleece-Crewneck-Flat-Sun-01_f35980f9-fb14-4c3c-ac12-04dd6dfef0aa.jpg?v=1662585817&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Innerwear Tank Top",
+     "pct": 85,
+     "price": 8.0,
+     "compare": 55.0,
+     "url": "https://madhappy.com/products/innerwear-tank-top",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/products/Madhappy-Innerwear-Ribbed-Tank-Top-Flat-Vanilla-01_e04920c0-9448-4881-978f-618b612e7161.jpg?v=1662589508&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Sierra Canyon Heritage Short",
+     "pct": 85,
+     "price": 19.0,
+     "compare": 125.0,
+     "url": "https://madhappy.com/products/sierra-canyon-heritage-short",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/products/Madhappy-Sierra-Canyon-Heritage-Sweatpant-Flat-Sierra-01_dc1a881b-4913-44f9-81ed-20d0ed8942bb.jpg?v=1662575393&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Columbia Womens Titan Ultra Ice Tank",
+     "pct": 84,
+     "price": 7.0,
+     "compare": 45.0,
+     "url": "https://madhappy.com/products/columbia-womens-titan-ultra-ice-tank",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/products/Madhappy-Columbia-Outdoors-Titan-Ultra-Ice-Tank-Flat-Amethyst-01_8792eb95-afc4-4627-a6a7-c5cb536d8e07.jpg?v=1662586745&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Guest In Residence Rib Knit Short",
+     "pct": 80,
+     "price": 30.0,
+     "compare": 150.0,
+     "url": "https://madhappy.com/products/guest-in-residence-rib-knit-short-aqua",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Guest-In-Residence-Rib-Knit-Short-Flat-Aqua-01.jpg?v=1747259555&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Guest In Residence Rib Knit Short",
+     "pct": 80,
+     "price": 30.0,
+     "compare": 150.0,
+     "url": "https://madhappy.com/products/guest-in-residence-rib-knit-short-red",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Guest-In-Residence-Rib-Knit-Short-Flat-Red-01_e737b58f-c816-4ad4-8858-91f20459e23d.jpg?v=1747700877&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Guest In Residence Rib Knit Short",
+     "pct": 80,
+     "price": 30.0,
+     "compare": 150.0,
+     "url": "https://madhappy.com/products/guest-in-residence-rib-knit-short-cream",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Guest-In-Residence-Rib-Knit-Short-Flat-Cream-01.jpg?v=1747259545&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "FWA Applique Fleece Hoodie with Removable Skirt",
+     "pct": 80,
+     "price": 45.0,
+     "compare": 225.0,
+     "url": "https://madhappy.com/products/friends-with-animals-applique-fleece-hoodie-with-removable-skirt",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-FWA-Skirt-Flat-Rosewater-08_1.jpg?v=1756422505&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Bike Short",
+     "pct": 80,
+     "price": 17.0,
+     "compare": 85.0,
+     "url": "https://madhappy.com/products/bike-short-sport-gray",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Campus-Bike-Short-Flat-Sport-Grey-01.jpg?v=1757981152&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Braves Bowtie '47 Clean Up",
+     "pct": 80,
+     "price": 16.0,
+     "compare": 80.0,
+     "url": "https://madhappy.com/products/braves-bowtie-47-clean-up-stadium",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-MLB-Capsule-Braves-Bow-Tie-Back-Hat-Flat-Stadium-03.jpg?v=1750709554&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Braves '47 Clean Up",
+     "pct": 80,
+     "price": 14.0,
+     "compare": 70.0,
+     "url": "https://madhappy.com/products/braves-47-clean-up-stadium",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-MLB-Capsule-Braves-Dad-Hat-Flat-Stadium-01.jpg?v=1750709471&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Open Knit Cropped Cardigan",
+     "pct": 80,
+     "price": 48.0,
+     "compare": 240.0,
+     "url": "https://madhappy.com/products/open-knit-cropped-cardigan-merlot",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Glitter-Collection-Open-Knit-Cardigan-Flat-Merlot-01.jpg?v=1744411551&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Glitter Midweight Zip Up",
+     "pct": 80,
+     "price": 37.0,
+     "compare": 185.0,
+     "url": "https://madhappy.com/products/glitter-midweight-zip-up-glitter-navy",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Glitter-Capsule-Glitter-Flower-Full-Zip-Hood-Flat-Glitter-Navy-01_59d04a99-90c6-456b-b16c-aec20a8390ff.jpg?v=1744739562&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Glitter Midweight Colorblock Hoodie",
+     "pct": 80,
+     "price": 35.0,
+     "compare": 175.0,
+     "url": "https://madhappy.com/products/glitter-midweight-colorblock-hoodie-glitter-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Glitter-Capsule-Glitter-Fleece-Hoodie-Flat-Glitter-Blue-01_0700e37f-f117-44c3-8210-1c61edb479a9.jpg?v=1744739243&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Open Knit Cropped Cardigan",
+     "pct": 80,
+     "price": 48.0,
+     "compare": 240.0,
+     "url": "https://madhappy.com/products/open-knit-cropped-cardigan-acai",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Glitter-Collection-Open-Knit-Cardigan-Flat-Acai-01.jpg?v=1744411547&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Poplin Boxer Short",
+     "pct": 80,
+     "price": 32.0,
+     "compare": 160.0,
+     "url": "https://madhappy.com/products/poplin-boxer-short-indigo-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Poplin-Boxer-Short-Flat-Indigo-Stripe-01_c5c6c6bf-f834-4449-bfa7-8caf1a85fe6d.jpg?v=1750292579&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Active Biker Short",
+     "pct": 80,
+     "price": 15.0,
+     "compare": 75.0,
+     "url": "https://madhappy.com/products/womens-active-biker-short-cobalt",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spring-Active-Biker-Short-Flat-Cobalt-01.jpg?v=1741047100&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Short Sleeve Mohair Sweater",
+     "pct": 80,
+     "price": 39.0,
+     "compare": 195.0,
+     "url": "https://madhappy.com/products/short-sleeve-mohair-sweater",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Collection-Mohair-Short-Sleeve-Sweater-Flat-Vanilla-01.jpg?v=1718058574&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Light Weight Jersey Tank",
+     "pct": 80,
+     "price": 13.0,
+     "compare": 65.0,
+     "url": "https://madhappy.com/products/light-weight-jersey-tank",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spring-Collection-1-Nylon-Scoop-Neck-Tank-Nightshade-Flat-01.jpg?v=1708619432&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "The Madhappy Journal",
+     "pct": 69,
+     "price": 11.0,
+     "compare": 35.0,
+     "url": "https://madhappy.com/products/the-madhappy-journal-1",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/products/Madhappy-5-Year-Journal-Flats-01_8d76130a-0d26-4b4b-9728-278ef7feac7a.jpg?v=1680554102&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Needles 6 Panel Hat",
+     "pct": 49,
+     "price": 38.0,
+     "compare": 75.0,
+     "url": "https://madhappy.com/products/needles-6-panel-hat-coffee",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Needles-6-Panel-Hat-Flat-DK-Coffee-01.jpg?v=1744046033&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Ribbed Baby Tee",
+     "pct": 49,
+     "price": 33.0,
+     "compare": 65.0,
+     "url": "https://madhappy.com/products/classics-ribbed-baby-tee-2",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/products/Madhappy-Spring-Classics-Ribbed-Baby-Tee-Flat-White-01_a713dde6-8218-4e78-8290-8507f8a62b4f.jpg?v=1680636979&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Baby-G",
+     "pct": 43,
+     "price": 43.0,
+     "compare": 75.0,
+     "url": "https://madhappy.com/products/baby-g",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-G-Shock-Watch-Flat-02.jpg?v=1766006867&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "PUMA Fleece Hoodie",
+     "pct": 40,
+     "price": 90.0,
+     "compare": 150.0,
+     "url": "https://madhappy.com/products/puma-fleece-hoodie-heather-gray",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Puma-Fleece-Hoodie-Flat-Heather-Grey-01.jpg?v=1760986050&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "PUMA Longsleeve Crewneck Sweater",
+     "pct": 40,
+     "price": 105.0,
+     "compare": 175.0,
+     "url": "https://madhappy.com/products/puma-longsleeve-crewneck-sweater-cornflower",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Puma-Crewneck-Sweater-Flat-Cornflower-01.jpg?v=1760986079&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "PUMA Fleece Hoodie",
+     "pct": 40,
+     "price": 90.0,
+     "compare": 150.0,
+     "url": "https://madhappy.com/products/puma-fleece-hoodie-navy",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Puma-Fleece-Hoodie-Flat-Navy-01.jpg?v=1760986045&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "PUMA Fleece Hoodie",
+     "pct": 40,
+     "price": 90.0,
+     "compare": 150.0,
+     "url": "https://madhappy.com/products/puma-fleece-hoodie-honeydew",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Puma-Fleece-Hoodie-Flat-Honeydew-01.jpg?v=1760986041&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Classics Midweight Sweatpant",
+     "pct": 40,
+     "price": 99.0,
+     "compare": 165.0,
+     "url": "https://madhappy.com/products/classics-midweight-sweatpant-clover",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-Classics-Fleece-Sweatpant-Flat-Clover-01.jpg?v=1755293778&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Lakers Basketball Fleece Short",
+     "pct": 40,
+     "price": 81.0,
+     "compare": 135.0,
+     "url": "https://madhappy.com/products/lakers-basketball-fleece-short-black",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Lakers-Fleece-Short-Flat-Black-01.jpg?v=1762810243&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Flowers Fleece Hoodie",
+     "pct": 40,
+     "price": 135.0,
+     "compare": 225.0,
+     "url": "https://madhappy.com/products/los-angeles-flowers-fleece-hoodie-1",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Melrose-Fleece-Hoodie-Flat-Butter-01.jpg?v=1753983655&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Classics Lightweight Fleece Zip Up",
+     "pct": 40,
+     "price": 111.0,
+     "compare": 185.0,
+     "url": "https://madhappy.com/products/classics-lightweight-fleece-zip-up-sol",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-50-50-Classics-Lightweight-Fleece-Zip-Up-Flat-Sol-01.jpg?v=1752598647&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Sleepy Minnie Mouse Shrunken Zip Up",
+     "pct": 40,
+     "price": 117.0,
+     "compare": 195.0,
+     "url": "https://madhappy.com/products/sleepy-minnie-shrunken-zip-up-sleepy-minnie",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Disney-1-Shrunken-Zip-Hoodie-Flat-Sleepy-Minnie-Print-01.jpg?v=1763674502&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Cable Knit Cardigan",
+     "pct": 40,
+     "price": 159.0,
+     "compare": 265.0,
+     "url": "https://madhappy.com/products/cable-knit-cardigan-charcoal",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Winter-Classics-Cable-Knit-Cardigan-Flat-Heather-Charcoal-01.jpg?v=1759342795&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Sweetheart Fleece Short",
+     "pct": 40,
+     "price": 84.0,
+     "compare": 140.0,
+     "url": "https://madhappy.com/products/sweetheart-fleece-short-lemon-ice",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Hearts-Graphics-Fleece-Short-Flat-Lemon-Ice-01.jpg?v=1748896586&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Campus Fleece Hoodie",
+     "pct": 40,
+     "price": 111.0,
+     "compare": 185.0,
+     "url": "https://madhappy.com/products/campus-fleece-hoodie-sol",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Campus-Fleece-Hoodie-Flat-Sol-01.jpg?v=1758041621&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Classics Midweight Short",
+     "pct": 40,
+     "price": 78.0,
+     "compare": 130.0,
+     "url": "https://madhappy.com/products/classics-midweight-short-soft-amethyst",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Fleece-Short-Shorts-Flat-Soft-Amethyst-01.jpg?v=1749748737&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Flannel Cargo Boxer Pant",
+     "pct": 40,
+     "price": 117.0,
+     "compare": 195.0,
+     "url": "https://madhappy.com/products/flannel-cargo-boxer-pant-moss",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Glitter-Capsule-Plaid-Pajama-Cargo-Pant-Flat-Moss-Multi-01.jpg?v=1744411598&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Dad Hat",
+     "pct": 40,
+     "price": 33.0,
+     "compare": 55.0,
+     "url": "https://madhappy.com/products/west-hollywood-arch-dad-hat-snowmelt",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-WEHO-Exclusives-Dad-Hat-Flat-Snowmelt-01.jpg?v=1746642999&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Gingham Cooper Poplin Boxer Short",
+     "pct": 40,
+     "price": 51.0,
+     "compare": 85.0,
+     "url": "https://madhappy.com/products/gingham-cooper-poplin-boxer-short-rosewater",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spring-Graphics-2-VDay-Poplin-Boxer-Short-Flat-Pink-01.jpg?v=1738093486&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Gap Mad Straight Sweatpant",
+     "pct": 40,
+     "price": 54.0,
+     "compare": 90.0,
+     "url": "https://madhappy.com/products/gap-mad-straight-sweatpant-purple-retail",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/cn56198627.jpg?v=1722636822&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Classics Fleece Straight Sweatpant",
+     "pct": 40,
+     "price": 96.0,
+     "compare": 160.0,
+     "url": "https://madhappy.com/products/classics-fleece-straight-sweatpant-fall",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-Classics-Fleece-Straight-Leg-Sweatpant-Flat-Icy-01_5d401eff-7bee-4d23-8db9-038fde9516d4.jpg?v=1724173668&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Gap Oversized Parachute Pant",
+     "pct": 40,
+     "price": 54.0,
+     "compare": 90.0,
+     "url": "https://madhappy.com/products/gap-oversized-parachute-pant",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Gap-Canvas-Parachute-Pant-Flat-Jet-01.jpg?v=1722022105&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Gap Oversized Plaid Anorak",
+     "pct": 40,
+     "price": 77.0,
+     "compare": 128.0,
+     "url": "https://madhappy.com/products/gap-oversized-plaid-anorak",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Gap-Oversized-Plaid-Anorak-Flat-Olive-Plaid-Multi-01.jpg?v=1721942437&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Dots Heavy Jersey Tee",
+     "pct": 40,
+     "price": 51.0,
+     "compare": 85.0,
+     "url": "https://madhappy.com/products/west-hollywood-dots-heavy-jersey-tee-1",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Dots-Heavy-Weight-Jersey-Tee-Flat-Shoreline-01_ecc82aa8-d4e2-42b7-afbe-a8bdb7c982a8.jpg?v=1700155969&width=400",
+     "g": "U",
+     "c": "Tops"
+    },
+    {
+     "title": "Dots Heavy Jersey Tee",
+     "pct": 40,
+     "price": 51.0,
+     "compare": 85.0,
+     "url": "https://madhappy.com/products/west-hollywood-dots-heavy-jersey-tee",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Dots-Heavy-Weight-Jersey-Tee-Flat-Ash-01.jpg?v=1715367814&width=400",
+     "g": "U",
+     "c": "Tops"
+    },
+    {
+     "title": "Hanes Pointelle Boy Short",
+     "pct": 40,
+     "price": 21.0,
+     "compare": 35.0,
+     "url": "https://madhappy.com/products/summer-hanes-pointelle-booty-short-moss",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Booty-Shorts-Flat-Moss-01.jpg?v=1778110779&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Hanes Pointelle Boy Short",
+     "pct": 40,
+     "price": 21.0,
+     "compare": 35.0,
+     "url": "https://madhappy.com/products/summer-hanes-pointelle-booty-short-navy",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Booty-Shorts-Flat-Navy-01.jpg?v=1778110848&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Hanes Pointelle Low Rise Brief",
+     "pct": 40,
+     "price": 15.0,
+     "compare": 25.0,
+     "url": "https://madhappy.com/products/summer-hanes-pointelle-low-rise-brief-navy",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Low-Rise-Brief-Flat-Navy-01.jpg?v=1778116132&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Hanes Pointelle Bralette",
+     "pct": 40,
+     "price": 15.0,
+     "compare": 25.0,
+     "url": "https://madhappy.com/products/summer-hanes-pointelle-bralette-navy",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Bralette-Flat-Navy-01.jpg?v=1778116355&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Hanes Pointelle Tank Top",
+     "pct": 40,
+     "price": 30.0,
+     "compare": 50.0,
+     "url": "https://madhappy.com/products/summer-hanes-pointelle-tank-top-moss",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Tank-Top-Flat-Moss-01.jpg?v=1778116590&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Hanes Pointelle Tank Top",
+     "pct": 40,
+     "price": 30.0,
+     "compare": 50.0,
+     "url": "https://madhappy.com/products/summer-hanes-pointelle-tank-top-navy",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Tank-Top-Flat-Navy-01.jpg?v=1778116655&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "PUMA V Neck Tee Jersey",
+     "pct": 29,
+     "price": 67.0,
+     "compare": 95.0,
+     "url": "https://madhappy.com/products/puma-v-neck-tee-jersey-moss-green",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Puma-V-Neck-Jersey-Flat-Moss-Green-01.jpg?v=1760986194&width=400",
+     "g": "U",
+     "c": "Tops"
+    },
+    {
+     "title": "Active Nylon Hat",
+     "pct": 29,
+     "price": 39.0,
+     "compare": 55.0,
+     "url": "https://madhappy.com/products/active-nylon-hat-candyfloss",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spring-Active-Nylon-Hat-Flat-Candy-Floss-01.jpg?v=1741048026&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Gap Globe Denim Hat",
+     "pct": 29,
+     "price": 25.0,
+     "compare": 35.0,
+     "url": "https://madhappy.com/products/gap-globe-denim-hat",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Gap-Globe-Denim-Hat-Flat-Denim-02.jpg?v=1721941214&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Gap Canvas 6 Panel Hat",
+     "pct": 29,
+     "price": 25.0,
+     "compare": 35.0,
+     "url": "https://madhappy.com/products/gap-canvas-6-panel-hat",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Gap-Cotton-Canvas-Trucker-Hat-Flat-Jet-02.jpg?v=1721940969&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Gap Stripe Cropped Tee",
+     "pct": 29,
+     "price": 32.0,
+     "compare": 45.0,
+     "url": "https://madhappy.com/products/gap-stripe-cropped-tee",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Gap-Stripe-Baby-Tee-Flat-Coastal-Multi-01.jpg?v=1721942847&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Mill Midweight Jersey Tee",
+     "pct": 29,
+     "price": 53.0,
+     "compare": 75.0,
+     "url": "https://madhappy.com/products/east-hampton-mill-midweight-jersey-tee",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Hamptons-Exclusive-Mid-Weight-Jersey-Tee-Flat-Optic-01.jpg?v=1684790997&width=400",
+     "g": "U",
+     "c": "Tops"
+    },
+    {
+     "title": "Roxy Shrunken Polo",
+     "pct": 29,
+     "price": 67.0,
+     "compare": 95.0,
+     "url": "https://madhappy.com/products/roxy-shrunken-polo-seabreeze",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-Shrunken-Polo-Flat-Seabreeze-01_c69cddb0-018d-4b9b-927a-471aca0050bd.jpg?v=1783530428&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Classics Shrunken Tee",
+     "pct": 29,
+     "price": 46.0,
+     "compare": 65.0,
+     "url": "https://madhappy.com/products/shrunken-tee-hazelnut",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Womens-Shrunken-Tee-Flat-Hazelnut-01.jpg?v=1778110582&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Roxy Bottle Opener",
+     "pct": 28,
+     "price": 18.0,
+     "compare": 25.0,
+     "url": "https://madhappy.com/products/roxy-bottle-opener-blue-ocean",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-Bottle-Opener-Magnet-Flat-01.jpg?v=1783017471&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "PUMA Knit Polo",
+     "pct": 25,
+     "price": 113.0,
+     "compare": 150.0,
+     "url": "https://madhappy.com/products/puma-knit-polo-alabaster",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Puma-Pointelle-Jersey-Flat-Alabaster-01.jpg?v=1760986118&width=400",
+     "g": "U",
+     "c": "Tops"
+    },
+    {
+     "title": "Classics Fleece Short",
+     "pct": 23,
+     "price": 92.0,
+     "compare": 120.0,
+     "url": "https://madhappy.com/products/classics-fleece-short-3",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Ecomm-Exclusive-Fleece-Short-Flat-Optic-01.jpg?v=1724172600&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Dad Hat",
+     "pct": 20,
+     "price": 56.0,
+     "compare": 70.0,
+     "url": "https://madhappy.com/products/hamptons-dad-hat-ink",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-East-Hampton-Dad-Hat-Flat-Ink-01.jpg?v=1747788588&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Arch Fleece Sweatpant",
+     "pct": 20,
+     "price": 148.0,
+     "compare": 185.0,
+     "url": "https://madhappy.com/products/west-hollywood-arch-fleece-sweatpant-2",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-West-Hollywood-Fleece-Sweatpant-Flat-Mauve-01.jpg?v=1746207540&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Arch Fleece Sweatpant",
+     "pct": 20,
+     "price": 148.0,
+     "compare": 185.0,
+     "url": "https://madhappy.com/products/west-hollywood-arch-fleece-sweatpant",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-West-Hollywood-Fleece-Sweatpant-Flat-Sage-01.jpg?v=1746207529&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Arch Fleece Hoodie",
+     "pct": 20,
+     "price": 180.0,
+     "compare": 225.0,
+     "url": "https://madhappy.com/products/west-hollywood-arch-fleece-hoodie-5",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/PinkFront.jpg?v=1749670041&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Classics Fleece Straight Sweatpant",
+     "pct": 20,
+     "price": 128.0,
+     "compare": 160.0,
+     "url": "https://madhappy.com/products/classics-fleece-straight-sweatpant-azure",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Pre-Summer-Classics-Fleece-Straight-Leg-Sweatpant-Flat-Azure-01.jpg?v=1741645821&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Arch Heavyweight Hoodie",
+     "pct": 20,
+     "price": 180.0,
+     "compare": 225.0,
+     "url": "https://madhappy.com/products/huntington-beach-arch-heavyweight-hoodie",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/040125-Madhappy-Flats4168.jpg?v=1748392801&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Cooper Fleece Sweatpant",
+     "pct": 20,
+     "price": 140.0,
+     "compare": 175.0,
+     "url": "https://madhappy.com/products/cooper-fleece-sweatpant-whitecap",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spring-Cooper-Capsule-Fleece-Sweatpant-Flat-Whitecap-01_cf7fd0dd-fc4a-42c0-8429-202caa44c458.jpg?v=1743092480&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Arch Fleece Sweatpant",
+     "pct": 20,
+     "price": 148.0,
+     "compare": 185.0,
+     "url": "https://madhappy.com/products/west-hollywood-arch-fleece-sweatpant-white",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-LA-Exclusives-Arch-Heavy-Weight-Fleece-Sweatpant-Flat-White-01.jpg?v=1740431382&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Classics Midweight Fleece Hoodie",
+     "pct": 20,
+     "price": 140.0,
+     "compare": 175.0,
+     "url": "https://madhappy.com/products/classics-midweight-fleece-hoodie-clover",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-Classics-Fleece-Hoodie-Flat-Clover-01.jpg?v=1755293725&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Knit Straight Pant",
+     "pct": 20,
+     "price": 180.0,
+     "compare": 225.0,
+     "url": "https://madhappy.com/products/knit-straight-pant-heather-steel",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-Classics-Sweater-Lounge-Pant-Flat-Heather-Steel-01.jpg?v=1755294354&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Classics Fleece Zip Up",
+     "pct": 20,
+     "price": 148.0,
+     "compare": 185.0,
+     "url": "https://madhappy.com/products/classics-fleece-zip-up-hazelnut",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Winter-Classics-Heavyweight-Fleece-Zip-Up-Flat-Hazelnut-01_5cb0d5e9-4d72-4dad-874b-a88255a8cb8b.jpg?v=1759446925&width=400",
+     "g": "U",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Classics Fleece Straight Sweatpant",
+     "pct": 20,
+     "price": 132.0,
+     "compare": 165.0,
+     "url": "https://madhappy.com/products/classics-fleece-straight-sweatpant-hazelnut",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Winter-Classics-Heavyweight-Fleece-Straight-Sweatpant-Flat-Hazelnut-01_ee1d8981-049c-4ff5-bfe4-21af393737c7.jpg?v=1759424353&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Arch Fleece Straight Sweatpant",
+     "pct": 20,
+     "price": 148.0,
+     "compare": 185.0,
+     "url": "https://madhappy.com/products/laguna-beach-arch-fleece-straight-sweatpant",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-SCP-Exclusive-Fleece-Sweatpant-Flat-Santal-01.jpg?v=1754959790&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Blue Ditsy Cooper Fleece Sweatpant",
+     "pct": 20,
+     "price": 140.0,
+     "compare": 175.0,
+     "url": "https://madhappy.com/products/blue-ditsy-cooper-fleece-sweatpant-loch",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Pointelle-X-Weight-Fleece-Sweatpant-Flat-Loch-02.jpg?v=1754062111&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Gap Mad Hoodie",
+     "pct": 20,
+     "price": 95.0,
+     "compare": 119.0,
+     "url": "https://madhappy.com/products/gap-mad-hoodie",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Gap-Mad-Hoodie-Flat-Meadow-01.jpg?v=1721954402&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Roxy Side Tie Bikini Bottom",
+     "pct": 20,
+     "price": 40.0,
+     "compare": 50.0,
+     "url": "https://madhappy.com/products/roxy-side-tie-bikini-bottom-roxy-star",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-Tie-Side-Bikini-Bottom-Flat-Roxy-Star-02.jpg?v=1783018243&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Roxy Shrunken Zip Up",
+     "pct": 20,
+     "price": 116.0,
+     "compare": 145.0,
+     "url": "https://madhappy.com/products/roxy-french-terry-shrunken-zip-up-birch",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-French-Terry-Shrunken-Full-Zip-Flat-Birch-01.jpg?v=1783023645&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Roxy Mini Sweater Short",
+     "pct": 20,
+     "price": 88.0,
+     "compare": 110.0,
+     "url": "https://madhappy.com/products/roxy-mini-sweater-short-birch",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-Rib-Mini-Short-Birch-01.jpg?v=1783024035&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Roxy Tiered Mini Skirt",
+     "pct": 20,
+     "price": 68.0,
+     "compare": 85.0,
+     "url": "https://madhappy.com/products/roxy-tiered-mini-skirt-white",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-Cotten-Woven-Skirt-Flat-White-01.jpg?v=1783023423&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Roxy Shrunken Tee",
+     "pct": 20,
+     "price": 68.0,
+     "compare": 85.0,
+     "url": "https://madhappy.com/products/roxy-shrunken-tee-kelp",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-Shrunken-Tee-Flat-Kelp-01.jpg?v=1783358224&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Roxy Spaghetti Strap Tank Top",
+     "pct": 20,
+     "price": 68.0,
+     "compare": 85.0,
+     "url": "https://madhappy.com/products/roxy-spaghetti-strap-tank-top-surf-floral",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-Spaghetti-Strap-Tank-Top-Flat-Surf-Floral-01.jpg?v=1783019007&width=400",
+     "g": "W",
+     "c": "Tops"
+    }
+   ]
+  },
+  {
    "brand": "Loeffler Randall",
    "domain": "www.loefflerrandall.com",
    "cat": "designer",
@@ -6597,8 +7519,8 @@
    "domain": "www.ullajohnson.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1044,
-   "on_sale": 384,
+   "checked": 1043,
+   "on_sale": 383,
    "max_pct": 60,
    "median_pct": 50,
    "top": [
@@ -8519,624 +9441,12 @@
    ]
   },
   {
-   "brand": "Madhappy",
-   "domain": "madhappy.com",
-   "cat": "american",
-   "currency": "USD",
-   "checked": 936,
-   "on_sale": 202,
-   "max_pct": 69,
-   "median_pct": 20,
-   "top": [
-    {
-     "title": "Cotton Crew Sock",
-     "pct": 69,
-     "price": 11.0,
-     "compare": 36.0,
-     "url": "https://madhappy.com/products/cotton-crew-sock",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Holiday-Gifting-Socks-3-Pack-Flat-01_3206ee01-c89a-4877-a34d-80a6ec57db88.jpg?v=1733176308&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Lakers Basketball Fleece Short",
-     "pct": 60,
-     "price": 54.0,
-     "compare": 135.0,
-     "url": "https://madhappy.com/products/lakers-basketball-fleece-short-grapevine",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Lakers-Fleece-Short-Flat-Grapevine-01_a337b767-dd9c-4da9-91f5-e2b7d4f16068.jpg?v=1763066028&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hanes Pointelle Tank Top",
-     "pct": 50,
-     "price": 25.0,
-     "compare": 50.0,
-     "url": "https://madhappy.com/products/summer-hanes-pointelle-tank-top-moss",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Tank-Top-Flat-Moss-01.jpg?v=1778116590&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Hanes Pointelle Tank Top",
-     "pct": 50,
-     "price": 25.0,
-     "compare": 50.0,
-     "url": "https://madhappy.com/products/summer-hanes-pointelle-tank-top-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Tank-Top-Flat-Navy-01.jpg?v=1778116655&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Hanes Pointelle Boy Short",
-     "pct": 49,
-     "price": 18.0,
-     "compare": 35.0,
-     "url": "https://madhappy.com/products/summer-hanes-pointelle-booty-short-moss",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Booty-Shorts-Flat-Moss-01.jpg?v=1778110779&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hanes Pointelle Boy Short",
-     "pct": 49,
-     "price": 18.0,
-     "compare": 35.0,
-     "url": "https://madhappy.com/products/summer-hanes-pointelle-booty-short-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Booty-Shorts-Flat-Navy-01.jpg?v=1778110848&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hanes Pointelle Lounge Pant",
-     "pct": 49,
-     "price": 48.0,
-     "compare": 95.0,
-     "url": "https://madhappy.com/products/summer-hanes-pointelle-lounge-pant-moss",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Lounge-Pant-Flat-Moss-01.jpg?v=1778110920&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hanes Pointelle Lounge Pant",
-     "pct": 49,
-     "price": 48.0,
-     "compare": 95.0,
-     "url": "https://madhappy.com/products/summer-hanes-pointelle-lounge-pant-vanilla",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Lounge-Pant-Flat-Vanilla-01.jpg?v=1778110983&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hanes Pointelle Jogger",
-     "pct": 49,
-     "price": 48.0,
-     "compare": 95.0,
-     "url": "https://madhappy.com/products/womens-hanes-pointelle-jogger-sol",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Hanes-Pointelle-Jogger-Flat-Sol-01.jpg?v=1770308611&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hanes Pointelle Low Rise Brief",
-     "pct": 48,
-     "price": 13.0,
-     "compare": 25.0,
-     "url": "https://madhappy.com/products/summer-hanes-pointelle-low-rise-brief-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Low-Rise-Brief-Flat-Navy-01.jpg?v=1778116132&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hanes Pointelle Bralette",
-     "pct": 48,
-     "price": 13.0,
-     "compare": 25.0,
-     "url": "https://madhappy.com/products/summer-hanes-pointelle-bralette-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Bralette-Flat-Navy-01.jpg?v=1778116355&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Hanes Pointelle Low Rise Brief",
-     "pct": 48,
-     "price": 13.0,
-     "compare": 25.0,
-     "url": "https://madhappy.com/products/womens-hanes-pointelle-low-rise-brief-light-gray-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Hanes-Pointelle-Low-Rise-Brief-Flat-Light-Heather-Grey-01.jpg?v=1770308389&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hanes Pointelle Bralette",
-     "pct": 48,
-     "price": 13.0,
-     "compare": 25.0,
-     "url": "https://madhappy.com/products/womens-hanes-pointelle-bralette-light-gray-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Hanes-Pointelle-LBralette-Flat-Light-Heather-Grey-01.jpg?v=1770308520&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Baby-G",
-     "pct": 43,
-     "price": 43.0,
-     "compare": 75.0,
-     "url": "https://madhappy.com/products/baby-g",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-G-Shock-Watch-Flat-02.jpg?v=1766006867&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Yankees '47 Hitch",
-     "pct": 40,
-     "price": 42.0,
-     "compare": 70.0,
-     "url": "https://madhappy.com/products/yankees-47-hitch-york",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-NY-Hat-Flat-Black-01.jpg?v=1738968999&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Yankees '47 Hitch",
-     "pct": 40,
-     "price": 42.0,
-     "compare": 70.0,
-     "url": "https://madhappy.com/products/yankees-super-47-hitch",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-NY-Yankee-Hat-Flat-Navy-01.jpg?v=1737760162&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Yankees '47 Clean Up",
-     "pct": 40,
-     "price": 42.0,
-     "compare": 70.0,
-     "url": "https://madhappy.com/products/yankees-47-clean-up-york",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Yankees-Misc-Dad-Hat-Flat-Navy-01.jpg?v=1750890554&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Hanes Pointelle Crewneck Cardigan",
-     "pct": 40,
-     "price": 45.0,
-     "compare": 75.0,
-     "url": "https://madhappy.com/products/summer-hanes-pointelle-crewneck-cardigan-moss",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Cardigan-Flat-Moss-01.jpg?v=1778116445&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Hanes Pointelle Crewneck Cardigan",
-     "pct": 40,
-     "price": 45.0,
-     "compare": 75.0,
-     "url": "https://madhappy.com/products/summer-hanes-pointelle-crewneck-cardigan-vanilla",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Cardigan-Flat-Vanilla-01.jpg?v=1778116509&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Hanes Pointelle Baby Tee",
-     "pct": 40,
-     "price": 30.0,
-     "compare": 50.0,
-     "url": "https://madhappy.com/products/womens-hanes-pointelle-baby-tee-sol",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Hanes-Pointelle-Baby-Tee-Flat-Sol-01.jpg?v=1770308703&width=400",
-     "g": "U",
-     "c": "Tops"
-    },
-    {
-     "title": "Hanes Pointelle Baby Tee",
-     "pct": 40,
-     "price": 30.0,
-     "compare": 50.0,
-     "url": "https://madhappy.com/products/womens-hanes-pointelle-baby-tee-light-gray-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Hanes-Pointelle-Baby-Tee-Flat-Light-Heather-Grey-01.jpg?v=1770308766&width=400",
-     "g": "U",
-     "c": "Tops"
-    },
-    {
-     "title": "Minnie Mouse Hearts Crewneck",
-     "pct": 40,
-     "price": 111.0,
-     "compare": 185.0,
-     "url": "https://madhappy.com/products/valentines-day-disney-crewneck-tofu",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-V-Day-Disney-High-Rib-Crewneck-Flat-Tofu-01.jpg?v=1768948881&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Crocs Platform Clog",
-     "pct": 40,
-     "price": 48.0,
-     "compare": 80.0,
-     "url": "https://madhappy.com/products/crocs-platform-3",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Platform-Crocs-Flat-Petunia-02.jpg?v=1767996297&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Crocs Platform Clog",
-     "pct": 40,
-     "price": 48.0,
-     "compare": 80.0,
-     "url": "https://madhappy.com/products/crocs-platform-2",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Platform-Crocs-Flat-White-02.jpg?v=1767996340&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Crocs Platform Clog",
-     "pct": 40,
-     "price": 48.0,
-     "compare": 80.0,
-     "url": "https://madhappy.com/products/crocs-platform",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Platform-Crocs-Flat-Buttercup-02.jpg?v=1767996487&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Shrunken Pullover Sweater Hoodie",
-     "pct": 40,
-     "price": 150.0,
-     "compare": 250.0,
-     "url": "https://madhappy.com/products/pullover-sweater-hoodie-toffee",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Winter-Gifting-Classics-Pullover-Sweater-Hoodie-Flat-Tofee-01.jpg?v=1762277730&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Shrunken Pullover Sweater Hoodie",
-     "pct": 40,
-     "price": 150.0,
-     "compare": 250.0,
-     "url": "https://madhappy.com/products/pullover-sweater-hoodie-light-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Winter-Classics-Pullover-Sweater-Hoodie-Flat-Light-Heather-Grey-01.jpg?v=1759342640&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Roxy Printed Skirt",
-     "pct": 31,
-     "price": 59.0,
-     "compare": 85.0,
-     "url": "https://madhappy.com/products/roxy-cotton-skirt-aop-tidal-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-All-Over-Print-Skirt-Flat-Tidal-Stripe-01.jpg?v=1783017643&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Classics Fleece Mockneck",
-     "pct": 30,
-     "price": 115.0,
-     "compare": 165.0,
-     "url": "https://madhappy.com/products/classics-fleece-mockneck-butter",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Classics-Fleece-Mockneck-Flat-Butter-01.jpg?v=1794949507&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Roxy Shrunken Polo",
-     "pct": 29,
-     "price": 67.0,
-     "compare": 95.0,
-     "url": "https://madhappy.com/products/roxy-shrunken-polo-seabreeze",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-Shrunken-Polo-Flat-Seabreeze-01_c69cddb0-018d-4b9b-927a-471aca0050bd.jpg?v=1783530428&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Classics Shrunken Tee",
-     "pct": 29,
-     "price": 46.0,
-     "compare": 65.0,
-     "url": "https://madhappy.com/products/shrunken-tee-hazelnut",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Womens-Shrunken-Tee-Flat-Hazelnut-01.jpg?v=1778110582&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Roxy Bottle Opener",
-     "pct": 28,
-     "price": 18.0,
-     "compare": 25.0,
-     "url": "https://madhappy.com/products/roxy-bottle-opener-blue-ocean",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-Bottle-Opener-Magnet-Flat-01.jpg?v=1783017471&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Classics Fleece Short",
-     "pct": 23,
-     "price": 92.0,
-     "compare": 120.0,
-     "url": "https://madhappy.com/products/classics-fleece-short-3",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Ecomm-Exclusive-Fleece-Short-Flat-Optic-01.jpg?v=1724172600&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Yankees All Over Embroidered Fleece Zip Up",
-     "pct": 20,
-     "price": 200.0,
-     "compare": 250.0,
-     "url": "https://madhappy.com/products/yankees-all-over-embroidered-fleece-zip-up-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Yankees-All-Over-Embr-Fleece-Zip-Up-Hoodie-Flat-Hoodie-Flat-Navy-01_414c1e2c-7bd1-497a-bf4d-9e6ca75d0844.jpg?v=1759175903&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "PUMA Foldover Lounge Pant",
-     "pct": 20,
-     "price": 96.0,
-     "compare": 120.0,
-     "url": "https://madhappy.com/products/puma-foldover-lounge-pant-willow",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Puma-Foldover-Lounge-Pant-Flat-Willow-01.jpg?v=1787861153&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "PUMA T7 Dolman Sweater Hoodie",
-     "pct": 20,
-     "price": 160.0,
-     "compare": 200.0,
-     "url": "https://madhappy.com/products/puma-dolman-sweater-hoodie-willow",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Puma-Dolman-Sleeve-Sweater-FZ-Hoodie-Flat-Willow-01.jpg?v=1787861986&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "PUMA T7 Dolman Sweater Hoodie",
-     "pct": 20,
-     "price": 160.0,
-     "compare": 200.0,
-     "url": "https://madhappy.com/products/puma-dolman-sweater-hoodie-bluespruce",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Puma-Dolman-Sleeve-Sweater-FZ-Hoodie-Flat-Bluespruce-01.jpg?v=1787861910&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "PUMA Foldover Lounge Pant",
-     "pct": 20,
-     "price": 96.0,
-     "compare": 120.0,
-     "url": "https://madhappy.com/products/puma-foldover-lounge-pant-ironwood",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Puma-Foldover-Lounge-Pant-Flat-Ironwood-01.jpg?v=1787861501&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "PUMA Foldover Lounge Pant",
-     "pct": 20,
-     "price": 96.0,
-     "compare": 120.0,
-     "url": "https://madhappy.com/products/puma-foldover-lounge-pant-bluespruce",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Puma-Foldover-Lounge-Pant-Flat-Bluespruce-01.jpg?v=1787861637&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Lightweight Knit Lounge Pant",
-     "pct": 20,
-     "price": 156.0,
-     "compare": 195.0,
-     "url": "https://madhappy.com/products/lightweight-sweater-lounge-pant-charcoal-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-Classics-LT-WT-Sweater-Lounge-Pant-Flat-Charcoal-Heather-01.jpg?v=1786492012&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Lightweight Knit Hoodie",
-     "pct": 20,
-     "price": 180.0,
-     "compare": 225.0,
-     "url": "https://madhappy.com/products/lightweight-knitted-hoodie-charcoal-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-Classics-Lightweight-Knitted-Hoodie-Flat-Charcoal-Heather-01.jpg?v=1786491911&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Polo Sweater",
-     "pct": 20,
-     "price": 180.0,
-     "compare": 225.0,
-     "url": "https://madhappy.com/products/polo-sweater-opal",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-Classics-Polo-Sweater-Flat-Opal-01.jpg?v=1786492098&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Cotton Sweater Lounge Pant",
-     "pct": 20,
-     "price": 180.0,
-     "compare": 225.0,
-     "url": "https://madhappy.com/products/cotton-sweater-lounge-pant-bay-leaf",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-Classics-Cotton-Sweater-Lounge-Pant-Flat-Bay-Leaf-01.jpg?v=1786489748&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cotton Sweater Lounge Pant",
-     "pct": 20,
-     "price": 180.0,
-     "compare": 225.0,
-     "url": "https://madhappy.com/products/cotton-sweater-lounge-pant-opal",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-Classics-Cotton-Sweater-Lounge-Pant-Flat-Opal-01.jpg?v=1786489820&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Cotton Pullover Sweater Hoodie",
-     "pct": 20,
-     "price": 200.0,
-     "compare": 250.0,
-     "url": "https://madhappy.com/products/cotton-pullover-sweater-hoodie-bay-leaf",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-Classics-Cotton-Sweater-Pullover-Hoodie-Flat-Bay-Leaf-01.jpg?v=1786489911&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Cotton Pullover Sweater Hoodie",
-     "pct": 20,
-     "price": 200.0,
-     "compare": 250.0,
-     "url": "https://madhappy.com/products/cotton-pullover-sweater-hoodie-opal",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-Classics-Cotton-Sweater-Pullover-Hoodie-Flat-Opal-01.jpg?v=1786489987&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Classics Heavyweight Tee",
-     "pct": 20,
-     "price": 60.0,
-     "compare": 75.0,
-     "url": "https://madhappy.com/products/classics-heavyweight-tee-tar",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-Classics-Heavy-Weight-Fleece-TShirt-Flat-Tar-01_de50a1a2-3be3-4152-8274-3f63a48ce87f.jpg?v=1786991902&width=400",
-     "g": "U",
-     "c": "Tops"
-    },
-    {
-     "title": "Classics Fleece Sweatpant",
-     "pct": 20,
-     "price": 132.0,
-     "compare": 165.0,
-     "url": "https://madhappy.com/products/classics-fleece-sweatpant-moonstone",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-Classics-Fleece-Sweatpant-Flat-Moonstone-01_bb44a5e3-d4f6-4803-ab84-8a178fdb04c6.jpg?v=1787092115&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Classics Fleece Sweatpant",
-     "pct": 20,
-     "price": 132.0,
-     "compare": 165.0,
-     "url": "https://madhappy.com/products/classics-fleece-sweatpant-pomelo",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-Classics-Fleece-Sweatpant-Flat-Pomelo-01.jpg?v=1786491443&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Classics Fleece Crewneck",
-     "pct": 20,
-     "price": 132.0,
-     "compare": 165.0,
-     "url": "https://madhappy.com/products/classics-fleece-crewneck-opal",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-Classics-Fleece-Crewneck-Flat-Opal-01.jpg?v=1786490255&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Classics Fleece Crewneck",
-     "pct": 20,
-     "price": 132.0,
-     "compare": 165.0,
-     "url": "https://madhappy.com/products/classics-fleece-crewneck-bay-leaf",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-Classics-Fleece-Crewneck-Flat-Bay-Leaf-01.jpg?v=1786490319&width=400",
-     "g": "U",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Classics Lightweight Fleece Straight Sweatpant",
-     "pct": 20,
-     "price": 124.0,
-     "compare": 155.0,
-     "url": "https://madhappy.com/products/classics-lightweight-fleece-straight-sweatpant-inkstone",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Light-Weight-Straight-Leg-Sweatpant-Flat-Inkstone-01.jpg?v=1785443301&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Roxy Side Tie Bikini Bottom",
-     "pct": 20,
-     "price": 40.0,
-     "compare": 50.0,
-     "url": "https://madhappy.com/products/roxy-side-tie-bikini-bottom-roxy-star",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-Tie-Side-Bikini-Bottom-Flat-Roxy-Star-02.jpg?v=1783018243&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Roxy Shrunken Zip Up",
-     "pct": 20,
-     "price": 116.0,
-     "compare": 145.0,
-     "url": "https://madhappy.com/products/roxy-french-terry-shrunken-zip-up-birch",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-French-Terry-Shrunken-Full-Zip-Flat-Birch-01.jpg?v=1783023645&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Roxy Mini Sweater Short",
-     "pct": 20,
-     "price": 88.0,
-     "compare": 110.0,
-     "url": "https://madhappy.com/products/roxy-mini-sweater-short-birch",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-Rib-Mini-Short-Birch-01.jpg?v=1783024035&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Roxy Tiered Mini Skirt",
-     "pct": 20,
-     "price": 68.0,
-     "compare": 85.0,
-     "url": "https://madhappy.com/products/roxy-tiered-mini-skirt-white",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-Cotten-Woven-Skirt-Flat-White-01.jpg?v=1783023423&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Roxy Shrunken Tee",
-     "pct": 20,
-     "price": 68.0,
-     "compare": 85.0,
-     "url": "https://madhappy.com/products/roxy-shrunken-tee-kelp",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-Shrunken-Tee-Flat-Kelp-01.jpg?v=1783358224&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Roxy Spaghetti Strap Tank Top",
-     "pct": 20,
-     "price": 68.0,
-     "compare": 85.0,
-     "url": "https://madhappy.com/products/roxy-spaghetti-strap-tank-top-surf-floral",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-Spaghetti-Strap-Tank-Top-Flat-Surf-Floral-01.jpg?v=1783019007&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Roxy Spaghetti Strap Tank Top",
-     "pct": 20,
-     "price": 68.0,
-     "compare": 85.0,
-     "url": "https://madhappy.com/products/roxy-spaghetti-strap-tank-top-tidal-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-Spaghetti-Strap-Tank-Top-Flat-Tidal-Stripe-01.jpg?v=1783018926&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Roxy Printed Skirt",
-     "pct": 20,
-     "price": 68.0,
-     "compare": 85.0,
-     "url": "https://madhappy.com/products/roxy-cotton-skirt-aop-surf-floral",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Roxy-All-Over-Print-Skirt-Flat-Surf-Floral-01.jpg?v=1783017704&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    }
-   ]
-  },
-  {
    "brand": "Stine Goya",
    "domain": "www.stinegoya.com",
    "cat": "scandi",
    "currency": "DKK",
-   "checked": 280,
-   "on_sale": 193,
+   "checked": 281,
+   "on_sale": 194,
    "max_pct": 50,
    "median_pct": 50,
    "top": [
@@ -9179,6 +9489,16 @@
      "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Boxy_T-Shirt-Top-SG-EX26-T300-2584-Checks.jpg?v=1786604320&width=400",
      "g": "W",
      "c": "Tops"
+    },
+    {
+     "title": "Long Sleeve Mini Dress - Echoes In Flowers",
+     "pct": 50,
+     "price": 799.5,
+     "compare": 1599.0,
+     "url": "https://www.stinegoya.com/products/long-sleeve-mini-dress-dress-echoes-in-flowers",
+     "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Long_Sleeve_Mini_Dress-Dress-SG-AW26-D336-2542-Echoes_In_Flowers.jpg?v=1798458535&width=400",
+     "g": "W",
+     "c": "Dresses"
     },
     {
      "title": "Tied A-Line Dress - Polka",
@@ -9377,16 +9697,6 @@
      "compare": 1899.0,
      "url": "https://www.stinegoya.com/products/draped-sleeveless-top-top-sky-blue",
      "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Draped_Sleeveless_Top-Top-SG-AW26-T254-2538-Sky_Blue-2.jpg?v=1786346448&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Boatneck Draped Top - Black",
-     "pct": 50,
-     "price": 849.5,
-     "compare": 1699.0,
-     "url": "https://www.stinegoya.com/products/boatneck-draped-top-top-black",
-     "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Boatneck_Draped_Top-Top-SG-AW26-T252-2554-Black-2.jpg?v=1786346434&width=400",
      "g": "W",
      "c": "Tops"
     }
@@ -10151,8 +10461,8 @@
    "domain": "www.allbirds.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 325,
-   "on_sale": 171,
+   "checked": 323,
+   "on_sale": 170,
    "max_pct": 60,
    "median_pct": 30,
    "top": [
@@ -10527,12 +10837,12 @@
      "c": "Shoes"
     },
     {
-     "title": "Men's Golf Dasher - Blizzard/Burnt Olive (Medium Gum Sole)",
+     "title": "Men's Canvas Cruiser - Port (Natural White Sole)",
      "pct": 30,
-     "price": 105.0,
-     "compare": 150.0,
-     "url": "https://www.allbirds.com/products/mens-golf-dasher-blizzard-burnt-olive",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12456_26Q1_Golf-Dasher-Blizzard-Burnt-Olive-Medium-Gm_PDP_LEFT_b0afba41-32ae-4837-8cd2-0458cac0c22b.png?v=1765238044&width=400",
+     "price": 52.5,
+     "compare": 75.0,
+     "url": "https://www.allbirds.com/products/mens-cruiser-canvas-port",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12848_26Q1_Cruiser-Canvas-Port-Natural-White-Sole_PDP_LEFT.png?v=1774478033&width=400",
      "g": "M",
      "c": "Shoes"
     },
@@ -11475,8 +11785,8 @@
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 958,
-   "on_sale": 130,
+   "checked": 950,
+   "on_sale": 135,
    "max_pct": 56,
    "median_pct": 30,
    "top": [
@@ -11499,6 +11809,56 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/A0096W_04455_b1_s1_a1_1_m100.jpg?v=1662429412&width=400",
      "g": "W",
      "c": "Accessories"
+    },
+    {
+     "title": "Goddess Ribbed Short Sleeve Dress - Black",
+     "pct": 41,
+     "price": 64.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/w8201r-goddess-ribbed-short-sleeve-dress-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8201R_01_b1_s1_a1_1_m91.jpg?v=1761939954&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Alosoft Head Start Bra - Navy",
+     "pct": 41,
+     "price": 40.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w9744r-alosoft-head-start-bra-navy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9744R_03842_b1_s1_a1_1_m76_3978440e-b87a-4031-a3d3-81655511a72d.jpg?v=1707419438&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "5\" Airlift Energy Short - Red Hot Summer",
+     "pct": 41,
+     "price": 52.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/w6295r-airlift-energy-short-red-hot-summer",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6295R_04356_b1_s1_a1_1_m54.jpg?v=1723765060&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Striped Mesh Synergy Long Sleeve Dress - Soft Terracotta",
+     "pct": 41,
+     "price": 76.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/w8234r-striped-mesh-synergy-long-sleeve-dress-soft-terracotta",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8234R_05278_b1_s1_a1_1_m174_9ed9a818-7fb9-4363-9bfd-17f78954a6fb.jpg?v=1709941074&width=400",
+     "g": "W",
+     "c": "Swim"
+    },
+    {
+     "title": "Alosoft High-Waist Head Start Legging - Athletic Heather Grey",
+     "pct": 41,
+     "price": 70.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/w51384r-alosoft-high-waist-head-start-legging-athletic-heather-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51384R_02910_b1_s1_a1_1_m184.jpg?v=1724271145&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
      "title": "Alosoft Head Start Bra - Athletic Heather Grey",
@@ -11529,6 +11889,36 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05541_b1_s1_a1_1_m76.jpg?v=1734054623&width=400",
      "g": "W",
      "c": "Tops"
+    },
+    {
+     "title": "Unisex Throwback Sock - Marathon Blue/White",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0357u-unisex-throwback-sock-marathon-blue-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0357U_06140_b1_s1_a1.jpg?v=1742097839&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Unisex Half-Crew Throwback Sock - Smoky Quartz/White",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-smoky-quartz-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_03469_b1_s1_a1.jpg?v=1741696849&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Unisex Half-Crew Throwback Sock - White/Spruce Green",
+     "pct": 32,
+     "price": 23.0,
+     "compare": 34.0,
+     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-white-spruce-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_06054_b1_s1_a1.jpg?v=1739414508&width=400",
+     "g": "U",
+     "c": "Accessories"
     },
     {
      "title": "Alosoft Headband - Spearmint",
@@ -11621,22 +12011,22 @@
      "c": "Accessories"
     },
     {
-     "title": "4\" Alosoft High-Waist Heart Throb Short - Seashell Blue Heather/White",
+     "title": "Dreamscape Tennis Skirt - Macadamia",
      "pct": 31,
-     "price": 58.0,
-     "compare": 84.0,
-     "url": "https://www.aloyoga.com/products/w6518r-alosoft-heart-throb-short-seashell-blue-heather-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6518R_06355_b1_s1_a6_m218.jpg?v=1749466690&width=400",
+     "price": 61.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/w6509r-dreamscape-tennis-skirt-macadamia",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6509R_04831_b2_s1_a1_m18.jpg?v=1747040659&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Airlift Down The Line Tennis Skirt - Smoky Quartz",
+     "title": "Alosoft High-Waist 7/8 Highlight Legging - Winter Ivy",
      "pct": 31,
-     "price": 61.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/w6435r-airlift-down-the-line-tennis-skirt-smoky-quartz",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6435R_02512_b1_s1_a1_m207_6e639f76-2df9-4381-9c2f-779c2f8f282b.jpg?v=1774653202&width=400",
+     "price": 75.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/w51104r-alosoft-high-waist-7-8-highlight-legging-winter-ivy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51104R_05819_b1_s1_a1_1_m191.jpg?v=1732300996&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -11651,94 +12041,14 @@
      "c": "Bottoms"
     },
     {
-     "title": "5\" Airlift Energy Short - Seashell Blue",
+     "title": "Airlift Down The Line Tennis Skirt - Smoky Quartz",
      "pct": 31,
      "price": 61.0,
      "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/w6295r-airlift-energy-short-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6295R_05442_b1_s1_a1_m233.jpg?v=1749463919&width=400",
+     "url": "https://www.aloyoga.com/products/w6435r-airlift-down-the-line-tennis-skirt-smoky-quartz",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6435R_02512_b1_s1_a1_m207_6e639f76-2df9-4381-9c2f-779c2f8f282b.jpg?v=1774653202&width=400",
      "g": "W",
      "c": "Bottoms"
-    },
-    {
-     "title": "Airbrush Better Together Bra - Spearmint/White",
-     "pct": 31,
-     "price": 61.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/w9918r-airbrush-better-together-bra-spearmint-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9918R_06332_b2_s1_a1_m191.jpg?v=1747885542&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Flip It Mini Skort - Taupe",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/w6485r-flip-it-mini-skort-taupe",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6485R_04481_b1_s1_a1_m54.jpg?v=1750412743&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "High-Waist Airbrush Legging - Crystal Clear Blue",
-     "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/w5473r-high-waist-airbrush-legging-crystal-clear-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5473R_06030_b1_s1_a1_m189.jpg?v=1743709215&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Coastal Terry Button Up - Black",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/m1235r-coastal-terry-button-up-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1235R_01_b1_s1_a1_1_m221.jpg?v=1759331491&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Airlift Charger Bra - Crystal Clear Blue/White",
-     "pct": 31,
-     "price": 47.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9844r-airlift-charger-bra-crystal-clear-blue-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9844R_06047_b1_s1_a1_m189.jpg?v=1743076565&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Doubles Only Bra Tank - Ivory",
-     "pct": 31,
-     "price": 58.0,
-     "compare": 84.0,
-     "url": "https://www.aloyoga.com/products/w9768r-doubles-only-bra-tank-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9768R_03299_b1_s1_a1_1_m18.jpg?v=1717801350&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Satin Off-Duty Cap - Taupe Satin",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/a0637u-satin-off-duty-cap-taupe-satin",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0637U_05785_b1_s1_a1.jpg?v=1717626505&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Chill Crew Neck Pullover - Mushroom",
-     "pct": 31,
-     "price": 75.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/m3207r-chill-crew-pullover-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3207R_05498_b1_s1_a1_1_m214_05ab9333-742e-46b9-9890-cc7a69e265e9.jpg?v=1740090748&width=400",
-     "g": "M",
-     "c": "Outerwear"
     },
     {
      "title": "Triumph Tee - Seashell Blue",
@@ -11801,34 +12111,24 @@
      "c": "Bottoms"
     },
     {
-     "title": "Cable Knit Crew Neck Sweater - Athletic Heather Grey",
+     "title": "Performance On-The-Go Jacket - Marathon Blue",
      "pct": 30,
-     "price": 159.0,
-     "compare": 228.0,
-     "url": "https://www.aloyoga.com/products/m3222r-cable-knit-crew-neck-sweater-athletic-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3222R_02910_b1_s1_a1_1_m221_8c8b35bd-088f-472e-8a7b-1329b6c88998.jpg?v=1732041571&width=400",
+     "price": 138.0,
+     "compare": 198.0,
+     "url": "https://www.aloyoga.com/products/m4187r-performance-on-the-go-jacket-marathon-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4187R_06037_b1_s1_a005_1_m214.jpg?v=1744466148&width=400",
      "g": "M",
      "c": "Outerwear"
     },
     {
-     "title": "Elevate Waffle Long Sleeve Crew - Bone",
+     "title": "Takeaway Track Pant - Limestone",
      "pct": 30,
-     "price": 89.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/m3265r-elevate-waffle-long-sleeve-crew-bone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3265R_03040_b1_s1_a1_1_m221.jpg?v=1732230757&width=400",
+     "price": 103.0,
+     "compare": 148.0,
+     "url": "https://www.aloyoga.com/products/m5172r-takeaway-track-pant-limestone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5172R_04457_b1_s1_a1_m214.jpg?v=1746504008&width=400",
      "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "Women's Plush Lush Sock - Burgundy",
-     "pct": 22,
-     "price": 25.0,
-     "compare": 32.0,
-     "url": "https://www.aloyoga.com/products/a0429w-plush-lush-sock-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0429W_06465_b2_s1_a1.jpg?v=1757540978&width=400",
-     "g": "W",
-     "c": "Accessories"
+     "c": "Bottoms"
     },
     {
      "title": "Unisex Half-Crew Scrunch Sock - Bright Red",
@@ -11851,54 +12151,44 @@
      "c": "Accessories"
     },
     {
-     "title": "Alosoft Sweet Talker Tank - Black",
+     "title": "Airlift Intrigue Bra - Plum Kiss",
      "pct": 21,
-     "price": 46.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/w2775r-alosoft-sweet-talker-tank-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2775R_01_b1_s1_a1_1_m18.jpg?v=1732298493&width=400",
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-plum-kiss",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9557R_0965_b2_s1_a1_dSP26_m242.jpg?v=1769082053&width=400",
      "g": "W",
      "c": "Tops"
     },
     {
-     "title": "Notable Beanie - Bright Red",
+     "title": "Chill Short - Eclipse Blue",
      "pct": 21,
      "price": 62.0,
      "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0499u-notable-beanie-bright-red-mens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0499U_06662_b1_s1_a3.jpg?v=1763657683&width=400",
+     "url": "https://www.aloyoga.com/products/m6122r-chill-short-eclipse-blue-womens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_05600_b1_s1_a1_1_m177.jpg?v=1734054653&width=400",
      "g": "U",
-     "c": "Accessories"
+     "c": "Bottoms"
     },
     {
-     "title": "Notable Beanie - Bright Red",
+     "title": "Chill Short - Eclipse Blue",
      "pct": 21,
      "price": 62.0,
      "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/a0499u-notable-beanie-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0499U_06662_b1_s1_a1.jpg?v=1764709575&width=400",
-     "g": "U",
-     "c": "Accessories"
+     "url": "https://www.aloyoga.com/products/m6122r-chill-short-eclipse-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_05600_b1_s1_a5_1_m203.jpg?v=1734054637&width=400",
+     "g": "M",
+     "c": "Bottoms"
     },
     {
-     "title": "90's Claw Clip - Plum Kiss Clear",
+     "title": "Alosoft Back For More Tee - Brownstone",
      "pct": 21,
-     "price": 30.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0286w-90s-claw-clip-plum-kiss-clear",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0286W_0663_b1_s1_a1_dSP26.jpg?v=1769058878&width=400",
+     "price": 54.0,
+     "compare": 68.0,
+     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06659_b1_s1_a2_m189.jpg?v=1762151435&width=400",
      "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Airlift Headband - Clover Green",
-     "pct": 21,
-     "price": 30.0,
-     "compare": 38.0,
-     "url": "https://www.aloyoga.com/products/a0054u-airlift-headband-clover-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0054U_06663_b1_s1_a3.jpg?v=1762859226&width=400",
-     "g": "W",
-     "c": "Accessories"
+     "c": "Bottoms"
     },
     {
      "title": "Alosoft Spotlight Bra - Ballet Pink",
@@ -12069,6 +12359,46 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9351RG_06513_b1_s1_a2_m18.jpg?v=1754633478&width=400",
      "g": "W",
      "c": "Tops"
+    },
+    {
+     "title": "Cropped Sport Star Tank - Black",
+     "pct": 21,
+     "price": 46.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/w2785r-cropped-sport-star-tank-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2785R_01_b1_s1_a1_m241.jpg?v=1745385536&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Airbrush Real Bra Tank - Ballet Pink",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9587r-real-bra-tank-ballet-pink",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9587R_05602_b2_s1_a1_m203.jpg?v=1721935162&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Domain Rib Knit Crew Sweater - Gravel",
+     "pct": 20,
+     "price": 150.0,
+     "compare": 188.0,
+     "url": "https://www.aloyoga.com/products/m3271r-domain-rib-knit-crew-sweater-gravel",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3271R_05438_b1_s3_a1_m180.jpg?v=1731968669&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Waffle Lounge Hoodie - Clover Green",
+     "pct": 20,
+     "price": 118.0,
+     "compare": 148.0,
+     "url": "https://www.aloyoga.com/products/m3311r-waffle-lounge-hoodie-clover-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3311R_06663_b1_s1_a1_m214_208f3581-45de-49c1-9e23-433c7cd87a93.jpg?v=1765999693&width=400",
+     "g": "M",
+     "c": "Outerwear"
     },
     {
      "title": "7\" Repetition Pro Short - Lunar Grey",
@@ -14195,7 +14525,7 @@
    "domain": "kingspider.co",
    "cat": "street",
    "currency": "USD",
-   "checked": 935,
+   "checked": 925,
    "on_sale": 57,
    "max_pct": 59,
    "median_pct": 50,
@@ -14733,7 +15063,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1114,
+   "checked": 1112,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -14766,7 +15096,7 @@
    "domain": "www.buckmason.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 415,
+   "checked": 416,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
