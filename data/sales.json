@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T19:50:14+00:00",
+ "fetched_at": "2026-12-28T01:12:58+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -6597,8 +6597,8 @@
    "domain": "www.ullajohnson.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 1046,
-   "on_sale": 386,
+   "checked": 1044,
+   "on_sale": 384,
    "max_pct": 60,
    "median_pct": 50,
    "top": [
@@ -8519,6 +8519,268 @@
    ]
   },
   {
+   "brand": "Awake NY",
+   "domain": "awakenyclothing.com",
+   "cat": "street",
+   "currency": "USD",
+   "checked": 243,
+   "on_sale": 192,
+   "max_pct": 50,
+   "median_pct": 50,
+   "top": [
+    {
+     "title": "Awake NY x Club América Tee",
+     "pct": 50,
+     "price": 30.0,
+     "compare": 60.0,
+     "url": "https://awakenyclothing.com/products/awake-ny-x-club-america-tee",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-clubamericacollab-whitetee-front.png?v=1794676671&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Awake NY x Club América Tee",
+     "pct": 50,
+     "price": 30.0,
+     "compare": 60.0,
+     "url": "https://awakenyclothing.com/products/awake-ny-x-club-america-tee-copy",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-clubamericacollab-blacktee-front.png?v=1794676600&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Awake NY x Club América Zip Up Hoodie",
+     "pct": 50,
+     "price": 67.5,
+     "compare": 135.0,
+     "url": "https://awakenyclothing.com/products/awake-ny-x-club-america-tee-copy-1",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-clubamerica2026-hoodie-front.png?v=1794615656&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Awake NY x Club América Dad Hat",
+     "pct": 50,
+     "price": 25.0,
+     "compare": 50.0,
+     "url": "https://awakenyclothing.com/products/awake-ny-x-club-america-zip-up-hoodie-copy",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-clubamerica2026-cap-front.png?v=1794615656&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Hand Dip-Dyed Knit",
+     "pct": 50,
+     "price": 30.0,
+     "compare": 60.0,
+     "url": "https://awakenyclothing.com/products/hand-dipped-dyed-sweater-change-name-copy",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12536.jpg?v=1772848817&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Big L 6 Panel Snapback",
+     "pct": 50,
+     "price": 30.0,
+     "compare": 60.0,
+     "url": "https://awakenyclothing.com/products/flamboyant-ent-6-panel-snapback",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/35252E87-B99B-4153-AFA5-4A5CC594B346.jpg?v=1773494806&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Champs Fitted Cap",
+     "pct": 50,
+     "price": 30.0,
+     "compare": 60.0,
+     "url": "https://awakenyclothing.com/products/headcrack-champs-fitted-cap-change-name-copy-1",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12607.jpg?v=1772897807&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Champs Fitted Cap",
+     "pct": 50,
+     "price": 30.0,
+     "compare": 60.0,
+     "url": "https://awakenyclothing.com/products/headcrack-champs-fitted-cap-change-name-copy",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/REDFITTEDFRONT.png?v=1772901100&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Champs Fitted Cap",
+     "pct": 50,
+     "price": 30.0,
+     "compare": 60.0,
+     "url": "https://awakenyclothing.com/products/headcrack-champs-fitted-cap-change-name-1",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12611.jpg?v=1772897807&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
+     "title": "Champs Jersey Zip Up Hoodie",
+     "pct": 50,
+     "price": 72.5,
+     "compare": 145.0,
+     "url": "https://awakenyclothing.com/products/headcrack-champs-jersey-zip-up-hoodie-change-name-1",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12561.jpg?v=1775313603&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Champs Jersey Zip Up Hoodie",
+     "pct": 50,
+     "price": 72.5,
+     "compare": 145.0,
+     "url": "https://awakenyclothing.com/products/headcrack-champs-jersey-zip-up-hoodie-change-name",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12558.jpg?v=1775313613&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "The Big Picture Zip Hoodie",
+     "pct": 50,
+     "price": 82.5,
+     "compare": 165.0,
+     "url": "https://awakenyclothing.com/products/the-big-picture-hoodie",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/801D94C9-5B6D-4008-9F3C-3E33DB1CB458.jpg?v=1773494805&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Collegiate Arch Zip Hoodie",
+     "pct": 50,
+     "price": 82.5,
+     "compare": 165.0,
+     "url": "https://awakenyclothing.com/products/collegiate-arch-zip-hoodie-2",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12569.jpg?v=1772849510&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Collegiate Arch Zip Hoodie",
+     "pct": 50,
+     "price": 82.5,
+     "compare": 165.0,
+     "url": "https://awakenyclothing.com/products/collegiate-arch-zip-hoodie-1",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12568.jpg?v=1772849509&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Collegiate Arch Zip Hoodie",
+     "pct": 50,
+     "price": 82.5,
+     "compare": 165.0,
+     "url": "https://awakenyclothing.com/products/collegiate-arch-zip-hoodie",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/2816.jpg?v=1772849509&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Good Everywhere Pullover Hoodie",
+     "pct": 50,
+     "price": 77.5,
+     "compare": 155.0,
+     "url": "https://awakenyclothing.com/products/good-everywhere-pullover-hoodie-1",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12565.jpg?v=1772895388&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Good Everywhere Pullover Hoodie",
+     "pct": 50,
+     "price": 77.5,
+     "compare": 155.0,
+     "url": "https://awakenyclothing.com/products/good-everywhere-pullover-hoodie-copy",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12563.jpg?v=1772895110&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Good Everywhere Pullover Hoodie",
+     "pct": 50,
+     "price": 77.5,
+     "compare": 155.0,
+     "url": "https://awakenyclothing.com/products/good-everywhere-pullover-hoodie",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12567.jpg?v=1772895527&width=400",
+     "g": "M",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Orchard St. Baggie Denim",
+     "pct": 50,
+     "price": 99.5,
+     "compare": 199.0,
+     "url": "https://awakenyclothing.com/products/orchard-street-baggie-denim",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12595.jpg?v=1772896193&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Plain Jane Open-Hem Sweatpants",
+     "pct": 50,
+     "price": 67.5,
+     "compare": 135.0,
+     "url": "https://awakenyclothing.com/products/everyday-sweatpants",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/2819.jpg?v=1778770207&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Plain Jane Open-Hem Sweatpants",
+     "pct": 50,
+     "price": 67.5,
+     "compare": 135.0,
+     "url": "https://awakenyclothing.com/products/everyday-sweatpants-copy",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/2822.jpg?v=1778770207&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Plain Jane Open-Hem Sweatpants",
+     "pct": 50,
+     "price": 67.5,
+     "compare": 135.0,
+     "url": "https://awakenyclothing.com/products/good-everywhere-open-hem-sweatpant-3",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/2825.jpg?v=1778770207&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Pusherman Track Pants",
+     "pct": 50,
+     "price": 80.0,
+     "compare": 160.0,
+     "url": "https://awakenyclothing.com/products/pusherman-trackies-1",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12583.jpg?v=1772850284&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Pusherman Track Pants",
+     "pct": 50,
+     "price": 80.0,
+     "compare": 160.0,
+     "url": "https://awakenyclothing.com/products/pusherman-trackies",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12580.jpg?v=1772850285&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Convertible Nylon Trackie",
+     "pct": 50,
+     "price": 82.5,
+     "compare": 165.0,
+     "url": "https://awakenyclothing.com/products/convertible-nylon-trackie-1",
+     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12590.jpg?v=1775314199&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    }
+   ]
+  },
+  {
    "brand": "Stine Goya",
    "domain": "www.stinegoya.com",
    "cat": "scandi",
@@ -8777,268 +9039,6 @@
      "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Boatneck_Draped_Top-Top-SG-AW26-T252-2554-Black-2.jpg?v=1786346434&width=400",
      "g": "W",
      "c": "Tops"
-    }
-   ]
-  },
-  {
-   "brand": "Awake NY",
-   "domain": "awakenyclothing.com",
-   "cat": "street",
-   "currency": "USD",
-   "checked": 243,
-   "on_sale": 188,
-   "max_pct": 50,
-   "median_pct": 50,
-   "top": [
-    {
-     "title": "Hand Dip-Dyed Knit",
-     "pct": 50,
-     "price": 30.0,
-     "compare": 60.0,
-     "url": "https://awakenyclothing.com/products/hand-dipped-dyed-sweater-change-name-copy",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12536.jpg?v=1772848817&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Big L 6 Panel Snapback",
-     "pct": 50,
-     "price": 30.0,
-     "compare": 60.0,
-     "url": "https://awakenyclothing.com/products/flamboyant-ent-6-panel-snapback",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/35252E87-B99B-4153-AFA5-4A5CC594B346.jpg?v=1773494806&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Champs Fitted Cap",
-     "pct": 50,
-     "price": 30.0,
-     "compare": 60.0,
-     "url": "https://awakenyclothing.com/products/headcrack-champs-fitted-cap-change-name-copy-1",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12607.jpg?v=1772897807&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Champs Fitted Cap",
-     "pct": 50,
-     "price": 30.0,
-     "compare": 60.0,
-     "url": "https://awakenyclothing.com/products/headcrack-champs-fitted-cap-change-name-copy",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/REDFITTEDFRONT.png?v=1772901100&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Champs Fitted Cap",
-     "pct": 50,
-     "price": 30.0,
-     "compare": 60.0,
-     "url": "https://awakenyclothing.com/products/headcrack-champs-fitted-cap-change-name-1",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12611.jpg?v=1772897807&width=400",
-     "g": "M",
-     "c": "Accessories"
-    },
-    {
-     "title": "Champs Jersey Zip Up Hoodie",
-     "pct": 50,
-     "price": 72.5,
-     "compare": 145.0,
-     "url": "https://awakenyclothing.com/products/headcrack-champs-jersey-zip-up-hoodie-change-name-1",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12561.jpg?v=1775313603&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Champs Jersey Zip Up Hoodie",
-     "pct": 50,
-     "price": 72.5,
-     "compare": 145.0,
-     "url": "https://awakenyclothing.com/products/headcrack-champs-jersey-zip-up-hoodie-change-name",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12558.jpg?v=1775313613&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "The Big Picture Zip Hoodie",
-     "pct": 50,
-     "price": 82.5,
-     "compare": 165.0,
-     "url": "https://awakenyclothing.com/products/the-big-picture-hoodie",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/801D94C9-5B6D-4008-9F3C-3E33DB1CB458.jpg?v=1773494805&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Collegiate Arch Zip Hoodie",
-     "pct": 50,
-     "price": 82.5,
-     "compare": 165.0,
-     "url": "https://awakenyclothing.com/products/collegiate-arch-zip-hoodie-2",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12569.jpg?v=1772849510&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Collegiate Arch Zip Hoodie",
-     "pct": 50,
-     "price": 82.5,
-     "compare": 165.0,
-     "url": "https://awakenyclothing.com/products/collegiate-arch-zip-hoodie-1",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12568.jpg?v=1772849509&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Collegiate Arch Zip Hoodie",
-     "pct": 50,
-     "price": 82.5,
-     "compare": 165.0,
-     "url": "https://awakenyclothing.com/products/collegiate-arch-zip-hoodie",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/2816.jpg?v=1772849509&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Good Everywhere Pullover Hoodie",
-     "pct": 50,
-     "price": 77.5,
-     "compare": 155.0,
-     "url": "https://awakenyclothing.com/products/good-everywhere-pullover-hoodie-1",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12565.jpg?v=1772895388&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Good Everywhere Pullover Hoodie",
-     "pct": 50,
-     "price": 77.5,
-     "compare": 155.0,
-     "url": "https://awakenyclothing.com/products/good-everywhere-pullover-hoodie-copy",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12563.jpg?v=1772895110&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Good Everywhere Pullover Hoodie",
-     "pct": 50,
-     "price": 77.5,
-     "compare": 155.0,
-     "url": "https://awakenyclothing.com/products/good-everywhere-pullover-hoodie",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12567.jpg?v=1772895527&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Orchard St. Baggie Denim",
-     "pct": 50,
-     "price": 99.5,
-     "compare": 199.0,
-     "url": "https://awakenyclothing.com/products/orchard-street-baggie-denim",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12595.jpg?v=1772896193&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Plain Jane Open-Hem Sweatpants",
-     "pct": 50,
-     "price": 67.5,
-     "compare": 135.0,
-     "url": "https://awakenyclothing.com/products/everyday-sweatpants",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/2819.jpg?v=1778770207&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Plain Jane Open-Hem Sweatpants",
-     "pct": 50,
-     "price": 67.5,
-     "compare": 135.0,
-     "url": "https://awakenyclothing.com/products/everyday-sweatpants-copy",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/2822.jpg?v=1778770207&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Plain Jane Open-Hem Sweatpants",
-     "pct": 50,
-     "price": 67.5,
-     "compare": 135.0,
-     "url": "https://awakenyclothing.com/products/good-everywhere-open-hem-sweatpant-3",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/2825.jpg?v=1778770207&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Pusherman Track Pants",
-     "pct": 50,
-     "price": 80.0,
-     "compare": 160.0,
-     "url": "https://awakenyclothing.com/products/pusherman-trackies-1",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12583.jpg?v=1772850284&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Pusherman Track Pants",
-     "pct": 50,
-     "price": 80.0,
-     "compare": 160.0,
-     "url": "https://awakenyclothing.com/products/pusherman-trackies",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12580.jpg?v=1772850285&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Convertible Nylon Trackie",
-     "pct": 50,
-     "price": 82.5,
-     "compare": 165.0,
-     "url": "https://awakenyclothing.com/products/convertible-nylon-trackie-1",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12590.jpg?v=1775314199&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Convertible Nylon Trackie",
-     "pct": 50,
-     "price": 82.5,
-     "compare": 165.0,
-     "url": "https://awakenyclothing.com/products/convertible-nylon-trackie",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12587.jpg?v=1775312880&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Collegiate Open Hem Sweatpant",
-     "pct": 50,
-     "price": 77.5,
-     "compare": 155.0,
-     "url": "https://awakenyclothing.com/products/collegiate-open-hem-sweatpant-2",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12495.jpg?v=1772849734&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Collegiate Open Hem Sweatpant",
-     "pct": 50,
-     "price": 77.5,
-     "compare": 155.0,
-     "url": "https://awakenyclothing.com/products/collegiate-open-hem-sweatpant-1",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12493.jpg?v=1775312712&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Collegiate Open Hem Sweatpant",
-     "pct": 50,
-     "price": 77.5,
-     "compare": 155.0,
-     "url": "https://awakenyclothing.com/products/collegiate-open-hem-sweatpant",
-     "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/12491.jpg?v=1772849382&width=400",
-     "g": "M",
-     "c": "Bottoms"
     }
    ]
   },
@@ -11286,7 +11286,7 @@
    "cat": "active",
    "currency": "USD",
    "checked": 938,
-   "on_sale": 125,
+   "on_sale": 120,
    "max_pct": 56,
    "median_pct": 30,
    "top": [
@@ -11351,6 +11351,16 @@
      "c": "Tops"
     },
     {
+     "title": "Prime Trench - Toasted Almond",
+     "pct": 40,
+     "price": 148.0,
+     "compare": 248.0,
+     "url": "https://www.aloyoga.com/products/w4620r-prime-trench-toasted-almond",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4620R_05131_b1_s1_a1_1_m91_15ecb56b-34c5-437c-9f58-34b962c082eb.jpg?v=1742961403&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
      "title": "Airlift High-Waist 7/8 Line Up Legging - Chestnut",
      "pct": 40,
      "price": 86.0,
@@ -11359,16 +11369,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51154R_03500_b1_s1_a1_1_m191.jpg?v=1724267404&width=400",
      "g": "W",
      "c": "Bottoms"
-    },
-    {
-     "title": "Cropped Full Throttle Moto Jacket - Black",
-     "pct": 40,
-     "price": 100.0,
-     "compare": 168.0,
-     "url": "https://www.aloyoga.com/products/w4533r-cropped-full-throttle-moto-jacket-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4533R_01_b1_s1_a1_1_m177.jpg?v=1708992898&width=400",
-     "g": "W",
-     "c": "Outerwear"
     },
     {
      "title": "Alosoft Headband - Spearmint",
@@ -11408,16 +11408,6 @@
      "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-eclipse-blue",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_05600_b1_s1_a1.jpg?v=1734054619&width=400",
      "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Unisex Half-Crew Throwback Sock - White/Candy Red",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-white-candy-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_06281_b1_s1_a3.jpg?v=1746032317&width=400",
-     "g": "U",
      "c": "Accessories"
     },
     {
@@ -11481,22 +11471,42 @@
      "c": "Accessories"
     },
     {
+     "title": "Triumph Tee - Seashell Blue",
+     "pct": 31,
+     "price": 40.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/m1257r-triumph-tee-seashell-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1257R_05442_b1_s1_a1_m236.jpg?v=1750068272&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Doubles Only Bra Tank - Black",
+     "pct": 31,
+     "price": 58.0,
+     "compare": 84.0,
+     "url": "https://www.aloyoga.com/products/w9768r-doubles-only-bra-tank-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9768R_01_b1_s1_a1_1_m191_fdf6dea8-0d7e-4ffd-8022-ecf0058d5430.jpg?v=1719606363&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "The Triumph Muscle Tank - Stealth Green",
+     "pct": 31,
+     "price": 33.0,
+     "compare": 48.0,
+     "url": "https://www.aloyoga.com/products/m2033r-the-triumph-muscle-tank-stealth-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M2033R_04672_b1_s1_a3_m221.jpg?v=1760115724&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
      "title": "Seamless Winter Warm Plush Tank - Black",
      "pct": 31,
      "price": 54.0,
      "compare": 78.0,
      "url": "https://www.aloyoga.com/products/w2782r-seamless-winter-warm-plush-tank-black",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2782R_01_b1_s1_a3_1_m18.jpg?v=1746471835&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airbrush Better Together Bra - Spearmint/White",
-     "pct": 31,
-     "price": 61.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/w9918r-airbrush-better-together-bra-spearmint-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9918R_06332_b2_s1_a1_m191.jpg?v=1747885542&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -11539,16 +11549,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_05815_b1_s1_a2_1_m230.jpg?v=1734455460&width=400",
      "g": "U",
      "c": "Bottoms"
-    },
-    {
-     "title": "Merino Wool Bucket Hat - Hazy Heather Grey",
-     "pct": 31,
-     "price": 68.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/a0711u-merino-wool-bucket-hat-hazy-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0711U_06246_b1_s1_a2.jpg?v=1729298197&width=400",
-     "g": "U",
-     "c": "Accessories"
     },
     {
      "title": "Chill Short - Burgundy Truffle",
@@ -11649,16 +11649,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0411W_06465_b1_s1_a1.jpg?v=1757416385&width=400",
      "g": "W",
      "c": "Accessories"
-    },
-    {
-     "title": "Alosoft Back For More Tee - Bright Red",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06662_b2_s1_a1_m190.jpg?v=1763958013&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "Ribbed Modal Long Sleeve - Brownstone",
@@ -11801,16 +11791,6 @@
      "c": "Tops"
     },
     {
-     "title": "Goddess Ribbed Go-To Tank - Green Olive",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w2737r-goddess-ribbed-go-to-tank-green-olive",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2737R_06464_b2_s1_a1_m54_a9443bf7-3daa-42bd-a0c4-53ec118123d9.jpg?v=1756405761&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "Cropped Sport Star Tank - Black",
      "pct": 21,
      "price": 46.0,
@@ -11849,6 +11829,26 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9557R_06464_b1_s1_a1_m18.jpg?v=1755865786&width=400",
      "g": "W",
      "c": "Tops"
+    },
+    {
+     "title": "Airlift Advantage Racerback Bra - Burgundy",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9555r-airlift-advantage-racerback-bra-burgundy",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9555R_06465_b1_s1_a2_m18.jpg?v=1757522649&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Sway Full Zip Hoodie - Brownstone",
+     "pct": 20,
+     "price": 102.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/w3980r-sway-full-zip-hoodie-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3980R_06659_b2_s1_a1_m191.jpg?v=1762166289&width=400",
+     "g": "W",
+     "c": "Outerwear"
     },
     {
      "title": "7\" Repetition Pro Short - Lunar Grey",
@@ -14089,7 +14089,7 @@
    "domain": "www.r13denim.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 879,
+   "checked": 872,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -14122,7 +14122,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1118,
+   "checked": 1116,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
