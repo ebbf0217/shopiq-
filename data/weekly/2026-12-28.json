@@ -1,0 +1,459 @@
+{
+ "date": "2026-12-28",
+ "number": 5,
+ "from": "2026-12-21T04:09:29+00:00",
+ "to": "2026-12-28T04:09:29+00:00",
+ "generated_at": "2026-12-28T04:09:29+00:00",
+ "model": null,
+ "ai_error": "API error 400: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiTU6Ha4UyJgRoJwc8bCD, path: /v1/messages, type: invalid_request_error)",
+ "headline": "The week in fashion retail, to 2026-12-28",
+ "intro": "",
+ "stories": [
+  {
+   "title": "Supreme x Gucci Collab? Turns Out Hype Was Seemingly Spurred by Hoax",
+   "summary": "",
+   "why": "",
+   "img": "https://s.yimg.com/lo/mysterio/api/f5ef23efec14ff7fc80e626b3bcd6b0568aa23d62fed2e214dbd1ad0678146c2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F2c692a0a12b34a30fd2006d118a43a4e.jpg",
+   "cover_line": "",
+   "section": "Collab",
+   "links": [
+    {
+     "title": "Supreme x Gucci Collab? Turns Out Hype Was Seemingly Spurred by Hoax",
+     "source": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/supreme-x-gucci-collab-turns-191725187.html"
+    }
+   ]
+  },
+  {
+   "title": "나이키, 2027 여자 월드컵 위해 캑터스 플랜트 플리 마켓, 꼼데가르송 플레이, 팝마트와 협업하나",
+   "summary": "",
+   "why": "",
+   "img": "",
+   "cover_line": "",
+   "section": "Collab",
+   "links": [
+    {
+     "title": "나이키, 2027 여자 월드컵 위해 캑터스 플랜트 플리 마켓, 꼼데가르송 플레이, 팝마트와 협업하나",
+     "source": "Hypebeast.KR",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYXI3YXVUcDRjVzNIb1dwdi1ZSy1CUEZMdkRLYlM5dGxzbTlkbUVmUmM5dkRkR1g5SEFyUTBRZGhVNUd1R09FMmhHeWxGbjVJZDRZN0pIaFFjeVNEMnhKWWtlS29qbUZ5dVBDQTlhVk4yMzdwdG05M1dyVnBLYWhmM2tWVkF2bzVHaGh0VjJURTBQbHkxUmhla2JWbm1fR0E?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Gucci will become the title partner for the Alpine Formula 1 team in 2027",
+   "summary": "",
+   "why": "",
+   "img": "https://www.bing.com/th?id=ONUT.JVh2xAdQddvKF8G0oD5FiQ&pid=News&w=480&h=320&c=7",
+   "cover_line": "",
+   "section": "Collab",
+   "links": [
+    {
+     "title": "Gucci will become the title partner for the Alpine Formula 1 team in 2027",
+     "source": "Men's Journal on MSN",
+     "url": "https://www.msn.com/en-us/lifestyle/other/gucci-will-become-the-title-partner-for-the-alpine-formula-1-team-in-2027/ar-AA2kngzu"
+    }
+   ]
+  },
+  {
+   "title": "Gucci will become the title partner for the Alpine Formula 1 team in 2027",
+   "summary": "",
+   "why": "",
+   "img": "https://www.bing.com/th?id=ONUT.JVh2xAdQddvKF8G0oD5FiQ&pid=News&w=480&h=320&c=7",
+   "cover_line": "",
+   "section": "Collab",
+   "links": [
+    {
+     "title": "Gucci will become the title partner for the Alpine Formula 1 team in 2027",
+     "source": "Men's Journal on MSN",
+     "url": "https://www.msn.com/en-us/news/other/gucci-will-become-the-title-partner-for-the-alpine-formula-1-team-in-2027/ar-AA2kngzu"
+    }
+   ]
+  },
+  {
+   "title": "Melania Trump slammed as a 'grifter' over luxury 'unity' handbag collaboration with Gucci heiress",
+   "summary": "",
+   "why": "",
+   "img": "https://www.bing.com/th?id=ONUT.seJNO_CKL0EAJfodvIWqrw&pid=News&w=480&h=320&c=7",
+   "cover_line": "",
+   "section": "Collab",
+   "links": [
+    {
+     "title": "Melania Trump slammed as a 'grifter' over luxury 'unity' handbag collaboration with Gucci heiress",
+     "source": "SHEfinds on MSN",
+     "url": "https://www.msn.com/en-us/news/other/melania-trump-slammed-as-a-grifter-over-luxury-unity-handbag-collaboration-with-gucci-heiress/ar-AA2khc9g"
+    }
+   ]
+  },
+  {
+   "title": "Alpine confirms Milan launch date for striking new Gucci era",
+   "summary": "",
+   "why": "",
+   "img": "https://www.bing.com/th?id=ONUT.TtmCyuNB0mg3UuyvhpkllA&pid=News&w=480&h=320&c=7",
+   "cover_line": "",
+   "section": "Collab",
+   "links": [
+    {
+     "title": "Alpine confirms Milan launch date for striking new Gucci era",
+     "source": "F1i.com",
+     "url": "https://f1i.com/news/580539-alpine-confirms-milan-launch-date-for-striking-new-gucci-era.html"
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "headlines": 684,
+  "drops": 1500
+ },
+ "drops": [
+  {
+   "title": "HommeGirls x Fruit Of The Loom Hoodie",
+   "brand": "HOMMEGIRLS",
+   "g": "W",
+   "c": "Knitwear",
+   "currency": "USD",
+   "url": "https://www.hommegirls.com/products/hg-x-fotl-hoodie",
+   "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Blackhoodiesweatshirt-Front.jpg?v=1756822349&width=400",
+   "old": 175.0,
+   "new": 44.0,
+   "pct": 75,
+   "detected_at": "2026-12-26T10:07:41+00:00"
+  },
+  {
+   "title": "HommeGirls x Fruit Of The Loom Boxer Sweatpants in Black",
+   "brand": "HOMMEGIRLS",
+   "g": "W",
+   "c": "Bottoms",
+   "currency": "USD",
+   "url": "https://www.hommegirls.com/products/hg-x-fotl-boxer-sweatpants-in-black",
+   "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Blacksweatpants-Front.jpg?v=1758570895&width=400",
+   "old": 175.0,
+   "new": 44.0,
+   "pct": 75,
+   "detected_at": "2026-12-26T10:07:41+00:00"
+  },
+  {
+   "title": "Boxer Shorts in Ticking Stripe",
+   "brand": "HOMMEGIRLS",
+   "g": "W",
+   "c": "Bottoms",
+   "currency": "USD",
+   "url": "https://www.hommegirls.com/products/boxer-shorts-in-ticking-stripe",
+   "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/TickingStripeBoxers.jpg?v=1743522707&width=400",
+   "old": 100.0,
+   "new": 25.0,
+   "pct": 75,
+   "detected_at": "2026-12-26T10:07:41+00:00"
+  },
+  {
+   "title": "Boxer Shorts in 70's Stripe",
+   "brand": "HOMMEGIRLS",
+   "g": "W",
+   "c": "Bottoms",
+   "currency": "USD",
+   "url": "https://www.hommegirls.com/products/70s-stripe-boxer-shorts",
+   "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/70sStripeBoxers.jpg?v=1743447706&width=400",
+   "old": 100.0,
+   "new": 25.0,
+   "pct": 75,
+   "detected_at": "2026-12-26T10:07:41+00:00"
+  },
+  {
+   "title": "Boxer Shorts in Mini Stripe",
+   "brand": "HOMMEGIRLS",
+   "g": "W",
+   "c": "Bottoms",
+   "currency": "USD",
+   "url": "https://www.hommegirls.com/products/white-stripe-boxer-shorts",
+   "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/HG-47394.jpg?v=1732562463&width=400",
+   "old": 100.0,
+   "new": 25.0,
+   "pct": 75,
+   "detected_at": "2026-12-26T10:07:41+00:00"
+  },
+  {
+   "title": "Long Logo Waistband Boxer Short",
+   "brand": "HOMMEGIRLS",
+   "g": "W",
+   "c": "Bottoms",
+   "currency": "USD",
+   "url": "https://www.hommegirls.com/products/long-boxers",
+   "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/240401_HOMMEGIRLS_NYC0879.jpg?v=1712693218&width=400",
+   "old": 125.0,
+   "new": 40.0,
+   "pct": 68,
+   "detected_at": "2026-12-26T17:42:13+00:00"
+  },
+  {
+   "title": "Awake NY & Levi's® 10th Anniversary Overdye Super Baggy Jeans",
+   "brand": "Awake NY",
+   "g": "M",
+   "c": "Bottoms",
+   "currency": "USD",
+   "url": "https://awakenyclothing.com/products/awake-ny-levis-10th-anniversary-overdye-super-baggy-jeans",
+   "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-levispants-fw26-front-3.jpg?v=1797622195&width=400",
+   "old": 150.0,
+   "new": 75.0,
+   "pct": 50,
+   "detected_at": "2026-12-27T19:50:14+00:00"
+  },
+  {
+   "title": "Awake NY & Levi's® 10th Anniversary Overdye Trucker Jacket",
+   "brand": "Awake NY",
+   "g": "M",
+   "c": "Outerwear",
+   "currency": "USD",
+   "url": "https://awakenyclothing.com/products/awake-ny-levis-10th-anniversary-overdye-trucker-jacket",
+   "img": "https://cdn.shopify.com/s/files/1/1600/6017/files/awakeny-levisjacket-fw26-front-3.jpg?v=1797622236&width=400",
+   "old": 160.0,
+   "new": 80.0,
+   "pct": 50,
+   "detected_at": "2026-12-27T19:50:14+00:00"
+  }
+ ],
+ "sale_moves": [
+  {
+   "brand": "Aimé Leon Dore",
+   "was": 0,
+   "now": 598,
+   "change": 598
+  },
+  {
+   "brand": "Kith",
+   "was": 5,
+   "now": 491,
+   "change": 486
+  },
+  {
+   "brand": "LoveShackFancy",
+   "was": 659,
+   "now": 966,
+   "change": 307
+  },
+  {
+   "brand": "Billionaire Boys Club",
+   "was": 599,
+   "now": 902,
+   "change": 303
+  },
+  {
+   "brand": "Awake NY",
+   "was": 0,
+   "now": 192,
+   "change": 192
+  },
+  {
+   "brand": "Stine Goya",
+   "was": 9,
+   "now": 191,
+   "change": 182
+  }
+ ],
+ "best": [
+  {
+   "title": "Loeffler Randall Rivka Platform Sandal",
+   "pct": 86,
+   "price": 63.0,
+   "compare": 450.0,
+   "url": "https://www.loveshackfancy.com/products/rivka-platform-rivka",
+   "img": "https://cdn.shopify.com/s/files/1/0181/8457/files/RIVKA-N-CHMPN_2CHAMPAGNE.jpg?v=1744134850&width=400",
+   "g": "W",
+   "c": "Shoes",
+   "brand": "LoveShackFancy",
+   "currency": "USD"
+  },
+  {
+   "title": "The Ribbed Scoopneck Dress | Black",
+   "pct": 85,
+   "price": 30.0,
+   "compare": 198.0,
+   "url": "https://www.everlane.com/products/womens-ribbed-scoopneck-dress-black",
+   "img": "https://cdn.shopify.com/s/files/1/0623/7916/3734/files/4d17bd53_76d8.jpg?v=1753411640&width=400",
+   "g": "W",
+   "c": "Dresses",
+   "brand": "Everlane",
+   "currency": "USD"
+  },
+  {
+   "title": "Washed Canvas Workwear Jacket in Black",
+   "pct": 85,
+   "price": 90.0,
+   "compare": 595.0,
+   "url": "https://www.hommegirls.com/products/washed-canvas-workwear-jacket-in-black",
+   "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BlackDenimJacket-Front.jpg?v=1743452570&width=400",
+   "g": "W",
+   "c": "Outerwear",
+   "brand": "HOMMEGIRLS",
+   "currency": "USD"
+  },
+  {
+   "title": "Denim Workwear Jacket",
+   "pct": 85,
+   "price": 90.0,
+   "compare": 595.0,
+   "url": "https://www.hommegirls.com/products/washed-canvas-work-wear-jacket-in-blue-denim",
+   "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Hommegirls_082624_ecomm503-2.jpg?v=1725393781&width=400",
+   "g": "W",
+   "c": "Outerwear",
+   "brand": "HOMMEGIRLS",
+   "currency": "USD"
+  },
+  {
+   "title": "Doing Things 2.5\" Short",
+   "pct": 83,
+   "price": 9.95,
+   "compare": 58.0,
+   "url": "https://www.outdoorvoices.com/products/w-doing-things-2-5in-short-ov-blue",
+   "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/W700447-NTR-ROY_Doing_Things_2.5in_Short_OV_Blue_206_Oxslhve_81e947f1-a125-4d29-aa00-d32a5dae0dfb.jpg?v=1759272299&width=400",
+   "g": "W",
+   "c": "Bottoms",
+   "brand": "Outdoor Voices",
+   "currency": "USD"
+  },
+  {
+   "title": "RecFleece Kids Snap Up",
+   "pct": 83,
+   "price": 9.95,
+   "compare": 58.0,
+   "url": "https://www.outdoorvoices.com/products/recfleece-kids-snap-up-oyster",
+   "img": "https://cdn.shopify.com/s/files/1/0190/1390/files/K502329-STF-OYS_RecFleece_Kids_Snap_Up_Oyster_001_EXP241012_8AWjqV7_269d274f-89f1-4f98-af63-71ce4dfd2f18.jpg?v=1762269395&width=400",
+   "g": "U",
+   "c": "Knitwear",
+   "brand": "Outdoor Voices",
+   "currency": "USD"
+  }
+ ],
+ "releases": [
+  {
+   "brand": "Supreme",
+   "date": "2026-12-24",
+   "url": "https://www.supremecommunity.com/season/fall-winter2026/droplist/2026-12-24/",
+   "items": [
+    {
+     "title": "Supreme®/KODAK® Super 8 Camera",
+     "price": 6598.0,
+     "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-kodak-super-8-camera_white_1_sqr_480px.jpg",
+     "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-kodak-super-8-camera/",
+     "votes": 262
+    },
+    {
+     "title": "Supreme®/Umbro® Reversible Track Jacket",
+     "price": 278.0,
+     "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/fall-winter2026-supreme-umbro-reversible-track-jacket_composite-1798057292_sqr_480px.jpg",
+     "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-umbro-reversible-track-jacket/",
+     "votes": 193
+    },
+    {
+     "title": "Supreme®/Trusco® Kartio",
+     "price": 248.0,
+     "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/accessories/supreme-supreme-trusco-kartio_red_1_sqr_480px.jpg",
+     "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-supreme-trusco-kartio/",
+     "votes": 153
+    },
+    {
+     "title": "Wool Camp Cap",
+     "price": 78.0,
+     "img": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2026/hats/supreme-wool-camp-cap_group-shots_1_sqr_480px.jpg",
+     "url": "https://www.supremecommunity.com/season/fall-winter2026/fall-winter2026-supreme-wool-camp-cap/",
+     "votes": 142
+    }
+   ]
+  },
+  {
+   "brand": "Palace",
+   "date": "2026-12-26",
+   "url": "https://www.palacecmty.com/collections/palace-oakley-2026/droplist/2026-12-26/",
+   "items": [
+    {
+     "title": "PALACE OAKLEY FLEECE BLACK CAMO",
+     "price": 268.0,
+     "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-fleece-black-camo-1_sqr_480px.jpg",
+     "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-fleece-black-camo/",
+     "votes": 103
+    },
+    {
+     "title": "PALACE OAKLEY BEANIE BLACK",
+     "price": 48.0,
+     "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-beanie-black-1_sqr_480px.jpg",
+     "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-beanie-black/",
+     "votes": 45
+    },
+    {
+     "title": "PALACE OAKLEY T-SHIRT BLACK",
+     "price": 68.0,
+     "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-t-shirt-black-1_sqr_480px.jpg",
+     "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-t-shirt-black/",
+     "votes": 27
+    },
+    {
+     "title": "PALACE OAKLEY HOOD BLACK CAMO",
+     "price": 178.0,
+     "img": "https://cdn.palacecmty.com/palacecmty/prod/collection/palace-oakley-2026/palace-oakley-hood-black-camo-1_sqr_480px.jpg",
+     "url": "https://www.palacecmty.com/collections/palace-oakley-2026/palace-oakley-hood-black-camo/",
+     "votes": 24
+    }
+   ]
+  }
+ ],
+ "luxury": [
+  {
+   "title": "Brad Pitt's God's True Cashmere Teams Up with Moncler for Cashmere Shirts with Built-In Down Fill",
+   "source": "fashiontimes",
+   "url": "https://www.fashiontimes.co.uk/brad-pitt-moncler-cashmere-down-shirts-1770464",
+   "date": "2026-12-27T06:40:00+00:00",
+   "img": "https://www.bing.com/th?id=ONUT.OPeT0eDH-fIxB7xBy8IG0g&pid=News&w=480&h=320&c=7",
+   "brands": [
+    "Moncler"
+   ]
+  },
+  {
+   "title": "Gucci will become the title partner for the Alpine Formula 1 team in 2027",
+   "source": "Men's Journal on MSN",
+   "url": "https://www.msn.com/en-us/lifestyle/other/gucci-will-become-the-title-partner-for-the-alpine-formula-1-team-in-2027/ar-AA2kngzu",
+   "date": "2026-12-26T08:30:00+00:00",
+   "img": "https://www.bing.com/th?id=ONUT.JVh2xAdQddvKF8G0oD5FiQ&pid=News&w=480&h=320&c=7",
+   "brands": [
+    "Gucci"
+   ]
+  },
+  {
+   "title": "Gucci will become the title partner for the Alpine Formula 1 team in 2027",
+   "source": "Men's Journal on MSN",
+   "url": "https://www.msn.com/en-us/news/other/gucci-will-become-the-title-partner-for-the-alpine-formula-1-team-in-2027/ar-AA2kngzu",
+   "date": "2026-12-26T08:30:00+00:00",
+   "img": "https://www.bing.com/th?id=ONUT.JVh2xAdQddvKF8G0oD5FiQ&pid=News&w=480&h=320&c=7",
+   "brands": [
+    "Gucci"
+   ]
+  },
+  {
+   "title": "나이키, 2027 여자 월드컵 위해 캑터스 플랜트 플리 마켓, 꼼데가르송 플레이, 팝마트와 협업하나",
+   "source": "Hypebeast.KR",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYXI3YXVUcDRjVzNIb1dwdi1ZSy1CUEZMdkRLYlM5dGxzbTlkbUVmUmM5dkRkR1g5SEFyUTBRZGhVNUd1R09FMmhHeWxGbjVJZDRZN0pIaFFjeVNEMnhKWWtlS29qbUZ5dVBDQTlhVk4yMzdwdG05M1dyVnBLYWhmM2tWVkF2bzVHaGh0VjJURTBQbHkxUmhla2JWbm1fR0E?oc=5",
+   "date": "2026-12-26T00:33:17+00:00",
+   "img": null,
+   "brands": [
+    "Comme des Garçons"
+   ]
+  },
+  {
+   "title": "Emma Watson, 35, Turns Heads with Jaw-Dropping Sculpted Body in Daring Prada Throwback",
+   "source": "Comic Basics",
+   "url": "https://www.comicbasics.com/emma-watson-35-turns-heads-with-jaw-dropping-sculpted-body-in-daring-prada-throwback/",
+   "date": "2026-12-25T16:01:00+00:00",
+   "img": "https://www.bing.com/th?id=ONUT.FTQsAdJklS3fVxK6rfz_Tw&pid=News&w=480&h=320&c=7",
+   "brands": [
+    "Prada"
+   ]
+  },
+  {
+   "title": "Louis Vuitton Adds Women’s Accessories to Its Keith Haring Collection",
+   "source": "ouispeakfashion",
+   "url": "https://ouispeakfashion.com/louis-vuitton-keith-haring-collection-womens-accessories/",
+   "date": "2026-12-25T12:46:00+00:00",
+   "img": "https://www.bing.com/th?id=ONUT.b8g1XVB3ckFUPUiuJuH7bA&pid=News&w=480&h=320&c=7",
+   "brands": [
+    "Louis Vuitton"
+   ]
+  }
+ ]
+}
