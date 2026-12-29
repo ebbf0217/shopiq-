@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T22:32:42+00:00",
+ "fetched_at": "2026-12-29T07:14:43+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -919,8 +919,8 @@
    "domain": "www.loveshackfancy.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1953,
-   "on_sale": 947,
+   "checked": 1952,
+   "on_sale": 946,
    "max_pct": 86,
    "median_pct": 41,
    "top": [
@@ -3757,8 +3757,8 @@
    "domain": "www.faithfullthebrand.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 808,
-   "on_sale": 636,
+   "checked": 806,
+   "on_sale": 634,
    "max_pct": 80,
    "median_pct": 60,
    "top": [
@@ -4360,7 +4360,7 @@
    "cat": "american",
    "currency": "USD",
    "checked": 1151,
-   "on_sale": 598,
+   "on_sale": 599,
    "max_pct": 60,
    "median_pct": 40,
    "top": [
@@ -5714,7 +5714,7 @@
    "cat": "american",
    "currency": "USD",
    "checked": 1191,
-   "on_sale": 457,
+   "on_sale": 456,
    "max_pct": 85,
    "median_pct": 30,
    "top": [
@@ -9445,8 +9445,8 @@
    "domain": "www.stinegoya.com",
    "cat": "scandi",
    "currency": "DKK",
-   "checked": 281,
-   "on_sale": 194,
+   "checked": 280,
+   "on_sale": 193,
    "max_pct": 50,
    "median_pct": 50,
    "top": [
@@ -9671,16 +9671,6 @@
      "c": "Tops"
     },
     {
-     "title": "Flared Button-Up Top - Black",
-     "pct": 50,
-     "price": 1049.5,
-     "compare": 2099.0,
-     "url": "https://www.stinegoya.com/products/flared-button-up-top-top-black",
-     "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Flared_Button-Up_Top-Top-SG-AW26-T275-2525-Black-2.jpg?v=1786346474&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "Oversized Shirt - Sky Blue",
      "pct": 50,
      "price": 1099.5,
@@ -9697,6 +9687,16 @@
      "compare": 1899.0,
      "url": "https://www.stinegoya.com/products/draped-sleeveless-top-top-sky-blue",
      "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Draped_Sleeveless_Top-Top-SG-AW26-T254-2538-Sky_Blue-2.jpg?v=1786346448&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Boatneck Draped Top - Black",
+     "pct": 50,
+     "price": 849.5,
+     "compare": 1699.0,
+     "url": "https://www.stinegoya.com/products/boatneck-draped-top-top-black",
+     "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Boatneck_Draped_Top-Top-SG-AW26-T252-2554-Black-2.jpg?v=1786346434&width=400",
      "g": "W",
      "c": "Tops"
     }
@@ -11785,20 +11785,30 @@
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 950,
-   "on_sale": 135,
-   "max_pct": 56,
+   "checked": 959,
+   "on_sale": 147,
+   "max_pct": 62,
    "median_pct": 30,
    "top": [
     {
-     "title": "High-Waist Airlift Legging - Chartreuse",
-     "pct": 56,
-     "price": 59.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-chartreuse",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W5561R_03503_b1_s1_a1_m18.jpg?v=1605921680&width=400",
+     "title": "High-Waist Ripped Warrior Legging - Gravel",
+     "pct": 62,
+     "price": 55.0,
+     "compare": 144.0,
+     "url": "https://www.aloyoga.com/products/w5555r-high-waist-ripped-warrior-legging-gravel",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W5555R_01347_b1_s1_a1_m19.jpg?v=1645638155&width=400",
      "g": "W",
      "c": "Bottoms"
+    },
+    {
+     "title": "Airbrush Invisible String Thong - Toffee",
+     "pct": 43,
+     "price": 16.0,
+     "compare": 28.0,
+     "url": "https://www.aloyoga.com/products/a0096w-airbrush-invisible-string-thong-toffee",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/A0096W_04568_b1_s1_a1_1_m18.jpg?v=1663619157&width=400",
+     "g": "W",
+     "c": "Accessories"
     },
     {
      "title": "Airbrush Invisible String Thong - Cinnamon Brown",
@@ -11811,33 +11821,13 @@
      "c": "Accessories"
     },
     {
-     "title": "Goddess Ribbed Short Sleeve Dress - Black",
-     "pct": 41,
-     "price": 64.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/w8201r-goddess-ribbed-short-sleeve-dress-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8201R_01_b1_s1_a1_1_m91.jpg?v=1761939954&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Alosoft Head Start Bra - Navy",
-     "pct": 41,
-     "price": 40.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9744r-alosoft-head-start-bra-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9744R_03842_b1_s1_a1_1_m76_3978440e-b87a-4031-a3d3-81655511a72d.jpg?v=1707419438&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "5\" Airlift Energy Short - Red Hot Summer",
+     "title": "Idol Performance Tee - ALO Blue",
      "pct": 41,
      "price": 52.0,
      "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/w6295r-airlift-energy-short-red-hot-summer",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6295R_04356_b1_s1_a1_1_m54.jpg?v=1723765060&width=400",
-     "g": "W",
+     "url": "https://www.aloyoga.com/products/m1179r-idol-performance-tee-alo-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/M1179R_03848_b1_s3_a1_m28.jpg?v=1622754644&width=400",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -11891,33 +11881,33 @@
      "c": "Tops"
     },
     {
-     "title": "Unisex Throwback Sock - Marathon Blue/White",
+     "title": "High-Waist Risk Taker Trouser - Espresso",
+     "pct": 40,
+     "price": 100.0,
+     "compare": 168.0,
+     "url": "https://www.aloyoga.com/products/w51338r-high-waist-risk-taker-trouser-espresso",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51338R_04064_b1_s1_a1_178_m18.jpg?v=1708992649&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Micro Plisse Oversize Scrunchie - Black",
      "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0357u-unisex-throwback-sock-marathon-blue-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0357U_06140_b1_s1_a1.jpg?v=1742097839&width=400",
-     "g": "U",
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0742u-micro-plisse-oversize-scrunchie-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0742U_01_b1_s1_a1_91875e15-ed1f-4d98-be20-3ca03c8236ce.jpg?v=1759796899&width=400",
+     "g": "W",
      "c": "Accessories"
     },
     {
-     "title": "Unisex Half-Crew Throwback Sock - Smoky Quartz/White",
+     "title": "Bead It Oversized Scrunchie - Celestial Blue",
      "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-smoky-quartz-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_03469_b1_s1_a1.jpg?v=1741696849&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
-     "title": "Unisex Half-Crew Throwback Sock - White/Spruce Green",
-     "pct": 32,
-     "price": 23.0,
-     "compare": 34.0,
-     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-white-spruce-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_06054_b1_s1_a1.jpg?v=1739414508&width=400",
-     "g": "U",
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-celestial-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_05816_b1_s1_a1.jpg?v=1729295194&width=400",
+     "g": "W",
      "c": "Accessories"
     },
     {
@@ -12011,43 +12001,73 @@
      "c": "Accessories"
     },
     {
-     "title": "Dreamscape Tennis Skirt - Macadamia",
-     "pct": 31,
-     "price": 61.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/w6509r-dreamscape-tennis-skirt-macadamia",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6509R_04831_b2_s1_a1_m18.jpg?v=1747040659&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft High-Waist 7/8 Highlight Legging - Winter Ivy",
-     "pct": 31,
-     "price": 75.0,
-     "compare": 108.0,
-     "url": "https://www.aloyoga.com/products/w51104r-alosoft-high-waist-7-8-highlight-legging-winter-ivy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51104R_05819_b1_s1_a1_1_m191.jpg?v=1732300996&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "7/8 High-Waist Airlift Legging - Seashell Blue",
+     "title": "7/8 High-Waist Airlift Legging - Crystal Clear Blue",
      "pct": 31,
      "price": 93.0,
      "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9835R_05442_b1_s1_a1_m218_6d84ccf5-548c-42b5-9570-7556057602fd.jpg?v=1749507086&width=400",
+     "url": "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-crystal-clear-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51314R_06030_b1_s1_a1_m189.jpg?v=1743080462&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Airlift Down The Line Tennis Skirt - Smoky Quartz",
+     "title": "Conquer Reform Long Sleeve With Hood - Burgundy Truffle",
      "pct": 31,
-     "price": 61.0,
-     "compare": 88.0,
-     "url": "https://www.aloyoga.com/products/w6435r-airlift-down-the-line-tennis-skirt-smoky-quartz",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6435R_02512_b1_s1_a1_m207_6e639f76-2df9-4381-9c2f-779c2f8f282b.jpg?v=1774653202&width=400",
+     "price": 75.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/m3199r-conquer-reform-long-sleeve-with-hood-burgundy-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3199R_05815_b1_s1_a1_1_m226.jpg?v=1734454970&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Trackie Bra - Black",
+     "pct": 31,
+     "price": 50.0,
+     "compare": 72.0,
+     "url": "https://www.aloyoga.com/products/w9223r-trackie-bra-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/products/W9223R_01_1_4bb0fb70-8328-4d41-a3d0-97b7b48d2a94.jpg?v=1593475242&width=400",
      "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Match Point Short - Macadamia",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6334r-match-point-short-macadamia",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_04831_b2_s1_a1_m239_8c976eee-4fb3-4621-80c0-d97f1538cb6b.jpg?v=1747074876&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airlift Divine Bra - Smoky Quartz",
+     "pct": 31,
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9845r-airlift-divine-bra-smoky-quartz",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9845R_02512_b1_s1_a1_m76.jpg?v=1742339609&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Cargo Ripstop Trouser - Bone",
+     "pct": 31,
+     "price": 82.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-bone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_03040_b1_s3_a3_1_m93.jpg?v=1710200936&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Coastal Terry Button Up - Black",
+     "pct": 31,
+     "price": 68.0,
+     "compare": 98.0,
+     "url": "https://www.aloyoga.com/products/m1235r-coastal-terry-button-up-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1235R_01_b1_s1_a1_1_m221.jpg?v=1759331491&width=400",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -12059,16 +12079,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1257R_05442_b1_s1_a1_m236.jpg?v=1750068272&width=400",
      "g": "M",
      "c": "Bottoms"
-    },
-    {
-     "title": "The Triumph Muscle Tank - Stealth Green",
-     "pct": 31,
-     "price": 33.0,
-     "compare": 48.0,
-     "url": "https://www.aloyoga.com/products/m2033r-the-triumph-muscle-tank-stealth-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M2033R_04672_b1_s1_a3_m221.jpg?v=1760115724&width=400",
-     "g": "M",
-     "c": "Tops"
     },
     {
      "title": "Chill Short - Burgundy Truffle",
@@ -12111,22 +12121,12 @@
      "c": "Bottoms"
     },
     {
-     "title": "Performance On-The-Go Jacket - Marathon Blue",
+     "title": "Conquer React Performance Pant - Black",
      "pct": 30,
-     "price": 138.0,
-     "compare": 198.0,
-     "url": "https://www.aloyoga.com/products/m4187r-performance-on-the-go-jacket-marathon-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4187R_06037_b1_s1_a005_1_m214.jpg?v=1744466148&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Takeaway Track Pant - Limestone",
-     "pct": 30,
-     "price": 103.0,
-     "compare": 148.0,
-     "url": "https://www.aloyoga.com/products/m5172r-takeaway-track-pant-limestone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5172R_04457_b1_s1_a1_m214.jpg?v=1746504008&width=400",
+     "price": 89.0,
+     "compare": 128.0,
+     "url": "https://www.aloyoga.com/products/m5142r-conquer-react-performance-pant-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5142R_01_b1_s1_a1_1_m214.jpg?v=1747862111&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -12151,52 +12151,32 @@
      "c": "Accessories"
     },
     {
+     "title": "Airlift Headband - Bright Red",
+     "pct": 21,
+     "price": 30.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0054u-airlift-headband-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0054U_06662_b1_s1_a3.jpg?v=1763743612&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Match Point Short - Lunar Grey",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6334r-match-point-short-lunar-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_06461_b1_s1_a1_m125_daf870e2-7cb6-4526-9ba2-8dce4a95faaf.jpg?v=1755203893&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
      "title": "Airlift Intrigue Bra - Plum Kiss",
      "pct": 21,
      "price": 62.0,
      "compare": 78.0,
      "url": "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-plum-kiss",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9557R_0965_b2_s1_a1_dSP26_m242.jpg?v=1769082053&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Chill Short - Eclipse Blue",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m6122r-chill-short-eclipse-blue-womens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_05600_b1_s1_a1_1_m177.jpg?v=1734054653&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Chill Short - Eclipse Blue",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/m6122r-chill-short-eclipse-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M6122R_05600_b1_s1_a5_1_m203.jpg?v=1734054637&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft Back For More Tee - Brownstone",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w1492r-alosoft-back-for-more-tee-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1492R_06659_b1_s1_a2_m189.jpg?v=1762151435&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Alosoft Spotlight Bra - Ballet Pink",
-     "pct": 21,
-     "price": 54.0,
-     "compare": 68.0,
-     "url": "https://www.aloyoga.com/products/w9774r-alosoft-spotlight-bra-ballet-pink",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9774R_05602_b1_s1_a1_1_m191.jpg?v=1720665970&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -12381,14 +12361,24 @@
      "c": "Tops"
     },
     {
-     "title": "Domain Rib Knit Crew Sweater - Gravel",
+     "title": "Conquer Reform Long Sleeve With Hood - Eclipse Blue",
      "pct": 20,
-     "price": 150.0,
-     "compare": 188.0,
-     "url": "https://www.aloyoga.com/products/m3271r-domain-rib-knit-crew-sweater-gravel",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3271R_05438_b1_s3_a1_m180.jpg?v=1731968669&width=400",
+     "price": 86.0,
+     "compare": 108.0,
+     "url": "https://www.aloyoga.com/products/m3199r-conquer-reform-long-sleeve-with-hood-eclipse-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3199R_05600_b1_s1_a1_1_m198.jpg?v=1734054637&width=400",
      "g": "M",
-     "c": "Outerwear"
+     "c": "Tops"
+    },
+    {
+     "title": "Airbrush Better Together Tennis Skirt - Candlelight Yellow/White",
+     "pct": 20,
+     "price": 70.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/w6557r-airbrush-better-together-tennis-skirt-candlelight-yellow-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6557R_0997_b2_s1_a1_m190.jpg?v=1766052469&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
      "title": "Waffle Lounge Hoodie - Clover Green",
@@ -12447,8 +12437,8 @@
    "domain": "www.hommegirls.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 216,
-   "on_sale": 126,
+   "checked": 209,
+   "on_sale": 119,
    "max_pct": 85,
    "median_pct": 60,
    "top": [
@@ -12471,16 +12461,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Hommegirls_082624_ecomm503-2.jpg?v=1725393781&width=400",
      "g": "W",
      "c": "Outerwear"
-    },
-    {
-     "title": "Shirting Rugby in Black White Combo",
-     "pct": 84,
-     "price": 90.0,
-     "compare": 550.0,
-     "url": "https://www.hommegirls.com/products/shirting-rugby-in-black-white-combo",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Greystriperugbyshirt.jpg?v=1769772986&width=400",
-     "g": "W",
-     "c": "Tops"
     },
     {
      "title": "Down Jacket in Check Plaid",
@@ -12561,16 +12541,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/MacCoatwithShearlingCollarinCheckPlaid-Front.jpg?v=1769772941&width=400",
      "g": "W",
      "c": "Outerwear"
-    },
-    {
-     "title": "Pajama Pant in Yellow Blue Stripe",
-     "pct": 80,
-     "price": 50.0,
-     "compare": 250.0,
-     "url": "https://www.hommegirls.com/products/pajama-pant-in-yellow-blue-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BlueyellowstripePJpant_61cd2a7f-ea13-4e8a-8fe6-cc6e20fdb5df.jpg?v=1769772811&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "Pajama Pant in White Stripe",
@@ -12683,16 +12653,6 @@
      "c": "Accessories"
     },
     {
-     "title": "Shirt Bomber Jacket in Yellow Stripe Oxford",
-     "pct": 75,
-     "price": 123.0,
-     "compare": 495.0,
-     "url": "https://www.hommegirls.com/products/shirt-bomber-jacket-in-yellow-stripe-oxford",
-     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/050725_HOMMEGIRLS_CAPSULE7-59_86b739a9-99c9-437f-b1bb-2fe282fa4276.jpg?v=1746735207&width=400",
-     "g": "W",
-     "c": "Outerwear"
-    },
-    {
      "title": "Shirt Bomber Jacket in Grey Stripe Oxford",
      "pct": 75,
      "price": 123.0,
@@ -12701,6 +12661,36 @@
      "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/GreyStripeShirtbomber.jpg?v=1746467251&width=400",
      "g": "W",
      "c": "Outerwear"
+    },
+    {
+     "title": "Knit Stripe Polo in Blue Stripe",
+     "pct": 75,
+     "price": 124.0,
+     "compare": 495.0,
+     "url": "https://www.hommegirls.com/products/knit-stripe-polo-in-blue-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/BlueBlackstripewoolpolo_40298798-bb03-4df2-993d-a8aa22b11b39.jpg?v=1753816712&width=400",
+     "g": "W",
+     "c": "Knitwear"
+    },
+    {
+     "title": "Sleeveless Layered Cropped Shirt in Yellow Oxford Stripe",
+     "pct": 75,
+     "price": 81.0,
+     "compare": 325.0,
+     "url": "https://www.hommegirls.com/products/sleeveless-layered-cropped-shirt-in-yellow-oxford-stripe",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/Sleevelessyellowstripecropshirt.jpg?v=1746468157&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Waffle Knit Pullover in Black",
+     "pct": 75,
+     "price": 99.0,
+     "compare": 395.0,
+     "url": "https://www.hommegirls.com/products/waffle-knit-pullover-in-black",
+     "img": "https://cdn.shopify.com/s/files/1/0058/6517/7191/files/240531_HOMMEGIRLS_NYC4572.jpg?v=1734106011&width=400",
+     "g": "W",
+     "c": "Knitwear"
     },
     {
      "title": "HOMMEGIRLS X Fruit of the Loom Striped Cami Tank Top in Pink",
@@ -15030,7 +15020,7 @@
    "domain": "www.agolde.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 597,
+   "checked": 596,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -15041,7 +15031,7 @@
    "domain": "www.r13denim.com",
    "cat": "designer",
    "currency": "USD",
-   "checked": 872,
+   "checked": 869,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
@@ -15063,7 +15053,7 @@
    "domain": "www.sportyandrich.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1112,
+   "checked": 1110,
    "on_sale": 0,
    "max_pct": 0,
    "median_pct": 0,
