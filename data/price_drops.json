@@ -1,11 +1,50 @@
 {
- "fetched_at": "2026-12-29T17:18:56+00:00",
+ "fetched_at": "2026-12-29T23:42:30+00:00",
  "tracking_since": "2026-11-24T07:03:45+00:00",
- "runs_compared": 108,
- "products_tracked": 40153,
- "new_this_run": 0,
- "total": 1500,
+ "runs_compared": 109,
+ "products_tracked": 40158,
+ "new_this_run": 3,
+ "total": 1502,
  "items": [
+  {
+   "title": "Miami Extra Terrestrial SS Tee",
+   "brand": "Billionaire Boys Club",
+   "g": "M",
+   "c": "Tops",
+   "currency": "USD",
+   "url": "https://bbcicecream.com/products/miami-extra-terrestrial-ss-tee-120-10-625-white",
+   "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/Holiday1_120-10-625_LAY-FRONT_1.png?v=1790219127&width=400",
+   "old": 65.0,
+   "new": 46.0,
+   "pct": 29,
+   "detected_at": "2026-12-29T23:42:30+00:00"
+  },
+  {
+   "title": "Field-Spec Rugby Polo",
+   "brand": "Buck Mason",
+   "g": "W",
+   "c": "Tops",
+   "currency": "USD",
+   "url": "https://www.buckmason.com/products/field-spec-rugby-polo",
+   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11406.1492_NATURAL--NAVY-STRIPE_FIELD-SPEC-RUGBY-POLO_68075_7.jpg?v=1791994977&width=400",
+   "old": 118.0,
+   "new": 108.0,
+   "pct": 8,
+   "detected_at": "2026-12-29T23:42:30+00:00"
+  },
+  {
+   "title": "Italian Doeskin Station Jacket",
+   "brand": "Buck Mason",
+   "g": "W",
+   "c": "Outerwear",
+   "currency": "USD",
+   "url": "https://www.buckmason.com/products/italian-doeskin-station-jacket",
+   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/fw26-lookbook-pdp_0021_S04_AvD_BM_FLB26_117.jpg?v=1790873913&width=400",
+   "old": 298.0,
+   "new": 278.0,
+   "pct": 7,
+   "detected_at": "2026-12-29T23:42:30+00:00"
+  },
   {
    "title": "HommeGirls x Fruit Of The Loom Sweatshirt in Yellow",
    "brand": "HOMMEGIRLS",
@@ -18987,19 +19026,6 @@
    "detected_at": "2026-12-26T17:42:13+00:00"
   },
   {
-   "title": "Field-Spec Rugby Polo",
-   "brand": "Buck Mason",
-   "g": "W",
-   "c": "Tops",
-   "currency": "USD",
-   "url": "https://www.buckmason.com/products/field-spec-rugby-polo",
-   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11406.1492_NATURAL--NAVY-STRIPE_FIELD-SPEC-RUGBY-POLO_68075_7.jpg?v=1791994977&width=400",
-   "old": 118.0,
-   "new": 108.0,
-   "pct": 8,
-   "detected_at": "2026-12-26T17:42:13+00:00"
-  },
-  {
    "title": "HommeGirls x Fruit Of The Loom Hoodie",
    "brand": "HOMMEGIRLS",
    "g": "W",
@@ -19477,32 +19503,6 @@
    "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Draped_Sleeveless_Top-Top-SG-AW26-T254-2538-Sky_Blue-2.jpg?v=1786346448&width=400",
    "old": 1899.0,
    "new": 949.5,
-   "pct": 50,
-   "detected_at": "2026-12-26T01:14:22+00:00"
-  },
-  {
-   "title": "Boatneck Draped Top - Black",
-   "brand": "Stine Goya",
-   "g": "W",
-   "c": "Tops",
-   "currency": "DKK",
-   "url": "https://www.stinegoya.com/products/boatneck-draped-top-top-black",
-   "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Boatneck_Draped_Top-Top-SG-AW26-T252-2554-Black-2.jpg?v=1786346434&width=400",
-   "old": 1699.0,
-   "new": 849.5,
-   "pct": 50,
-   "detected_at": "2026-12-26T01:14:22+00:00"
-  },
-  {
-   "title": "Short Sleeve T-Shirt - Blue And Bold",
-   "brand": "Stine Goya",
-   "g": "W",
-   "c": "Tops",
-   "currency": "DKK",
-   "url": "https://www.stinegoya.com/products/short-sleeve-t-shirt-top-blue-and-bold",
-   "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Short_Sleeve_T-Shirt-Top-SG-AW26-T009-2243-Blue_And_Bold-2.jpg?v=1786346419&width=400",
-   "old": 699.0,
-   "new": 349.5,
    "pct": 50,
    "detected_at": "2026-12-26T01:14:22+00:00"
   }
