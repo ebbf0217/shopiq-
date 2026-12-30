@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T12:45:26+00:00",
+ "fetched_at": "2026-12-30T17:03:16+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -4379,8 +4379,8 @@
    "domain": "www.aimeleondore.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 1151,
-   "on_sale": 599,
+   "checked": 1149,
+   "on_sale": 597,
    "max_pct": 60,
    "median_pct": 40,
    "top": [
@@ -4875,16 +4875,6 @@
      "c": "Accessories"
     },
     {
-     "title": "Textile Patterned Vase",
-     "pct": 49,
-     "price": 48.0,
-     "compare": 95.0,
-     "url": "https://www.aimeleondore.com/products/textile-patterned-vase",
-     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore698e5b36d47f71698e5b36d4911.99987952698e5b36d4911.jpg?v=1771001612&width=400",
-     "g": "U",
-     "c": "Accessories"
-    },
-    {
      "title": "Fassianos \"Friendship\" Card Box",
      "pct": 49,
      "price": 38.0,
@@ -4951,6 +4941,16 @@
      "compare": 75.0,
      "url": "https://www.aimeleondore.com/products/vintage-micro-logo-hat",
      "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore69c16aa5af6bf069c16aa5af89a.7603400369c16aa5af89a.jpg?v=1774287646&width=400",
+     "g": "U",
+     "c": "Accessories"
+    },
+    {
+     "title": "Vintage Micro Logo Hat",
+     "pct": 49,
+     "price": 38.0,
+     "compare": 75.0,
+     "url": "https://www.aimeleondore.com/products/vintage-micro-logo-hat-2",
+     "img": "https://cdn.shopify.com/s/files/1/0302/7829/files/AimeLeonDore69bd76c9246f2369bd76c92489c.1888410969bd76c92489c.jpg?v=1774038671&width=400",
      "g": "U",
      "c": "Accessories"
     },
@@ -6049,6 +6049,76 @@
      "c": "Tops"
     },
     {
+     "title": "Hanes Pointelle Boy Short",
+     "pct": 49,
+     "price": 18.0,
+     "compare": 35.0,
+     "url": "https://madhappy.com/products/summer-hanes-pointelle-booty-short-moss",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Booty-Shorts-Flat-Moss-01.jpg?v=1778110779&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Hanes Pointelle Boy Short",
+     "pct": 49,
+     "price": 18.0,
+     "compare": 35.0,
+     "url": "https://madhappy.com/products/summer-hanes-pointelle-booty-short-navy",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Booty-Shorts-Flat-Navy-01.jpg?v=1778110848&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Hanes Pointelle Jogger",
+     "pct": 49,
+     "price": 48.0,
+     "compare": 95.0,
+     "url": "https://madhappy.com/products/womens-hanes-pointelle-jogger-sol",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Hanes-Pointelle-Jogger-Flat-Sol-01.jpg?v=1770308611&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Hanes Pointelle Low Rise Brief",
+     "pct": 48,
+     "price": 13.0,
+     "compare": 25.0,
+     "url": "https://madhappy.com/products/summer-hanes-pointelle-low-rise-brief-navy",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Low-Rise-Brief-Flat-Navy-01.jpg?v=1778116132&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Hanes Pointelle Bralette",
+     "pct": 48,
+     "price": 13.0,
+     "compare": 25.0,
+     "url": "https://madhappy.com/products/summer-hanes-pointelle-bralette-navy",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Bralette-Flat-Navy-01.jpg?v=1778116355&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Hanes Pointelle Low Rise Brief",
+     "pct": 48,
+     "price": 13.0,
+     "compare": 25.0,
+     "url": "https://madhappy.com/products/womens-hanes-pointelle-low-rise-brief-light-gray-heather",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Hanes-Pointelle-Low-Rise-Brief-Flat-Light-Heather-Grey-01.jpg?v=1770308389&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Hanes Pointelle Bralette",
+     "pct": 48,
+     "price": 13.0,
+     "compare": 25.0,
+     "url": "https://madhappy.com/products/womens-hanes-pointelle-bralette-light-gray-heather",
+     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Hanes-Pointelle-LBralette-Flat-Light-Heather-Grey-01.jpg?v=1770308520&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
      "title": "Baby-G",
      "pct": 43,
      "price": 43.0,
@@ -6207,136 +6277,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-WEHO-Exclusives-Dad-Hat-Flat-Snowmelt-01.jpg?v=1746642999&width=400",
      "g": "U",
      "c": "Accessories"
-    },
-    {
-     "title": "Gingham Cooper Poplin Boxer Short",
-     "pct": 40,
-     "price": 51.0,
-     "compare": 85.0,
-     "url": "https://madhappy.com/products/gingham-cooper-poplin-boxer-short-rosewater",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Spring-Graphics-2-VDay-Poplin-Boxer-Short-Flat-Pink-01.jpg?v=1738093486&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Gap Mad Straight Sweatpant",
-     "pct": 40,
-     "price": 54.0,
-     "compare": 90.0,
-     "url": "https://madhappy.com/products/gap-mad-straight-sweatpant-purple-retail",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/cn56198627.jpg?v=1722636822&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Classics Fleece Straight Sweatpant",
-     "pct": 40,
-     "price": 96.0,
-     "compare": 160.0,
-     "url": "https://madhappy.com/products/classics-fleece-straight-sweatpant-fall",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Fall-Classics-Fleece-Straight-Leg-Sweatpant-Flat-Icy-01_5d401eff-7bee-4d23-8db9-038fde9516d4.jpg?v=1724173668&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Gap Oversized Parachute Pant",
-     "pct": 40,
-     "price": 54.0,
-     "compare": 90.0,
-     "url": "https://madhappy.com/products/gap-oversized-parachute-pant",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Gap-Canvas-Parachute-Pant-Flat-Jet-01.jpg?v=1722022105&width=400",
-     "g": "U",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Gap Oversized Plaid Anorak",
-     "pct": 40,
-     "price": 77.0,
-     "compare": 128.0,
-     "url": "https://madhappy.com/products/gap-oversized-plaid-anorak",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Gap-Oversized-Plaid-Anorak-Flat-Olive-Plaid-Multi-01.jpg?v=1721942437&width=400",
-     "g": "U",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Dots Heavy Jersey Tee",
-     "pct": 40,
-     "price": 51.0,
-     "compare": 85.0,
-     "url": "https://madhappy.com/products/west-hollywood-dots-heavy-jersey-tee-1",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Dots-Heavy-Weight-Jersey-Tee-Flat-Shoreline-01_ecc82aa8-d4e2-42b7-afbe-a8bdb7c982a8.jpg?v=1700155969&width=400",
-     "g": "U",
-     "c": "Tops"
-    },
-    {
-     "title": "Dots Heavy Jersey Tee",
-     "pct": 40,
-     "price": 51.0,
-     "compare": 85.0,
-     "url": "https://madhappy.com/products/west-hollywood-dots-heavy-jersey-tee",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Dots-Heavy-Weight-Jersey-Tee-Flat-Ash-01.jpg?v=1715367814&width=400",
-     "g": "U",
-     "c": "Tops"
-    },
-    {
-     "title": "Hanes Pointelle Boy Short",
-     "pct": 40,
-     "price": 21.0,
-     "compare": 35.0,
-     "url": "https://madhappy.com/products/summer-hanes-pointelle-booty-short-moss",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Booty-Shorts-Flat-Moss-01.jpg?v=1778110779&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hanes Pointelle Boy Short",
-     "pct": 40,
-     "price": 21.0,
-     "compare": 35.0,
-     "url": "https://madhappy.com/products/summer-hanes-pointelle-booty-short-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Booty-Shorts-Flat-Navy-01.jpg?v=1778110848&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hanes Pointelle Low Rise Brief",
-     "pct": 40,
-     "price": 15.0,
-     "compare": 25.0,
-     "url": "https://madhappy.com/products/summer-hanes-pointelle-low-rise-brief-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Low-Rise-Brief-Flat-Navy-01.jpg?v=1778116132&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Hanes Pointelle Bralette",
-     "pct": 40,
-     "price": 15.0,
-     "compare": 25.0,
-     "url": "https://madhappy.com/products/summer-hanes-pointelle-bralette-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Bralette-Flat-Navy-01.jpg?v=1778116355&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Hanes Pointelle Tank Top",
-     "pct": 40,
-     "price": 30.0,
-     "compare": 50.0,
-     "url": "https://madhappy.com/products/summer-hanes-pointelle-tank-top-moss",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Tank-Top-Flat-Moss-01.jpg?v=1778116590&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Hanes Pointelle Tank Top",
-     "pct": 40,
-     "price": 30.0,
-     "compare": 50.0,
-     "url": "https://madhappy.com/products/summer-hanes-pointelle-tank-top-navy",
-     "img": "https://cdn.shopify.com/s/files/1/2554/3534/files/Madhappy-Summer-Classics-Hanes-Pointelle-Tank-Top-Flat-Navy-01.jpg?v=1778116655&width=400",
-     "g": "W",
-     "c": "Tops"
     },
     {
      "title": "Hanes Pointelle Crewneck Cardigan",
@@ -10511,8 +10451,8 @@
    "domain": "www.allbirds.com",
    "cat": "american",
    "currency": "USD",
-   "checked": 326,
-   "on_sale": 170,
+   "checked": 323,
+   "on_sale": 169,
    "max_pct": 60,
    "median_pct": 30,
    "top": [
@@ -10693,16 +10633,6 @@
      "compare": 55.0,
      "url": "https://www.allbirds.com/products/womens-allbirds-slide-natural-black",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12650_26Q1_Allbirds-Slide-Natural-Black_PDP_LEFT_3ec961d2-c588-4a68-8a4a-b93aa44ecb42.png?v=1769463781&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Women's Allbirds Slide - Mushroom",
-     "pct": 45,
-     "price": 30.0,
-     "compare": 55.0,
-     "url": "https://www.allbirds.com/products/womens-allbirds-slide-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12589_26Q1_Allbirds-Slide-Mushroom_PDP_LEFT_7c5fc76e-d7a3-45ac-bf42-c44de7032dd9.png?v=1769463783&width=400",
      "g": "W",
      "c": "Shoes"
     },
@@ -12257,10 +12187,10 @@
    "domain": "www.aloyoga.com",
    "cat": "active",
    "currency": "USD",
-   "checked": 959,
-   "on_sale": 110,
+   "checked": 950,
+   "on_sale": 106,
    "max_pct": 41,
-   "median_pct": 22,
+   "median_pct": 30,
    "top": [
     {
      "title": "Alosoft Head Start Bra - Athletic Heather Grey",
@@ -12291,6 +12221,26 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2760R_05541_b1_s1_a1_1_m76.jpg?v=1734054623&width=400",
      "g": "W",
      "c": "Tops"
+    },
+    {
+     "title": "Women's Pulse Grip Sock - Candy Red",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0485w-womens-pulse-grip-sock-candy-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0485W_06281_b1_s1_a3_m161.jpg?v=1746032135&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Micro Plisse Oversize Scrunchie - Burgundy Truffle",
+     "pct": 32,
+     "price": 26.0,
+     "compare": 38.0,
+     "url": "https://www.aloyoga.com/products/a0742u-micro-plisse-oversize-scrunchie-burgundy-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0742U_05815_b1_s1_a2.jpg?v=1731555566&width=400",
+     "g": "W",
+     "c": "Accessories"
     },
     {
      "title": "Bead It Oversized Scrunchie - Celestial Blue",
@@ -12363,16 +12313,6 @@
      "c": "Accessories"
     },
     {
-     "title": "All Day Tank - Steel Grey",
-     "pct": 31,
-     "price": 40.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/w2730r-all-day-tank-steel-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2730R_05541_b1_s1_a5_1_m177_4c8bb374-e388-45f1-9789-c33160b15994.jpg?v=1734054619&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "Airbrush High-Waist Heart Throb Legging - Steel Grey/White",
      "pct": 31,
      "price": 93.0,
@@ -12389,16 +12329,6 @@
      "compare": 78.0,
      "url": "https://www.aloyoga.com/products/w9555r-airlift-advantage-racerback-bra-pink-quartz",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9678R_06027_b1_s1_a6_m76.jpg?v=1744848577&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Doubles Only Bra Tank - Ivory",
-     "pct": 31,
-     "price": 58.0,
-     "compare": 84.0,
-     "url": "https://www.aloyoga.com/products/w9768r-doubles-only-bra-tank-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9768R_03299_b1_s1_a1_1_m18.jpg?v=1717801350&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -12581,16 +12511,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9557R_0965_b2_s1_a1_dSP26_m242.jpg?v=1769082053&width=400",
      "g": "W",
      "c": "Tops"
-    },
-    {
-     "title": "ALO Softsculpt Precision Short Sleeve Top - Pink Wild Rose",
-     "pct": 21,
-     "price": 62.0,
-     "compare": 78.0,
-     "url": "https://www.aloyoga.com/products/w1479r-alo-softsculpt-precision-short-sleeve-top-pink-wild-rose",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W1479R_06463_b2_s1_a2_m165_2cd02255-c1a4-422c-9c3f-c874e78b7846.jpg?v=1753979764&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "Airlift Mesh Just Right Bra - Black",
@@ -12783,14 +12703,14 @@
      "c": "Tops"
     },
     {
-     "title": "Chill Hoodie - Brownstone",
-     "pct": 20,
-     "price": 94.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/m3210r-chill-hoodie-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3210R_06659_b1_s1_a2_m198.jpg?v=1762933540&width=400",
-     "g": "M",
-     "c": "Outerwear"
+     "title": "Cropped Sport Star Tank - Black",
+     "pct": 21,
+     "price": 46.0,
+     "compare": 58.0,
+     "url": "https://www.aloyoga.com/products/w2785r-cropped-sport-star-tank-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2785R_01_b1_s1_a1_m241.jpg?v=1745385536&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "7\" Repetition Pro Short - Lunar Grey",
@@ -13903,7 +13823,7 @@
    "domain": "noahny.com",
    "cat": "street",
    "currency": "USD",
-   "checked": 430,
+   "checked": 431,
    "on_sale": 70,
    "max_pct": 63,
    "median_pct": 34,
@@ -14495,7 +14415,7 @@
    "domain": "kingspider.co",
    "cat": "street",
    "currency": "USD",
-   "checked": 930,
+   "checked": 927,
    "on_sale": 57,
    "max_pct": 59,
    "median_pct": 50,

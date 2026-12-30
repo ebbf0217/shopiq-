@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T12:45:26+00:00",
+ "fetched_at": "2026-12-30T17:03:16+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -10,224 +10,244 @@
    "collection": "https://www.aloyoga.com/collections/new-arrivals",
    "items": [
     {
-     "title": "Courchevel Cashmere Gloves - Ivory",
-     "price": 298.0,
+     "title": "Accolade 1/4 Zip Pullover - Rich Bordeaux",
+     "price": 148.0,
      "compare": null,
-     "type": "Accessories:Cold Weather:Gloves",
-     "url": "https://www.aloyoga.com/products/a0800up-courchevel-cashmere-gloves-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0800UP_03299_b1_s1_a2.jpg?v=1765827893&width=400",
-     "g": "W",
-     "c": "Accessories"
+     "type": "Men:Outerwear:Coverups:Pullovers",
+     "url": "https://www.aloyoga.com/products/u3040rg-accolade-1-4-zip-pullover-rich-bordeaux-mens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3040RG_06547_b1_s1_a1_dFA26_m214_1.jpg?v=1791267779&width=400",
+     "g": "U",
+     "c": "Outerwear"
     },
     {
-     "title": "Cashmere Fair Isle Alpine Babe Sweater - Oat Heather Multi",
-     "price": 388.0,
+     "title": "Semi-Sheer Oasis Boxy Long Sleeve - Java Brown Heather",
+     "price": 78.0,
      "compare": null,
-     "type": "Women:Outerwear:Coverups:Sweaters",
-     "url": "https://www.aloyoga.com/products/w31203p-cashmere-fair-isle-alpine-babe-sweater-oat-heather-multi",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W31203P_07391_b2_s1_a1_dWT26_m277.jpg?v=1795154436&width=400",
+     "type": "Women:Tops:Long Sleeves",
+     "url": "https://www.aloyoga.com/products/w31252r-semi-sheer-oasis-boxy-long-sleeve-java-brown-heather",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W31252R_08197_b1_s1_a30_dFA26_m241.jpg?v=1789617446&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Accolade 1/4 Zip Pullover - Rich Bordeaux",
+     "price": 148.0,
+     "compare": null,
+     "type": "Women:Outerwear:Coverups:Pullovers",
+     "url": "https://www.aloyoga.com/products/u3040rg-accolade-1-4-zip-pullover-rich-bordeaux",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3040RG_06547_b2_s1_a1_dFA26_m269.jpg?v=1791351528&width=400",
      "g": "W",
      "c": "Outerwear"
     },
     {
-     "title": "5\" Airbrush Double Up Short - Black/White",
+     "title": "Sway Full Zip Hoodie - Brownstone",
+     "price": 102.0,
+     "compare": 128.0,
+     "type": "Women:Outerwear:Coverups:Hoodies",
+     "url": "https://www.aloyoga.com/products/w3980r-sway-full-zip-hoodie-brownstone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3980R_06659_b2_s1_a1_m191.jpg?v=1762166289&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "ALO Softsculpt Entice Bra Tank - Rich Bordeaux",
      "price": 88.0,
      "compare": null,
-     "type": "Women:Bottoms:Shorts",
-     "url": "https://www.aloyoga.com/products/w6525r-5-airbrush-double-up-short-black-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6525R_06401_b1_s1_a1_m18.jpg?v=1752492720&width=400",
+     "type": "Women:Tops:Tanks",
+     "url": "https://www.aloyoga.com/products/w91006r-alo-softsculpt-entice-bra-tank-rich-bordeaux",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W91006R_06547_b2_s1_a1_dFA26_m269.jpg?v=1791352847&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Faux Shearling Snowfall Cropped Jacket - Java Brown",
+     "price": 268.0,
+     "compare": null,
+     "type": "Women:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/w4800r-faux-shearling-snowfall-cropped-jacket-java-brown",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4800R_08194_b1_s1_a20_dFA26_m143.jpg?v=1791398223&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Gold Rush Puffer - Winter Frost",
+     "price": 198.0,
+     "compare": null,
+     "type": "Women:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/w4380r-gold-rush-puffer-winter-frost",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W4380R_06646_b1_s1_a2_m209_b7f50b95-e786-4494-953b-25184b1efe57.jpg?v=1776709034&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Scholar Knit High-Waist Cargo Pant - Green Olive",
+     "price": 174.0,
+     "compare": 218.0,
+     "type": "Women:Bottoms:Pants",
+     "url": "https://www.aloyoga.com/products/w51400r-scholar-knit-high-waist-cargo-pant-green-olive",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51400R_06464_b1_s1_a3_m240.jpg?v=1757435050&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "5\" Airbrush Double Up Short - Navy/White",
-     "price": 88.0,
+     "title": "Alosoft High-Waist 7/8 Highlight Legging - Bone",
+     "price": 108.0,
      "compare": null,
-     "type": "Women:Bottoms:Shorts",
-     "url": "https://www.aloyoga.com/products/w6525r-5-airbrush-double-up-short-navy-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6525R_04893_b2_s1_a1_dSP26_m125.jpg?v=1775845334&width=400",
+     "type": "Women:Bottoms:Leggings",
+     "url": "https://www.aloyoga.com/products/w51104r-alosoft-high-waist-7-8-highlight-legging-bone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51104R_03040_b1_s1_a1_m241.jpg?v=1758657352&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Airbrush Double Up Bra - Black/White",
-     "price": 74.0,
-     "compare": null,
-     "type": "Women:Bras",
-     "url": "https://www.aloyoga.com/products/w9875r-airbrush-double-up-bra-black-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9875R_0100_b2_s1_a1_dSU26_m91.jpg?v=1777665602&width=400",
+     "title": "Women's Pulse Grip Sock - Candy Red",
+     "price": 26.0,
+     "compare": 38.0,
+     "type": "Women:Accessories:Socks",
+     "url": "https://www.aloyoga.com/products/a0485w-womens-pulse-grip-sock-candy-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0485W_06281_b1_s1_a3_m161.jpg?v=1746032135&width=400",
      "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airbrush Double Up Bra - Navy/White",
-     "price": 74.0,
-     "compare": null,
-     "type": "Women:Bras",
-     "url": "https://www.aloyoga.com/products/w9875r-airbrush-double-up-bra-navy-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6525R_04893_b2_s1_a2_dSP26_m125.jpg?v=1776892668&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Ribbed Cropped Whisper Cardigan - White",
-     "price": 74.0,
-     "compare": null,
-     "type": "Women:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/w3587r-ribbed-cropped-whisper-cardigan-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3587R_00_b1_s1_a3_dSU26_m125.jpg?v=1781032776&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Ribbed Cropped Whisper Cardigan - Black",
-     "price": 74.0,
-     "compare": null,
-     "type": "Women:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/w3587r-ribbed-cropped-whisper-cardigan-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3587R_01_b2_s1_a5_dSU26_m191.jpg?v=1780610016&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Unisex Half-Crew Throwback Sock - White Heather/Grey",
-     "price": 34.0,
-     "compare": null,
-     "type": "Accessories:Socks",
-     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-white-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_06082_b1_s1_a1.jpg?v=1740662433&width=400",
-     "g": "U",
      "c": "Accessories"
     },
     {
-     "title": "Accolade Straight Leg Sweatpant - White Heather",
+     "title": "Snuggle Up Sweater Shawl - Black",
+     "price": 103.0,
+     "compare": 148.0,
+     "type": "Women:Outerwear:Coverups:Sweaters",
+     "url": "https://www.aloyoga.com/products/w3865r-snuggle-up-sweater-shawl-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3865R_01_b1_s1_a1_1_m18.jpg?v=1729297230&width=400",
+     "g": "W",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Waffle Lounge Hoodie - Rich Bordeaux",
+     "price": 148.0,
+     "compare": null,
+     "type": "Men:Outerwear:Coverups:Hoodies",
+     "url": "https://www.aloyoga.com/products/m3311r-waffle-lounge-hoodie-rich-bordeaux",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3311R_06547_b2_s1_a1_dFA26_m245.jpg?v=1791361096&width=400",
+     "g": "M",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Serenity Wide Leg Sweatpant - Oatmeal Heather",
+     "price": 128.0,
+     "compare": null,
+     "type": "Women:Bottoms:Sweatpants",
+     "url": "https://www.aloyoga.com/products/w54162r-serenity-wide-leg-sweatpant-oatmeal-heather",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54162R_04357_b2_s1_a1_dSP26_m54.jpg?v=1772526507&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Alosoft Intuition High-Waist Bootcut - Black",
+     "price": 118.0,
+     "compare": null,
+     "type": "Women:Bottoms:Leggings",
+     "url": "https://www.aloyoga.com/products/w54274r-alosoft-intuition-high-waist-bootcut-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54274R_01_b2_s1_a1_m177.jpg?v=1766052892&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Alosoft High-Waist Iconic 90's Capri - Bright Red",
+     "price": 78.0,
+     "compare": 98.0,
+     "type": "Women:Bottoms:Leggings",
+     "url": "https://www.aloyoga.com/products/w51024r-alosoft-high-waist-iconic-90s-capri-bright-red",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51024R_06662_b2_s1_a1_m18_e12f5075-a099-4881-9899-afaef92100d5.jpg?v=1764704480&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Ribbed Sea Coast Long Sleeve - Black",
+     "price": 74.0,
+     "compare": null,
+     "type": "Women:Tops:Long Sleeves",
+     "url": "https://www.aloyoga.com/products/w3781r-ribbed-sea-coast-long-sleeve-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3781R_01_b1_s1_a1_dSU26_m54_d2d9f108-efaa-4292-a9db-d84c9bd4e60a.jpg?v=1772063194&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Micro Plisse Oversize Scrunchie - Burgundy Truffle",
+     "price": 26.0,
+     "compare": 38.0,
+     "type": "Women:Accessories:Hair Management:Hair Ties",
+     "url": "https://www.aloyoga.com/products/a0742u-micro-plisse-oversize-scrunchie-burgundy-truffle",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0742U_05815_b1_s1_a2.jpg?v=1731555566&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Cold Front Puffer Jacket - Espresso",
+     "price": 288.0,
+     "compare": null,
+     "type": "Women:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/m4217r-cold-front-puffer-jacket-espresso-womens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4217R_04064_b1_s1_a3_dFA26_m143.jpg?v=1789084891&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Cold Front Puffer Jacket - Espresso",
+     "price": 288.0,
+     "compare": null,
+     "type": "Men:Outerwear:Jackets",
+     "url": "https://www.aloyoga.com/products/m4217r-cold-front-puffer-jacket-espresso",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M4217R_04064_b2_s1_a1_dFA26_m257.jpg?v=1789113746&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
+     "title": "Airlift Headband - Clover Green",
+     "price": 30.0,
+     "compare": 38.0,
+     "type": "Women:Accessories:Hair Management:Headbands",
+     "url": "https://www.aloyoga.com/products/a0054u-airlift-headband-clover-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0054U_06663_b1_s1_a3.jpg?v=1762859226&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Airbrush High-Waist Heart Throb Legging - Steel Grey/White",
+     "price": 93.0,
+     "compare": 134.0,
+     "type": "Women:Bottoms:Leggings",
+     "url": "https://www.aloyoga.com/products/w51298r-airbrush-high-waist-heart-throb-legging-steel-grey-white",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51298R_05569_b1_s1_a1_1_m76_0c8b1d44-175f-48ad-8067-3de1933f4b60.jpg?v=1734054637&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Accolade Sweatpant - Raisinette",
+     "price": 138.0,
+     "compare": null,
+     "type": "Men:Bottoms:Sweatpants",
+     "url": "https://www.aloyoga.com/products/u5013rg-accolade-sweatpant-raisinette-mens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U5013RG_05601_b1_s1_a1_1_m204.jpg?v=1734054637&width=400",
+     "g": "U",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Accolade Sweatpant - Raisinette",
      "price": 138.0,
      "compare": null,
      "type": "Women:Bottoms:Sweatpants",
-     "url": "https://www.aloyoga.com/products/u5012rg-accolade-straight-leg-sweatpant-white-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U5012RG_10060_b1_s1_a2_dSU26_m246.jpg?v=1782933732&width=400",
+     "url": "https://www.aloyoga.com/products/u5013rg-accolade-sweatpant-raisinette",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U5013RG_05601_b1_s1_a1_1_m18.jpg?v=1767123745&width=400",
      "g": "U",
      "c": "Bottoms"
     },
     {
-     "title": "Seamless Delight High Neck Bra - White Heather",
-     "price": 74.0,
-     "compare": null,
-     "type": "Women:Tops:Tanks",
-     "url": "https://www.aloyoga.com/products/w9536r-seamless-delight-high-neck-bra-white-heather",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9536R_10060_b2_s1_a1_dSU26_m191.jpg?v=1783356045&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Bio NAD+ Recovery Eye Masks - 6 Pack",
-     "price": 55.0,
-     "compare": null,
-     "type": "Beauty:Skin",
-     "url": "https://www.aloyoga.com/products/b34ac1f-us-can-bio-nad-recovery-eye-masks-6-pk",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/B34AC1F_00_b1_s1_a143_dSU26.jpg?v=1781740748&width=400",
+     "title": "Bead It Oversized Scrunchie - Celestial Blue",
+     "price": 26.0,
+     "compare": 38.0,
+     "type": "Women:Accessories:Hair Management:Hair Ties",
+     "url": "https://www.aloyoga.com/products/a0494u-bead-it-oversized-scrunchie-celestial-blue",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0494U_05816_b1_s1_a1.jpg?v=1729295194&width=400",
      "g": "W",
      "c": "Accessories"
-    },
-    {
-     "title": "Airbrush Love Match Tennis Dress - White",
-     "price": 138.0,
-     "compare": null,
-     "type": "Women:One Piece:Dresses",
-     "url": "https://www.aloyoga.com/products/w8321r-airbrush-love-match-tennis-dress-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8321R_00_b1_s1_a1_dSU26_m177.jpg?v=1784063352&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Airbrush Love Match Tennis Dress - Black",
-     "price": 138.0,
-     "compare": null,
-     "type": "Women:One Piece:Dresses",
-     "url": "https://www.aloyoga.com/products/w8321r-airbrush-love-match-tennis-dress-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8321R_01_b1_s1_a2_dSU26_m246.jpg?v=1784063646&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "Ribbed Delicate Lounge Tank - Black",
-     "price": 58.0,
-     "compare": null,
-     "type": "Women:Tops:Tanks",
-     "url": "https://www.aloyoga.com/products/w2791r-ribbed-delicate-lounge-tank-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2791R_01_b1_s1_a1_dSU26_m246.jpg?v=1784063874&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Ribbed Delicate Lounge Tank - Athletic Heather Grey",
-     "price": 58.0,
-     "compare": null,
-     "type": "Women:Tops:Tanks",
-     "url": "https://www.aloyoga.com/products/w2791r-ribbed-delicate-lounge-tank-athletic-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2791R_02910_b1_s1_a1_m143.jpg?v=1750702969&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Semi-Sheer Delicate Lounge Flare Pant (Regular) - Black",
-     "price": 128.0,
-     "compare": null,
-     "type": "Women:Bottoms:Pants",
-     "url": "https://www.aloyoga.com/products/w54211r-semi-sheer-delicate-lounge-flare-pant-black",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54211R_01_b1_s1_a1_m54.jpg?v=1750415030&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Semi-Sheer Delicate Lounge Flare Pant (Regular) - Athletic Heather Grey",
-     "price": 128.0,
-     "compare": null,
-     "type": "Women:Bottoms:Pants",
-     "url": "https://www.aloyoga.com/products/w54211r-semi-sheer-delicate-lounge-flare-pant-athletic-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54211R_02910_b1_s1_a5_m143.jpg?v=1750657337&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Ribbed Cropped Whisper Cardigan - Ivory",
-     "price": 74.0,
-     "compare": null,
-     "type": "Women:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/w3587r-ribbed-cropped-whisper-cardigan-ivory",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3587R_03299_b1_s1_a3_dSU26_m271.jpg?v=1784745681&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Aspire Tank - Espresso/White",
-     "price": 68.0,
-     "compare": null,
-     "type": "Women:Tops:Tanks",
-     "url": "https://www.aloyoga.com/products/w2675rg-aspire-tank-espresso-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2675RG_04064_b2_s1_a2_dSU26_m210.jpg?v=1794589517&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Airbrush One And Done Onesie - Espresso",
-     "price": 148.0,
-     "compare": null,
-     "type": "Women:One Piece:Onesies",
-     "url": "https://www.aloyoga.com/products/w8295r-airbrush-one-and-done-onesie-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W8295R_04064_b1_s1_a1_dSU26_m54.jpg?v=1784930028&width=400",
-     "g": "W",
-     "c": "Swim"
-    },
-    {
-     "title": "ALO Softsculpt Foldover Flare Legging (Short) - Espresso",
-     "price": 144.0,
-     "compare": null,
-     "type": "Women:Bottoms:Leggings",
-     "url": "https://www.aloyoga.com/products/w54324r-alo-softsculpt-7-8-foldover-flare-legging-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54324R_04064_b2_s1_a2_m18.jpg?v=1784833515&width=400",
-     "g": "W",
-     "c": "Bottoms"
     },
     {
      "title": "Faux Suede Downtime Short Sleeve - Bone",
@@ -288,16 +308,6 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5172R_03040_b1_s1_a1_1_m221.jpg?v=1748451462&width=400",
      "g": "M",
      "c": "Bottoms"
-    },
-    {
-     "title": "Accolade Crew Neck Pullover - Oatmeal Heather",
-     "price": 138.0,
-     "compare": null,
-     "type": "Men:Outerwear:Coverups:Pullovers",
-     "url": "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-oatmeal-heather-mens",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/U3031RG_04357_b1_s1_a2_dSP26_m257.jpg?v=1772448248&width=400",
-     "g": "M",
-     "c": "Outerwear"
     },
     {
      "title": "The Triumph Muscle Tank - Black",
@@ -466,6 +476,16 @@
      "type": "Men:Tops:Long Sleeves",
      "url": "https://www.aloyoga.com/products/m3322r-waffle-lounge-long-sleeve-crew-anthracite",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3322R_02125_b1_s1_a4_dFA26_m245.jpg?v=1792428518&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Textured Knit Long Sleeve Polo - Black",
+     "price": 148.0,
+     "compare": null,
+     "type": "Men:Tops:Long Sleeves",
+     "url": "https://www.aloyoga.com/products/m3310r-textured-knit-long-sleeve-polo-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3310R_01_b1_s1_a1_dFA26_m243_bdaedfba-f433-421b-a82a-6e976009ee52.jpg?v=1797284189&width=400",
      "g": "M",
      "c": "Tops"
     }
@@ -1456,16 +1476,6 @@
    "collection": "https://www.rouje.com/collections/new-in",
    "items": [
     {
-     "title": "Cardigan ABELINA",
-     "price": 175.0,
-     "compare": null,
-     "type": "Mailles",
-     "url": "https://www.rouje.com/products/abelina-cardigan-uni-marine",
-     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/ABELINA-UNIMARINE_E26_1.jpg?v=1767976508&width=400",
-     "g": "W",
-     "c": "Knitwear"
-    },
-    {
      "title": "Robe LISERON",
      "price": 235.0,
      "compare": null,
@@ -1694,6 +1704,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/ABELINA_GRIS_2355.jpg?v=1787647292&width=400",
      "g": "W",
      "c": "Knitwear"
+    },
+    {
+     "title": "Robe MANON",
+     "price": 215.0,
+     "compare": null,
+     "type": "Robes",
+     "url": "https://www.rouje.com/products/manon-robe-midi-imprime-fleuri-marine",
+     "img": "https://cdn.shopify.com/s/files/1/0699/2914/0544/files/MANON_HONEY_0572.jpg?v=1794929262&width=400",
+     "g": "W",
+     "c": "Dresses"
     }
    ]
   },
@@ -5632,16 +5652,6 @@
      "c": "Shoes"
     },
     {
-     "title": "Anytime No Show Heel Grip Sock - Blizzard",
-     "price": 14.0,
-     "compare": null,
-     "type": "Apparel",
-     "url": "https://www.allbirds.com/products/anytime-no-show-heel-grip",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12729-front-2400x2400_2.png?v=1770422106&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
      "title": "Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole)",
      "price": 77.0,
      "compare": 110.0,
@@ -5832,6 +5842,16 @@
      "c": "Accessories"
     },
     {
+     "title": "Women's Varsity Strap - Blizzard (Blizzard Sole)",
+     "price": 46.0,
+     "compare": 115.0,
+     "type": "Shoes",
+     "url": "https://www.allbirds.com/products/womens-varsity-strap-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12441_26Q2_Womens-Varsity-Strap-Blizzard-Blizzard-Sole_PDP_LEFT.png?v=1766770213&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
      "title": "Men's Wool Runner NZ - Natural Black (Natural Black Sole)",
      "price": 110.0,
      "compare": null,
@@ -5870,16 +5890,6 @@
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12011_25Q3_Wool_Runner_NZ_Dark_Navy_Blizzard_Sole_PDP_LEFT.png?v=1753728621&width=400",
      "g": "M",
      "c": "Shoes"
-    },
-    {
-     "title": "Anytime Crew Sock - Ochre (Blizzard Sole)",
-     "price": 18.0,
-     "compare": null,
-     "type": "Socks",
-     "url": "https://www.allbirds.com/products/anytime-crew-sock-heathered-ochre",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12702_front_1600x1600_fcf2357e-0b8b-4d50-af4f-2b48f90e956c.png?v=1770399951&width=400",
-     "g": "M",
-     "c": "Accessories"
     },
     {
      "title": "Men's Dasher NZ - Blizzard (Blizzard Sole)",
@@ -6030,6 +6040,16 @@
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11838_25Q3_Cruiser_Rugged_Beige_Rugged_Beige_PDP_LEFT-2000x2000.png?v=1751901318&width=400",
      "g": "M",
      "c": "Shoes"
+    },
+    {
+     "title": "Men's Wool Cruiser - Natural Black (Natural Black Sole)",
+     "price": 105.0,
+     "compare": null,
+     "type": "Shoes",
+     "url": "https://www.allbirds.com/products/mens-wool-cruiser-natural-black",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11800_25Q3_Wool-Cruiser-Natural-Black-Natural-Black-Sole_PDP_LEFT__1_66a32aec-a292-499a-b968-670bfc70d564.png?v=1756337436&width=400",
+     "g": "M",
+     "c": "Shoes"
     }
    ]
   },
@@ -6121,126 +6141,6 @@
      "c": "Bags"
     },
     {
-     "title": "Mini Bow Bag",
-     "price": 398.0,
-     "compare": null,
-     "type": "Bags",
-     "url": "https://www.cuyana.com/products/mini-bow-bag",
-     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_Hero_2000x2500_HO26_MiniBowBag_Black_7223.jpg?v=1790969971&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Oversized Bow Bag",
-     "price": 498.0,
-     "compare": null,
-     "type": "Bags",
-     "url": "https://www.cuyana.com/products/oversized-bow-bag",
-     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_Hero_2000x2500_HO26_OversizedBowBag_Black_10538.jpg?v=1791212940&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Bella Bag",
-     "price": 358.0,
-     "compare": null,
-     "type": "Bags",
-     "url": "https://www.cuyana.com/products/bella-bag",
-     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_BellaBag_Cherry_7247.jpg?v=1791585144&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Pom-Pom Mini Charm",
-     "price": 78.0,
-     "compare": null,
-     "type": "Small Leather Goods",
-     "url": "https://www.cuyana.com/products/pom-pom-mini-charm",
-     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_2000x2500_HO26_PomPomMiniCharm_Black_10733.jpg?v=1793403893&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Cordina Bag",
-     "price": 358.0,
-     "compare": null,
-     "type": "Bags",
-     "url": "https://www.cuyana.com/products/cordina-bag",
-     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_CordinaBag_Chili_10556.jpg?v=1790969378&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Nova Bag",
-     "price": 498.0,
-     "compare": null,
-     "type": "Bags",
-     "url": "https://www.cuyana.com/products/nova-bag",
-     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_FA26_NovaBagV2_Forest_5509.jpg?v=1788986793&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Ola Bag",
-     "price": 498.0,
-     "compare": null,
-     "type": "Bags",
-     "url": "https://www.cuyana.com/products/ola-bag",
-     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_1080x1350_HO24_POF_LOOK6_18005_Cherry.jpg?v=1730136663&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Nudo Necklace",
-     "price": 298.0,
-     "compare": null,
-     "type": "Jewelry",
-     "url": "https://www.cuyana.com/products/nudo-necklace",
-     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_POF9316.jpg?v=1792792214&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Nudo Stud Earrings",
-     "price": 198.0,
-     "compare": null,
-     "type": "Jewelry",
-     "url": "https://www.cuyana.com/products/nudo-stud-earrings",
-     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_NudoStudEarrings_10886.jpg?v=1792792525&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Nudo Bracelet",
-     "price": 228.0,
-     "compare": null,
-     "type": "Jewelry",
-     "url": "https://www.cuyana.com/products/nudo-bracelet",
-     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_NudoBracelet_10878.jpg?v=1793027599&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Mini Dia Bag",
-     "price": 398.0,
-     "compare": null,
-     "type": "Bags",
-     "url": "https://www.cuyana.com/products/mini-dia-bag",
-     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_Hero_1080x1350_FA25_MiniDiaBag_BottleGreen_0115.jpg?v=1757447026&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
-     "title": "Dia Bag",
-     "price": 498.0,
-     "compare": null,
-     "type": "Bags",
-     "url": "https://www.cuyana.com/products/dia-bag",
-     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_Hero_1080x1350_FA25_DiaBag_Black_0057.jpg?v=1757022858&width=400",
-     "g": "W",
-     "c": "Bags"
-    },
-    {
      "title": "Structured Tote",
      "price": 358.0,
      "compare": null,
@@ -6277,6 +6177,126 @@
      "type": "Small Leather Goods",
      "url": "https://www.cuyana.com/products/travel-case-set-limited-edition",
      "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_TravelCaseSet_BlackSmoothSparkle_7337_abc.jpg?v=1793224352&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Bella Bag",
+     "price": 358.0,
+     "compare": null,
+     "type": "Bags",
+     "url": "https://www.cuyana.com/products/bella-bag",
+     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_BellaBag_Cherry_7247.jpg?v=1791585144&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Pom-Pom Mini Charm",
+     "price": 78.0,
+     "compare": null,
+     "type": "Small Leather Goods",
+     "url": "https://www.cuyana.com/products/pom-pom-mini-charm",
+     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_2000x2500_HO26_PomPomMiniCharm_Black_10733.jpg?v=1793403893&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Cordina Bag",
+     "price": 358.0,
+     "compare": null,
+     "type": "Bags",
+     "url": "https://www.cuyana.com/products/cordina-bag",
+     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_CordinaBag_Chili_10556.jpg?v=1790969378&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Easy Zipper Tote Charm",
+     "price": 118.0,
+     "compare": null,
+     "type": "Small Leather Goods",
+     "url": "https://www.cuyana.com/products/easy-zipper-tote-charm",
+     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_2000x2500_HO26_EasyZipperToteCharm_Cappuccino_0907.jpg?v=1793304781&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Classic Easy Zipper Tote",
+     "price": 328.0,
+     "compare": null,
+     "type": "Bags",
+     "url": "https://www.cuyana.com/products/classic-easy-zipper-tote",
+     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/products/PDP_1080x1350_SP23_ClassicZipperTote_Black_0530_ABC.jpg?v=1690392350&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Mini Easy Zipper Tote",
+     "price": 258.0,
+     "compare": null,
+     "type": "Bags",
+     "url": "https://www.cuyana.com/products/mini-easy-zipper-tote",
+     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_Hero_1080x1350_JA24_MiniEasyZipperTote_Cappuccino_3200_55eb48a4-d8be-475c-b077-439989783a26.jpg?v=1762903556&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Classic Easy Tote",
+     "price": 298.0,
+     "compare": null,
+     "type": "Bags",
+     "url": "https://www.cuyana.com/products/classic-easy-tote",
+     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_SU22_EasyTote_Cappuccino_Hero_2785.jpg?v=1773094141&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "East West Easy Tote",
+     "price": 258.0,
+     "compare": null,
+     "type": "Bags",
+     "url": "https://www.cuyana.com/products/east-west-easy-tote",
+     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_JA26_EasyShoulderBag_Black_2573.jpg?v=1764019038&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Nano Zipper Pouch",
+     "price": 88.0,
+     "compare": null,
+     "type": "Small Leather Goods",
+     "url": "https://www.cuyana.com/products/nano-zipper-pouch-pebbled-gold",
+     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_Hero_1080x1350_SP24_NanoZipperPouch_Cappuccino_0821.jpg?v=1710437354&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Mini Zipper Pouch",
+     "price": 98.0,
+     "compare": null,
+     "type": "Small Leather Goods",
+     "url": "https://www.cuyana.com/products/mini-zipper-pouch",
+     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/products/PDP_1080x1350_SU22_MiniLeatherPouch_Cappuccino_Hero_0901.jpg?v=1720034165&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Small Zipper Pouch",
+     "price": 108.0,
+     "compare": null,
+     "type": "Small Leather Goods",
+     "url": "https://www.cuyana.com/products/small-zipper-pouch",
+     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/products/PDP_1080x1350_SU22_SmallLeatherPouch_Cappuccino_Hero_0892.jpg?v=1687317062&width=400",
+     "g": "W",
+     "c": "Accessories"
+    },
+    {
+     "title": "Medium Zipper Pouch",
+     "price": 128.0,
+     "compare": null,
+     "type": "Small Leather Goods",
+     "url": "https://www.cuyana.com/products/medium-zipper-pouch",
+     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_SU26_MediumZipperPouch_Cappuccino_0012.jpg?v=1779217446&width=400",
      "g": "W",
      "c": "Accessories"
     }
@@ -7839,7 +7859,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-classic-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.101_PIMA_CLASSIC_TEE_FADED_BLUE_VENICE_WASH_82877_1.jpg?v=1790807009&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.101BLK_BLACK-PIMA-CLASSIC-TEE_0886_0c138d98-c6e6-445f-8f3d-05ee97f67a81.jpg?v=1737657229&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7859,7 +7879,7 @@
      "compare": null,
      "type": "Shirts",
      "url": "https://www.buckmason.com/products/pacific-twill-flannel-one-pocket-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM13366.1772_PACIFIC-TWILL-FLANNEL-BD-SHIRT_MESQUITE-PLAID_56109.jpg?v=1789000034&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/PACIFICTWILLFLANNELBDSHIRTRANGERMINICHECK.jpg?v=1794592376&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7889,7 +7909,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/field-spec-cotton-heavy-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/products/BM11049.582HOA_3449.jpg?v=1696015125&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/stone.jpg?v=1798571760&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7909,7 +7929,7 @@
      "compare": null,
      "type": "Henleys",
      "url": "https://www.buckmason.com/products/vintage-thermal-henley",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11025.283_Vintage_surplus_thermal_tee_dark_marine_56553_1.jpg?v=1790268504&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11315.283_VINTAGETHERMALHENLEYCAROBBROWN_1.jpg?v=1798494070&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -8229,7 +8249,7 @@
      "compare": null,
      "type": "Coats",
      "url": "https://www.buckmason.com/products/felted-wool-wrap-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW17247.487_FELTEDWOOLWRAPCOAT_MARLEDCARDAMOM_32844.jpg?v=1787084464&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW17247.403_FELTEDWOOLWRAPCOAT_BLACK_63235.jpg?v=1792608435&width=400",
      "g": "W",
      "c": "Outerwear"
     },
@@ -8890,82 +8910,52 @@
    "collection": "https://kingspider.co/collections/new-arrivals",
    "items": [
     {
-     "title": "STONE TRACK JACKET",
-     "price": 185.0,
+     "title": "5STAR PUFFER JACKET",
+     "price": 400.0,
      "compare": null,
      "type": "Jackets",
-     "url": "https://kingspider.co/products/onyx-stone-track-jacket",
-     "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/JA004FW26ONX_1.jpg?v=1797444824&width=400",
+     "url": "https://kingspider.co/products/black-5star-puffer-jacket",
+     "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/JA017FW26BLK-1.png?v=1797982433&width=400",
      "g": "M",
      "c": "Outerwear"
     },
     {
-     "title": "STONE TRACK PANT",
-     "price": 160.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://kingspider.co/products/onyx-stone-track-pant",
-     "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/PA001FW26ONX-M_1.jpg?v=1797445036&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "SCRIPT FUR ZIP HOODIE",
-     "price": 250.0,
+     "title": "STONER OG WEB HOODIE",
+     "price": 200.0,
      "compare": null,
      "type": "Sweat Tops",
-     "url": "https://kingspider.co/products/onyx-script-fur-zip-hoodie",
-     "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/ST025FW26_1.jpg?v=1797444758&width=400",
+     "url": "https://kingspider.co/products/black-stoner-web-hoodie",
+     "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/IMG_6335.png?v=1798575679&width=400",
      "g": "M",
      "c": "Tops"
     },
     {
-     "title": "MOTO PATCH DENIM JEAN",
-     "price": 250.0,
+     "title": "5KIN DENIM 001",
+     "price": 195.0,
      "compare": null,
-     "type": "Denim",
-     "url": "https://kingspider.co/products/onyx-moto-patch-denim-jean",
-     "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/PATCHESPANTBLACKS1.jpg?v=1797982097&width=400",
+     "type": "Pants",
+     "url": "https://kingspider.co/products/glacier-5kin-denim-001",
+     "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/SPIDERWEBPOCKETPANTGREYS1.jpg?v=1797982529&width=400",
      "g": "M",
      "c": "Bottoms"
     },
     {
-     "title": "WEB GIRL PANELED LONGSLEEVE",
-     "price": 80.0,
+     "title": "SLIME TEE",
+     "price": 55.0,
      "compare": null,
      "type": "Tees",
-     "url": "https://kingspider.co/products/red-web-girl-ls-paneled-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/KN006FW26RED_1.jpg?v=1797444893&width=400",
+     "url": "https://kingspider.co/products/white-slime-tee",
+     "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/SLIMETEEWHITES1.jpg?v=1797983933&width=400",
      "g": "M",
      "c": "Tops"
     },
     {
-     "title": "CREASED PANELED LONGSLEEVE",
-     "price": 80.0,
+     "title": "ATV TEE",
+     "price": 55.0,
      "compare": null,
      "type": "Tees",
-     "url": "https://kingspider.co/products/glacier-creased-paneled-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/KN007FW26GCR-1.jpg?v=1797444947&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "BIG FACE LONGSLEEVE",
-     "price": 75.0,
-     "compare": null,
-     "type": "Tees",
-     "url": "https://kingspider.co/products/onyx-big-face-ls-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/TE020FW26ONX-1.jpg?v=1797445098&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
-     "title": "OG WEB V2 TEE",
-     "price": 65.0,
-     "compare": null,
-     "type": "Tees",
-     "url": "https://kingspider.co/products/granite-og-web-v2-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/REDSPIDERWEBTEES1.jpg?v=1797982208&width=400",
+     "url": "https://kingspider.co/products/black-atv-tee",
+     "img": "https://cdn.shopify.com/s/files/1/0153/0219/7334/files/ATVTEEBLACKS1.jpg?v=1797982286&width=400",
      "g": "M",
      "c": "Tops"
     }
@@ -9477,6 +9467,16 @@
    "collection": "https://noahny.com/collections/aw26-new-arrivals",
    "items": [
     {
+     "title": "Donegal Fingerless Gloves",
+     "price": 48.0,
+     "compare": null,
+     "type": "Unclassified",
+     "url": "https://noahny.com/products/rector-fingerless-gloves",
+     "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/TP0156_Mackie_Gloves_895.jpg?v=1795104874&width=400",
+     "g": "M",
+     "c": "Accessories"
+    },
+    {
      "title": "Lambswool Gloves",
      "price": 68.0,
      "compare": null,
@@ -9703,16 +9703,6 @@
      "type": "Sweaters",
      "url": "https://noahny.com/products/donegal-shaker-sweater-2",
      "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/NOAH_FW26_SESSION-322170.jpg?v=1789059191&width=400",
-     "g": "M",
-     "c": "Knitwear"
-    },
-    {
-     "title": "Shetland Cable Cardigan",
-     "price": 298.0,
-     "compare": null,
-     "type": "Sweaters",
-     "url": "https://noahny.com/products/shetland-cable-cardigan-kelly",
-     "img": "https://cdn.shopify.com/s/files/1/1007/8070/files/SW117FW26_Shetland-Cable-Cardigan_4612.jpg?v=1786618879&width=400",
      "g": "M",
      "c": "Knitwear"
     }
