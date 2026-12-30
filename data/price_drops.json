@@ -1,11 +1,24 @@
 {
- "fetched_at": "2026-12-30T17:03:16+00:00",
+ "fetched_at": "2026-12-30T23:40:04+00:00",
  "tracking_since": "2026-11-24T07:03:45+00:00",
- "runs_compared": 112,
- "products_tracked": 40147,
- "new_this_run": 13,
- "total": 1500,
+ "runs_compared": 113,
+ "products_tracked": 40108,
+ "new_this_run": 1,
+ "total": 1501,
  "items": [
+  {
+   "title": "California Cashmere Polo",
+   "brand": "Buck Mason",
+   "g": "M",
+   "c": "Tops",
+   "currency": "USD",
+   "url": "https://www.buckmason.com/products/california-cashmere-polo",
+   "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16214.852_CALIFORNIA-CASHMERE-POLO_DRESS-NAVY_57410-_1_1.jpg?v=1787084000&width=400",
+   "old": 298.0,
+   "new": 268.0,
+   "pct": 10,
+   "detected_at": "2026-12-30T23:40:04+00:00"
+  },
   {
    "title": "Shrunken Pullover Sweater Hoodie",
    "brand": "Madhappy",
@@ -19490,19 +19503,6 @@
    "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Oversized_Shirt-Top-SG-AW26-T255-2538-Sky_Blue-2.jpg?v=1786346462&width=400",
    "old": 2199.0,
    "new": 1099.5,
-   "pct": 50,
-   "detected_at": "2026-12-26T01:14:22+00:00"
-  },
-  {
-   "title": "Draped Sleeveless Top - Sky Blue",
-   "brand": "Stine Goya",
-   "g": "W",
-   "c": "Tops",
-   "currency": "DKK",
-   "url": "https://www.stinegoya.com/products/draped-sleeveless-top-top-sky-blue",
-   "img": "https://cdn.shopify.com/s/files/1/1125/8518/files/Draped_Sleeveless_Top-Top-SG-AW26-T254-2538-Sky_Blue-2.jpg?v=1786346448&width=400",
-   "old": 1899.0,
-   "new": 949.5,
    "pct": 50,
    "detected_at": "2026-12-26T01:14:22+00:00"
   }
