@@ -21,7 +21,7 @@ from datetime import datetime, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 PATH = os.path.join(DATA, "translations.json")
-MODEL = "claude-opus-5-5"
+MODEL = "claude-haiku-5-5"
 BATCH = 60          # strings per request
 MAX_NEW = 600       # strings translated per run, so one run can never cost much
 HANGUL = re.compile(r"[가-힣]")
@@ -87,11 +87,9 @@ def translate(client, strings):
     import anthropic
     prompt = "\n".join(f"[{i}] {s}" for i, s in enumerate(strings))
     try:
-        resp = client.beta.messages.create(
+        resp = client.messages.create(
             model=MODEL,
             max_tokens=16000,
-            betas=["server-side-fallback-2026-07-01"],
-            fallbacks="default",
             output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}},
             system=SYSTEM,
             messages=[{"role": "user", "content": prompt}],
