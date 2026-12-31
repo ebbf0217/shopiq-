@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T23:40:04+00:00",
+ "fetched_at": "2026-12-31T06:31:16+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -88,6 +88,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3587R_01_b2_s1_a5_dSU26_m191.jpg?v=1780610016&width=400",
      "g": "W",
      "c": "Tops"
+    },
+    {
+     "title": "Unisex Half-Crew Throwback Sock - White Heather/Grey",
+     "price": 34.0,
+     "compare": null,
+     "type": "Accessories:Socks",
+     "url": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-white-heather-grey",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_06082_b1_s1_a1.jpg?v=1740662433&width=400",
+     "g": "U",
+     "c": "Accessories"
     },
     {
      "title": "Accolade Straight Leg Sweatpant - White Heather",
@@ -216,16 +226,6 @@
      "type": "Women:Bottoms:Leggings",
      "url": "https://www.aloyoga.com/products/w54324r-alo-softsculpt-7-8-foldover-flare-legging-espresso",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54324R_04064_b2_s1_a2_m18.jpg?v=1784833515&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "ALO Softsculpt Foldover Flare Legging (Regular) - Espresso",
-     "price": 144.0,
-     "compare": null,
-     "type": "Women:Bottoms:Leggings",
-     "url": "https://www.aloyoga.com/products/w54304r-alo-softsculpt-foldover-flare-legging-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54304R_04064_b2_s1_a1_dFA26_m191_641e7d8b-e7f2-40a2-b51a-50c001bb2e7b.jpg?v=1790189852&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -1705,54 +1705,24 @@
    "collection": "https://www.agolde.com/collections/womens-new-arrivals",
    "items": [
     {
-     "title": "Sheena Sweatshirt in Heather Grey",
-     "price": 168.0,
-     "compare": null,
-     "type": "Tops",
-     "url": "https://www.agolde.com/products/sheena-sweatshirt-heather-grey",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A7557-1336_SHEENA_SWEATSHIRT_HEATHER_GREY_0113.jpg?v=1798596940&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Loren Shirt in Navy",
-     "price": 268.0,
-     "compare": null,
-     "type": "Tops",
-     "url": "https://www.agolde.com/products/loren-long-sleeve-crop-shirt-navy",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A7525-3088_LOREN_SHIRT_NAVY_0535.jpg?v=1798596276&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Loop Jean in Zen",
-     "price": 268.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.agolde.com/products/loop-jean-zen",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A388-1206_LOOP_JEAN_ZEN_1518.jpg?v=1797990142&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Loop Jean in Legacy",
-     "price": 268.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.agolde.com/products/loop-jean-legacy",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A388-1885_LOOP_JEAN_LEGACY_1136.jpg?v=1797990275&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Audra Short in Marshmallow",
+     "title": "Ashley Tee in Cold Brew",
      "price": 178.0,
      "compare": null,
-     "type": "Shorts",
-     "url": "https://www.agolde.com/products/audra-short-marshmallow",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A9265-1183_AUDRA_SHORT_MARSHMALLOW_0586_web.jpg?v=1796947956&width=400",
+     "type": "Tops",
+     "url": "https://www.agolde.com/products/ashley-asymmetrical-mock-neck-twisted-tee-cold-brew",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A7551-2121_ASHLEY_TEE_COLD_BREW_0685.jpg?v=1798595575&width=400",
      "g": "W",
-     "c": "Bottoms"
+     "c": "Tops"
+    },
+    {
+     "title": "Vania Tee in Espresso",
+     "price": 118.0,
+     "compare": null,
+     "type": "Tops",
+     "url": "https://www.agolde.com/products/vania-high-v-neck-tee-espresso",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A7541-2117_VANIA_TEE_ESPRESSO_1313_web.jpg?v=1796950044&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "Eglin Jacket in Pony",
@@ -1775,34 +1745,84 @@
      "c": "Bottoms"
     },
     {
-     "title": "Arc Jean 32\" (Vintage Soft) in Lyric",
-     "price": 258.0,
+     "title": "Ashley Tee in Navy",
+     "price": 178.0,
+     "compare": null,
+     "type": "Tops",
+     "url": "https://www.agolde.com/products/ashley-asymmetrical-mock-neck-twisted-tee-navy",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A7551-2121_ASHLEY_TEE_NAVY_0338_web.jpg?v=1796946795&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Luna High Rise Pieced Taper in Central",
+     "price": 288.0,
      "compare": null,
      "type": "Pants",
-     "url": "https://www.agolde.com/products/arc-jean-loose-wide-32-lyric",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A327-1765_ARC_JEAN_29_LYRIC_0430.jpg?v=1798594624&width=400",
+     "url": "https://www.agolde.com/products/luna-pieced-jean-high-rise-curve-taper-central",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A9218-1483_LUNAPIECEDJEAN_CENTRAL_web.jpg?v=1790983020&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Aris Shirt in Rowena Stripe",
-     "price": 278.0,
+     "title": "Edison Tee in Phantom",
+     "price": 128.0,
      "compare": null,
-     "type": "Bodysuits",
-     "url": "https://www.agolde.com/products/aris-shirt-rowena-stripe",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A7380-2113_ARIS_SHIRT_ROWENA_STRIPE_0438_web.jpg?v=1796946560&width=400",
+     "type": "Tops",
+     "url": "https://www.agolde.com/products/edison-tee-phantom",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A7542-2117_EDISON_TEE_PHANTOM_172_web.jpg?v=1796948639&width=400",
      "g": "W",
      "c": "Tops"
     },
     {
-     "title": "Ashley Tee in Cold Brew",
-     "price": 178.0,
+     "title": "Spiral Jean (Flyweight) in Black",
+     "price": 288.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.agolde.com/products/spiral-jean-black",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A349-1968_SPIRAL_JEAN_BLACK_0671_web.jpg?v=1796949745&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Arc Jean 29\" (Flyweight) in Chemistry",
+     "price": 268.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.agolde.com/products/arc-jean-loose-wide-29-chemistry",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A327B-1972_ARC_JEAN_29_CHEMISTRY_0505.jpg?v=1798594443&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Edison Tee in Olmec",
+     "price": 128.0,
      "compare": null,
      "type": "Tops",
-     "url": "https://www.agolde.com/products/ashley-asymmetrical-mock-neck-twisted-tee-cold-brew",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A7551-2121_ASHLEY_TEE_COLD_BREW_0685.jpg?v=1798595575&width=400",
+     "url": "https://www.agolde.com/products/edison-tee-olmec",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A7542-2117_EDISONTEE_OLMEC_web.jpg?v=1796319150&width=400",
      "g": "W",
      "c": "Tops"
+    },
+    {
+     "title": "Vania Tee in Cold Brew",
+     "price": 118.0,
+     "compare": null,
+     "type": "Tops",
+     "url": "https://www.agolde.com/products/vania-high-v-neck-tee-cold-brew",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A7541-2117_VANIA_TEE_COLD_BREW_0532_web.jpg?v=1796949895&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Arc Jean 29\" (Flyweight) in Vent",
+     "price": 268.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.agolde.com/products/arc-jean-loose-wide-29-vent",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A327C-1972_ARC_JEAN_29_VENT_0264.jpg?v=1798595449&width=400",
+     "g": "W",
+     "c": "Bottoms"
     },
     {
      "title": "Oksana Tee in Navy",
@@ -1825,102 +1845,42 @@
      "c": "Bottoms"
     },
     {
-     "title": "Vania Tee in Cold Brew",
-     "price": 118.0,
-     "compare": null,
-     "type": "Tops",
-     "url": "https://www.agolde.com/products/vania-high-v-neck-tee-cold-brew",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A7541-2117_VANIA_TEE_COLD_BREW_0532_web.jpg?v=1796949895&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Vania Tee in Espresso",
-     "price": 118.0,
-     "compare": null,
-     "type": "Tops",
-     "url": "https://www.agolde.com/products/vania-high-v-neck-tee-espresso",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A7541-2117_VANIA_TEE_ESPRESSO_1313_web.jpg?v=1796950044&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Nichol Jean in Holloway",
-     "price": 248.0,
+     "title": "Ren Jean (Flyweight) in Centre",
+     "price": 258.0,
      "compare": null,
      "type": "Pants",
-     "url": "https://www.agolde.com/products/nichol-jean-holloway",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A736-1683_NICHOL_JEAN_HOLLOWAY_1438.jpg?v=1798507803&width=400",
+     "url": "https://www.agolde.com/products/ren-high-rise-wide-leg-centre",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A310C-1556_REN_JEAN_32_CENTRE_0342.jpg?v=1798681052&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Nichol Jean in Denton",
-     "price": 248.0,
+     "title": "Abram Short in Manifest",
+     "price": 218.0,
      "compare": null,
-     "type": "Pants",
-     "url": "https://www.agolde.com/products/nichol-jean-denton",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A736-1483_NICHOL_JEAN_DENTON_1989.jpg?v=1798507807&width=400",
+     "type": "Shorts",
+     "url": "https://www.agolde.com/products/abram-sculptural-short-manifest",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A9268-1346_ABRAM_SHORT_MANIFEST_0379.jpg?v=1798679548&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Nichol Jean in Friction",
-     "price": 248.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.agolde.com/products/nichol-jean-friction",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A736-1371_NICHOL_JEAN_FRICTION_937.jpg?v=1798507798&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Fusion Jean in Undertone",
+     "title": "Loren Shirt in Navy",
      "price": 268.0,
      "compare": null,
-     "type": "Pants",
-     "url": "https://www.agolde.com/products/fusion-jean-undertone",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A662-1490_FUSION_JEAN_UNDERTONE_1614.jpg?v=1798507555&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Asha Mock Neck Tee in Fraser",
-     "price": 128.0,
-     "compare": null,
      "type": "Tops",
-     "url": "https://www.agolde.com/products/asha-mock-neck-tee-fraser",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A1009-1521_ASHA_MOCK_NECK_TEE_FRASER_1486.jpg?v=1798507287&width=400",
+     "url": "https://www.agolde.com/products/loren-long-sleeve-crop-shirt-navy",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A7525-3088_LOREN_SHIRT_NAVY_0535.jpg?v=1798596276&width=400",
      "g": "W",
      "c": "Tops"
     },
     {
-     "title": "Afton Jean in Founder",
-     "price": 258.0,
+     "title": "Abram Short in Rinse",
+     "price": 218.0,
      "compare": null,
-     "type": "Pants",
-     "url": "https://www.agolde.com/products/afton-jean-founder",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A711C-1371_AFTON_JEAN_FOUNDER_101.jpg?v=1798507044&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "90's Jean in Greyline",
-     "price": 248.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.agolde.com/products/90s-jean-mid-rise-loose-fit-greyline",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A716-1490_90S_JEAN_GREYLINE_643.jpg?v=1798506614&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Arc Jean 29\" (Vintage Soft) in Lyric",
-     "price": 258.0,
-     "compare": null,
-     "type": "Pants",
-     "url": "https://www.agolde.com/products/arc-jean-loose-wide-29-lyric",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A327-1765_ARC_JEAN_29_LYRIC_0430.jpg?v=1798594624&width=400",
+     "type": "Shorts",
+     "url": "https://www.agolde.com/products/abram-sculptural-short-rinse",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A9268-1810_ABRAM_SHORT_RINSE_0189.jpg?v=1798679695&width=400",
      "g": "W",
      "c": "Bottoms"
     },
@@ -1930,19 +1890,79 @@
      "compare": null,
      "type": "Pants",
      "url": "https://www.agolde.com/products/ren-high-rise-wide-leg-32-centre",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A310C-1556_RENJEAN32_CENTRE_web.jpg?v=1796323196&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A310C-1556_REN_JEAN_32_CENTRE_0342.jpg?v=1798681052&width=400",
      "g": "W",
      "c": "Bottoms"
     },
     {
-     "title": "Ren Jean (Flyweight) in Centre",
+     "title": "Loop Jean in Legacy",
+     "price": 268.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.agolde.com/products/loop-jean-legacy",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A388-1885_LOOP_JEAN_LEGACY_1136.jpg?v=1797990275&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Arc Jean 32\" (Vintage Soft) in Lyric",
      "price": 258.0,
      "compare": null,
      "type": "Pants",
-     "url": "https://www.agolde.com/products/ren-high-rise-wide-leg-centre",
-     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A310C-1556_RENJEAN32_CENTRE_web.jpg?v=1796323196&width=400",
+     "url": "https://www.agolde.com/products/arc-jean-loose-wide-32-lyric",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A327-1765_ARC_JEAN_29_LYRIC_0430.jpg?v=1798594624&width=400",
      "g": "W",
      "c": "Bottoms"
+    },
+    {
+     "title": "Aris Shirt in White",
+     "price": 268.0,
+     "compare": null,
+     "type": "Tops",
+     "url": "https://www.agolde.com/products/aris-shirt-white",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A7380-3088_ARISSHIRT_WHITE_web.jpg?v=1796319683&width=400",
+     "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Loop Jean in Zen",
+     "price": 268.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.agolde.com/products/loop-jean-zen",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A388-1206_LOOP_JEAN_ZEN_1518.jpg?v=1797990142&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Arc Jean 32\" in Roam",
+     "price": 268.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.agolde.com/products/arc-jean-loose-wide-32-roam",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A290B-1810_ARCJEAN32_ROAM_web.jpg?v=1796323449&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Nichol Jean in Holloway",
+     "price": 248.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.agolde.com/products/nichol-jean-holloway",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A736-1683_NICHOL_JEAN_HOLLOWAY_1438.jpg?v=1798507803&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Asha Mock Neck Tee in Fraser",
+     "price": 128.0,
+     "compare": null,
+     "type": "Tops",
+     "url": "https://www.agolde.com/products/asha-mock-neck-tee-fraser",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A1009-1521_ASHA_MOCK_NECK_TEE_FRASER_1486.jpg?v=1798507287&width=400",
+     "g": "M",
+     "c": "Tops"
     },
     {
      "title": "Magnus Trouser Jean in Gallery",
@@ -1975,6 +1995,16 @@
      "c": "Tops"
     },
     {
+     "title": "90's Jean in Greyline",
+     "price": 248.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.agolde.com/products/90s-jean-mid-rise-loose-fit-greyline",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A716-1490_90S_JEAN_GREYLINE_643.jpg?v=1798506614&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
      "title": "Lucan Long Sleeve Tee in Washed Black",
      "price": 158.0,
      "compare": null,
@@ -1983,6 +2013,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A1068-1973_LUCAN_LONG_SLEEVE_TEE_WASHED_BLACK_0498_5f2d7f76-9952-4f35-8afb-48a3c765d816.jpg?v=1787788441&width=400",
      "g": "M",
      "c": "Tops"
+    },
+    {
+     "title": "Fusion Jean in Undertone",
+     "price": 268.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.agolde.com/products/fusion-jean-undertone",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A662-1490_FUSION_JEAN_UNDERTONE_1614.jpg?v=1798507555&width=400",
+     "g": "M",
+     "c": "Bottoms"
     },
     {
      "title": "Idris Quarter Zip in Obscura",
@@ -2005,12 +2045,42 @@
      "c": "Bottoms"
     },
     {
+     "title": "Nichol Jean in Friction",
+     "price": 248.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.agolde.com/products/nichol-jean-friction",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A736-1371_NICHOL_JEAN_FRICTION_937.jpg?v=1798507798&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
      "title": "Slater Trouser in Envision",
      "price": 258.0,
      "compare": null,
      "type": "Pants",
      "url": "https://www.agolde.com/products/slater-trouser-envision",
      "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A666B-1206_SLATER_TROUSER_ENVISION_0249.jpg?v=1790196437&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Nichol Jean in Denton",
+     "price": 248.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.agolde.com/products/nichol-jean-denton",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A736-1483_NICHOL_JEAN_DENTON_1989.jpg?v=1798507807&width=400",
+     "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Afton Jean in Founder",
+     "price": 258.0,
+     "compare": null,
+     "type": "Pants",
+     "url": "https://www.agolde.com/products/afton-jean-founder",
+     "img": "https://cdn.shopify.com/s/files/1/0269/4076/8349/files/A711C-1371_AFTON_JEAN_FOUNDER_101.jpg?v=1798507044&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -5064,7 +5134,7 @@
      "c": "Bottoms"
     },
     {
-     "title": "Wide-Leg Pant in Everyday Crepe | Navy",
+     "title": "Stovepipe Trouser in Everyday Crepe | Navy",
      "price": 148.0,
      "compare": null,
      "type": "Bottoms",
@@ -5084,7 +5154,7 @@
      "c": "Bottoms"
     },
     {
-     "title": "Wide-Leg Pant in Everyday Crepe | Black",
+     "title": "Stovepipe Trouser in Everyday Crepe | Black",
      "price": 148.0,
      "compare": null,
      "type": "Bottoms",
@@ -7789,7 +7859,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-curved-hem-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11007.101DNY_SS_CURVED_HEM_PIMA_DRESS_NAVY_3495.jpg?v=1714080748&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11007.578HGR_Pima-Curved-Hem-Tee_Heather-Grey_4943.jpg?v=1765851536&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7819,7 +7889,7 @@
      "compare": null,
      "type": "Jeans",
      "url": "https://www.buckmason.com/products/japanese-denim-ford-standard-jean",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12125.105_JAPANESEDENIMFORDSTANDARDJEAN_L063_83151_1_3164e229-6bb0-43e1-86ea-12ac8bc12bd1.jpg?v=1793903790&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12125.105_JAPANESE_DENIM_FORD_STANDARD_JEAN_D060_82531_1.jpg?v=1791938336&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -7839,7 +7909,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-classic-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.101_PIMA_CLASSIC_TEE_HEATH_VENICE_WASH_56048_1.jpg?v=1790403945&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.101_PIMA_CLASSIC_TEE_FADED_BLUE_VENICE_WASH_82877_1.jpg?v=1790807009&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7859,7 +7929,7 @@
      "compare": null,
      "type": "Shirts",
      "url": "https://www.buckmason.com/products/pacific-twill-flannel-one-pocket-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/PACIFICTWILLFLANNELBDSHIRTRANGERMINICHECK.jpg?v=1794592376&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/PACIFICTWILLGREYNAVYNAILHEAD.jpg?v=1795052078&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7879,7 +7949,7 @@
      "compare": null,
      "type": "Shirts",
      "url": "https://www.buckmason.com/products/draped-twill-one-pocket-shirt",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM13366.137_DRAPED-TWILL-ONE-POCKET-SHIRT_DEEP-OIVE_56908_1.jpg?v=1788893164&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/LOOK-21_BM13366.137NAT_NATURAL_DRAPED_TWILL_ONE_POCKET_SHIRT_668.jpg?v=1762804775&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -8229,7 +8299,7 @@
      "compare": null,
      "type": "Coats",
      "url": "https://www.buckmason.com/products/felted-wool-wrap-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW17247.403_FELTEDWOOLWRAPCOAT_CLOVE_35172.jpg?v=1787084368&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW17247.487_FELTEDWOOLWRAPCOAT_MARLEDOLIVE_60911-001_5.jpg?v=1789842456&width=400",
      "g": "W",
      "c": "Outerwear"
     },
@@ -10089,8 +10159,8 @@
      "price": 150.0,
      "compare": null,
      "type": "Polos",
-     "url": "https://bbcicecream.com/products/rifby-ls-knit-461-9307-black",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9307_LAY-FRONT_1_da4cd371-f849-4cba-af63-28eeb2cdc890.png?v=1797230836&width=400",
+     "url": "https://bbcicecream.com/products/rifby-ls-knit-461-9307-american-beauty",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9307_LAY-FRONT_1.png?v=1797221584&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -10099,8 +10169,18 @@
      "price": 150.0,
      "compare": null,
      "type": "Polos",
-     "url": "https://bbcicecream.com/products/rifby-ls-knit-461-9307-american-beauty",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9307_LAY-FRONT_1.png?v=1797221584&width=400",
+     "url": "https://bbcicecream.com/products/rifby-ls-knit-461-9307-black",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9307_LAY-FRONT_1_da4cd371-f849-4cba-af63-28eeb2cdc890.png?v=1797230836&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Pockets SS Knit (Boxy Fit)",
+     "price": 85.0,
+     "compare": null,
+     "type": "T-Shirts",
+     "url": "https://bbcicecream.com/products/pockets-ss-knit-boxy-fit-461-9310-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9310_LAY-FRONT_1.png?v=1797217279&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -10113,16 +10193,6 @@
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9106_LAY-FRONT_1.png?v=1797216787&width=400",
      "g": "M",
      "c": "Bottoms"
-    },
-    {
-     "title": "Pockets SS Knit (Boxy Fit)",
-     "price": 85.0,
-     "compare": null,
-     "type": "T-Shirts",
-     "url": "https://bbcicecream.com/products/pockets-ss-knit-boxy-fit-461-9310-white",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9310_LAY-FRONT_1.png?v=1797217279&width=400",
-     "g": "M",
-     "c": "Tops"
     },
     {
      "title": "Signs SS Tee",
