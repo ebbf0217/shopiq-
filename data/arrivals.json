@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T23:44:48+00:00",
+ "fetched_at": "2027-01-02T06:30:33+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -6161,36 +6161,6 @@
      "c": "Accessories"
     },
     {
-     "title": "Leather Journal Aventurine Charm",
-     "price": 128.0,
-     "compare": null,
-     "type": "Home Accessories",
-     "url": "https://www.cuyana.com/products/leather-journal-aventurine-charm",
-     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_JA27_LeatherJournal_Mocha_Green_13355.jpg?v=1797635186&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Leather Journal Rose Quartz Charm",
-     "price": 128.0,
-     "compare": null,
-     "type": "Home Accessories",
-     "url": "https://www.cuyana.com/products/leather-journal-rose-quartz-charm",
-     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_Hero_2000x2500_JA27_LeatherJournal_Mocha_Pink_13352.jpg?v=1797634948&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
-     "title": "Leather Journal",
-     "price": 98.0,
-     "compare": null,
-     "type": "Home Accessories",
-     "url": "https://www.cuyana.com/products/leather-journal",
-     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_JA27_LeatherJournal_Mocha_13356.jpg?v=1797634692&width=400",
-     "g": "W",
-     "c": "Accessories"
-    },
-    {
      "title": "Structured Tote",
      "price": 358.0,
      "compare": null,
@@ -6359,6 +6329,36 @@
      "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_Hero_2000x2500_HO26_MiniBowBag_Black_7223.jpg?v=1790969971&width=400",
      "g": "W",
      "c": "Bags"
+    },
+    {
+     "title": "Oversized Bow Bag",
+     "price": 498.0,
+     "compare": null,
+     "type": "Bags",
+     "url": "https://www.cuyana.com/products/oversized-bow-bag",
+     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_Hero_2000x2500_HO26_OversizedBowBag_Black_10538.jpg?v=1791212940&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Oversized Bow Bag (Suede)",
+     "price": 558.0,
+     "compare": null,
+     "type": "Bags",
+     "url": "https://www.cuyana.com/products/oversized-bow-bag-suede",
+     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_OversizedBowBag_ChocolateSuede_7277.jpg?v=1791297880&width=400",
+     "g": "W",
+     "c": "Bags"
+    },
+    {
+     "title": "Nudo Necklace",
+     "price": 298.0,
+     "compare": null,
+     "type": "Jewelry",
+     "url": "https://www.cuyana.com/products/nudo-necklace",
+     "img": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_POF9316.jpg?v=1792792214&width=400",
+     "g": "W",
+     "c": "Accessories"
     }
    ]
   },
@@ -7899,7 +7899,7 @@
      "compare": null,
      "type": "Jeans",
      "url": "https://www.buckmason.com/products/japanese-denim-ford-standard-jean",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12125.105_JAPANESE_DENIM_FORD_STANDARD_JEAN_M099_83274_1.jpg?v=1790403823&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12125.1010D035_Ford_Standard_Jean_D035_5446.jpg?v=1729105569&width=400",
      "g": "M",
      "c": "Bottoms"
     },

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T23:44:48+00:00",
+ "fetched_at": "2027-01-02T06:30:33+00:00",
  "min_pct": 20,
  "brands": [
   {
@@ -13232,7 +13232,7 @@
    "cat": "active",
    "currency": "USD",
    "checked": 959,
-   "on_sale": 114,
+   "on_sale": 107,
    "max_pct": 42,
    "median_pct": 30,
    "top": [
@@ -13377,13 +13377,23 @@
      "c": "Accessories"
     },
     {
-     "title": "Airbrush High-Waist Heart Throb Legging - Crystal Clear Blue/White",
+     "title": "Doubles Only Bra Tank - Ivory",
      "pct": 31,
-     "price": 93.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w51298r-airbrush-high-waist-heart-throb-legging-crystal-clear-blue-white",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51298R_06047_b2_s1_a1_m143.jpg?v=1747265747&width=400",
+     "price": 58.0,
+     "compare": 84.0,
+     "url": "https://www.aloyoga.com/products/w9768r-doubles-only-bra-tank-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9768R_03299_b1_s1_a1_1_m18.jpg?v=1717801350&width=400",
      "g": "W",
+     "c": "Tops"
+    },
+    {
+     "title": "Cargo Ripstop Trouser - Bone",
+     "pct": 31,
+     "price": 82.0,
+     "compare": 118.0,
+     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-bone",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_03040_b1_s3_a3_1_m93.jpg?v=1710200936&width=400",
+     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -13417,26 +13427,6 @@
      "c": "Swim"
     },
     {
-     "title": "High-Waist Airlift Legging - Seashell Blue",
-     "pct": 31,
-     "price": 93.0,
-     "compare": 134.0,
-     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-seashell-blue",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5561R_05442_b1_s1_a1_m161.jpg?v=1749473945&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Washed Alosoft Crop Finesse Long Sleeve - Cool Grey Wash",
-     "pct": 31,
-     "price": 58.0,
-     "compare": 84.0,
-     "url": "https://www.aloyoga.com/products/w3930r-washed-alosoft-crop-finesse-long-sleeve-cool-grey-wash",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W3930R_06081_b1_s1_a1_1_m91.jpg?v=1747165738&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
      "title": "7/8 High-Waist Airlift Legging - Seashell Blue",
      "pct": 31,
      "price": 93.0,
@@ -13467,33 +13457,13 @@
      "c": "Bottoms"
     },
     {
-     "title": "Washed Alosoft High-Waist Lounge Legging - Grey Sky Wash",
+     "title": "Washed Low Key Sweat Short - Cool Grey Wash",
      "pct": 31,
-     "price": 86.0,
-     "compare": 124.0,
-     "url": "https://www.aloyoga.com/products/w54207r-washed-alosoft-high-waist-lounge-legging-grey-sky-wash",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W54207R_06024_b2_s1_a1_1_m191.jpg?v=1747165535&width=400",
+     "price": 54.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w6488r-washed-low-key-sweat-short-cool-grey-wash",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6488R_06081_b2_s1_a1_1_m191.jpg?v=1747163452&width=400",
      "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "All Day Tank - Spruce Green",
-     "pct": 31,
-     "price": 40.0,
-     "compare": 58.0,
-     "url": "https://www.aloyoga.com/products/w2730r-all-day-tank-spruce-green",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W2730R_06023_b1_s1_a1_1_m54.jpg?v=1739240243&width=400",
-     "g": "W",
-     "c": "Tops"
-    },
-    {
-     "title": "Cargo Ripstop Trouser - Bone",
-     "pct": 31,
-     "price": 82.0,
-     "compare": 118.0,
-     "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-bone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_03040_b1_s3_a3_1_m93.jpg?v=1710200936&width=400",
-     "g": "M",
      "c": "Bottoms"
     },
     {
@@ -13504,6 +13474,16 @@
      "url": "https://www.aloyoga.com/products/m1235r-coastal-terry-button-up-black",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M1235R_01_b1_s1_a1_1_m221.jpg?v=1759331491&width=400",
      "g": "M",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Airlift Down The Line Tennis Skirt - Smoky Quartz",
+     "pct": 31,
+     "price": 61.0,
+     "compare": 88.0,
+     "url": "https://www.aloyoga.com/products/w6435r-airlift-down-the-line-tennis-skirt-smoky-quartz",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W6435R_02512_b1_s1_a1_m207_6e639f76-2df9-4381-9c2f-779c2f8f282b.jpg?v=1774653202&width=400",
+     "g": "W",
      "c": "Bottoms"
     },
     {
@@ -13523,16 +13503,6 @@
      "compare": 118.0,
      "url": "https://www.aloyoga.com/products/m5159r-cargo-ripstop-trouser-espresso",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5159R_04064_b1_s1_a2_m180.jpg?v=1760118365&width=400",
-     "g": "M",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Elevate Waffle Straight Leg Pant - Gravel",
-     "pct": 30,
-     "price": 96.0,
-     "compare": 138.0,
-     "url": "https://www.aloyoga.com/products/m5213r-elevate-waffle-straight-leg-pant-gravel",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M5213R_05438_b1_s3_a1_m225.jpg?v=1731972086&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -13585,6 +13555,16 @@
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/A0649U_06662_b1_s1_a3.jpg?v=1787093172&width=400",
      "g": "U",
      "c": "Accessories"
+    },
+    {
+     "title": "Airlift Mesh Just Right Bra - Black",
+     "pct": 21,
+     "price": 62.0,
+     "compare": 78.0,
+     "url": "https://www.aloyoga.com/products/w9853r-airlift-mesh-just-right-bra-black",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W9853R_01_b1_s1_a1_m54.jpg?v=1751046600&width=400",
+     "g": "W",
+     "c": "Tops"
     },
     {
      "title": "Conquer Reform Crewneck Short Sleeve - Clover Green",
@@ -13787,42 +13767,32 @@
      "c": "Tops"
     },
     {
+     "title": "High-Waist Airlift Legging - Clover Green",
+     "pct": 20,
+     "price": 107.0,
+     "compare": 134.0,
+     "url": "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-clover-green",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W5561R_06663_b1_s1_a2_m261.jpg?v=1762899359&width=400",
+     "g": "W",
+     "c": "Bottoms"
+    },
+    {
+     "title": "Renown Heavy Weight 1/4 Zip - Espresso",
+     "pct": 20,
+     "price": 118.0,
+     "compare": 148.0,
+     "url": "https://www.aloyoga.com/products/m3214r-renown-heavy-weight-1-4-zip-espresso-womens",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3214R_04064_b1_s1_a1_1_m89.jpg?v=1697083565&width=400",
+     "g": "U",
+     "c": "Outerwear"
+    },
+    {
      "title": "Waffle Lounge Hoodie - Clover Green",
      "pct": 20,
      "price": 118.0,
      "compare": 148.0,
      "url": "https://www.aloyoga.com/products/m3311r-waffle-lounge-hoodie-clover-green",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3311R_06663_b1_s1_a1_m214_208f3581-45de-49c1-9e23-433c7cd87a93.jpg?v=1765999693&width=400",
-     "g": "M",
-     "c": "Outerwear"
-    },
-    {
-     "title": "Alosoft High-Waist Iconic 90's Capri - Bright Red",
-     "pct": 20,
-     "price": 78.0,
-     "compare": 98.0,
-     "url": "https://www.aloyoga.com/products/w51024r-alosoft-high-waist-iconic-90s-capri-bright-red",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51024R_06662_b2_s1_a1_m18_e12f5075-a099-4881-9899-afaef92100d5.jpg?v=1764704480&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Sway Bootcut Sweatpant - Brownstone",
-     "pct": 20,
-     "price": 102.0,
-     "compare": 128.0,
-     "url": "https://www.aloyoga.com/products/w51304r-sway-boot-cut-sweatpant-brownstone",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/W51304R_06659_b1_s1_a2_m125.jpg?v=1775149898&width=400",
-     "g": "W",
-     "c": "Bottoms"
-    },
-    {
-     "title": "Light Weight Takeaway Track Pullover - Burgundy",
-     "pct": 20,
-     "price": 118.0,
-     "compare": 148.0,
-     "url": "https://www.aloyoga.com/products/m3259r-light-weight-takeaway-track-pullover-burgundy",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3259R_06465_b1_s1_a1_m253_8b7bd98e-ca00-4a0f-98e7-b00b54ad1750.jpg?v=1766783062&width=400",
      "g": "M",
      "c": "Outerwear"
     },
