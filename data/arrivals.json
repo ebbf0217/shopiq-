@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T06:30:33+00:00",
+ "fetched_at": "2027-01-02T16:19:55+00:00",
  "per_brand": 24,
  "brands": [
   {
@@ -450,22 +450,22 @@
      "c": "Bottoms"
     },
     {
-     "title": "Waffle Lounge Long Sleeve Crew - Anthracite",
-     "price": 138.0,
-     "compare": null,
-     "type": "Men:Tops:Long Sleeves",
-     "url": "https://www.aloyoga.com/products/m3322r-waffle-lounge-long-sleeve-crew-anthracite",
-     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3322R_02125_b1_s1_a4_dFA26_m245.jpg?v=1792428518&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
      "title": "Textured Knit Long Sleeve Polo - Black",
      "price": 148.0,
      "compare": null,
      "type": "Men:Tops:Long Sleeves",
      "url": "https://www.aloyoga.com/products/m3310r-textured-knit-long-sleeve-polo-black",
      "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3310R_01_b1_s1_a1_dFA26_m243_bdaedfba-f433-421b-a82a-6e976009ee52.jpg?v=1797284189&width=400",
+     "g": "M",
+     "c": "Tops"
+    },
+    {
+     "title": "Textured Knit Long Sleeve Polo - Ivory",
+     "price": 148.0,
+     "compare": null,
+     "type": "Men:Tops:Long Sleeves",
+     "url": "https://www.aloyoga.com/products/m3310r-textured-knit-long-sleeve-polo-ivory",
+     "img": "https://cdn.shopify.com/s/files/1/2185/2813/files/M3310R_03299_b2_s1_a3_dFA26_m245.jpg?v=1790637011&width=400",
      "g": "M",
      "c": "Tops"
     }
@@ -3660,12 +3660,12 @@
      "c": "Shoes"
     },
     {
-     "title": "Prudent Leather Sneaker",
-     "price": 320.0,
+     "title": "Nieves Ankle Boot Leather Ankle Boot",
+     "price": 530.0,
      "compare": null,
      "type": "FOOTWEAR",
-     "url": "https://www.byfar.com/products/prudent-sneaker-white-nappa-leather",
-     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/PrudentWhiteLeather_1.jpg?v=1764935530&width=400",
+     "url": "https://www.byfar.com/products/nieves-ankle-boot-white-nappa-leather",
+     "img": "https://cdn.shopify.com/s/files/1/0903/9039/7315/files/NievesAnkleBootWhiteNappaLeather_2.jpg?v=1769679953&width=400",
      "g": "W",
      "c": "Shoes"
     }
@@ -5662,26 +5662,6 @@
    "collection": "https://www.allbirds.com/collections/womens-new-arrivals",
    "items": [
     {
-     "title": "Men's Canvas Cruiser - Port (Natural White Sole)",
-     "price": 52.5,
-     "compare": 75.0,
-     "type": "Shoes",
-     "url": "https://www.allbirds.com/products/mens-cruiser-canvas-port",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12848_26Q1_Cruiser-Canvas-Port-Natural-White-Sole_PDP_LEFT.png?v=1774478033&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Wool Cruiser Waterproof - Natural Black (Natural White Sole)",
-     "price": 140.0,
-     "compare": null,
-     "type": "Shoes",
-     "url": "https://www.allbirds.com/products/mens-wool-cruiser-waterproof-natural-black-natural-white",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/WOOL_CRUISER_WATERPROOF_NATURAL_BLACK_SIDE_TRANSPARENT_f968fac8-d689-4411-82a4-e7117d15396f.png?v=1797893345&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
      "title": "Men's Wool Cruiser - Port (Port Sole)",
      "price": 120.0,
      "compare": null,
@@ -5712,32 +5692,12 @@
      "c": "Shoes"
     },
     {
-     "title": "Women's Lounger Lift - Mushroom (Mushroom Sole)",
-     "price": 110.0,
-     "compare": null,
-     "type": "Shoes",
-     "url": "https://www.allbirds.com/products/womens-lounger-lift-mushroom",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12618_26Q1_Lounger-Lift-Mushroom-Mushroom-Sole_PDP_LEFT.png?v=1766430291&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
      "title": "Men's Runner NZ Jersey - Light Grey/Syrah (Blizzard Sole)",
      "price": 77.0,
      "compare": 110.0,
      "type": "Shoes",
      "url": "https://www.allbirds.com/products/mens-runner-nz-jersey-light-grey-syrah",
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12548_26Q1_Runner-NZ-Jersey-Light-Grey-Syrah-Bizzard-Sole_PDP_LEFT.png?v=1774551568&width=400",
-     "g": "W",
-     "c": "Shoes"
-    },
-    {
-     "title": "Men's Tree Skipper - Jet Black (White Sole)",
-     "price": 105.0,
-     "compare": null,
-     "type": "Shoes",
-     "url": "https://www.allbirds.com/products/mens-tree-skippers-jet-black",
-     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/TS2MJBW080_SHOE_LEFT_GLOBAL_MENS_TREE_SKIPPER_JET_BLACK_WHITE.png?v=1751166909&width=400",
      "g": "W",
      "c": "Shoes"
     },
@@ -5900,6 +5860,46 @@
      "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12699-front-2400x2400.png?v=1769025823&width=400",
      "g": "W",
      "c": "Accessories"
+    },
+    {
+     "title": "Women's Varsity Strap - Blizzard (Blizzard Sole)",
+     "price": 46.0,
+     "compare": 115.0,
+     "type": "Shoes",
+     "url": "https://www.allbirds.com/products/womens-varsity-strap-blizzard",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12441_26Q2_Womens-Varsity-Strap-Blizzard-Blizzard-Sole_PDP_LEFT.png?v=1766770213&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Varsity Strap - Mushroom (Blizzard Sole)",
+     "price": 46.0,
+     "compare": 115.0,
+     "type": "Shoes",
+     "url": "https://www.allbirds.com/products/womens-varsity-strap-mushroom",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12584_26Q2_Womens-Varsity-Strap-Mushroom-Blizzard-Sole_PDP_LEFT.png?v=1766771105&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Varsity Strap - Multi (Natural White Sole)",
+     "price": 46.0,
+     "compare": 115.0,
+     "type": "Shoes",
+     "url": "https://www.allbirds.com/products/womens-varsity-strap",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12590_26Q2_Womens-Varsity-Strap-Multi-Natural-White-Sole_PDP_LEFT.png?v=1766771238&width=400",
+     "g": "W",
+     "c": "Shoes"
+    },
+    {
+     "title": "Women's Cruiser Slip On - Deep Navy (Natural White Sole)",
+     "price": 100.0,
+     "compare": null,
+     "type": "Shoes",
+     "url": "https://www.allbirds.com/products/womens-cruiser-slip-on-deep-navy",
+     "img": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12504_26Q1_Cruiser-Slip-On-Deep-Navy-Natural-White-Sole_PDP_LEFT_64024ede-5aec-4cc7-8b18-9c7ec57ce4fe.png?v=1768947404&width=400",
+     "g": "W",
+     "c": "Shoes"
     },
     {
      "title": "Men's Wool Runner NZ - Natural Black (Natural Black Sole)",
@@ -7899,7 +7899,7 @@
      "compare": null,
      "type": "Jeans",
      "url": "https://www.buckmason.com/products/japanese-denim-ford-standard-jean",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12125.1010D035_Ford_Standard_Jean_D035_5446.jpg?v=1729105569&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12125.1010D036_Ford_Standard_Jean_D036_5338_0c61cd74-5138-469a-a427-bff609405838.jpg?v=1729105653&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -7919,7 +7919,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/pima-classic-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.101BLK_BLACK-PIMA-CLASSIC-TEE_0886_0c138d98-c6e6-445f-8f3d-05ee97f67a81.jpg?v=1737657229&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11030.101_PIMA_CLASSIC_TEE_FADED_BLUE_VENICE_WASH_82877_1.jpg?v=1790807009&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -7949,7 +7949,7 @@
      "compare": null,
      "type": "Jeans",
      "url": "https://www.buckmason.com/products/japanese-denim-maverick-slim-jean",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12130.1010M050_JAPANESE-DENIM-MAVERICK-SLIM-JEAN_M050_2651_2.jpg?v=1745366262&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12130.1011B007_Maverick_Slim_Jean_B007_5198.jpg?v=1731358541&width=400",
      "g": "M",
      "c": "Bottoms"
     },
@@ -7969,7 +7969,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/field-spec-cotton-heavy-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11049.549BLK_BLACK-FIELD-SPEC-COTTON-HEAVY-TEE_1311.jpg?v=1737657098&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM11049.549DNY_FIELD-SPEC_HEAVY_TEE_DRESS_NAVY_2492.jpg?v=1716316815&width=400",
      "g": "M",
      "c": "Tops"
     },
@@ -8239,7 +8239,7 @@
      "compare": null,
      "type": "Tees",
      "url": "https://www.buckmason.com/products/field-spec-boyfriend-tee",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11372.549_FIELD-SPECBOYFRIENDCROPTEE_BREVE_62742_5copy.jpg?v=1790790888&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW11372.549_FIELD-SPEC-BOYFRIEND-CROP-TEE_DRESS-NAVY_4.jpg?v=1756406324&width=400",
      "g": "W",
      "c": "Tops"
     },
@@ -8309,7 +8309,7 @@
      "compare": null,
      "type": "Coats",
      "url": "https://www.buckmason.com/products/felted-wool-wrap-coat",
-     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW17247.403_FELTEDWOOLWRAPCOAT_BLACK_63235.jpg?v=1792608435&width=400",
+     "img": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BW17247.487_FELTEDWOOLWRAPCOAT_MARLEDCARDAMOM_32844.jpg?v=1787084464&width=400",
      "g": "W",
      "c": "Outerwear"
     },
@@ -10045,16 +10045,6 @@
      "c": "Tops"
     },
     {
-     "title": "Pockets SS Knit (Boxy Fit)",
-     "price": 85.0,
-     "compare": null,
-     "type": "T-Shirts",
-     "url": "https://bbcicecream.com/products/pockets-ss-knit-boxy-fit-461-9310-white",
-     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9310_LAY-FRONT_1.png?v=1797217279&width=400",
-     "g": "M",
-     "c": "Tops"
-    },
-    {
      "title": "Armco Vertical Cargo Pant",
      "price": 185.0,
      "compare": null,
@@ -10063,6 +10053,16 @@
      "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9106_LAY-FRONT_1.png?v=1797216787&width=400",
      "g": "M",
      "c": "Bottoms"
+    },
+    {
+     "title": "Pockets SS Knit (Boxy Fit)",
+     "price": 85.0,
+     "compare": null,
+     "type": "T-Shirts",
+     "url": "https://bbcicecream.com/products/pockets-ss-knit-boxy-fit-461-9310-white",
+     "img": "https://cdn.shopify.com/s/files/1/0739/3265/files/HOLIDAY_2_461-9310_LAY-FRONT_1.png?v=1797217279&width=400",
+     "g": "M",
+     "c": "Tops"
     },
     {
      "title": "Signs SS Tee",
